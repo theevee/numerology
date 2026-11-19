@@ -1,0 +1,2 @@
+# Widget and database tests share one on-disk SQLite file, so run files serially.
+concurrency: 1
