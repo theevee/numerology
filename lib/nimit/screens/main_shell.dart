@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import 'package:numerology/nimit/l10n/text.dart';
+import '../services/ad_service.dart';
 import '../theme.dart';
 import 'calculate_screen.dart';
 import 'home_screen.dart';
@@ -33,7 +34,12 @@ class _MainShellState extends State<MainShell> {
       const ProfileScreen(),
     ];
     return Scaffold(
-      body: IndexedStack(index: _index, children: pages),
+      body: Column(
+        children: [
+          Expanded(child: IndexedStack(index: _index, children: pages)),
+          const AdBanner(),
+        ],
+      ),
       bottomNavigationBar: NimitNavBar(
         index: _index,
         onTap: _go,

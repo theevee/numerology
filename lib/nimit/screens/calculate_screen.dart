@@ -6,6 +6,7 @@ import '../../constants/numerology_interpretations.dart';
 import '../../models/numerology_models.dart';
 import '../../services/numerology_calculator.dart';
 import '../app_state.dart';
+import '../services/ad_service.dart';
 import '../services/bazi_service.dart';
 import '../services/khmer_year_service.dart';
 import '../services/life_graph_service.dart';
@@ -68,6 +69,7 @@ class CalculateScreen extends StatelessWidget {
         ),
       ),
     );
+    AdService.instance.maybeShowInterstitial();
   }
 
   @override

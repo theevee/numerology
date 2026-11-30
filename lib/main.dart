@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'nimit/app_state.dart';
 import 'nimit/screens/main_shell.dart';
 import 'nimit/screens/splash_screen.dart';
+import 'nimit/services/ad_service.dart';
 import 'nimit/theme.dart';
 import 'nimit/widgets/art.dart';
 
@@ -30,10 +31,18 @@ class _NumerologyAppState extends State<NumerologyApp> {
   void initState() {
     super.initState();
     MainShell.resetTab();
+    _state.addListener(_syncAds);
+    AdService.instance.init();
+  }
+
+  /// App-open ads only after loading and onboarding are done.
+  void _syncAds() {
+    AdService.instance.allowAppOpen = !_state.loading && _state.onboarded;
   }
 
   @override
   void dispose() {
+    _state.removeListener(_syncAds);
     _state.dispose();
     super.dispose();
   }

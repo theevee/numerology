@@ -2,6 +2,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart' hide Text;
 import 'package:numerology/nimit/l10n/text.dart';
 import '../app_state.dart';
+import '../services/ad_service.dart';
 import '../services/guidance_service.dart';
 import '../services/khmer_calendar_service.dart';
 import '../services/khmer_year_service.dart';
@@ -38,8 +39,10 @@ class HomeScreen extends StatelessWidget {
     return 'Good evening,';
   }
 
-  void _push(BuildContext context, Widget screen) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
+  void _push(BuildContext context, Widget screen) {
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
+    AdService.instance.maybeShowInterstitial();
+  }
 
   @override
   Widget build(BuildContext context) {

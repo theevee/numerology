@@ -3,6 +3,7 @@ import 'package:numerology/nimit/l10n/text.dart';
 import 'package:numerology/nimit/l10n/l10n.dart';
 import 'package:intl/intl.dart';
 import '../app_state.dart';
+import '../services/ad_service.dart';
 import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -109,6 +110,7 @@ class _ReadingList extends StatelessWidget {
       ReadingKind.guidance => const DailyGuidanceScreen(),
     };
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
+    AdService.instance.maybeShowInterstitial();
   }
 
   Future<void> _options(BuildContext context, Reading r) async {
