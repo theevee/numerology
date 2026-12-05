@@ -310,7 +310,12 @@ class PillarReading {
             '本命年',
             'Your Animal Year',
             'The year of your own ${pillar.branch.animal}, traditionally an unsettled year (犯太岁).',
-            'Keep a low profile, avoid big gambles and wear red for protection.',
+            // Red (Fire) is the traditional charm, but only when Fire helps
+            // this chart; otherwise the favourable colours in the
+            // suggestions do that job.
+            isFavourable(WuXing.fire)
+                ? 'Keep a low profile, avoid big gambles and wear red for protection.'
+                : 'Keep a low profile and avoid big gambles.',
             false,
           ),
         );

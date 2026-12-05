@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Native launch screen: the Nimit lotus on cream, shown until Flutter draws. -->
+<!-- Native launch screen: the full Nimit logo on cream, shown until Flutter draws. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:drawable="@color/ic_launcher_background" />
     <item>

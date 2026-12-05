@@ -6,7 +6,12 @@ import 'package:numerology/models/numerology_models.dart';
 import 'package:numerology/services/database_service.dart';
 import 'package:numerology/nimit/app_state.dart';
 import 'package:numerology/nimit/screens/karmic_detail_screen.dart';
-import 'package:numerology/nimit/screens/khmer_calendar_screen.dart';
+import 'package:numerology/nimit/screens/khmer_metaphysics_screen.dart';
+import 'package:numerology/nimit/services/khmer_day_omen_service.dart';
+import 'package:numerology/nimit/services/astro_calendar_service.dart';
+import 'package:numerology/nimit/services/astrology_service.dart';
+import 'package:numerology/nimit/services/astrology_insights.dart';
+import 'package:numerology/nimit/screens/astro_detail_screen.dart';
 import 'package:numerology/nimit/theme.dart';
 import 'package:numerology/nimit/widgets/common.dart';
 import 'package:numerology/nimit/services/nimit_store.dart';
@@ -182,7 +187,7 @@ void main() {
     // Tap the name to open the switcher; the active profile is listed first.
     await tester.tap(find.text('Ada'));
     await settle();
-    expect(find.text('Profiles'), findsOneWidget);
+    expect(find.text('Tap a person to see their readings'), findsOneWidget);
     expect(find.text('Viewing'), findsOneWidget);
     expect(
       tester.getTopLeft(find.text('Ada Lovelace')).dy,
@@ -262,7 +267,7 @@ void main() {
       'BaZi',
       'I Ching',
       'Compatibility',
-      'Khmer Calendar',
+      'Khmer Metaphysics',
     ]) {
       expect(find.text(label), findsWidgets, reason: label);
     }
@@ -274,7 +279,7 @@ void main() {
       await _pumpUntil(tester, find.text('Your Life Path Number'));
     });
     expect(find.text('Your Life Path Number'), findsOneWidget);
-    for (final tab in ['Life Path', 'Calendar', 'Advanced']) {
+    for (final tab in ['Overview', 'Calendar', 'Advanced']) {
       expect(find.text(tab), findsWidgets, reason: tab);
     }
     // Core numbers are cards that open their own detail page.
@@ -316,7 +321,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Personal Month'), findsWidgets);
     expect(find.text('Personal Day'), findsWidgets);
-    await tester.tap(find.text('Life Path').first);
+    await tester.tap(find.text('Overview').first);
     await tester.pump(const Duration(milliseconds: 300));
 
     await tester.tap(find.byIcon(Icons.chevron_left));
@@ -328,12 +333,41 @@ void main() {
     await tester.runAsync(() async {
       await _pumpUntil(tester, find.text('Four Pillars'));
     });
-    // Pillars and element strength share the first tab.
+    // Overview has the pillars and the reading; strength is in Advanced.
     expect(find.text('Four Pillars'), findsOneWidget);
-    expect(find.text('Day Master Strength'), findsOneWidget);
-    for (final tab in ['Pillars', 'Cycles', 'Calendar', 'Analysis']) {
+    expect(find.text('Luck Cycles'), findsOneWidget);
+    expect(find.text('Year Cycles'), findsOneWidget);
+    for (final tab in ['Overview', 'Calendar', 'Advanced']) {
       expect(find.text(tab), findsOneWidget);
     }
+    // Let the page finish sliding in before tapping its tabs.
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(milliseconds: 500));
+    // The year strip opens on this year, and each tile opens its reading.
+    await tester.scrollUntilVisible(
+      find.text('This year'),
+      200,
+      scrollable: find
+          .byWidgetPredicate(
+            (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+          )
+          .first,
+    );
+    await tester.pump();
+    await tester.tap(find.text('This year'));
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.textContaining('Annual Pillar'), findsWidgets);
+    await tester.tap(find.byIcon(Icons.chevron_left).last);
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.tap(find.text('Advanced'));
+    await tester.pump(const Duration(milliseconds: 300));
+    // Advanced opens on Cycles; Strength is the second section.
+    expect(find.text('Day Master Strength'), findsNothing);
+    await tester.tap(find.text('Strength'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Day Master Strength'), findsOneWidget);
     // Annual pillars open a detail page with elements, Ten Gods and stars.
     await tester.tap(find.text('Cycles'));
     await tester.pump(const Duration(milliseconds: 300));
@@ -357,22 +391,21 @@ void main() {
     await tester.tap(find.text('Calendar'));
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Nobleman Days'), findsOneWidget);
-    await tester.tap(find.text('Pillars'));
+    await tester.tap(find.text('Overview'));
     await tester.pump(const Duration(milliseconds: 300));
     await tester.tap(find.byIcon(Icons.chevron_left));
     await tester.pump(const Duration(milliseconds: 500));
     await tester.pump(const Duration(milliseconds: 500));
 
-    // Readings tab lists the readings we just viewed in History.
-    await tester.tap(find.text('Readings'));
-    await tester.pump(const Duration(milliseconds: 200));
-    expect(find.text('My Readings'), findsWidgets);
-    await tester.tap(find.text('History').first);
-    await tester.runAsync(() async {
-      await _pumpUntil(tester, find.text('BaZi Analysis'));
-    });
-    expect(find.text('BaZi Analysis'), findsOneWidget);
-    expect(find.text('Numerology Reading'), findsWidgets);
+    // Guidance tab shows today's guidance from each system.
+    await tester.tap(find.text('Guidance'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Personal Day'), findsOneWidget);
+    expect(find.text('Personal Year'), findsOneWidget);
+    await tester.tap(find.text('BaZi').first);
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Day Pillar'), findsOneWidget);
+    expect(find.text('Year Pillar'), findsOneWidget);
 
     // More tab shows the profile/settings screen.
     await tester.tap(find.text('More'));
@@ -387,7 +420,7 @@ void main() {
     );
     // Profiles are switched right on the More screen; the old card is gone.
     await tester.scrollUntilVisible(
-      find.text('Add profile'),
+      find.text('Viewing'),
       200,
       scrollable: find.byType(Scrollable).last,
     );
@@ -395,9 +428,12 @@ void main() {
     await tester.drag(find.byType(Scrollable).last, const Offset(0, 2000));
     await tester.pump(const Duration(milliseconds: 200));
 
-    // Language switcher sits above My Profile and persists the choice.
+    // Language switcher sits at the top, My Profile and Journal are gone,
+    // and the choice persists.
+    expect(find.text('My Profile'), findsNothing);
+    expect(find.text('Journal'), findsNothing);
     final langY = tester.getTopLeft(find.text('Language')).dy;
-    expect(langY, lessThan(tester.getTopLeft(find.text('My Profile')).dy));
+    expect(langY, lessThan(tester.getTopLeft(find.text('Settings')).dy));
     await tester.tap(find.text('Language'));
     await tester.pump(const Duration(milliseconds: 600));
     expect(find.text('Khmer'), findsOneWidget);
@@ -539,14 +575,21 @@ void main() {
     expect(tab, 1);
   });
 
-  testWidgets('Khmer calendar marks holidays and sacred days', (tester) async {
+  testWidgets('Khmer metaphysics calendar marks holidays and sacred days', (
+    tester,
+  ) async {
     await tester.binding.setSurfaceSize(const Size(400, 860));
     await tester.pumpWidget(
-      MaterialApp(theme: NimitTheme.light, home: const KhmerCalendarScreen()),
+      MaterialApp(
+        theme: NimitTheme.light,
+        home: const KhmerMetaphysicsScreen(),
+      ),
     );
     await tester.pump();
-    expect(find.text('Khmer Calendar'), findsOneWidget);
-    expect(find.textContaining('Next sacred day'), findsOneWidget);
+    expect(find.text('Khmer Metaphysics'), findsOneWidget);
+    expect(find.text('Good days'), findsOneWidget);
+    await tester.tap(find.text('Calendar'));
+    await tester.pump();
     expect(find.text('Public holiday'), findsOneWidget);
     // Move to a month known to hold holidays and check its list.
     final now = DateTime.now();
@@ -566,6 +609,95 @@ void main() {
     await tester.pump();
     expect(find.textContaining('Independence Day'), findsWidgets);
     expect(find.textContaining('Water Festival'), findsWidgets);
+    await tester.tap(find.text('Advanced'));
+    await tester.pump();
+    expect(find.text('The seven day omens'), findsOneWidget);
+  });
+
+  test('astro calendar finds the December 2026 new and full moons', () {
+    bool near(DateTime d, AstroEventKind k) => [
+      for (var i = -1; i <= 1; i++)
+        ...AstroCalendarService.dayOf(
+          DateTime(d.year, d.month, d.day + i),
+        ).events,
+    ].any((e) => e.kind == k);
+    // New moon 9 Dec 2026, full moon 24 Dec 2026.
+    expect(near(DateTime(2026, 12, 9), AstroEventKind.newMoon), isTrue);
+    expect(near(DateTime(2026, 12, 24), AstroEventKind.fullMoon), isTrue);
+    expect(
+      AstroCalendarService.dayOf(DateTime(2026, 12, 24)).illumination,
+      greaterThan(0.95),
+    );
+  });
+
+  testWidgets('astrology placements and aspects open full readings', (
+    tester,
+  ) async {
+    await tester.binding.setSurfaceSize(const Size(400, 860));
+    final leo = AstrologyService.signs[4];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: AstroPlacementScreen(
+          placement: 'Rising',
+          sign: leo,
+          caption: 'Your Rising Sign',
+          degree: 12.4,
+        ),
+      ),
+    );
+    expect(find.text('Rising in Leo'), findsWidgets);
+    expect(find.text('How do I meet the world?'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Strengths'), 300);
+    await tester.scrollUntilVisible(find.text('Challenges'), 300);
+    await tester.scrollUntilVisible(find.text('Compatibility'), 300);
+    expect(AstrologyInsights.harmonious(leo).map((s) => s.name), [
+      'Aries',
+      'Gemini',
+      'Libra',
+      'Sagittarius',
+      'Aquarius',
+    ]);
+
+    final chart = AstrologyService.chartFor(DateTime(1990, 5, 1));
+    final aspect = chart.aspects.first;
+    await tester.pumpWidget(
+      MaterialApp(home: AspectDetailScreen(aspect: aspect)),
+    );
+    await tester.scrollUntilVisible(find.text('The planets involved'), 300);
+    await tester.tap(find.text('${aspect.a.name} in ${aspect.a.sign.name}'));
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('Birth chart'), findsOneWidget);
+  });
+
+  test('rising sign needs a birth time and matches a known chart', () {
+    // J2000 noon at Greenwich: Ascendant about 24° Aries.
+    final asc = AstrologyService.ascendantAt(
+      DateTime.utc(2000, 1, 1, 12),
+      latitude: 51.48,
+      longitude: 0,
+    );
+    expect(asc, closeTo(24.0, 1.0));
+    expect(AstrologyService.chartFor(DateTime(1990, 5, 1)).rising, isNull);
+    expect(
+      AstrologyService.chartFor(
+        DateTime(1990, 5, 1),
+        birthMinutes: 8 * 60,
+        utcOffsetMinutes: 420,
+      ).rising,
+      isNotNull,
+    );
+  });
+
+  test('day omens follow the year and weekday table', () {
+    // Rat (0): Mon សុខ … Sun ជ័យ; Horse (6): Mon អន្តរាយ; Pig (11): Sun លាភ.
+    expect(KhmerDayOmenService.omenOf(0, DateTime.monday), DayOmen.sok);
+    expect(KhmerDayOmenService.omenOf(0, DateTime.sunday), DayOmen.chey);
+    expect(KhmerDayOmenService.omenOf(6, DateTime.monday), DayOmen.antarai);
+    expect(KhmerDayOmenService.omenOf(6, DateTime.sunday), DayOmen.sok);
+    expect(KhmerDayOmenService.omenOf(11, DateTime.monday), DayOmen.sith);
+    expect(KhmerDayOmenService.omenOf(11, DateTime.sunday), DayOmen.leab);
+    expect(KhmerDayOmenService.omenOf(3, DateTime.wednesday), DayOmen.chey);
   });
 
   testWidgets('compare-with sheet scrolls and keeps Add reachable', (

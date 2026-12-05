@@ -114,7 +114,7 @@ class SplashScreen extends StatelessWidget {
               alignment: Alignment.topRight,
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(0, 8, 12, 0),
-                child: _LanguageToggle(state: state),
+                child: LanguageToggle(state: state, onDark: true),
               ),
             ),
           ),
@@ -243,55 +243,6 @@ class OnboardingScreen extends StatelessWidget {
               }
             },
           ),
-        ],
-      ),
-    );
-  }
-}
-
-class _LanguageToggle extends StatelessWidget {
-  final AppState state;
-  const _LanguageToggle({required this.state});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(3),
-      decoration: BoxDecoration(
-        color: NimitColors.nightDeep.withValues(alpha: 0.55),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: const Color(0x55F3E7D3)),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (final e in AppState.languages.entries)
-            GestureDetector(
-              onTap: () => state.setLanguage(e.key),
-              child: AnimatedContainer(
-                duration: const Duration(milliseconds: 200),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 6,
-                ),
-                decoration: BoxDecoration(
-                  color: e.key == state.language
-                      ? NimitColors.gold
-                      : Colors.transparent,
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Text(
-                  e.key == 'en' ? 'EN' : e.value,
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: e.key == state.language
-                        ? Colors.white
-                        : const Color(0xFFF3E7D3),
-                  ),
-                ),
-              ),
-            ),
         ],
       ),
     );

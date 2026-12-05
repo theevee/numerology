@@ -346,7 +346,23 @@ class BaziChart {
 
   int get totalCharacters => knownPillars.length * 2;
 
-  bool get isStrong => supportRatio >= 0.5;
+  /// The Day or Hour branch whose hidden stems hold the Day Master's own
+  /// element (得地, rooted), or null when it has no root there.
+  Pillar? get dayMasterRoot {
+    final dm = dayMaster.element;
+    for (final p in [day, ?hour]) {
+      if (p.branch.hiddenStems.any((h) => h.$1.element == dm)) return p;
+    }
+    return null;
+  }
+
+  /// Strong when supporters hold half the points (得势), or when the Day
+  /// Master is in season (得令) and rooted (得地) with at least 40% support.
+  /// A Day Master that has both the season and a root is classically strong
+  /// even when the other characters slightly outnumber its supporters.
+  bool get isStrong =>
+      supportRatio >= 0.5 ||
+      (dayMasterInSeason && dayMasterRoot != null && supportRatio >= 0.4);
 
   /// Elements that bring the chart toward balance.
   List<WuXing> get favourableElements {

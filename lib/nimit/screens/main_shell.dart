@@ -3,9 +3,10 @@ import 'package:numerology/nimit/l10n/text.dart';
 import '../services/ad_service.dart';
 import '../theme.dart';
 import 'calculate_screen.dart';
+import 'guidance_screen.dart';
 import 'home_screen.dart';
 import 'profile_screen.dart';
-import 'readings_screen.dart';
+import 'profile_switcher.dart';
 
 class MainShell extends StatefulWidget {
   const MainShell({super.key});
@@ -22,24 +23,28 @@ class _MainShellState extends State<MainShell> {
   static int _lastIndex = 0;
   int _index = _lastIndex;
 
-  void _go(int i) => setState(() => _index = _lastIndex = i);
+  void _go(int i) {
+    // The centre button opens the profile list instead of a page.
+    if (i == NimitNavBar.profiles) {
+      ProfileSwitcher.show(context);
+      return;
+    }
+    if (i != _index) AdService.instance.onScreenChange();
+    setState(() => _index = _lastIndex = i);
+  }
 
   @override
   Widget build(BuildContext context) {
     final pages = [
-      HomeScreen(onOpenReadings: () => _go(1), onOpenProfile: () => _go(4)),
-      const ReadingsScreen(key: ValueKey('readings'), initialTab: 0),
+      HomeScreen(onOpenReadings: () => _go(1)),
+      const GuidanceScreen(),
+      const SizedBox(),
       const CalculateScreen(),
-      const ReadingsScreen(key: ValueKey('journal'), initialTab: 2),
       const ProfileScreen(),
     ];
     return Scaffold(
-      body: Column(
-        children: [
-          Expanded(child: IndexedStack(index: _index, children: pages)),
-          const AdBanner(),
-        ],
-      ),
+      // The banner is app-wide, under every screen: see AdBannerFrame.
+      body: IndexedStack(index: _index, children: pages),
       bottomNavigationBar: NimitNavBar(
         index: _index,
         onTap: _go,
@@ -61,14 +66,15 @@ class NimitNavBar extends StatelessWidget {
     this.dark = false,
   });
 
-  /// The raised, enlarged centre item.
+  /// The raised, enlarged centre item: it opens the profile list.
   static const _centre = 2;
+  static const profiles = _centre;
 
   static const _items = [
     (Icons.home_outlined, Icons.home_rounded, 'Home'),
-    (Icons.auto_stories_outlined, Icons.auto_stories, 'Readings'),
-    (Icons.calculate_outlined, Icons.calculate, 'Calculate'),
-    (Icons.edit_note_outlined, Icons.edit_note, 'Journal'),
+    (Icons.explore_outlined, Icons.explore, 'Guidance'),
+    (Icons.people_outline, Icons.people, 'Profiles'),
+    (Icons.calculate_outlined, Icons.calculate, 'Calculation'),
     (Icons.more_horiz, Icons.more_horiz, 'More'),
   ];
 

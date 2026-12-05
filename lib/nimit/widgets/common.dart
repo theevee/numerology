@@ -1,6 +1,17 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/services.dart';
 import 'package:numerology/nimit/l10n/text.dart';
+import '../app_state.dart';
 import '../theme.dart';
+
+/// For name fields: numerology reads Latin letters only, so typing any other
+/// script (such as Khmer) or digits is blocked. Accented Latin letters are
+/// fine, as are spaces, hyphens, apostrophes and full stops.
+final List<TextInputFormatter> latinNameInput = [
+  FilteringTextInputFormatter.allow(
+    RegExp(r"[\p{Script=Latin}\s'’.\-]", unicode: true),
+  ),
+];
 
 class NimitCard extends StatelessWidget {
   final Widget child;
@@ -130,6 +141,74 @@ class SegmentTabs extends StatelessWidget {
                       color: i == selected ? Colors.white : NimitColors.inkSoft,
                     ),
                   ),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Underlined text tabs for sections inside a screen or tab, quieter than
+/// the gold [SegmentTabs] above them.
+class UnderlineTabs extends StatelessWidget {
+  final List<String> labels;
+  final int selected;
+  final ValueChanged<int> onChanged;
+
+  const UnderlineTabs({
+    super.key,
+    required this.labels,
+    required this.selected,
+    required this.onChanged,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: const BoxDecoration(
+        border: Border(bottom: BorderSide(color: NimitColors.border)),
+      ),
+      child: Row(
+        children: [
+          for (final (i, label) in labels.indexed)
+            Expanded(
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => onChanged(i),
+                child: Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                      child: Text(
+                        label,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 14,
+                          fontWeight: i == selected
+                              ? FontWeight.w600
+                              : FontWeight.w500,
+                          color: i == selected
+                              ? NimitColors.goldDeep
+                              : NimitColors.inkMuted,
+                        ),
+                      ),
+                    ),
+                    AnimatedContainer(
+                      duration: const Duration(milliseconds: 200),
+                      height: 3,
+                      decoration: BoxDecoration(
+                        color: i == selected
+                            ? NimitColors.goldDeep
+                            : Colors.transparent,
+                        borderRadius: const BorderRadius.vertical(
+                          top: Radius.circular(2),
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ),
@@ -347,6 +426,14 @@ class SectionTitle extends StatelessWidget {
 }
 
 /// Rounded gradient square with an icon: the feature tiles on Home.
+/// Whether [s] starts with a zodiac sign (U+2648 Aries … U+2653 Pisces).
+/// False only where colour emoji can't be drawn (the store screenshot
+/// renderer); emoji badges (U+1F000 and up) then show their icon instead.
+bool kDrawEmoji = true;
+
+bool _isZodiacSign(String s) =>
+    s.isNotEmpty && s.runes.first >= 0x2648 && s.runes.first <= 0x2653;
+
 class IconBadge extends StatelessWidget {
   final IconData icon;
   final Color color;
@@ -382,13 +469,31 @@ class IconBadge extends StatelessWidget {
         ],
       ),
       alignment: Alignment.center,
-      child: text != null
-          ? Text(
-              text!,
-              style: TextStyle(
-                color: Colors.white,
-                fontSize: size * 0.42,
-                fontWeight: FontWeight.w300,
+      child: text != null && (kDrawEmoji || text!.runes.first < 0x1F000)
+          ? Padding(
+              padding: EdgeInsets.symmetric(horizontal: size * 0.12),
+              // Tints emoji white like the icons. Zodiac sign emoji are a
+              // white glyph on a coloured disc: keep only the bright glyph.
+              child: ColorFiltered(
+                colorFilter: _isZodiacSign(text!)
+                    ? const ColorFilter.matrix([
+                        0, 0, 0, 0, 255, //
+                        0, 0, 0, 0, 255, //
+                        0, 0, 0, 0, 255, //
+                        3, 3, 3, 0, -2040,
+                      ])
+                    : const ColorFilter.mode(Colors.white, BlendMode.srcIn),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    text!,
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: size * 0.42,
+                      fontWeight: FontWeight.w300,
+                    ),
+                  ),
+                ),
               ),
             )
           : Icon(icon, color: Colors.white, size: size * 0.48),
@@ -465,6 +570,62 @@ class EmptyState extends StatelessWidget {
             if (action != null) ...[const SizedBox(height: 20), action!],
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// EN / ខ្មែរ pill that switches the app language.
+/// [onDark] styles it for a photo or dark background (intro screen);
+/// otherwise it suits the light cream pages.
+class LanguageToggle extends StatelessWidget {
+  final AppState state;
+  final bool onDark;
+  const LanguageToggle({super.key, required this.state, this.onDark = false});
+
+  @override
+  Widget build(BuildContext context) {
+    final idle = onDark ? const Color(0xFFF3E7D3) : NimitColors.inkSoft;
+    return Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: onDark
+            ? NimitColors.nightDeep.withValues(alpha: 0.55)
+            : NimitColors.card,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(
+          color: onDark ? const Color(0x55F3E7D3) : NimitColors.border,
+        ),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final e in AppState.languages.entries)
+            GestureDetector(
+              onTap: () => state.setLanguage(e.key),
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 200),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 6,
+                ),
+                decoration: BoxDecoration(
+                  color: e.key == state.language
+                      ? NimitColors.gold
+                      : Colors.transparent,
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Text(
+                  e.key == 'en' ? 'EN' : e.value,
+                  style: TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w600,
+                    color: e.key == state.language ? Colors.white : idle,
+                  ),
+                ),
+              ),
+            ),
+        ],
       ),
     );
   }

@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Text;
 import 'package:numerology/nimit/l10n/text.dart';
 import 'package:numerology/nimit/l10n/l10n.dart';
@@ -5,10 +6,14 @@ import 'package:intl/intl.dart';
 import '../screens/bazi_screen.dart'
     show BaziAnalysisView, ElementBars, ElementCycle, PillarCard, colorOf;
 import '../screens/bazi_pillar_screen.dart';
+import '../../models/numerology_models.dart';
+import '../app_state.dart';
 import '../services/bazi_reading.dart';
 import '../services/bazi_service.dart';
 import '../theme.dart';
 import 'common.dart';
+import 'guidance_carousel.dart';
+import 'guidance_slides.dart';
 
 String _joinAnd(List<String> items) {
   if (items.length <= 1) return items.join();
@@ -16,7 +21,7 @@ String _joinAnd(List<String> items) {
 }
 
 /// Tabs shared by the BaZi screen and the BaZi calculator.
-const baziTabs = ['Pillars', 'Cycles', 'Calendar', 'Analysis'];
+const baziTabs = ['Overview', 'Calendar', 'Advanced'];
 
 /// Content for one of [baziTabs].
 class BaziTabContent extends StatelessWidget {
@@ -27,9 +32,13 @@ class BaziTabContent extends StatelessWidget {
   final bool? male;
   final ValueChanged<bool> onGender;
 
+  /// Day to select when the Calendar tab opens.
+  final DateTime? calendarDate;
+
   const BaziTabContent({
     super.key,
     required this.tab,
+    this.calendarDate,
     required this.chart,
     required this.birth,
     required this.hourNote,
@@ -39,26 +48,90 @@ class BaziTabContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => switch (tab) {
-    0 => BaziPillarsView(chart: chart, hourNote: hourNote),
-    1 => BaziCyclesView(
-      birth: birth,
+    0 => Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        BaziPillarsView(chart: chart, hourNote: hourNote, elements: false),
+        BaziCycleStrips(
+          chart: chart,
+          birth: birth,
+          male: male,
+          onGender: onGender,
+        ),
+        BaziAnalysisView(chart: chart),
+      ],
+    ),
+    1 => NoblemanCalendar(
+      dayMaster: chart.dayMaster,
+      initialDate: calendarDate,
       chart: chart,
+      birth: birth,
+    ),
+    _ => _BaziAdvanced(
+      chart: chart,
+      birth: birth,
       male: male,
       onGender: onGender,
     ),
-    2 => NoblemanCalendar(dayMaster: chart.dayMaster),
-    _ => BaziAnalysisView(chart: chart),
   };
+}
+
+/// The Advanced tab: element strength and the luck cycles, as sub-tabs.
+class _BaziAdvanced extends StatefulWidget {
+  final BaziChart chart;
+  final DateTime birth;
+  final bool? male;
+  final ValueChanged<bool> onGender;
+  const _BaziAdvanced({
+    required this.chart,
+    required this.birth,
+    required this.male,
+    required this.onGender,
+  });
+
+  @override
+  State<_BaziAdvanced> createState() => _BaziAdvancedState();
+}
+
+class _BaziAdvancedState extends State<_BaziAdvanced> {
+  int _section = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        UnderlineTabs(
+          labels: const ['Cycles', 'Strength'],
+          selected: _section,
+          onChanged: (i) => setState(() => _section = i),
+        ),
+        if (_section == 0)
+          BaziCyclesView(
+            birth: widget.birth,
+            chart: widget.chart,
+            male: widget.male,
+            onGender: widget.onGender,
+          )
+        else
+          BaziElementsView(chart: widget.chart),
+      ],
+    );
+  }
 }
 
 /// The Four Pillars with the element strength analysis below.
 class BaziPillarsView extends StatelessWidget {
   final BaziChart chart;
   final String hourNote;
+
+  /// Whether to show the element strength analysis below the pillars.
+  final bool elements;
   const BaziPillarsView({
     super.key,
     required this.chart,
     required this.hourNote,
+    this.elements = true,
   });
 
   @override
@@ -84,7 +157,7 @@ class BaziPillarsView extends StatelessWidget {
           style: NimitText.caption,
           textAlign: TextAlign.center,
         ),
-        BaziElementsView(chart: chart),
+        if (elements) BaziElementsView(chart: chart),
       ],
     );
   }
@@ -138,6 +211,282 @@ class PillarChars extends StatelessWidget {
 
 // ------------------------------------------------------------------ Cycles
 
+/// The solar (Li Chun) year that [now] falls in.
+int baziSolarYear(DateTime now) {
+  final thisYear = BaziService.chartFor(now).year;
+  return thisYear.stem.index == (now.year - 4) % 10 ? now.year : now.year - 1;
+}
+
+/// Overview strips: ten-year luck pillars and annual pillars, each scrolled
+/// to the current one, each opening its full reading.
+class BaziCycleStrips extends StatelessWidget {
+  final BaziChart chart;
+  final DateTime birth;
+  final bool? male;
+  final ValueChanged<bool> onGender;
+
+  const BaziCycleStrips({
+    super.key,
+    required this.chart,
+    required this.birth,
+    required this.male,
+    required this.onGender,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final solarYear = baziSolarYear(now);
+    final firstYear = birth.year;
+    final lastYear = solarYear + 15;
+    final years = [for (var y = firstYear; y <= lastYear; y++) y];
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SectionTitle('Luck Cycles'),
+        if (male == null)
+          NimitCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text(
+                  'Choose a gender to see the ten-year luck pillars.',
+                  style: NimitText.body,
+                ),
+                const SizedBox(height: 10),
+                Row(
+                  children: [
+                    for (final (label, value) in [
+                      ('Male', true),
+                      ('Female', false),
+                    ])
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: ChoiceChip(
+                          label: Text(label),
+                          selected: false,
+                          onSelected: (_) => onGender(value),
+                          selectedColor: NimitColors.goldWash,
+                        ),
+                      ),
+                  ],
+                ),
+              ],
+            ),
+          )
+        else
+          Builder(
+            builder: (context) {
+              final luck = BaziService.luckCycles(birth, chart, male: male!);
+              final current = luck.at(now.year);
+              return _CycleStrip(
+                key: ValueKey('luck-$male'),
+                current: current == null ? 0 : luck.pillars.indexOf(current),
+                items: [
+                  for (final p in luck.pillars)
+                    _CycleItem(
+                      label: 'Age ${p.startAge}–${p.endAge}',
+                      sub: '${p.startYear}–${p.endYear}',
+                      reading: PillarReading(p.pillar, chart, annual: false),
+                      screenTitle: 'Luck Pillar',
+                      period:
+                          'Age ${p.startAge}–${p.endAge} · ${p.startYear}–${p.endYear}',
+                      current: p == current,
+                    ),
+                ],
+              );
+            },
+          ),
+        const SectionTitle('Year Cycles'),
+        _CycleStrip(
+          current: years.indexOf(solarYear),
+          items: [
+            for (final y in years)
+              _CycleItem(
+                label: '$y',
+                sub: y == solarYear ? 'This year' : 'Age ${y - birth.year}',
+                reading: PillarReading(
+                  BaziService.yearPillar(y),
+                  chart,
+                  annual: true,
+                ),
+                screenTitle: '$y Annual Pillar',
+                period: 'Age ${y - birth.year} · from Li Chun, 4 Feb $y',
+                current: y == solarYear,
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _CycleItem {
+  final String label;
+  final String sub;
+  final PillarReading reading;
+  final String screenTitle;
+  final String period;
+  final bool current;
+
+  const _CycleItem({
+    required this.label,
+    required this.sub,
+    required this.reading,
+    required this.screenTitle,
+    required this.period,
+    required this.current,
+  });
+}
+
+/// A horizontal list of pillar tiles that opens scrolled to [current].
+class _CycleStrip extends StatefulWidget {
+  final List<_CycleItem> items;
+  final int current;
+  const _CycleStrip({super.key, required this.items, required this.current});
+
+  @override
+  State<_CycleStrip> createState() => _CycleStripState();
+}
+
+class _CycleStripState extends State<_CycleStrip> {
+  static const _width = 92.0;
+  static const _gap = 8.0;
+  ScrollController? _controller;
+
+  @override
+  void dispose() {
+    _controller?.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        _controller ??= ScrollController(
+          initialScrollOffset: math.max(
+            0,
+            widget.current * (_width + _gap) -
+                (constraints.maxWidth - _width) / 2,
+          ),
+        );
+        return SizedBox(
+          height: 168,
+          child: ListView.separated(
+            controller: _controller,
+            scrollDirection: Axis.horizontal,
+            clipBehavior: Clip.none,
+            itemCount: widget.items.length,
+            separatorBuilder: (_, _) => const SizedBox(width: _gap),
+            itemBuilder: (context, i) =>
+                _CycleTile(item: widget.items[i], width: _width),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _CycleTile extends StatelessWidget {
+  final _CycleItem item;
+  final double width;
+  const _CycleTile({required this.item, required this.width});
+
+  @override
+  Widget build(BuildContext context) {
+    final r = item.reading;
+    final p = r.pillar;
+    final tone = r.tone;
+    final radius = BorderRadius.circular(16);
+    return SizedBox(
+      width: width,
+      child: Material(
+        color: item.current ? NimitColors.goldWash : NimitColors.card,
+        borderRadius: radius,
+        child: InkWell(
+          borderRadius: radius,
+          onTap: () => BaziPillarScreen.open(
+            context,
+            reading: r,
+            title: item.screenTitle,
+            period: item.period,
+          ),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(6, 10, 6, 8),
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              border: Border.all(
+                color: item.current ? NimitColors.gold : NimitColors.border,
+                width: item.current ? 1.5 : 1,
+              ),
+            ),
+            child: Column(
+              children: [
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    item.label,
+                    maxLines: 1,
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w700,
+                      color: item.current
+                          ? NimitColors.goldDeep
+                          : NimitColors.ink,
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 6),
+                PillarChars(p, size: 42, highlight: item.current),
+                const SizedBox(height: 6),
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    item.sub,
+                    maxLines: 1,
+                    style: NimitText.caption.copyWith(fontSize: 11),
+                  ),
+                ),
+                const Spacer(),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Container(
+                      width: 7,
+                      height: 7,
+                      decoration: BoxDecoration(
+                        color: toneColor(tone),
+                        shape: BoxShape.circle,
+                      ),
+                    ),
+                    const SizedBox(width: 4),
+                    Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          tone,
+                          maxLines: 1,
+                          style: TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w600,
+                            color: toneColor(tone),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// Ten-year luck pillars and the coming annual pillars.
 class BaziCyclesView extends StatelessWidget {
   final DateTime birth;
@@ -158,10 +507,7 @@ class BaziCyclesView extends StatelessWidget {
     final now = DateTime.now();
     final dm = chart.dayMaster.element;
     final fav = chart.favourableElements;
-    final thisYear = BaziService.chartFor(now).year;
-    final solarYear = thisYear.stem.index == (now.year - 4) % 10
-        ? now.year
-        : now.year - 1;
+    final solarYear = baziSolarYear(now);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -498,6 +844,19 @@ class _StrengthCard extends StatelessWidget {
             ),
             style: NimitText.body,
           ),
+          if (chart.dayMasterRoot case final root?) ...[
+            const SizedBox(height: 8),
+            Text(
+              tr(
+                'It is rooted (得地) in the {pillar} branch {branch}, which holds its own element.',
+                {
+                  'pillar': tr(root.label),
+                  'branch': '${root.branch.char} ${tr(root.branch.animal)}',
+                },
+              ),
+              style: NimitText.body,
+            ),
+          ],
           const SizedBox(height: 8),
           Text(
             strong
@@ -580,7 +939,21 @@ class _SeasonTable extends StatelessWidget {
 /// Month calendar marking Nobleman (天乙贵人) days for a Day Master.
 class NoblemanCalendar extends StatefulWidget {
   final Stem dayMaster;
-  const NoblemanCalendar({super.key, required this.dayMaster});
+
+  /// Day selected when the calendar opens; today when null.
+  final DateTime? initialDate;
+
+  /// With the chart and birth date, the day card leads a day / month / year
+  /// carousel.
+  final BaziChart? chart;
+  final DateTime? birth;
+  const NoblemanCalendar({
+    super.key,
+    required this.dayMaster,
+    this.initialDate,
+    this.chart,
+    this.birth,
+  });
 
   @override
   State<NoblemanCalendar> createState() => _NoblemanCalendarState();
@@ -593,9 +966,9 @@ class _NoblemanCalendarState extends State<NoblemanCalendar> {
   @override
   void initState() {
     super.initState();
-    final now = DateTime.now();
-    _month = DateTime(now.year, now.month);
-    _selected = DateTime(now.year, now.month, now.day);
+    final d = widget.initialDate ?? DateTime.now();
+    _month = DateTime(d.year, d.month);
+    _selected = DateTime(d.year, d.month, d.day);
   }
 
   void _shift(int months) => setState(() {
@@ -640,7 +1013,23 @@ class _NoblemanCalendarState extends State<NoblemanCalendar> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _DayDetail(date: _selected, dayMaster: dm, noble: _noble(_selected)),
+        if (widget.chart != null && widget.birth != null)
+          GuidanceCarousel(
+            day: _selected,
+            slides: baziSlides(
+              context,
+              widget.chart!,
+              widget.birth!,
+              _selected,
+            ),
+            dayCard: _DayDetail(
+              date: _selected,
+              dayMaster: dm,
+              noble: _noble(_selected),
+            ),
+          )
+        else
+          _DayDetail(date: _selected, dayMaster: dm, noble: _noble(_selected)),
         const SizedBox(height: 12),
         NimitCard(
           padding: const EdgeInsets.fromLTRB(10, 6, 10, 12),
@@ -772,6 +1161,129 @@ class _NoblemanCalendarState extends State<NoblemanCalendar> {
             ),
           ),
         ],
+        _NoblePeople(dayMaster: dm),
+      ],
+    );
+  }
+}
+
+/// Saved profiles whose chart holds one of the Day Master's Nobleman
+/// branches: the people most likely to help.
+class _NoblePeople extends StatelessWidget {
+  final Stem dayMaster;
+  const _NoblePeople({required this.dayMaster});
+
+  @override
+  Widget build(BuildContext context) {
+    final state = AppScope.of(context);
+    final noble = BaziService.noblemanBranches(dayMaster);
+    final people = <(NumerologyProfile, List<(String, Branch)>)>[];
+    for (final p in state.profiles) {
+      if (p.id == state.active?.id) continue;
+      final c = BaziService.chartFor(p.birthDate, hour: p.birthHour);
+      final hits = [
+        for (final (label, pillar) in [
+          ('Year', c.year),
+          ('Month', c.month),
+          ('Day', c.day),
+          if (c.hour != null) ('Hour', c.hour!),
+        ])
+          if (noble.any((n) => n.index == pillar.branch.index))
+            (label, pillar.branch),
+      ];
+      if (hits.isNotEmpty) people.add((p, hits));
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SectionTitle('People who are your Nobleman'),
+        NimitCard(
+          padding: const EdgeInsets.fromLTRB(14, 12, 14, 8),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'Saved profiles whose chart holds your Nobleman sign:',
+                style: NimitText.caption,
+              ),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 6,
+                children: [
+                  for (final b in noble)
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: NimitColors.gold.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            '${b.char} ',
+                            style: const TextStyle(
+                              color: NimitColors.gold,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          Text(b.animal, style: NimitText.caption),
+                        ],
+                      ),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 4),
+              if (people.isEmpty)
+                const Padding(
+                  padding: EdgeInsets.symmetric(vertical: 10),
+                  child: Text(
+                    'None of your saved profiles has your Nobleman sign yet. Add family and friends to find yours.',
+                    style: NimitText.body,
+                  ),
+                )
+              else
+                for (final (i, (p, hits)) in people.indexed) ...[
+                  if (i > 0) const Divider(height: 1),
+                  ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    dense: true,
+                    leading: const Icon(
+                      Icons.person_rounded,
+                      color: NimitColors.gold,
+                    ),
+                    title: Text(
+                      p.fullName,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w600,
+                        color: NimitColors.ink,
+                      ),
+                    ),
+                    subtitle: Wrap(
+                      spacing: 10,
+                      children: [
+                        for (final (label, b) in hits)
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Text(label, style: NimitText.caption),
+                              Text(' ${b.char} ', style: NimitText.caption),
+                              Text(b.animal, style: NimitText.caption),
+                            ],
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
+            ],
+          ),
+        ),
       ],
     );
   }
@@ -861,11 +1373,29 @@ class _DayDetail extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            DateFormat('EEEE, d MMMM yyyy').format(date),
-            style: NimitText.section,
+          Row(
+            children: [
+              Flexible(
+                child: Text(
+                  DateFormat('EEEE, d MMMM yyyy').format(date),
+                  style: NimitText.section,
+                ),
+              ),
+              // Nobleman days get a star next to the date.
+              if (noble) ...[
+                const SizedBox(width: 6),
+                const Tooltip(
+                  message: 'Nobleman day',
+                  child: Icon(
+                    Icons.star_rounded,
+                    color: NimitColors.gold,
+                    size: 22,
+                  ),
+                ),
+              ],
+            ],
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -878,50 +1408,6 @@ class _DayDetail extends StatelessWidget {
                   ),
                 ),
             ],
-          ),
-          const SizedBox(height: 12),
-          // The Nobleman rule for this Day Master, and whether it applies today.
-          Container(
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: NimitColors.goldWash,
-              borderRadius: BorderRadius.circular(14),
-            ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(
-                  noble ? Icons.star_rounded : Icons.star_outline_rounded,
-                  color: NimitColors.gold,
-                  size: 22,
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Text.rich(
-                    TextSpan(
-                      children: [
-                        TextSpan(
-                          text: noble
-                              ? 'Nobleman day: helpful people are close. '
-                              : 'No Nobleman on this day. ',
-                          style: const TextStyle(
-                            fontWeight: FontWeight.w600,
-                            color: NimitColors.goldDeep,
-                          ),
-                        ),
-                        TextSpan(
-                          text:
-                              'For a ${dayMaster.char} Day Master, the Nobleman (天乙贵人) arrives on '
-                              '${BaziService.noblemanBranches(dayMaster).map((b) => '${b.char} ${b.animal}').join(' and ')} days, '
-                              'which favour asking for help, meeting mentors and important introductions.',
-                        ),
-                      ],
-                    ),
-                    style: NimitText.body,
-                  ),
-                ),
-              ],
-            ),
           ),
         ],
       ),
@@ -956,25 +1442,27 @@ class _EnergyColumn extends StatelessWidget {
             fontWeight: FontWeight.w600,
           ),
         ),
-        const SizedBox(height: 6),
-        PillarChars(p, size: 44, highlight: highlight),
-        const SizedBox(height: 6),
+        const SizedBox(height: 4),
+        PillarChars(p, size: 36, highlight: highlight),
+        const SizedBox(height: 4),
         Text(
           '${p.stem.polarity} ${p.stem.element.label}',
           textAlign: TextAlign.center,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
           style: TextStyle(
-            fontSize: 12.5,
+            fontSize: 12,
             fontWeight: FontWeight.w600,
             color: colorOf(p.stem.element),
           ),
         ),
         Text(
-          '${p.branch.animal} · ${p.branch.element.label}',
+          relation,
           textAlign: TextAlign.center,
-          style: NimitText.caption,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: NimitText.caption.copyWith(fontSize: 11.5),
         ),
-        const SizedBox(height: 6),
-        TagChip(relation, color: colorOf(p.stem.element)),
       ],
     );
   }

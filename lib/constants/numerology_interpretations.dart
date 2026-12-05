@@ -35,6 +35,40 @@ class NumberMeaning {
 }
 
 class NumerologyInterpretations {
+  /// Meaning for [n], falling back from a master number to its base. A name
+  /// with no vowels (or no consonants) gives 0, which has no meaning; that
+  /// returns [notEnoughLetters] instead of failing.
+  static NumberMeaning meaningOf(int n) =>
+      numberMeanings[n] ??
+      numberMeanings[switch (n) {
+        11 => 2,
+        22 => 4,
+        33 => 6,
+        _ => n,
+      }] ??
+      notEnoughLetters;
+
+  static const notEnoughLetters = NumberMeaning(
+    number: 0,
+    title: 'Not enough letters in the name to work this out',
+    archetype: 'Not enough letters',
+    keywords: [],
+    lifePathDescription: _noLetters,
+    destinyDescription: _noLetters,
+    soulUrgeDescription: _noLetters,
+    personalityDescription: _noLetters,
+    birthdayDescription: _noLetters,
+    businessDescription: _noLetters,
+    strengths: [],
+    challenges: [],
+    careers: [],
+    resonantGemstone: '—',
+    rulingElement: '—',
+  );
+
+  static const _noLetters =
+      'This number comes from the letters of the name. Soul Urge uses the vowels and Personality uses the consonants, so a name without any of them gives 0, which has no meaning. Check the full birth name is spelled out.';
+
   static const Map<int, NumberMeaning> numberMeanings = {
     1: NumberMeaning(
       number: 1,

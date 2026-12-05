@@ -6,7 +6,6 @@ import '../../constants/numerology_interpretations.dart';
 import '../../models/numerology_models.dart';
 import '../../services/numerology_calculator.dart';
 import '../app_state.dart';
-import '../services/ad_service.dart';
 import '../services/bazi_service.dart';
 import '../services/khmer_year_service.dart';
 import '../services/life_graph_service.dart';
@@ -15,6 +14,7 @@ import '../widgets/bazi_views.dart';
 import '../widgets/common.dart';
 import '../widgets/life_graph_chart.dart';
 import 'karmic_detail_screen.dart';
+import 'profile_form.dart';
 
 /// Free calculators for anyone: name and business numerology, BaZi, the
 /// Napoleon life graph and Khmer traditional age. Nothing here is saved.
@@ -31,7 +31,7 @@ class CalculateScreen extends StatelessWidget {
     ),
     _CalcOption(
       title: 'Business',
-      subtitle: 'Name number & fit with the owner',
+      subtitle: 'Name number, launch date & fit with the owner',
       icon: Icons.storefront_outlined,
       colors: const [Color(0xFFE2B56A), Color(0xFFB4823A)],
       builder: () => const _BusinessCalc(),
@@ -69,7 +69,6 @@ class CalculateScreen extends StatelessWidget {
         ),
       ),
     );
-    AdService.instance.maybeShowInterstitial();
   }
 
   @override
@@ -264,11 +263,18 @@ class _DateField extends StatelessWidget {
   final ValueChanged<DateTime?> onChanged;
   final bool optional;
 
+  /// Pick a coming date (from today, up to five years ahead) instead of a
+  /// birth date.
+  final bool future;
+  final IconData icon;
+
   const _DateField({
     required this.label,
     required this.value,
     required this.onChanged,
     this.optional = false,
+    this.future = false,
+    this.icon = Icons.cake_outlined,
   });
 
   @override
@@ -277,11 +283,12 @@ class _DateField extends StatelessWidget {
       borderRadius: BorderRadius.circular(14),
       onTap: () async {
         final now = DateTime.now();
+        final today = DateTime(now.year, now.month, now.day);
         final picked = await showDatePicker(
           context: context,
-          initialDate: value ?? DateTime(now.year - 25),
-          firstDate: DateTime(1900),
-          lastDate: DateTime(now.year + 1, 12, 31),
+          initialDate: value ?? (future ? today : DateTime(now.year - 25)),
+          firstDate: future ? today : DateTime(1900),
+          lastDate: DateTime(now.year + (future ? 5 : 1), 12, 31),
           helpText: tr(label),
         );
         if (picked != null) onChanged(picked);
@@ -289,7 +296,7 @@ class _DateField extends StatelessWidget {
       child: InputDecorator(
         decoration: InputDecoration(
           labelText: tr(label),
-          prefixIcon: const Icon(Icons.cake_outlined),
+          prefixIcon: Icon(icon),
           suffixIcon: optional && value != null
               ? IconButton(
                   icon: const Icon(Icons.close, size: 18),
@@ -367,6 +374,55 @@ class _NameCalcState extends State<_NameCalc> {
   final _name = TextEditingController();
   DateTime? _birth;
 
+  /// The name and birth date last checked; results show only for these, so
+  /// nothing is worked out while the user is still typing.
+  String? _checkedName;
+  DateTime? _checkedBirth;
+
+  bool get _canCheck => _name.text.trim().length >= 2 && _hasLetters;
+
+  void _check() {
+    FocusScope.of(context).unfocus();
+    setState(() {
+      _checkedName = _name.text.trim();
+      _checkedBirth = _birth;
+    });
+  }
+
+  void _clearResults() {
+    if (_checkedName != null) {
+      _checkedName = null;
+      _checkedBirth = null;
+    }
+  }
+
+  Future<void> _createProfile() async {
+    final state = AppScope.read(context);
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    NumerologyProfile? added;
+    await ProfileForm.showSheet(
+      context,
+      title: 'New Profile',
+      initialName: _name.text.trim(),
+      initialBirth: _birth,
+      submitLabel: 'Add and switch',
+      onSubmit: (p) async {
+        await state.saveProfile(p);
+        added = p;
+      },
+    );
+    if (added != null) {
+      messenger
+        ?..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(
+            content: Text('Now viewing ${added!.fullName}'),
+            duration: const Duration(seconds: 2),
+          ),
+        );
+    }
+  }
+
   @override
   void dispose() {
     _name.dispose();
@@ -377,7 +433,6 @@ class _NameCalcState extends State<_NameCalc> {
 
   @override
   Widget build(BuildContext context) {
-    final name = _name.text.trim();
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
       children: [
@@ -387,47 +442,67 @@ class _NameCalcState extends State<_NameCalc> {
             setState(() {
               _name.text = p.fullName;
               _birth = p.birthDate;
+              _clearResults();
             });
           },
         ),
         TextField(
           controller: _name,
           textCapitalization: TextCapitalization.words,
+          inputFormatters: latinNameInput,
           decoration: InputDecoration(
-            labelText: tr('Full name, or a business / baby name'),
+            labelText: tr('Full name'),
+            helperText: tr('Latin letters only'),
             prefixIcon: Icon(Icons.badge_outlined),
           ),
-          onChanged: (_) => setState(() {}),
+          textInputAction: TextInputAction.done,
+          onSubmitted: (_) => _canCheck ? _check() : null,
+          onChanged: (_) => setState(_clearResults),
         ),
         const SizedBox(height: 12),
         _DateField(
           label: 'Date of birth',
           value: _birth,
           optional: true,
-          onChanged: (d) => setState(() => _birth = d),
+          onChanged: (d) => setState(() {
+            _birth = d;
+            _clearResults();
+          }),
         ),
-        if (!_hasLetters)
+        const SizedBox(height: 16),
+        GoldButton(
+          label: 'Check name',
+          icon: Icons.calculate_outlined,
+          onPressed: _canCheck ? _check : null,
+        ),
+        const SizedBox(height: 8),
+        OutlinedButton.icon(
+          onPressed: _canCheck ? _createProfile : null,
+          icon: const Icon(Icons.person_add_alt_1),
+          label: const Text('Create profile'),
+        ),
+        if (_checkedName == null)
           const _Hint(
             Icons.abc,
-            'Type a name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.',
+            'Enter a name and tap Check name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.',
           )
         else
-          ..._results(name),
+          ..._results(_checkedName!, _checkedBirth),
       ],
     );
   }
 
-  List<Widget> _results(String name) {
+  List<Widget> _results(String name, DateTime? birth) {
     final destiny = NumerologyCalculator.calculateDestiny(name);
     final soul = NumerologyCalculator.calculateSoulUrge(name);
     final personality = NumerologyCalculator.calculatePersonality(name);
-    final lifePath = _birth == null
+    final lifePath = birth == null
         ? null
-        : NumerologyCalculator.calculateLifePath(_birth!);
+        : NumerologyCalculator.calculateLifePath(birth);
     final lessons = NumerologyCalculator.detectKarmicLessons(name);
-    final debts = _birth == null
+    final debts = birth == null
         ? NumerologyCalculator.detectNameKarmicDebts(name)
-        : NumerologyCalculator.detectKarmicDebts(_birth!, name, lifePath!);
+        : NumerologyCalculator.detectKarmicDebts(birth, name, lifePath!);
     final letters = destiny.letterBreakdown;
 
     String? text(int n, String Function(NumberMeaning) pick) {
@@ -524,11 +599,6 @@ class _NameCalcState extends State<_NameCalc> {
         personality.number,
         text(personality.number, (m) => m.personalityDescription),
       ),
-      _MeaningCard(
-        'As a business name',
-        destiny.number,
-        text(destiny.number, (m) => m.businessDescription),
-      ),
       if (lessons.isNotEmpty) ...[
         const SectionTitle('Missing Numbers (Karmic Lessons)'),
         NimitCard(
@@ -549,7 +619,7 @@ class _NameCalcState extends State<_NameCalc> {
       NimitCard(
         child: debts.isEmpty
             ? Text(
-                _birth == null
+                birth == null
                     ? 'No 13, 14, 16 or 19 in the Destiny, Soul Urge or Personality totals. Add a birth date to check the birth day and Life Path too.'
                     : 'No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.',
                 style: NimitText.body,
@@ -1136,8 +1206,27 @@ class _KhmerAgeCalcState extends State<_KhmerAgeCalc> {
 
 // ---------------------------------------------------------------- business
 
+/// Opens the business calculator on its own, with the active profile filled
+/// in as the owner so the fit and suggested numbers show at once.
+void openBusinessCalculator(BuildContext context) {
+  Navigator.of(context).push(
+    MaterialPageRoute(
+      builder: (_) => GestureDetector(
+        onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
+        behavior: HitTestBehavior.translucent,
+        child: const DetailScaffold(
+          title: 'Business',
+          body: _BusinessCalc(fillOwner: true),
+        ),
+      ),
+    ),
+  );
+}
+
 class _BusinessCalc extends StatefulWidget {
-  const _BusinessCalc();
+  /// Start with the active profile as the owner.
+  final bool fillOwner;
+  const _BusinessCalc({this.fillOwner = false});
 
   @override
   State<_BusinessCalc> createState() => _BusinessCalcState();
@@ -1147,6 +1236,23 @@ class _BusinessCalcState extends State<_BusinessCalc> {
   final _business = TextEditingController();
   final _owner = TextEditingController();
   DateTime? _ownerBirth;
+  DateTime? _launch;
+  int _tab = 0;
+
+  /// How far ahead the best launch dates are searched.
+  static const _launchWindowDays = 60;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.fillOwner) {
+      final p = AppScope.read(context).active;
+      if (p != null) {
+        _owner.text = p.fullName;
+        _ownerBirth = p.birthDate;
+      }
+    }
+  }
 
   @override
   void dispose() {
@@ -1160,63 +1266,255 @@ class _BusinessCalcState extends State<_BusinessCalc> {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
       children: [
-        TextField(
-          controller: _business,
-          textCapitalization: TextCapitalization.words,
-          decoration: InputDecoration(
-            labelText: tr('Business name'),
-            prefixIcon: Icon(Icons.storefront_outlined),
+        UnderlineTabs(
+          labels: const ['Business name', 'Launch date'],
+          selected: _tab,
+          onChanged: (i) => setState(() => _tab = i),
+        ),
+        const SizedBox(height: 18),
+        if (_tab == 0) ...[
+          TextField(
+            controller: _business,
+            textCapitalization: TextCapitalization.words,
+            inputFormatters: latinNameInput,
+            decoration: InputDecoration(
+              labelText: tr('Business name'),
+              helperText: tr('Latin letters only'),
+              prefixIcon: Icon(Icons.storefront_outlined),
+            ),
+            onChanged: (_) => setState(() {}),
           ),
-          onChanged: (_) => setState(() {}),
-        ),
-        const SectionTitle(
-          'Owner (optional)',
-          padding: EdgeInsets.only(top: 16, bottom: 0),
-        ),
-        _UseMine(
-          onTap: () {
-            final p = AppScope.read(context).active!;
-            setState(() {
-              _owner.text = p.fullName;
-              _ownerBirth = p.birthDate;
-            });
-          },
-        ),
-        TextField(
-          controller: _owner,
-          textCapitalization: TextCapitalization.words,
-          decoration: InputDecoration(
-            labelText: tr("Owner's full name"),
-            prefixIcon: Icon(Icons.person_outline),
-          ),
-          onChanged: (_) => setState(() {}),
-        ),
-        const SizedBox(height: 12),
-        _DateField(
-          label: "Owner's date of birth",
-          value: _ownerBirth,
-          optional: true,
-          onChanged: (d) => setState(() => _ownerBirth = d),
-        ),
-        if (!_hasLetters(_business.text))
-          const _Hint(
-            Icons.storefront_outlined,
-            'Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.',
-          )
-        else
-          ..._results(),
+          ..._ownerFields('Owner (optional)'),
+          if (!_hasLetters(_business.text))
+            const _Hint(
+              Icons.storefront_outlined,
+              'Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.',
+            )
+          else
+            ..._results(),
+        ] else
+          ..._launchSection(),
       ],
     );
+  }
+
+  /// The owner's name and birth date, shared by both tabs.
+  List<Widget> _ownerFields(String title) => [
+    SectionTitle(
+      title,
+      padding: const EdgeInsets.only(top: 12, bottom: 4),
+      trailing: _UseMine(
+        onTap: () {
+          final p = AppScope.read(context).active!;
+          setState(() {
+            _owner.text = p.fullName;
+            _ownerBirth = p.birthDate;
+          });
+        },
+      ),
+    ),
+    TextField(
+      controller: _owner,
+      textCapitalization: TextCapitalization.words,
+      inputFormatters: latinNameInput,
+      decoration: InputDecoration(
+        labelText: tr("Owner's full name"),
+        helperText: tr('Latin letters only'),
+        prefixIcon: Icon(Icons.person_outline),
+      ),
+      onChanged: (_) => setState(() {}),
+    ),
+    const SizedBox(height: 12),
+    _DateField(
+      label: "Owner's date of birth",
+      value: _ownerBirth,
+      optional: true,
+      onChanged: (d) => setState(() => _ownerBirth = d),
+    ),
+  ];
+
+  /// Every business number 1-9 ranked for the owner, or null until the
+  /// owner's name and birth date are in.
+  List<BusinessNumberSuggestion>? _ownerSuggestions() {
+    if (!_hasLetters(_owner.text) || _ownerBirth == null) return null;
+    final name = _owner.text.trim();
+    return NumerologyCalculator.suggestBusinessNumbers(
+      lifePath: NumerologyCalculator.calculateLifePath(_ownerBirth!).number,
+      destiny: NumerologyCalculator.calculateDestiny(name).number,
+      soulUrge: NumerologyCalculator.calculateSoulUrge(name).number,
+    );
+  }
+
+  /// A date's number: all its digits added and reduced, like a Life Path.
+  static int _dateNumber(DateTime d) =>
+      NumerologyCalculator.calculateLifePath(d).number;
+
+  static Color _fitColor(BusinessFit fit) => switch (fit) {
+    BusinessFit.excellent => NimitColors.jade,
+    BusinessFit.favorable => NimitColors.teal,
+    BusinessFit.neutral => NimitColors.amber,
+    BusinessFit.strained => NimitColors.fire,
+  };
+
+  List<Widget> _launchSection() {
+    final suggestions = _ownerSuggestions();
+    final widgets = <Widget>[
+      const Text(
+        'A launch or opening date carries its own number: every digit of the date added together. Choose a day whose number suits the owner.',
+        style: NimitText.caption,
+      ),
+      const SizedBox(height: 12),
+      _DateField(
+        label: 'Planned launch date',
+        value: _launch,
+        optional: true,
+        future: true,
+        icon: Icons.rocket_launch_outlined,
+        onChanged: (d) => setState(() => _launch = d),
+      ),
+      ..._ownerFields('Owner'),
+    ];
+
+    if (suggestions == null) {
+      widgets.add(
+        const _Hint(
+          Icons.rocket_launch_outlined,
+          "Add the owner's name and birth date to find launch dates that suit them.",
+        ),
+      );
+      return widgets;
+    }
+
+    BusinessNumberSuggestion fitOf(int n) => suggestions.firstWhere(
+      (s) => s.number == NumerologyCalculator.toSingleDigitBase(n),
+    );
+
+    if (_launch != null) {
+      final n = _dateNumber(_launch!);
+      final fit = fitOf(n);
+      final color = _fitColor(fit.fit);
+      final meaning = NumerologyInterpretations.meaningOf(n);
+      final nameNumber = _hasLetters(_business.text)
+          ? NumerologyCalculator.calculateDestiny(_business.text.trim()).number
+          : null;
+      widgets.addAll([
+        const SizedBox(height: 12),
+        NimitCard(
+          color: Color.alphaBlend(
+            color.withValues(alpha: 0.08),
+            NimitColors.card,
+          ),
+          child: Column(
+            children: [
+              const Text('Launch date number', style: NimitText.caption),
+              Text(
+                '$n',
+                style: TextStyle(
+                  fontFamily: kSerif,
+                  fontFamilyFallback: kSerifFallback,
+                  fontSize: 48,
+                  color: color,
+                ),
+              ),
+              Text(meaning.archetype, style: NimitText.title),
+              const SizedBox(height: 10),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  TagChip(fit.fit.label, color: color),
+                  const SizedBox(width: 8),
+                  Text(
+                    '${fit.affinityScore}%',
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700,
+                      color: color,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 10),
+              Text(
+                fit.ventureStyle,
+                textAlign: TextAlign.center,
+                style: NimitText.body,
+              ),
+              if (nameNumber != null) ...[
+                const SizedBox(height: 10),
+                Text(
+                  'With the business name $nameNumber: '
+                  '${NumerologyCalculator.harmonyBetween(nameNumber, n)}% harmony',
+                  textAlign: TextAlign.center,
+                  style: NimitText.caption,
+                ),
+              ],
+              if (!fit.isRecommended) ...[
+                const SizedBox(height: 10),
+                const Text(
+                  'This day is not one of the owner\'s best numbers. Pick one of the dates below if you can.',
+                  textAlign: TextAlign.center,
+                  style: NimitText.caption,
+                ),
+              ],
+            ],
+          ),
+        ),
+      ]);
+    }
+
+    // The coming days that land on one of the owner's top 3 numbers.
+    final top = suggestions.take(3).map((s) => s.number).toSet();
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final dates =
+        [
+              for (var i = 0; i < _launchWindowDays; i++)
+                DateTime(today.year, today.month, today.day + i),
+            ]
+            .where(
+              (d) => top.contains(
+                NumerologyCalculator.toSingleDigitBase(_dateNumber(d)),
+              ),
+            )
+            .take(8)
+            .toList();
+
+    widgets.addAll([
+      const SectionTitle('Best launch dates'),
+      Text(
+        "Days in the next $_launchWindowDays days that carry one of the owner's "
+        'top 3 numbers (${top.join(', ')}). Tap one to check it.',
+        style: NimitText.caption,
+      ),
+      const SizedBox(height: 12),
+      NimitCard(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+        child: Column(
+          children: [
+            for (final (i, d) in dates.indexed) ...[
+              if (i > 0) const Divider(height: 1),
+              _LaunchDateRow(
+                date: d,
+                number: _dateNumber(d),
+                fit: fitOf(_dateNumber(d)),
+                color: _fitColor(fitOf(_dateNumber(d)).fit),
+                selected: d == _launch,
+                onTap: () => setState(() => _launch = d),
+              ),
+            ],
+          ],
+        ),
+      ),
+    ]);
+    return widgets;
   }
 
   List<Widget> _results() {
     final name = NumerologyCalculator.calculateDestiny(_business.text.trim());
     final base = NumerologyCalculator.toSingleDigitBase(name.number);
-    final meaning =
-        NumerologyInterpretations.numberMeanings[name.number] ??
-        NumerologyInterpretations.numberMeanings[base]!;
+    final meaning = NumerologyInterpretations.meaningOf(name.number);
     final hasOwner = _hasLetters(_owner.text) && _ownerBirth != null;
 
     final widgets = <Widget>[
@@ -1431,5 +1729,67 @@ class _BusinessCalcState extends State<_BusinessCalc> {
       ),
     ]);
     return widgets;
+  }
+}
+
+/// One suggested launch day: its number, date and how well it suits the owner.
+class _LaunchDateRow extends StatelessWidget {
+  final DateTime date;
+  final int number;
+  final BusinessNumberSuggestion fit;
+  final Color color;
+  final bool selected;
+  final VoidCallback onTap;
+
+  const _LaunchDateRow({
+    required this.date,
+    required this.number,
+    required this.fit,
+    required this.color,
+    required this.selected,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 10),
+        child: Row(
+          children: [
+            TintCircle(text: '$number', color: color),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    DateFormat('EEEE, MMMM d, yyyy').format(date),
+                    style: NimitText.section.copyWith(fontSize: 14.5),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(fit.fit.label, style: NimitText.caption),
+                ],
+              ),
+            ),
+            Text(
+              '${fit.affinityScore}%',
+              style: TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                color: color,
+              ),
+            ),
+            const SizedBox(width: 4),
+            Icon(
+              selected ? Icons.check_circle : Icons.chevron_right,
+              color: selected ? color : NimitColors.inkMuted,
+              size: 20,
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }

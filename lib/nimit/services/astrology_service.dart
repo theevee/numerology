@@ -57,10 +57,19 @@ class BirthChart {
   final List<PlanetPosition> planets;
   final List<Aspect> aspects;
 
-  const BirthChart(this.moment, this.planets, this.aspects);
+  /// Ecliptic longitude of the Ascendant, or null when the birth time is
+  /// unknown.
+  final double? ascendant;
+
+  const BirthChart(this.moment, this.planets, this.aspects, {this.ascendant});
 
   PlanetPosition get sun => planets.first;
   PlanetPosition get moon => planets[1];
+
+  /// Rising sign, or null when the birth time is unknown.
+  ZodiacSign? get rising => ascendant == null
+      ? null
+      : AstrologyService.signs[(ascendant! ~/ 30) % 12];
 }
 
 class AstrologyService {
@@ -434,7 +443,39 @@ class AstrologyService {
       birthDate.day,
     ).add(Duration(minutes: (birthMinutes ?? 12 * 60) - utcOffsetMinutes));
     final planets = positionsAt(moment);
-    return BirthChart(moment, planets, aspectsBetween(planets));
+    // No birth place is stored: Cambodia's time zone means Phnom Penh,
+    // otherwise the centre of the time zone at a tropical latitude.
+    final cambodia = utcOffsetMinutes == 420;
+    return BirthChart(
+      moment,
+      planets,
+      aspectsBetween(planets),
+      ascendant: birthMinutes == null
+          ? null
+          : ascendantAt(
+              moment,
+              latitude: cambodia ? 11.56 : 15,
+              longitude: cambodia ? 104.92 : utcOffsetMinutes / 4,
+            ),
+    );
+  }
+
+  /// Ecliptic longitude (0..360) of the Ascendant at [moment] for a place at
+  /// [latitude] (north positive) and [longitude] (east positive).
+  static double ascendantAt(
+    DateTime moment, {
+    required double latitude,
+    required double longitude,
+  }) {
+    final jd2000 = _dayNumber(moment.toUtc()) - 1.5;
+    final gmst = 280.46061837 + 360.98564736629 * jd2000;
+    final ramc = (gmst + longitude) % 360;
+    const eps = 23.4393;
+    final y = _cos(ramc);
+    final x =
+        -(_sin(ramc) * _cos(eps) +
+            math.tan(latitude * math.pi / 180) * _sin(eps));
+    return (math.atan2(y, x) * 180 / math.pi) % 360;
   }
 
   static const _aspectDefs = [

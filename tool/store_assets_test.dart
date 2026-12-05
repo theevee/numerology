@@ -14,6 +14,7 @@ import 'package:numerology/nimit/l10n/l10n.dart';
 import 'package:numerology/nimit/services/nimit_store.dart';
 import 'package:numerology/nimit/theme.dart';
 import 'package:numerology/nimit/widgets/art.dart';
+import 'package:numerology/nimit/widgets/common.dart';
 
 const _out = 'store/graphics';
 
@@ -164,6 +165,7 @@ void main() {
 
   testWidgets('store graphics', (tester) async {
     await tester.runAsync(_loadFonts);
+    kDrawEmoji = false;
     tester.view.physicalSize = const Size(1200, 700);
     tester.view.devicePixelRatio = 1;
 
@@ -240,7 +242,7 @@ void main() {
       for (final (label, name) in const [
         ('Numerology', 'numerology'),
         ('BaZi', 'bazi'),
-        ('Khmer Calendar', 'calendar'),
+        ('Khmer Metaphysics', 'khmer'),
         ('Astrology', 'astrology'),
         ('I Ching', 'iching'),
       ]) {
@@ -252,6 +254,12 @@ void main() {
         tester.state<NavigatorState>(find.byType(Navigator).first).pop();
         await _settle(tester, 6);
       }
+      // The Guidance tab: today's guidance from every system.
+      await tester.tap(find.text(tr('Guidance')).last);
+      await _settle(tester);
+      await _screen(tester, '$_out/$lang/${n++}_guidance.png');
+      await tester.tap(find.text(tr('Home')).last);
+      await _settle(tester, 6);
     }
     await tester.pumpWidget(const SizedBox());
     await _settle(tester, 4);

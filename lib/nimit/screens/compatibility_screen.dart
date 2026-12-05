@@ -4,10 +4,8 @@ import 'package:numerology/nimit/l10n/text.dart';
 import '../../models/numerology_models.dart';
 import '../../services/numerology_calculator.dart';
 import '../app_state.dart';
-import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
-import '../widgets/save_reading.dart';
 import 'profile_form.dart';
 
 class CompatibilityScreen extends StatefulWidget {
@@ -116,17 +114,6 @@ class _CompatibilityScreenState extends State<CompatibilityScreen> {
 
     return DetailScaffold(
       title: 'Compatibility',
-      actions: partner == null
-          ? null
-          : [
-              SaveReadingButton(
-                kind: ReadingKind.compatibility,
-                title:
-                    '${me.fullName.split(' ').first} & ${partner.fullName.split(' ').first}',
-                summary:
-                    '${NumerologyCalculator.evaluateCompatibility(me, partner).harmonyScore}% harmony',
-              ),
-            ],
       body: partner == null
           ? EmptyState(
               icon: Icons.favorite_border,

@@ -11,6 +11,10 @@ import '../widgets/common.dart';
 class ProfileForm extends StatefulWidget {
   final NumerologyProfile? initial;
   final String? reuseId;
+
+  /// Prefills a new profile (used when [initial] is null).
+  final String? initialName;
+  final DateTime? initialBirth;
   final String submitLabel;
   final Future<void> Function(NumerologyProfile) onSubmit;
 
@@ -18,6 +22,8 @@ class ProfileForm extends StatefulWidget {
     super.key,
     this.initial,
     this.reuseId,
+    this.initialName,
+    this.initialBirth,
     required this.submitLabel,
     required this.onSubmit,
   });
@@ -26,6 +32,8 @@ class ProfileForm extends StatefulWidget {
     BuildContext context, {
     required String title,
     NumerologyProfile? initial,
+    String? initialName,
+    DateTime? initialBirth,
     required String submitLabel,
     required Future<void> Function(NumerologyProfile) onSubmit,
   }) {
@@ -48,6 +56,8 @@ class ProfileForm extends StatefulWidget {
             const SizedBox(height: 20),
             ProfileForm(
               initial: initial,
+              initialName: initialName,
+              initialBirth: initialBirth,
               submitLabel: submitLabel,
               onSubmit: (p) async {
                 await onSubmit(p);
@@ -66,9 +76,9 @@ class ProfileForm extends StatefulWidget {
 
 class _ProfileFormState extends State<ProfileForm> {
   late final TextEditingController _name = TextEditingController(
-    text: widget.initial?.fullName ?? '',
+    text: widget.initial?.fullName ?? widget.initialName ?? '',
   );
-  late DateTime? _birth = widget.initial?.birthDate;
+  late DateTime? _birth = widget.initial?.birthDate ?? widget.initialBirth;
   late int? _minutes = widget.initial?.birthMinutes;
   late bool? _male = widget.initial?.isMale;
 
@@ -145,6 +155,7 @@ class _ProfileFormState extends State<ProfileForm> {
         TextField(
           controller: _name,
           textCapitalization: TextCapitalization.words,
+          inputFormatters: latinNameInput,
           decoration: InputDecoration(
             labelText: tr('Full birth name (Latin)'),
             prefixIcon: Icon(Icons.person_outline),

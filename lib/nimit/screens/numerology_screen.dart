@@ -2,22 +2,20 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:numerology/nimit/l10n/text.dart';
 import 'package:numerology/nimit/l10n/l10n.dart';
 import 'package:intl/intl.dart';
-import '../../constants/app_theme.dart';
 import '../../constants/numerology_interpretations.dart';
 import '../../services/numerology_calculator.dart';
-import '../../views/cycles_tab.dart';
-import '../../views/grid_tab.dart';
-import '../../views/karmic_tab.dart';
-import '../../views/overview_tab.dart';
 import '../../models/numerology_models.dart';
 import '../app_state.dart';
+import '../services/cycle_insights.dart';
 import '../services/guidance_service.dart';
-import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
-import '../widgets/save_reading.dart';
+import '../widgets/cycle_insight_view.dart';
+import '../widgets/guidance_carousel.dart';
+import 'advanced_tab.dart';
+import 'cycle_detail_screen.dart';
+import 'daily_guidance_screen.dart';
 import 'karmic_detail_screen.dart';
-import 'profile_form.dart';
 
 class NumerologyScreen extends StatefulWidget {
   final int initialTab;
@@ -32,37 +30,21 @@ class _NumerologyScreenState extends State<NumerologyScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final state = AppScope.of(context);
-    final r = state.report!;
-    final lp = _meaningOf(r.lifePath.number);
-
     return DetailScaffold(
       title: 'Numerology',
-      tabs: const ['Life Path', 'Calendar', 'Advanced'],
+      tabs: const ['Overview', 'Calendar', 'Advanced'],
       selectedTab: _tab,
       onTabChanged: (i) => setState(() => _tab = i),
-      actions: [
-        SaveReadingButton(
-          kind: ReadingKind.numerology,
-          title: _tab == 1
-              ? 'Personal Year ${r.personalYear}'
-              : 'Life Path ${r.lifePath.number}',
-          summary: '${lp.archetype} · ${state.active!.fullName}',
-        ),
-      ],
       body: switch (_tab) {
         0 => const _LifePathTab(),
         1 => const _CalendarTab(),
-        _ => const _AdvancedView(),
+        _ => const AdvancedTab(),
       },
     );
   }
 }
 
-NumberMeaning _meaningOf(int n) =>
-    NumerologyInterpretations.numberMeanings[n] ??
-    NumerologyInterpretations
-        .numberMeanings[NumerologyCalculator.toSingleDigitBase(n)]!;
+NumberMeaning _meaningOf(int n) => NumerologyInterpretations.meaningOf(n);
 
 /// One of the person's core numbers and how to describe it.
 class CoreNumber {
@@ -214,15 +196,24 @@ class _LifePathTab extends StatelessWidget {
           ),
         ),
         const SectionTitle('Core Numbers'),
-        GridView.count(
-          crossAxisCount: 2,
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          mainAxisSpacing: 10,
-          crossAxisSpacing: 10,
-          childAspectRatio: 1.05,
-          children: [for (final c in cores.skip(1)) _CoreCard(core: c)],
-        ),
+        // Two cards per row, each pair as tall as its taller card.
+        for (var i = 1; i < cores.length; i += 2) ...[
+          if (i > 1) const SizedBox(height: 10),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _CoreCard(core: cores[i])),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: i + 1 < cores.length
+                      ? _CoreCard(core: cores[i + 1])
+                      : const SizedBox(),
+                ),
+              ],
+            ),
+          ),
+        ],
         const SectionTitle('Karmic Lessons'),
         NimitCard(
           child: Column(
@@ -275,7 +266,7 @@ class _CoreCard extends StatelessWidget {
               const Icon(Icons.chevron_right, color: NimitColors.inkMuted),
             ],
           ),
-          const Spacer(),
+          const SizedBox(height: 12),
           Text(
             core.label,
             style: const TextStyle(
@@ -354,61 +345,65 @@ class CoreNumberScreen extends StatelessWidget {
               ],
             ),
           ),
-          const SectionTitle('Key Traits'),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final (i, k) in m.keywords.indexed)
-                TagChip(
-                  k,
-                  color: const [
-                    NimitColors.teal,
-                    NimitColors.violet,
-                    NimitColors.jade,
-                    NimitColors.amber,
-                    NimitColors.rose,
-                  ][i % 5],
-                ),
-            ],
-          ),
-          const SectionTitle('At a Glance'),
-          NimitCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-            child: Column(
+          if (m.number != 0) ...[
+            const SectionTitle('Key Traits'),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
               children: [
-                _GlanceRow(
-                  Icons.star_outline,
-                  'Strengths',
-                  m.strengths.take(3).join(', '),
-                ),
-                const Divider(height: 1),
-                _GlanceRow(
-                  Icons.terrain_outlined,
-                  'Challenges',
-                  m.challenges.take(3).join(', '),
-                ),
-                const Divider(height: 1),
-                _GlanceRow(
-                  Icons.work_outline,
-                  'Best Careers',
-                  m.careers.take(3).join(', '),
-                ),
-                const Divider(height: 1),
-                _GlanceRow(
-                  Icons.diamond_outlined,
-                  'Gemstone',
-                  m.resonantGemstone,
-                ),
-                const Divider(height: 1),
-                _GlanceRow(
-                  Icons.local_fire_department_outlined,
-                  'Element',
-                  m.rulingElement,
-                ),
+                for (final (i, k) in m.keywords.indexed)
+                  TagChip(
+                    k,
+                    color: const [
+                      NimitColors.teal,
+                      NimitColors.violet,
+                      NimitColors.jade,
+                      NimitColors.amber,
+                      NimitColors.rose,
+                    ][i % 5],
+                  ),
               ],
             ),
-          ),
+            const SizedBox(height: 12),
+            InsightListCard(
+              title: 'Strengths',
+              icon: Icons.star_outline,
+              color: NimitColors.jade,
+              items: m.strengths,
+            ),
+            const SizedBox(height: 12),
+            InsightListCard(
+              title: 'Challenges',
+              icon: Icons.terrain_outlined,
+              color: NimitColors.fire,
+              items: m.challenges,
+            ),
+            const SectionTitle('At a Glance'),
+            NimitCard(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              child: Column(
+                children: [
+                  _GlanceRow(
+                    Icons.work_outline,
+                    'Best Careers',
+                    m.careers.join(', '),
+                  ),
+                  const Divider(height: 1),
+                  _GlanceRow(
+                    Icons.diamond_outlined,
+                    'Gemstone',
+                    m.resonantGemstone,
+                  ),
+                  const Divider(height: 1),
+                  _GlanceRow(
+                    Icons.local_fire_department_outlined,
+                    'Element',
+                    m.rulingElement,
+                  ),
+                ],
+              ),
+            ),
+          ],
         ],
       ),
     );
@@ -417,7 +412,7 @@ class CoreNumberScreen extends StatelessWidget {
 
 // ---------------------------------------------------------------- Calendar
 
-const _monthThemes = {
+const personalMonthThemes = {
   1: 'New starts. Begin something and take the lead.',
   2: 'Patience and partnership. Cooperate and listen.',
   3: 'Expression and joy. Create, share and connect.',
@@ -429,9 +424,17 @@ const _monthThemes = {
   9: 'Completion. Finish, let go and make room for what is next.',
 };
 
-String _stripYearPrefix(String s) {
-  final idx = s.indexOf('. ');
-  return s.startsWith('Year ') && idx > 0 ? s.substring(idx + 2) : s;
+/// Personal Year guidance without its "Year N: Theme." heading, which the
+/// card already shows. Translates first: the translation is keyed on the
+/// full English text, so cutting the heading off before would leave it
+/// untranslated.
+String stripYearPrefix(String s) {
+  final t = tr(s);
+  final english = s.startsWith('Year ');
+  final khmer = t.startsWith('ឆ្នាំទី');
+  if (!english && !khmer) return t;
+  final idx = t.indexOf(khmer && t != s ? '។ ' : '. ');
+  return idx > 0 ? t.substring(idx + 2) : t;
 }
 
 class _CalendarTab extends StatefulWidget {
@@ -451,6 +454,35 @@ class _CalendarTabState extends State<_CalendarTab> {
     final now = DateTime.now();
     _month = DateTime(now.year, now.month);
     _selected = DateUtils.dateOnly(now);
+  }
+
+  void _open(Widget screen) =>
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
+
+  /// One upcoming month: its Personal Month number and theme.
+  Widget _monthAheadRow(DateTime month, int n, {required bool last}) {
+    final (heading, _) = splitGuidance(tr(personalMonthThemes[n] ?? ''));
+    return Padding(
+      padding: EdgeInsets.only(bottom: last ? 0 : 12),
+      child: Row(
+        children: [
+          TintCircle(text: '$n', color: _dayColor(n), size: 36),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  DateFormat('MMMM yyyy').format(month),
+                  style: NimitText.caption,
+                ),
+                Text(heading, style: NimitText.section),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
   }
 
   @override
@@ -477,32 +509,90 @@ class _CalendarTabState extends State<_CalendarTab> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
-        Row(
-          children: [
-            _CycleStat('Personal Year', py, '${_month.year}'),
-            const SizedBox(width: 8),
-            _CycleStat('Personal Month', pm, DateFormat('MMMM').format(_month)),
-            const SizedBox(width: 8),
-            _CycleStat(
-              'Personal Day',
-              pd,
-              _selected == today
+        // Day, month and year in one swipeable carousel, day first.
+        GuidanceCarousel(
+          day: _selected,
+          slides: [
+            GuidanceSlide(
+              label: 'Personal Day',
+              badge: '$pd',
+              caption: _selected == today
                   ? 'Today'
                   : DateFormat('MMM d').format(_selected),
+              body: guide.message,
+              theme: guide.theme,
+              color: NimitColors.teal,
+              // The day has a full screen already: Daily Guidance.
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => DailyGuidanceScreen(initialDate: _selected),
+                ),
+              ),
+            ),
+            GuidanceSlide(
+              label: 'Personal Month',
+              badge: '$pm',
+              caption: DateFormat('MMMM').format(_month),
+              body: personalMonthThemes[pm] ?? '',
+              color: NimitColors.violet,
+              onTap: () => _open(
+                CycleDetailScreen(
+                  title: 'Personal Month',
+                  number: pm,
+                  insight: CycleInsights.of(
+                    CycleKind.month,
+                    NumerologyCalculator.toSingleDigitBase(pm),
+                  ),
+                  caption: DateFormat('MMMM yyyy').format(_month),
+                  guidance: personalMonthThemes[pm] ?? '',
+                  color: NimitColors.violet,
+                  extra: [
+                    const SectionTitle('Months ahead'),
+                    NimitCard(
+                      child: Column(
+                        children: [
+                          for (var i = 1; i <= 3; i++)
+                            _monthAheadRow(
+                              DateTime(_month.year, _month.month + i),
+                              monthOf(DateTime(_month.year, _month.month + i)),
+                              last: i == 3,
+                            ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            GuidanceSlide(
+              label: 'Personal Year',
+              badge: '$py',
+              caption: '${_month.year}',
+              body: stripYearPrefix(
+                NumerologyInterpretations.personalYearGuidance[py] ?? '',
+              ),
+              color: NimitColors.amber,
+              onTap: () => _open(
+                CycleDetailScreen(
+                  title: 'Personal Year',
+                  number: py,
+                  insight: CycleInsights.of(
+                    CycleKind.year,
+                    NumerologyCalculator.toSingleDigitBase(py),
+                  ),
+                  caption: '${_month.year}',
+                  guidance:
+                      NumerologyInterpretations.personalYearGuidance[py] ?? '',
+                  color: NimitColors.amber,
+                  extra: [
+                    const SectionTitle('Your 9-year cycle'),
+                    NimitCard(child: _NineYearCycle(current: py)),
+                  ],
+                ),
+              ),
             ),
           ],
         ),
-        const SectionTitle('Personal Year'),
-        NimitCard(
-          child: Text(
-            _stripYearPrefix(
-              NumerologyInterpretations.personalYearGuidance[py] ?? '',
-            ),
-            style: NimitText.body,
-          ),
-        ),
-        const SectionTitle('Personal Month'),
-        NimitCard(child: Text(_monthThemes[pm] ?? '', style: NimitText.body)),
         const SizedBox(height: 14),
         NimitCard(
           padding: const EdgeInsets.fromLTRB(10, 6, 10, 12),
@@ -518,10 +608,47 @@ class _CalendarTabState extends State<_CalendarTab> {
                     icon: const Icon(Icons.chevron_left),
                   ),
                   Expanded(
-                    child: Text(
-                      DateFormat('MMMM yyyy').format(_month),
-                      textAlign: TextAlign.center,
-                      style: NimitText.section,
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Flexible(
+                          child: Text(
+                            DateFormat('MMMM yyyy').format(_month),
+                            textAlign: TextAlign.center,
+                            style: NimitText.section,
+                          ),
+                        ),
+                        // Shown once the view has moved off today.
+                        if (_selected != today ||
+                            _month != DateTime(today.year, today.month)) ...[
+                          const SizedBox(width: 8),
+                          GestureDetector(
+                            onTap: () => setState(() {
+                              _month = DateTime(today.year, today.month);
+                              _selected = today;
+                            }),
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 4,
+                              ),
+                              decoration: BoxDecoration(
+                                color: NimitColors.goldWash,
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(color: NimitColors.goldSoft),
+                              ),
+                              child: const Text(
+                                'Today',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w600,
+                                  color: NimitColors.goldDeep,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
                     ),
                   ),
                   IconButton(
@@ -578,35 +705,6 @@ class _CalendarTabState extends State<_CalendarTab> {
             ],
           ),
         ),
-        const SizedBox(height: 12),
-        NimitCard(
-          color: NimitColors.goldWash,
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              TintCircle(text: '$pd', color: _dayColor(pd)),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      '${DateFormat('EEEE, d MMMM').format(_selected)} · ${guide.theme}',
-                      style: NimitText.section,
-                    ),
-                    const SizedBox(height: 4),
-                    Text(guide.message, style: NimitText.body),
-                    const SizedBox(height: 6),
-                    Text(
-                      'Lucky colour: ${guide.luckyColor}',
-                      style: NimitText.caption,
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
       ],
     );
   }
@@ -624,48 +722,65 @@ Color _dayColor(int n) => const [
   NimitColors.goldDeep,
 ][(NumerologyCalculator.toSingleDigitBase(n) - 1) % 9];
 
-class _CycleStat extends StatelessWidget {
-  final String label;
-  final int value;
-  final String caption;
-  const _CycleStat(this.label, this.value, this.caption);
+/// The 9 Personal Years as steps, with [current] highlighted and next year's
+/// theme underneath.
+class _NineYearCycle extends StatelessWidget {
+  final int current;
+  const _NineYearCycle({required this.current});
 
   @override
   Widget build(BuildContext context) {
-    return Expanded(
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 4),
-        decoration: BoxDecoration(
-          color: NimitColors.card,
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: NimitColors.border),
-        ),
-        child: Column(
+    final next = current % 9 + 1;
+    final (nextHeading, _) = splitGuidance(
+      tr(NumerologyInterpretations.personalYearGuidance[next] ?? ''),
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
           children: [
-            Text(
-              '$value',
-              style: const TextStyle(
-                fontFamily: kSerif,
-                fontFamilyFallback: kSerifFallback,
-                fontSize: 28,
-                color: NimitColors.goldDeep,
-              ),
-            ),
-            FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                label,
-                style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  color: NimitColors.ink,
+            for (var y = 1; y <= 9; y++)
+              Expanded(
+                child: Center(
+                  child: Container(
+                    width: 28,
+                    height: 28,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: y == current
+                          ? NimitColors.amber
+                          : y < current
+                          ? NimitColors.amber.withValues(alpha: 0.18)
+                          : Colors.transparent,
+                      border: Border.all(
+                        color: y <= current
+                            ? NimitColors.amber
+                            : NimitColors.border,
+                      ),
+                    ),
+                    child: Text(
+                      '$y',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: y == current
+                            ? Colors.white
+                            : y < current
+                            ? NimitColors.goldDeep
+                            : NimitColors.inkMuted,
+                      ),
+                    ),
+                  ),
                 ),
               ),
-            ),
-            Text(caption, style: NimitText.caption),
           ],
         ),
-      ),
+        const SizedBox(height: 12),
+        Text('Year $current of 9', style: NimitText.section),
+        const SizedBox(height: 4),
+        Text('Next year: $nextHeading', style: NimitText.body),
+      ],
     );
   }
 }
@@ -795,67 +910,6 @@ class _GlanceRow extends StatelessWidget {
             child: Text(value, style: NimitText.body.copyWith(height: 1.35)),
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// The original in-depth numerology views, kept in their dark styling.
-class _AdvancedView extends StatefulWidget {
-  const _AdvancedView();
-
-  @override
-  State<_AdvancedView> createState() => _AdvancedViewState();
-}
-
-class _AdvancedViewState extends State<_AdvancedView> {
-  int _index = 0;
-
-  @override
-  Widget build(BuildContext context) {
-    final state = AppScope.of(context);
-    final report = state.report!;
-    final pages = [
-      OverviewTab(
-        report: report,
-        onEditProfile: () => ProfileForm.showSheet(
-          context,
-          title: 'My Profile',
-          initial: state.active,
-          submitLabel: 'Save changes',
-          onSubmit: (p) => state.saveProfile(p),
-        ),
-      ),
-      CyclesTab(report: report),
-      GridTab(report: report),
-      KarmicTab(report: report),
-    ];
-    return Theme(
-      data: AppTheme.darkTheme,
-      child: Scaffold(
-        body: pages[_index],
-        bottomNavigationBar: BottomNavigationBar(
-          currentIndex: _index,
-          onTap: (i) => setState(() => _index = i),
-          items: const [
-            BottomNavigationBarItem(
-              icon: Icon(Icons.dashboard_outlined),
-              label: 'Blueprint',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.calendar_today_outlined),
-              label: 'Cycles',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.grid_3x3_outlined),
-              label: '3×3 Grid',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.auto_fix_normal_outlined),
-              label: 'Karma',
-            ),
-          ],
-        ),
       ),
     );
   }

@@ -22,11 +22,11 @@ Current Planet Positions,ទីតាំងភពបច្ចុប្បន្�
 Houses are counted from your Sun sign ({} = 1st house).,ផ្ទះត្រូវបានរាប់ចាប់ពីរាសីព្រះអាទិត្យរបស់អ្នក ({} = ផ្ទះទី១)។,astrology_screen.dart,01_ui.json
 Sun,ព្រះអាទិត្យ,astrology_screen.dart,01_ui.json
 Moon,ព្រះចន្ទ,astrology_screen.dart,01_ui.json
-Mercury,ព្រះពុធ,astrology_screen.dart,01_ui.json
-Venus,ព្រះសុក្រ,astrology_screen.dart,01_ui.json
-Mars,ព្រះអង្គារ,astrology_screen.dart,01_ui.json
-Jupiter,ព្រះព្រហស្បតិ៍,astrology_screen.dart,01_ui.json
-Saturn,ព្រះសៅរ៍,astrology_screen.dart,01_ui.json
+Mercury,ភពពុធ,astrology_screen.dart,01_ui.json
+Venus,ភពសុក្រ,astrology_screen.dart,01_ui.json
+Mars,ភពអង្គារ,astrology_screen.dart,01_ui.json
+Jupiter,ភពព្រហស្បតិ៍,astrology_screen.dart,01_ui.json
+Saturn,ភពសៅរ៍,astrology_screen.dart,01_ui.json
 puts the spotlight on,បញ្ចាំងពន្លឺលើ,astrology_screen.dart,01_ui.json
 stirs your feelings around,រំញោចអារម្មណ៍របស់អ្នកអំពី,astrology_screen.dart,01_ui.json
 brings conversations and ideas about,នាំមកនូវការសន្ទនា និងគំនិតអំពី,astrology_screen.dart,01_ui.json
@@ -313,11 +313,11 @@ Overall the Day Master is weak and benefits from elements that feed and support 
 {} year,ឆ្នាំ {},calculate_screen.dart,01_ui.json
 {} month,ខែ {},bazi_views.dart,01_ui.json
 {} → {} month from {} {},ខែ {} → {} ចាប់ពី {} {},bazi_views.dart,01_ui.json
-Nobleman day,ថ្ងៃអភិជន,bazi_views.dart,01_ui.json
-Nobleman Days,ថ្ងៃអភិជន,bazi_views.dart,01_ui.json
-Nobleman day: helpful people are close.,ថ្ងៃអភិជន៖ មនុស្សដែលជួយអ្នកនៅជិត។,,01_ui.json
-No Nobleman on this day.,ថ្ងៃនេះគ្មានអភិជនទេ។,,01_ui.json
-"For a {} Day Master, the Nobleman (天乙贵人) arrives on {} days, which favour asking for help, meeting mentors and important introductions.",សម្រាប់ម្ចាស់ថ្ងៃ {} អភិជន (天乙贵人) មកដល់នៅថ្ងៃ {} ដែលល្អសម្រាប់ការសុំជំនួយ ជួបគ្រូណែនាំ និងការណែនាំខ្លួនសំខាន់ៗ។,bazi_views.dart,01_ui.json
+Nobleman day,ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង,bazi_views.dart,01_ui.json
+Nobleman Days,ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង,bazi_views.dart,01_ui.json
+Nobleman day: helpful people are close.,ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ មនុស្សដែលជួយអ្នកនៅជិត។,,01_ui.json
+No Nobleman on this day.,ថ្ងៃនេះគ្មានអ្នកជួយជ្រោមជ្រែងទេ។,,01_ui.json
+"For a {} Day Master, the Nobleman (天乙贵人) arrives on {} days, which favour asking for help, meeting mentors and important introductions.",សម្រាប់ម្ចាស់ថ្ងៃ {} អ្នកជួយជ្រោមជ្រែង (天乙贵人) មកដល់នៅថ្ងៃ {} ដែលល្អសម្រាប់ការសុំជំនួយ ជួបគ្រូណែនាំ និងការណែនាំខ្លួនសំខាន់ៗ។,bazi_views.dart,01_ui.json
 age {},អាយុ {},life_graph_chart.dart,01_ui.json
 Saved to your readings,បានរក្សាទុកក្នុងការទស្សន៍ទាយរបស់អ្នក,save_reading.dart,01_ui.json
 Removed from saved,បានដកចេញពីការរក្សាទុក,save_reading.dart,01_ui.json
@@ -786,7 +786,7 @@ Diplomatic,ចេះសម្របសម្រួល,astrology_service.dart,03_
 Charming,មានមន្តស្នេហ៍,astrology_service.dart,03_services.json
 Fair,យុត្តិធម៌,astrology_service.dart,03_services.json
 Artistic,មានសិល្បៈ,astrology_service.dart,03_services.json
-Pluto & Mars,ព្រះភ្លុយតូ និងព្រះអង្គារ,astrology_service.dart,03_services.json
+Pluto & Mars,ភពភ្លុយតូ និងភពអង្គារ,astrology_service.dart,03_services.json
 "Intense, perceptive and devoted. You go deep and transform whatever you touch.",ខ្លាំងក្លា យល់ដឹងស៊ីជម្រៅ និងលះបង់។ អ្នកចូលជ្រៅ ហើយផ្លាស់ប្តូរអ្វីៗដែលអ្នកប៉ះ។,astrology_service.dart,03_services.json
 Passionate,មានចំណង់ចំណូលចិត្ត,astrology_service.dart,03_services.json
 Perceptive,យល់ដឹងស៊ីជម្រៅ,astrology_service.dart,03_services.json
@@ -801,12 +801,12 @@ Ambitious,មានមហិច្ឆតា,astrology_service.dart,03_services.j
 Disciplined,មានវិន័យ,astrology_service.dart,03_services.json
 Responsible,ទទួលខុសត្រូវ,astrology_service.dart,03_services.json
 Wise,ឈ្លាសវៃ,astrology_service.dart,03_services.json
-Uranus & Saturn,ព្រះអ៊ុយរ៉ានុស និងព្រះសៅរ៍,astrology_service.dart,03_services.json
+Uranus & Saturn,ភពអ៊ុយរ៉ានុស និងភពសៅរ៍,astrology_service.dart,03_services.json
 "Original, humane and forward-thinking. You see the future and care about the collective.",មានគំនិតថ្មី មនុស្សធម៌ និងគិតទៅមុខ។ អ្នកមើលឃើញអនាគត និងយកចិត្តទុកដាក់ចំពោះសហគមន៍។,astrology_service.dart,03_services.json
 Inventive,ចេះបង្កើតថ្មី,astrology_service.dart,03_services.json
 Independent,ឯករាជ្យ,astrology_service.dart,03_services.json
 Humanitarian,មនុស្សធម៌,astrology_service.dart,03_services.json
-Neptune & Jupiter,ព្រះណិបទូន និងព្រះព្រហស្បតិ៍,astrology_service.dart,03_services.json
+Neptune & Jupiter,ភពណិបទូន និងភពព្រហស្បតិ៍,astrology_service.dart,03_services.json
 "Compassionate, dreamy and artistic. You feel deeply and sense what others cannot.",មានមេត្តា ចូលចិត្តស្រមៃ និងមានសិល្បៈ។ អ្នកមានអារម្មណ៍ជ្រាលជ្រៅ និងដឹងនូវអ្វីដែលអ្នកដទៃមិនដឹង។,astrology_service.dart,03_services.json
 Compassionate,មានមេត្តា,astrology_service.dart,03_services.json
 Imaginative,មានការស្រមើស្រមៃ,astrology_service.dart,03_services.json
@@ -895,7 +895,7 @@ This decade,ទសវត្សរ៍នេះ,bazi_reading.dart,03_services.json
 "{} mixes help and challenge: {} supports you, while {} asks for balance.",{}លាយជំនួយ និងបញ្ហាប្រឈម៖ ធាតុ{}គាំទ្រអ្នក ខណៈធាតុ{}ទាមទារតុល្យភាព។,bazi_reading.dart,03_services.json
 "{} brings {}, which your chart already has enough of or finds draining. Go steadily and lean on your favourable elements.",{}នាំមកនូវធាតុ{} ដែលផែនទីរបស់អ្នកមានគ្រប់គ្រាន់ហើយ ឬធ្វើឱ្យអស់កម្លាំង។ ដើរទៅមុខបន្តិចម្តងៗ ហើយពឹងលើធាតុដែលល្អសម្រាប់អ្នក។,bazi_reading.dart,03_services.json
 {} The {} on top points to {}; the {} below points to {}.,{} {}នៅខាងលើចង្អុលទៅ{}; {}នៅខាងក្រោមចង្អុលទៅ{}។,bazi_reading.dart,03_services.json
-Nobleman,អភិជន,bazi_reading.dart,03_services.json
+Nobleman,អ្នកជួយជ្រោមជ្រែង,bazi_reading.dart,03_services.json
 "Helpful, influential people appear and problems find solutions.",មនុស្សដែលជួយ និងមានឥទ្ធិពលលេចមក ហើយបញ្ហារកឃើញដំណោះស្រាយ។,bazi_reading.dart,03_services.json
 "Ask for help, meet mentors and network. Doors open through others.",សុំជំនួយ ជួបគ្រូណែនាំ និងពង្រីកទំនាក់ទំនង។ ទ្វារបើកតាមរយៈអ្នកដទៃ។,bazi_reading.dart,03_services.json
 Academic Star,ផ្កាយចំណេះដឹង,bazi_reading.dart,03_services.json
@@ -1455,7 +1455,7 @@ Designer,អ្នករចនា,numerology_interpretations.dart,05_interp_a.js
 Public Speaker,វាគ្មិន,numerology_interpretations.dart,05_interp_a.json
 Brand Strategist,អ្នកយុទ្ធសាស្ត្រម៉ាក,numerology_interpretations.dart,05_interp_a.json
 Citrine / Topaz,ត្បូងស៊ីទ្រីន / ត្បូងបុស្សរាគ,numerology_interpretations.dart,05_interp_a.json
-Air / Jupiter,ខ្យល់ / ព្រះព្រហស្បតិ៍,numerology_interpretations.dart,05_interp_a.json
+Air / Jupiter,ខ្យល់ / ភពព្រហស្បតិ៍,numerology_interpretations.dart,05_interp_a.json
 The Master Builder & Pillar of Stability,អ្នកកសាងដ៏ពូកែ និងសសរនៃស្ថិរភាព,numerology_interpretations.dart,05_interp_a.json
 The Architect,ស្ថាបត្យករ,numerology_interpretations.dart,05_interp_a.json
 Discipline,វិន័យ,numerology_interpretations.dart,05_interp_a.json
@@ -1483,7 +1483,7 @@ Software Architect,ស្ថាបត្យករកម្មវិធី,numero
 Operations Executive,នាយកប្រតិបត្តិការ,numerology_interpretations.dart,05_interp_a.json
 Lawyer,មេធាវី,numerology_interpretations.dart,05_interp_a.json
 Emerald / Jade,ត្បូងមរកត / ត្បូងយក្ស,numerology_interpretations.dart,05_interp_a.json
-Earth / Saturn,ដី / ព្រះសៅរ៍,numerology_interpretations.dart,05_interp_a.json
+Earth / Saturn,ដី / ភពសៅរ៍,numerology_interpretations.dart,05_interp_a.json
 The Dynamic Free Spirit & Adventurer,ព្រលឹងសេរីសកម្ម និងអ្នកផ្សងព្រេង,numerology_interpretations.dart,05_interp_a.json
 The Visionary Explorer,អ្នករុករកដែលមានចក្ខុវិស័យ,numerology_interpretations.dart,05_interp_a.json
 Freedom,សេរីភាព,numerology_interpretations.dart,05_interp_a.json
@@ -1510,7 +1510,7 @@ Public Relations Specialist,អ្នកជំនាញទំនាក់ទំ�
 Pilot / Explorer,អ្នកបើកយន្តហោះ / អ្នករុករក,numerology_interpretations.dart,05_interp_a.json
 Marketing Visionary,អ្នកមានចក្ខុវិស័យទីផ្សារ,numerology_interpretations.dart,05_interp_a.json
 Aquamarine / Turquoise,ត្បូងខៀវសមុទ្រ / ត្បូងខៀវបៃតង,numerology_interpretations.dart,05_interp_a.json
-Air / Mercury,ខ្យល់ / ព្រះពុធ,numerology_interpretations.dart,05_interp_a.json
+Air / Mercury,ខ្យល់ / ភពពុធ,numerology_interpretations.dart,05_interp_a.json
 The Nurturing Guardian & Healer,អ្នកការពារដែលចេះថែរក្សា និងអ្នកព្យាបាល,numerology_interpretations.dart,05_interp_a.json
 The Cosmic Caregiver,អ្នកថែទាំនៃចក្រវាឡ,numerology_interpretations.dart,05_interp_a.json
 Love,ក្តីស្រលាញ់,numerology_interpretations.dart,05_interp_a.json
@@ -1537,7 +1537,7 @@ Interior Architect,ស្ថាបត្យករផ្ទៃក្នុង,num
 Family Counselor,អ្នកប្រឹក្សាគ្រួសារ,numerology_interpretations.dart,05_interp_a.json
 Social Reformer,អ្នកកែទម្រង់សង្គម,numerology_interpretations.dart,05_interp_a.json
 Rose Quartz / Opal,ត្បូងរ៉ូសក្វាត / ត្បូងអូប៉ាល់,numerology_interpretations.dart,05_interp_a.json
-Earth / Venus,ដី / ព្រះសុក្រ,numerology_interpretations.dart,05_interp_a.json
+Earth / Venus,ដី / ភពសុក្រ,numerology_interpretations.dart,05_interp_a.json
 The Mystic Scholar & Spiritual Seeker,បណ្ឌិតអាថ៌កំបាំង និងអ្នកស្វែងរកវិញ្ញាណ,numerology_interpretations.dart,05_interp_a.json
 The Wise Philosopher,ទស្សនវិទូដ៏ឈ្លាសវៃ,numerology_interpretations.dart,05_interp_a.json
 Wisdom,ប្រាជ្ញា,numerology_interpretations.dart,05_interp_a.json
@@ -1565,7 +1565,7 @@ Philosopher,ទស្សនវិទូ,numerology_interpretations.dart,05_inter
 Investigator,អ្នកស៊ើបអង្កេត,numerology_interpretations.dart,06_interp_b.json
 Spiritual Teacher,គ្រូខាងវិញ្ញាណ,numerology_interpretations.dart,06_interp_b.json
 Amethyst / Lapis Lazuli,ត្បូងស្វាយ / ត្បូងឡាពីស,numerology_interpretations.dart,06_interp_b.json
-Water / Neptune,ទឹក / ព្រះណិបទូន,numerology_interpretations.dart,06_interp_b.json
+Water / Neptune,ទឹក / ភពណិបទូន,numerology_interpretations.dart,06_interp_b.json
 The Executive Powerhouse & Manifestor of Abundance,អ្នកដឹកនាំខ្លាំងពូកែ និងអ្នកបង្កើតភាពបរិបូរណ៍,numerology_interpretations.dart,06_interp_b.json
 The Sovereign Leader,អ្នកដឹកនាំអធិបតេយ្យ,numerology_interpretations.dart,06_interp_b.json
 Executive Power,អំណាចប្រតិបត្តិ,numerology_interpretations.dart,06_interp_b.json
@@ -1619,7 +1619,7 @@ Environmental Leader,អ្នកដឹកនាំបរិស្ថាន,nume
 Fine Artist / Musician,វិចិត្រករ / តន្ត្រីករ,numerology_interpretations.dart,06_interp_b.json
 Spiritual Mentor,គ្រូណែនាំខាងវិញ្ញាណ,numerology_interpretations.dart,06_interp_b.json
 Diamond / Clear Quartz,ពេជ្រ / ត្បូងក្វាតថ្លា,numerology_interpretations.dart,06_interp_b.json
-Fire / Mars & Neptune,ភ្លើង / ព្រះអង្គារ និងព្រះណិបទូន,numerology_interpretations.dart,06_interp_b.json
+Fire / Mars & Neptune,ភ្លើង / ភពអង្គារ និងភពណិបទូន,numerology_interpretations.dart,06_interp_b.json
 The Master Intuitive & Spiritual Illuminator (11/2),មេនៃវិចារណញ្ញាណ និងអ្នកបំភ្លឺខាងវិញ្ញាណ (១១/២),numerology_interpretations.dart,06_interp_b.json
 The Cosmic Messenger,អ្នកនាំសារនៃចក្រវាឡ,numerology_interpretations.dart,06_interp_b.json
 Spiritual Illumination,ការបំភ្លឺខាងវិញ្ញាណ,numerology_interpretations.dart,06_interp_b.json
@@ -1646,7 +1646,7 @@ Psychic Counselor,អ្នកប្រឹក្សាខាងវិញ្ញ�
 Inventive Artist,សិល្បករច្នៃប្រឌិត,numerology_interpretations.dart,06_interp_b.json
 Transformational Speaker,វាគ្មិនផ្លាស់ប្តូរជីវិត,numerology_interpretations.dart,06_interp_b.json
 Labradorite / Selenite,ត្បូងឡាប្រាដូរីត / ត្បូងសេលេនីត,numerology_interpretations.dart,06_interp_b.json
-Air & Spirit / Uranus,ខ្យល់ និងវិញ្ញាណ / ព្រះអ៊ុយរ៉ានុស,numerology_interpretations.dart,06_interp_b.json
+Air & Spirit / Uranus,ខ្យល់ និងវិញ្ញាណ / ភពអ៊ុយរ៉ានុស,numerology_interpretations.dart,06_interp_b.json
 The Master Builder & Manifestor of Dreams (22/4),មេអ្នកកសាង និងអ្នកប្រែក្តីស្រមៃជាការពិត (២២/៤),numerology_interpretations.dart,06_interp_b.json
 The World Architect,ស្ថាបត្យករពិភពលោក,numerology_interpretations.dart,06_interp_b.json
 Master Builder,មេអ្នកកសាង,numerology_interpretations.dart,06_interp_b.json

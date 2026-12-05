@@ -323,6 +323,19 @@ void main() {
       expect(chart.isStrong, isFalse);
     });
 
+    test('in season and rooted is strong just under half support', () {
+      // 17 June 2000: 庚辰 year, 壬午 month, 丙午 day. 丙 Fire in the 午
+      // Fire month, sitting on 午: support 37.6 of 76 points (49%).
+      final chart = BaziService.chartFor(DateTime(2000, 6, 17));
+      expect(chart.day.chars, '丙午');
+      expect(chart.month.chars, '壬午');
+      expect(chart.year.chars, '庚辰');
+      expect(chart.supportPoints, closeTo(37.6, 1e-9));
+      expect(chart.dayMasterInSeason, isTrue);
+      expect(chart.dayMasterRoot?.label, 'Day');
+      expect(chart.isStrong, isTrue);
+    });
+
     test('hidden stems split each branch', () {
       final shares = const Branch(2).hiddenStems; // 寅: 甲丙戊
       expect(shares.map((h) => h.$1.char).join(), '甲丙戊');

@@ -54,7 +54,8 @@
   "lib/constants/numerology_interpretations.dart:69"
  ],
  "Stubbornness": [
-  "lib/constants/numerology_interpretations.dart:70"
+  "lib/constants/numerology_interpretations.dart:70",
+  "lib/nimit/services/cycle_insights.dart:287"
  ],
  "Ego resistance": [
   "lib/constants/numerology_interpretations.dart:71"
@@ -425,7 +426,9 @@
   "lib/constants/numerology_interpretations.dart:267"
  ],
  "Love": [
-  "lib/constants/numerology_interpretations.dart:268"
+  "lib/constants/numerology_interpretations.dart:268",
+  "lib/nimit/screens/astro_detail_screen.dart:153",
+  "lib/nimit/widgets/cycle_insight_view.dart:102"
  ],
  "Responsibility": [
   "lib/constants/numerology_interpretations.dart:268"
@@ -438,7 +441,7 @@
  ],
  "Family": [
   "lib/constants/numerology_interpretations.dart:268",
-  "lib/nimit/screens/compatibility_screen.dart:165"
+  "lib/nimit/screens/compatibility_screen.dart:152"
  ],
  "Your life path is one of selfless love, healing service, and domestic beauty. You are the emotional heart of your community, family, and workplace, providing sanctuary and compassionate counsel.": [
   "lib/constants/numerology_interpretations.dart:270"
@@ -514,8 +517,7 @@
   "lib/constants/numerology_interpretations.dart:536"
  ],
  "Analysis": [
-  "lib/constants/numerology_interpretations.dart:309",
-  "lib/nimit/widgets/bazi_views.dart:19"
+  "lib/constants/numerology_interpretations.dart:309"
  ],
  "Spiritual Insight": [
   "lib/constants/numerology_interpretations.dart:310"
@@ -608,7 +610,8 @@
  ],
  "Karma": [
   "lib/constants/numerology_interpretations.dart:356",
-  "lib/nimit/screens/numerology_screen.dart:855"
+  "lib/nimit/screens/advanced_tab.dart:36",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:45"
  ],
  "Efficiency": [
   "lib/constants/numerology_interpretations.dart:357"
@@ -774,7 +777,7 @@
  ],
  "Visionary": [
   "lib/constants/numerology_interpretations.dart:446",
-  "lib/nimit/services/astrology_service.dart:187"
+  "lib/nimit/services/astrology_service.dart:196"
  ],
  "Channeling": [
   "lib/constants/numerology_interpretations.dart:447"
@@ -1038,7 +1041,8 @@
   "lib/constants/numerology_interpretations.dart:592"
  ],
  "Launch date": [
-  "lib/constants/numerology_interpretations.dart:593"
+  "lib/constants/numerology_interpretations.dart:593",
+  "lib/nimit/screens/calculate_screen.dart:1210"
  ],
  "Year 1: A New 9-Year Cycle Begins. Plant seeds, take bold initiatives, launch new projects, and assert your personal independence. The universe supports fresh beginnings.": [
   "lib/constants/numerology_interpretations.dart:597"
@@ -1100,12 +1104,14 @@
  "Male": [
   "lib/models/numerology_models.dart:135",
   "lib/nimit/screens/profile_form.dart:183",
-  "lib/nimit/widgets/bazi_views.dart:172"
+  "lib/nimit/widgets/bazi_views.dart:261",
+  "lib/nimit/widgets/bazi_views.dart:518"
  ],
  "Female": [
   "lib/models/numerology_models.dart:135",
   "lib/nimit/screens/profile_form.dart:184",
-  "lib/nimit/widgets/bazi_views.dart:172"
+  "lib/nimit/widgets/bazi_views.dart:262",
+  "lib/nimit/widgets/bazi_views.dart:518"
  ],
  "Excellent Fit": [
   "lib/models/numerology_models.dart:184"
@@ -1127,7 +1133,7 @@
  ],
  "English": [
   "lib/nimit/app_state.dart:18",
-  "lib/nimit/screens/profile_screen.dart:132"
+  "lib/nimit/screens/profile_screen.dart:140"
  ],
  "Nimit load failed: {}\n{}": [
   "lib/nimit/app_state.dart:46"
@@ -1140,144 +1146,480 @@
   "lib/nimit/app_state.dart:74",
   "lib/nimit/services/bazi_reading.dart:8"
  ],
- "Astrology": [
-  "lib/nimit/screens/astrology_screen.dart:33",
-  "lib/nimit/screens/home_screen.dart:62",
-  "lib/nimit/screens/profile_screen.dart:243"
+ "Business": [
+  "lib/nimit/screens/advanced_tab.dart:36",
+  "lib/nimit/screens/calculate_screen.dart:33",
+  "lib/nimit/screens/calculate_screen.dart:1156",
+  "lib/nimit/screens/compatibility_screen.dart:153"
  ],
- "Birth Chart": [
-  "lib/nimit/screens/astrology_screen.dart:34"
+ "Birth Grid": [
+  "lib/nimit/screens/advanced_tab.dart:36",
+  "lib/nimit/screens/advanced_tab.dart:42"
  ],
- "Transits": [
-  "lib/nimit/screens/astrology_screen.dart:34"
+ "The Pythagorean Grid plots every digit from your date of birth into 3 cosmic planes to reveal your innate strengths and life challenges.": [
+  "lib/nimit/screens/advanced_tab.dart:46",
+  "lib/views/grid_tab.dart:31"
  ],
- "Forecast": [
-  "lib/nimit/screens/astrology_screen.dart:34"
+ "Arrows of Strength": [
+  "lib/nimit/screens/advanced_tab.dart:52"
  ],
- "Sun in {}, Moon in {}": [
-  "lib/nimit/screens/astrology_screen.dart:40"
+ "The 3 Planes of Expression": [
+  "lib/nimit/screens/advanced_tab.dart:55",
+  "lib/views/grid_tab.dart:52"
  ],
- "{} sign · {}": [
-  "lib/nimit/screens/astrology_screen.dart:41"
+ "Arrows to Grow": [
+  "lib/nimit/screens/advanced_tab.dart:58"
+ ],
+ "Karmic Debt Numbers": [
+  "lib/nimit/screens/advanced_tab.dart:67",
+  "lib/views/karmic_tab.dart:24"
+ ],
+ "CLEAR": [
+  "lib/nimit/screens/advanced_tab.dart:70",
+  "lib/views/karmic_tab.dart:48"
+ ],
+ "{} FOUND": [
+  "lib/nimit/screens/advanced_tab.dart:70",
+  "lib/views/karmic_tab.dart:49"
+ ],
+ "Karmic debts (13, 14, 16, 19) highlight past-life imbalances that require conscious mastery in this incarnation.": [
+  "lib/nimit/screens/advanced_tab.dart:77",
+  "lib/views/karmic_tab.dart:63"
+ ],
+ "No Major Karmic Debts Detected": [
+  "lib/nimit/screens/advanced_tab.dart:85",
+  "lib/views/karmic_tab.dart:85"
+ ],
+ "Your core numbers are clear of the 13/4, 14/5, 16/7, and 19/1 karmic burdens. You can build forward without past karmic resistance.": [
+  "lib/nimit/screens/advanced_tab.dart:87",
+  "lib/views/karmic_tab.dart:94"
+ ],
+ "Karmic Lessons (Missing Numbers)": [
+  "lib/nimit/screens/advanced_tab.dart:95",
+  "lib/views/karmic_tab.dart:121"
+ ],
+ "{} Missing": [
+  "lib/nimit/screens/advanced_tab.dart:97",
+  "lib/views/karmic_tab.dart:130"
+ ],
+ "Numbers 1 through 9 absent from your birth name represent virtues your soul did not prioritize in the past and is invited to master now.": [
+  "lib/nimit/screens/advanced_tab.dart:102",
+  "lib/views/karmic_tab.dart:141"
+ ],
+ "Complete Name Spectrum (All 1-9 Present)": [
+  "lib/nimit/screens/advanced_tab.dart:110",
+  "lib/views/karmic_tab.dart:163"
+ ],
+ "Your name contains every digit from 1 to 9 at least once. You possess a well-rounded toolkit of human experiences.": [
+  "lib/nimit/screens/advanced_tab.dart:112",
+  "lib/views/karmic_tab.dart:172"
+ ],
+ "Top 3 numbers": [
+  "lib/nimit/screens/advanced_tab.dart:129"
+ ],
+ "Check my business": [
+  "lib/nimit/screens/advanced_tab.dart:132"
+ ],
+ "Numbers 1–9 ranked by how well they support your Life Path, Destiny, and Soul Urge. Steer a trading name, domain, registration number, or launch date toward the top of this list.": [
+  "lib/nimit/screens/advanced_tab.dart:138",
+  "lib/views/overview_tab.dart:327"
+ ],
+ "Other numbers": [
+  "lib/nimit/screens/advanced_tab.dart:150"
+ ],
+ "Where to apply your number": [
+  "lib/nimit/screens/advanced_tab.dart:180",
+  "lib/views/overview_tab.dart:389"
+ ],
+ "Mind Plane": [
+  "lib/nimit/screens/advanced_tab.dart:268"
+ ],
+ "Governs intellectual memory, logical thinking, imagination, and analytical capabilities.": [
+  "lib/nimit/screens/advanced_tab.dart:269",
+  "lib/views/grid_tab.dart:64"
+ ],
+ "Soul Plane": [
+  "lib/nimit/screens/advanced_tab.dart:275"
+ ],
+ "Governs emotional sensitivity, empathy, spiritual intuition, artistic appreciation, and heart wisdom.": [
+  "lib/nimit/screens/advanced_tab.dart:276",
+  "lib/views/grid_tab.dart:71"
+ ],
+ "Physical Plane": [
+  "lib/nimit/screens/advanced_tab.dart:282"
+ ],
+ "Governs practical manifestation, physical stamina, patience, verbal articulation, and material execution.": [
+  "lib/nimit/screens/advanced_tab.dart:283",
+  "lib/views/grid_tab.dart:78"
+ ],
+ "{} of 3 present": [
+  "lib/nimit/screens/advanced_tab.dart:458"
+ ],
+ "Number {}": [
+  "lib/nimit/screens/advanced_tab.dart:669",
+  "lib/nimit/screens/advanced_tab.dart:695"
+ ],
+ "Business Number": [
+  "lib/nimit/screens/advanced_tab.dart:833"
+ ],
+ "{} · {}% affinity": [
+  "lib/nimit/screens/advanced_tab.dart:881"
+ ],
+ "Why this score": [
+  "lib/nimit/screens/advanced_tab.dart:897"
+ ],
+ "Weight {}%": [
+  "lib/nimit/screens/advanced_tab.dart:912"
+ ],
+ "Overall affinity": [
+  "lib/nimit/screens/advanced_tab.dart:945"
+ ],
+ "In business": [
+  "lib/nimit/screens/advanced_tab.dart:961"
  ],
  "Apple Symbols": [
-  "lib/nimit/screens/astrology_screen.dart:85",
-  "lib/nimit/screens/astrology_screen.dart:214",
+  "lib/nimit/screens/astro_detail_screen.dart:11",
+  "lib/nimit/screens/astrology_screen.dart:27",
+  "lib/nimit/screens/astrology_screen.dart:100",
+  "lib/nimit/screens/astrology_screen.dart:516",
   "lib/nimit/widgets/chart_wheel.dart:92",
-  "lib/nimit/widgets/chart_wheel.dart:148"
- ],
- "Your Sun Sign": [
-  "lib/nimit/screens/astrology_screen.dart:94"
- ],
- "Ruled by {}": [
-  "lib/nimit/screens/astrology_screen.dart:110"
- ],
- "Key Planetary Influences": [
-  "lib/nimit/screens/astrology_screen.dart:121"
- ],
- "Aspects": [
-  "lib/nimit/screens/astrology_screen.dart:134"
- ],
- "Flowing": [
-  "lib/nimit/screens/astrology_screen.dart:166"
- ],
- "Dynamic": [
-  "lib/nimit/screens/astrology_screen.dart:166"
- ],
- "UTC+7": [
-  "lib/nimit/screens/astrology_screen.dart:181"
- ],
- "Positions are calculated for noon ({}) on your birth date. Add your birth time in your profile for a more exact Moon.": [
-  "lib/nimit/screens/astrology_screen.dart:184"
- ],
- "Positions are calculated for {} ({}) on your birth date.": [
-  "lib/nimit/screens/astrology_screen.dart:185"
- ],
- "Sky for {}": [
-  "lib/nimit/screens/astrology_screen.dart:265"
- ],
- "Current Planet Positions": [
-  "lib/nimit/screens/astrology_screen.dart:277"
- ],
- "{} house": [
-  "lib/nimit/screens/astrology_screen.dart:287"
- ],
- "Houses are counted from your Sun sign ({} = 1st house).": [
-  "lib/nimit/screens/astrology_screen.dart:295"
- ],
- "Sun": [
-  "lib/nimit/screens/astrology_screen.dart:315",
-  "lib/nimit/services/astrology_service.dart:119",
-  "lib/nimit/services/astrology_service.dart:203"
- ],
- "puts the spotlight on": [
-  "lib/nimit/screens/astrology_screen.dart:315"
- ],
- "Moon": [
-  "lib/nimit/screens/astrology_screen.dart:316",
-  "lib/nimit/screens/astrology_screen.dart:361",
-  "lib/nimit/services/astrology_service.dart:108",
-  "lib/nimit/services/astrology_service.dart:204"
- ],
- "stirs your feelings around": [
-  "lib/nimit/screens/astrology_screen.dart:316"
- ],
- "Mercury": [
-  "lib/nimit/screens/astrology_screen.dart:317",
-  "lib/nimit/services/astrology_service.dart:97",
-  "lib/nimit/services/astrology_service.dart:130",
-  "lib/nimit/services/astrology_service.dart:205"
- ],
- "brings conversations and ideas about": [
-  "lib/nimit/screens/astrology_screen.dart:317"
- ],
- "Venus": [
-  "lib/nimit/screens/astrology_screen.dart:318",
-  "lib/nimit/services/astrology_service.dart:86",
-  "lib/nimit/services/astrology_service.dart:141",
-  "lib/nimit/services/astrology_service.dart:206"
- ],
- "brings warmth and ease to": [
-  "lib/nimit/screens/astrology_screen.dart:318"
- ],
- "Mars": [
-  "lib/nimit/screens/astrology_screen.dart:319",
-  "lib/nimit/services/astrology_service.dart:75",
-  "lib/nimit/services/astrology_service.dart:207"
- ],
- "fires up your drive for": [
-  "lib/nimit/screens/astrology_screen.dart:319"
- ],
- "Jupiter": [
-  "lib/nimit/screens/astrology_screen.dart:320",
-  "lib/nimit/services/astrology_service.dart:163",
-  "lib/nimit/services/astrology_service.dart:208"
- ],
- "expands opportunities in": [
-  "lib/nimit/screens/astrology_screen.dart:320"
- ],
- "Saturn": [
-  "lib/nimit/screens/astrology_screen.dart:321",
-  "lib/nimit/services/astrology_service.dart:174",
-  "lib/nimit/services/astrology_service.dart:209"
- ],
- "asks for patience and structure in": [
-  "lib/nimit/screens/astrology_screen.dart:321"
- ],
- "Today the Moon is in {}, your {} house of {}.": [
-  "lib/nimit/screens/astrology_screen.dart:345"
- ],
- "It is your solar season: the Sun is travelling through your own sign. A time to renew your intentions.": [
-  "lib/nimit/screens/astrology_screen.dart:353"
- ],
- "This Season": [
-  "lib/nimit/screens/astrology_screen.dart:360"
+  "lib/nimit/widgets/chart_wheel.dart:148",
+  "lib/nimit/widgets/guidance_carousel.dart:194"
  ],
  "{} in {}": [
-  "lib/nimit/screens/astrology_screen.dart:378"
+  "lib/nimit/screens/astro_detail_screen.dart:45",
+  "lib/nimit/screens/astro_detail_screen.dart:53",
+  "lib/nimit/screens/astro_detail_screen.dart:283",
+  "lib/nimit/screens/astrology_screen.dart:178"
+ ],
+ "Ruled by {}": [
+  "lib/nimit/screens/astro_detail_screen.dart:60",
+  "lib/nimit/screens/astrology_screen.dart:122"
+ ],
+ "What it means": [
+  "lib/nimit/screens/astro_detail_screen.dart:81",
+  "lib/nimit/screens/astro_detail_screen.dart:231",
+  "lib/nimit/widgets/cycle_insight_view.dart:11"
+ ],
+ "When it flows": [
+  "lib/nimit/screens/astro_detail_screen.dart:102"
+ ],
+ "When it is stressed": [
+  "lib/nimit/screens/astro_detail_screen.dart:109"
+ ],
+ "{} energy": [
+  "lib/nimit/screens/astro_detail_screen.dart:115"
+ ],
+ "Strengths": [
+  "lib/nimit/screens/astro_detail_screen.dart:134",
+  "lib/nimit/screens/numerology_screen.dart:371"
+ ],
+ "Challenges": [
+  "lib/nimit/screens/astro_detail_screen.dart:141",
+  "lib/nimit/screens/numerology_screen.dart:378"
+ ],
+ "Areas of life": [
+  "lib/nimit/screens/astro_detail_screen.dart:146",
+  "lib/nimit/widgets/cycle_insight_view.dart:32"
+ ],
+ "Work & money": [
+  "lib/nimit/screens/astro_detail_screen.dart:161",
+  "lib/nimit/widgets/cycle_insight_view.dart:103"
+ ],
+ "Wellbeing": [
+  "lib/nimit/screens/astro_detail_screen.dart:169",
+  "lib/nimit/widgets/cycle_insight_view.dart:104"
+ ],
+ "Compatibility": [
+  "lib/nimit/screens/astro_detail_screen.dart:176",
+  "lib/nimit/screens/compatibility_screen.dart:116",
+  "lib/nimit/screens/home_screen.dart:85",
+  "lib/nimit/screens/profile_screen.dart:264"
+ ],
+ "Flows easily with": [
+  "lib/nimit/screens/astro_detail_screen.dart:181"
+ ],
+ "Growth through": [
+  "lib/nimit/screens/astro_detail_screen.dart:185"
+ ],
+ "Conjunction": [
+  "lib/nimit/screens/astro_detail_screen.dart:205",
+  "lib/nimit/services/astrology_insights.dart:60",
+  "lib/nimit/services/astrology_insights.dart:430",
+  "lib/nimit/services/astrology_service.dart:482"
+ ],
+ "Sextile": [
+  "lib/nimit/screens/astro_detail_screen.dart:206",
+  "lib/nimit/services/astrology_insights.dart:437",
+  "lib/nimit/services/astrology_service.dart:483"
+ ],
+ "Square": [
+  "lib/nimit/screens/astro_detail_screen.dart:207",
+  "lib/nimit/services/astrology_insights.dart:444",
+  "lib/nimit/services/astrology_service.dart:484"
+ ],
+ "Trine": [
+  "lib/nimit/screens/astro_detail_screen.dart:208",
+  "lib/nimit/services/astrology_insights.dart:451",
+  "lib/nimit/services/astrology_service.dart:485"
+ ],
+ "Opposition": [
+  "lib/nimit/screens/astro_detail_screen.dart:209",
+  "lib/nimit/services/astrology_insights.dart:458",
+  "lib/nimit/services/astrology_service.dart:486",
+  "lib/nimit/services/iching_service.dart:379"
+ ],
+ "Birth chart": [
+  "lib/nimit/screens/astro_detail_screen.dart:226",
+  "lib/nimit/screens/astro_detail_screen.dart:265",
+  "lib/nimit/screens/astrology_screen.dart:376"
+ ],
+ "Flowing": [
+  "lib/nimit/screens/astro_detail_screen.dart:229",
+  "lib/nimit/screens/astrology_screen.dart:423"
+ ],
+ "Dynamic": [
+  "lib/nimit/screens/astro_detail_screen.dart:229",
+  "lib/nimit/screens/astrology_screen.dart:423"
+ ],
+ "Gift": [
+  "lib/nimit/screens/astro_detail_screen.dart:240"
+ ],
+ "Challenge": [
+  "lib/nimit/screens/astro_detail_screen.dart:248"
+ ],
+ "The planets involved": [
+  "lib/nimit/screens/astro_detail_screen.dart:255"
+ ],
+ "Advice": [
+  "lib/nimit/screens/astro_detail_screen.dart:458",
+  "lib/nimit/screens/compatibility_screen.dart:222"
+ ],
+ "Astrology": [
+  "lib/nimit/screens/astrology_screen.dart:61",
+  "lib/nimit/screens/guidance_screen.dart:16",
+  "lib/nimit/screens/home_screen.dart:58",
+  "lib/nimit/screens/profile_screen.dart:252"
+ ],
+ "Overview": [
+  "lib/nimit/screens/astrology_screen.dart:62",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:65",
+  "lib/nimit/screens/numerology_screen.dart:35",
+  "lib/nimit/widgets/bazi_views.dart:24"
+ ],
+ "Calendar": [
+  "lib/nimit/screens/astrology_screen.dart:62",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:65",
+  "lib/nimit/screens/numerology_screen.dart:35",
+  "lib/nimit/widgets/bazi_views.dart:24"
+ ],
+ "Advanced": [
+  "lib/nimit/screens/astrology_screen.dart:62",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:65",
+  "lib/nimit/screens/numerology_screen.dart:35",
+  "lib/nimit/widgets/bazi_views.dart:24"
+ ],
+ "Sun": [
+  "lib/nimit/screens/astrology_screen.dart:83",
+  "lib/nimit/screens/astrology_screen.dart:219",
+  "lib/nimit/services/astrology_insights.dart:57",
+  "lib/nimit/services/astrology_insights.dart:365",
+  "lib/nimit/services/astrology_service.dart:128",
+  "lib/nimit/services/astrology_service.dart:212",
+  "lib/nimit/widgets/guidance_slides.dart:112"
+ ],
+ "Your Sun Sign": [
+  "lib/nimit/screens/astrology_screen.dart:83",
+  "lib/nimit/screens/astrology_screen.dart:109"
+ ],
+ "Moon": [
+  "lib/nimit/screens/astrology_screen.dart:138",
+  "lib/nimit/screens/astrology_screen.dart:157",
+  "lib/nimit/screens/astrology_screen.dart:220",
+  "lib/nimit/screens/astrology_screen.dart:476",
+  "lib/nimit/services/astrology_insights.dart:374",
+  "lib/nimit/services/astrology_service.dart:117",
+  "lib/nimit/services/astrology_service.dart:213"
+ ],
+ "Your Moon Sign": [
+  "lib/nimit/screens/astrology_screen.dart:140",
+  "lib/nimit/screens/astrology_screen.dart:643"
+ ],
+ "Rising": [
+  "lib/nimit/screens/astrology_screen.dart:150",
+  "lib/nimit/services/astrology_insights.dart:381"
+ ],
+ "Your Rising Sign": [
+  "lib/nimit/screens/astrology_screen.dart:152",
+  "lib/nimit/screens/astrology_screen.dart:702"
+ ],
+ "This Season": [
+  "lib/nimit/screens/astrology_screen.dart:156"
+ ],
+ "In the sky now": [
+  "lib/nimit/screens/astrology_screen.dart:164",
+  "lib/nimit/screens/astrology_screen.dart:474",
+  "lib/nimit/widgets/guidance_slides.dart:143"
  ],
  "{} {} {} (your {} house).": [
-  "lib/nimit/screens/astrology_screen.dart:387"
+  "lib/nimit/screens/astrology_screen.dart:213",
+  "lib/nimit/widgets/guidance_slides.dart:118"
+ ],
+ "puts the spotlight on": [
+  "lib/nimit/screens/astrology_screen.dart:219",
+  "lib/nimit/widgets/guidance_slides.dart:112"
+ ],
+ "stirs your feelings around": [
+  "lib/nimit/screens/astrology_screen.dart:220"
+ ],
+ "Mercury": [
+  "lib/nimit/screens/astrology_screen.dart:221",
+  "lib/nimit/services/astrology_insights.dart:390",
+  "lib/nimit/services/astrology_service.dart:106",
+  "lib/nimit/services/astrology_service.dart:139",
+  "lib/nimit/services/astrology_service.dart:214"
+ ],
+ "brings conversations and ideas about": [
+  "lib/nimit/screens/astrology_screen.dart:221"
+ ],
+ "Venus": [
+  "lib/nimit/screens/astrology_screen.dart:222",
+  "lib/nimit/services/astrology_insights.dart:397",
+  "lib/nimit/services/astrology_service.dart:95",
+  "lib/nimit/services/astrology_service.dart:150",
+  "lib/nimit/services/astrology_service.dart:215"
+ ],
+ "brings warmth and ease to": [
+  "lib/nimit/screens/astrology_screen.dart:222"
+ ],
+ "Mars": [
+  "lib/nimit/screens/astrology_screen.dart:223",
+  "lib/nimit/services/astrology_insights.dart:405",
+  "lib/nimit/services/astrology_service.dart:84",
+  "lib/nimit/services/astrology_service.dart:216"
+ ],
+ "fires up your drive for": [
+  "lib/nimit/screens/astrology_screen.dart:223"
+ ],
+ "Jupiter": [
+  "lib/nimit/screens/astrology_screen.dart:224",
+  "lib/nimit/services/astrology_insights.dart:412",
+  "lib/nimit/services/astrology_service.dart:172",
+  "lib/nimit/services/astrology_service.dart:217",
+  "lib/nimit/widgets/guidance_slides.dart:113"
+ ],
+ "expands opportunities in": [
+  "lib/nimit/screens/astrology_screen.dart:224",
+  "lib/nimit/widgets/guidance_slides.dart:113"
+ ],
+ "Saturn": [
+  "lib/nimit/screens/astrology_screen.dart:225",
+  "lib/nimit/services/astrology_insights.dart:420",
+  "lib/nimit/services/astrology_service.dart:183",
+  "lib/nimit/services/astrology_service.dart:218"
+ ],
+ "asks for patience and structure in": [
+  "lib/nimit/screens/astrology_screen.dart:225"
+ ],
+ "Previous month": [
+  "lib/nimit/screens/astrology_screen.dart:262",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:194",
+  "lib/nimit/screens/numerology_screen.dart:597",
+  "lib/nimit/widgets/bazi_views.dart:1041"
+ ],
+ "Next month": [
+  "lib/nimit/screens/astrology_screen.dart:274",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:215",
+  "lib/nimit/screens/numerology_screen.dart:648",
+  "lib/nimit/widgets/bazi_views.dart:1063"
+ ],
+ "Supportive day": [
+  "lib/nimit/screens/astrology_screen.dart:316",
+  "lib/nimit/services/astro_calendar_service.dart:22"
+ ],
+ "Testing day": [
+  "lib/nimit/screens/astrology_screen.dart:317",
+  "lib/nimit/services/astro_calendar_service.dart:30"
+ ],
+ "Sky event": [
+  "lib/nimit/screens/astrology_screen.dart:318"
+ ],
+ "In {}": [
+  "lib/nimit/screens/astrology_screen.dart:325",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:270"
+ ],
+ "The day tone compares the Moon's sign at noon with your Sun sign. Positions are approximate, so a phase or sign change may fall a day either side.": [
+  "lib/nimit/screens/astrology_screen.dart:344"
+ ],
+ "Birth Chart": [
+  "lib/nimit/screens/astrology_screen.dart:357"
+ ],
+ "Key Planetary Influences": [
+  "lib/nimit/screens/astrology_screen.dart:364"
+ ],
+ "Aspects": [
+  "lib/nimit/screens/astrology_screen.dart:385"
+ ],
+ "UTC+7": [
+  "lib/nimit/screens/astrology_screen.dart:444"
+ ],
+ "Positions are calculated for noon ({}) on your birth date. Add your birth time in your profile for a more exact Moon.": [
+  "lib/nimit/screens/astrology_screen.dart:447"
+ ],
+ "Positions are calculated for {} ({}) on your birth date.": [
+  "lib/nimit/screens/astrology_screen.dart:448"
+ ],
+ "Sky for {}": [
+  "lib/nimit/screens/astrology_screen.dart:454"
+ ],
+ "Current Planet Positions": [
+  "lib/nimit/screens/astrology_screen.dart:462"
+ ],
+ "{} house": [
+  "lib/nimit/screens/astrology_screen.dart:479"
+ ],
+ "Houses are counted from your Sun sign ({} = 1st house).": [
+  "lib/nimit/screens/astrology_screen.dart:487"
+ ],
+ "Your Moon shows your emotional needs and what makes you feel at home.": [
+  "lib/nimit/screens/astrology_screen.dart:647"
+ ],
+ "Unknown": [
+  "lib/nimit/screens/astrology_screen.dart:705",
+  "lib/nimit/screens/bazi_screen.dart:118",
+  "lib/nimit/screens/calculate_screen.dart:693",
+  "lib/nimit/screens/profile_form.dart:216"
+ ],
+ "Add your birth time to your profile to reveal your Rising sign.": [
+  "lib/nimit/screens/astrology_screen.dart:710"
+ ],
+ "Your Rising sign is the face you show the world and the first impression you make.": [
+  "lib/nimit/screens/astrology_screen.dart:720"
+ ],
+ "your {} house of {}.": [
+  "lib/nimit/screens/astrology_screen.dart:834"
+ ],
+ "Today · {}": [
+  "lib/nimit/screens/astrology_screen.dart:843",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:525"
+ ],
+ "Today the Moon is in {}, {}": [
+  "lib/nimit/screens/astrology_screen.dart:850"
+ ],
+ "The Moon is in {}, {}": [
+  "lib/nimit/screens/astrology_screen.dart:851"
+ ],
+ "{} · {}% lit": [
+  "lib/nimit/screens/astrology_screen.dart:856"
+ ],
+ "Moon {}": [
+  "lib/nimit/screens/astrology_screen.dart:862"
+ ],
+ "It is your solar season: the Sun is travelling through your own sign. A time to renew your intentions.": [
+  "lib/nimit/screens/astrology_screen.dart:890"
+ ],
+ "Retrograde: {}": [
+  "lib/nimit/screens/astrology_screen.dart:897"
  ],
  "Favourable": [
   "lib/nimit/screens/bazi_pillar_screen.dart:11",
@@ -1342,939 +1684,1002 @@
   "lib/nimit/screens/bazi_pillar_screen.dart:255"
  ],
  "BaZi": [
-  "lib/nimit/screens/bazi_screen.dart:38",
-  "lib/nimit/screens/calculate_screen.dart:39",
-  "lib/nimit/screens/home_screen.dart:71",
-  "lib/nimit/screens/profile_screen.dart:247"
- ],
- "{} {} Day Master": [
-  "lib/nimit/screens/bazi_screen.dart:45",
-  "lib/nimit/screens/bazi_screen.dart:360",
-  "lib/nimit/widgets/bazi_views.dart:455"
+  "lib/nimit/screens/bazi_screen.dart:41",
+  "lib/nimit/screens/calculate_screen.dart:40",
+  "lib/nimit/screens/guidance_screen.dart:16",
+  "lib/nimit/screens/home_screen.dart:67",
+  "lib/nimit/screens/profile_screen.dart:256"
  ],
  "Add your time of birth in My Profile to see the Hour pillar.": [
-  "lib/nimit/screens/bazi_screen.dart:58"
+  "lib/nimit/screens/bazi_screen.dart:55"
  ],
  "Hour pillar from your birth time {}.": [
-  "lib/nimit/screens/bazi_screen.dart:59"
+  "lib/nimit/screens/bazi_screen.dart:56"
  ],
  "{} and {}": [
-  "lib/nimit/screens/bazi_screen.dart:71",
-  "lib/nimit/widgets/bazi_views.dart:15"
+  "lib/nimit/screens/bazi_screen.dart:68",
+  "lib/nimit/widgets/bazi_views.dart:20"
  ],
- "Unknown": [
-  "lib/nimit/screens/bazi_screen.dart:121",
-  "lib/nimit/screens/calculate_screen.dart:683",
-  "lib/nimit/screens/profile_form.dart:216"
+ "{} {} Day Master": [
+  "lib/nimit/screens/bazi_screen.dart:357",
+  "lib/nimit/widgets/bazi_views.dart:801"
  ],
  "A strong Day Master: well supported, ready to give and act.": [
-  "lib/nimit/screens/bazi_screen.dart:366"
+  "lib/nimit/screens/bazi_screen.dart:363"
  ],
  "A weak Day Master: thrives with support and good timing.": [
-  "lib/nimit/screens/bazi_screen.dart:367"
+  "lib/nimit/screens/bazi_screen.dart:364"
  ],
  "Favourable Elements": [
-  "lib/nimit/screens/bazi_screen.dart:374",
-  "lib/nimit/widgets/bazi_views.dart:393"
+  "lib/nimit/screens/bazi_screen.dart:371",
+  "lib/nimit/widgets/bazi_views.dart:739"
  ],
  "Lucky colours": [
-  "lib/nimit/screens/bazi_screen.dart:388"
+  "lib/nimit/screens/bazi_screen.dart:385"
  ],
  "Good directions": [
-  "lib/nimit/screens/bazi_screen.dart:389"
+  "lib/nimit/screens/bazi_screen.dart:386"
  ],
  "Best seasons": [
-  "lib/nimit/screens/bazi_screen.dart:390"
+  "lib/nimit/screens/bazi_screen.dart:387"
  ],
  "Your Chinese Zodiac": [
-  "lib/nimit/screens/bazi_screen.dart:394"
+  "lib/nimit/screens/bazi_screen.dart:391"
  ],
  "Born in a {} {} year of the {} ({}{}).": [
-  "lib/nimit/screens/bazi_screen.dart:414"
+  "lib/nimit/screens/bazi_screen.dart:411"
  ],
  "Missing Elements": [
-  "lib/nimit/screens/bazi_screen.dart:424"
+  "lib/nimit/screens/bazi_screen.dart:421"
  ],
  "Your known pillars, including hidden stems, contain no {}. Bringing in {} tones, or activities linked to {}, can help restore balance.": [
-  "lib/nimit/screens/bazi_screen.dart:427"
+  "lib/nimit/screens/bazi_screen.dart:424"
  ],
  "Relationships of Your Element": [
-  "lib/nimit/screens/bazi_screen.dart:434"
+  "lib/nimit/screens/bazi_screen.dart:431"
  ],
  "Nourished by": [
-  "lib/nimit/screens/bazi_screen.dart:438"
+  "lib/nimit/screens/bazi_screen.dart:435"
  ],
  "You nourish": [
-  "lib/nimit/screens/bazi_screen.dart:439"
+  "lib/nimit/screens/bazi_screen.dart:436"
  ],
  "You shape": [
-  "lib/nimit/screens/bazi_screen.dart:440"
+  "lib/nimit/screens/bazi_screen.dart:437"
  ],
  "Shaped by": [
-  "lib/nimit/screens/bazi_screen.dart:441"
+  "lib/nimit/screens/bazi_screen.dart:438"
  ],
  "Element Guide": [
-  "lib/nimit/screens/bazi_screen.dart:445"
+  "lib/nimit/screens/bazi_screen.dart:442"
  ],
  "{} · {}% of your chart": [
-  "lib/nimit/screens/bazi_screen.dart:460"
+  "lib/nimit/screens/bazi_screen.dart:457"
  ],
  "Name Numerology": [
-  "lib/nimit/screens/calculate_screen.dart:25"
- ],
- "Destiny, Soul Urge & Personality of any name": [
   "lib/nimit/screens/calculate_screen.dart:26"
  ],
- "Business": [
-  "lib/nimit/screens/calculate_screen.dart:32",
-  "lib/nimit/screens/compatibility_screen.dart:166"
+ "Destiny, Soul Urge & Personality of any name": [
+  "lib/nimit/screens/calculate_screen.dart:27"
  ],
- "Name number & fit with the owner": [
-  "lib/nimit/screens/calculate_screen.dart:33"
+ "Name number, launch date & fit with the owner": [
+  "lib/nimit/screens/calculate_screen.dart:34"
  ],
  "Four Pillars for anyone": [
-  "lib/nimit/screens/calculate_screen.dart:40"
+  "lib/nimit/screens/calculate_screen.dart:41"
  ],
  "Napoleon": [
-  "lib/nimit/screens/calculate_screen.dart:46"
- ],
- "Life graph: highs, lows & zero years": [
   "lib/nimit/screens/calculate_screen.dart:47"
  ],
- "Khmer Age": [
-  "lib/nimit/screens/calculate_screen.dart:53"
+ "Life graph: highs, lows & zero years": [
+  "lib/nimit/screens/calculate_screen.dart:48"
  ],
- "Age by Khmer year, animal & Sak": [
+ "Khmer Age": [
   "lib/nimit/screens/calculate_screen.dart:54"
  ],
+ "Age by Khmer year, animal & Sak": [
+  "lib/nimit/screens/calculate_screen.dart:55"
+ ],
  "Calculate": [
-  "lib/nimit/screens/calculate_screen.dart:85",
-  "lib/nimit/screens/main_shell.dart:59"
+  "lib/nimit/screens/calculate_screen.dart:87"
  ],
  "Run a reading for anyone: family, friends, a business.": [
-  "lib/nimit/screens/calculate_screen.dart:95"
+  "lib/nimit/screens/calculate_screen.dart:97"
  ],
  "Optional": [
-  "lib/nimit/screens/calculate_screen.dart:300"
+  "lib/nimit/screens/calculate_screen.dart:310"
  ],
  "Select date": [
-  "lib/nimit/screens/calculate_screen.dart:300",
+  "lib/nimit/screens/calculate_screen.dart:310",
   "lib/nimit/screens/profile_form.dart:165"
  ],
  "Use my details": [
-  "lib/nimit/screens/calculate_screen.dart:327"
+  "lib/nimit/screens/calculate_screen.dart:337"
  ],
  "[A-Za-zÀ-ÿ]": [
-  "lib/nimit/screens/calculate_screen.dart:374",
-  "lib/nimit/screens/calculate_screen.dart:1156"
+  "lib/nimit/screens/calculate_screen.dart:384",
+  "lib/nimit/screens/calculate_screen.dart:1202"
  ],
  "Full name, or a business / baby name": [
-  "lib/nimit/screens/calculate_screen.dart:395"
+  "lib/nimit/screens/calculate_screen.dart:405"
  ],
  "Date of birth": [
-  "lib/nimit/screens/calculate_screen.dart:402",
-  "lib/nimit/screens/calculate_screen.dart:669",
-  "lib/nimit/screens/calculate_screen.dart:758",
-  "lib/nimit/screens/calculate_screen.dart:991",
+  "lib/nimit/screens/calculate_screen.dart:412",
+  "lib/nimit/screens/calculate_screen.dart:679",
+  "lib/nimit/screens/calculate_screen.dart:768",
+  "lib/nimit/screens/calculate_screen.dart:1001",
   "lib/nimit/screens/profile_form.dart:101",
   "lib/nimit/screens/profile_form.dart:160"
  ],
  "Type a name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.": [
-  "lib/nimit/screens/calculate_screen.dart:410"
+  "lib/nimit/screens/calculate_screen.dart:420"
  ],
  "Life Path": [
-  "lib/nimit/screens/calculate_screen.dart:443",
-  "lib/nimit/screens/calculate_screen.dart:506",
-  "lib/nimit/screens/numerology_screen.dart:41",
-  "lib/nimit/screens/numerology_screen.dart:85",
+  "lib/nimit/screens/calculate_screen.dart:453",
+  "lib/nimit/screens/calculate_screen.dart:516",
+  "lib/nimit/screens/numerology_screen.dart:70",
   "lib/services/numerology_calculator.dart:515",
   "lib/services/numerology_calculator.dart:973"
  ],
  "Destiny": [
-  "lib/nimit/screens/calculate_screen.dart:444",
-  "lib/nimit/screens/calculate_screen.dart:511",
-  "lib/nimit/screens/numerology_screen.dart:92",
+  "lib/nimit/screens/calculate_screen.dart:454",
+  "lib/nimit/screens/calculate_screen.dart:521",
+  "lib/nimit/screens/numerology_screen.dart:77",
   "lib/services/numerology_calculator.dart:493",
   "lib/services/numerology_calculator.dart:974"
  ],
  "Soul Urge": [
-  "lib/nimit/screens/calculate_screen.dart:445",
-  "lib/nimit/screens/calculate_screen.dart:516",
-  "lib/nimit/screens/numerology_screen.dart:99",
+  "lib/nimit/screens/calculate_screen.dart:455",
+  "lib/nimit/screens/calculate_screen.dart:526",
+  "lib/nimit/screens/numerology_screen.dart:84",
   "lib/services/numerology_calculator.dart:494",
   "lib/services/numerology_calculator.dart:975"
  ],
  "Personality": [
-  "lib/nimit/screens/calculate_screen.dart:446",
-  "lib/nimit/screens/calculate_screen.dart:521",
-  "lib/nimit/screens/numerology_screen.dart:106",
+  "lib/nimit/screens/calculate_screen.dart:456",
+  "lib/nimit/screens/calculate_screen.dart:531",
+  "lib/nimit/screens/numerology_screen.dart:91",
   "lib/services/numerology_calculator.dart:495"
  ],
  "Letter Values": [
-  "lib/nimit/screens/calculate_screen.dart:450",
-  "lib/nimit/screens/calculate_screen.dart:1253"
+  "lib/nimit/screens/calculate_screen.dart:460",
+  "lib/nimit/screens/calculate_screen.dart:1492"
  ],
  "Highlighted letters are vowels (Soul Urge). The others are consonants (Personality). All letters together make the Destiny number.": [
-  "lib/nimit/screens/calculate_screen.dart:497"
+  "lib/nimit/screens/calculate_screen.dart:507"
  ],
  "Meanings": [
-  "lib/nimit/screens/calculate_screen.dart:503"
+  "lib/nimit/screens/calculate_screen.dart:513"
  ],
  "As a business name": [
-  "lib/nimit/screens/calculate_screen.dart:526"
+  "lib/nimit/screens/calculate_screen.dart:536"
  ],
  "Missing Numbers (Karmic Lessons)": [
-  "lib/nimit/screens/calculate_screen.dart:531"
+  "lib/nimit/screens/calculate_screen.dart:541"
  ],
  "These numbers do not appear in the name. They point to qualities this person is here to learn. Tap a number to learn more.": [
-  "lib/nimit/screens/calculate_screen.dart:539"
+  "lib/nimit/screens/calculate_screen.dart:549"
  ],
  "Karmic Debts": [
-  "lib/nimit/screens/calculate_screen.dart:546",
-  "lib/nimit/screens/numerology_screen.dart:246"
+  "lib/nimit/screens/calculate_screen.dart:556",
+  "lib/nimit/screens/numerology_screen.dart:240"
  ],
  "No 13, 14, 16 or 19 in the Destiny, Soul Urge or Personality totals. Add a birth date to check the birth day and Life Path too.": [
-  "lib/nimit/screens/calculate_screen.dart:551"
- ],
- "No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.": [
-  "lib/nimit/screens/calculate_screen.dart:552"
- ],
- "13, 14, 16 or 19 appearing while a number is reduced. Tap one to learn more.": [
   "lib/nimit/screens/calculate_screen.dart:561"
  ],
+ "No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.": [
+  "lib/nimit/screens/calculate_screen.dart:562"
+ ],
+ "13, 14, 16 or 19 appearing while a number is reduced. Tap one to learn more.": [
+  "lib/nimit/screens/calculate_screen.dart:571"
+ ],
  "Birth hour": [
-  "lib/nimit/screens/calculate_screen.dart:679"
+  "lib/nimit/screens/calculate_screen.dart:689"
  ],
  "Pick a birth date to see the Four Pillars. Add the birth hour for the Hour pillar.": [
-  "lib/nimit/screens/calculate_screen.dart:692"
+  "lib/nimit/screens/calculate_screen.dart:702"
  ],
  "Add the birth hour to see the Hour pillar.": [
-  "lib/nimit/screens/calculate_screen.dart:726"
+  "lib/nimit/screens/calculate_screen.dart:736"
  ],
  "Hour pillar from the {} hour.": [
-  "lib/nimit/screens/calculate_screen.dart:727"
+  "lib/nimit/screens/calculate_screen.dart:737"
  ],
  "Pick a birth date to see the life graph: which 12-year periods rise, fall, or touch 0.": [
-  "lib/nimit/screens/calculate_screen.dart:765"
+  "lib/nimit/screens/calculate_screen.dart:775"
  ],
  "Day & month × birth year": [
-  "lib/nimit/screens/calculate_screen.dart:784"
+  "lib/nimit/screens/calculate_screen.dart:794"
  ],
  "Each digit is one 12-year period of life, from birth": [
-  "lib/nimit/screens/calculate_screen.dart:797"
+  "lib/nimit/screens/calculate_screen.dart:807"
  ],
  "Now: {}–{} · {}": [
-  "lib/nimit/screens/calculate_screen.dart:827"
+  "lib/nimit/screens/calculate_screen.dart:837"
  ],
  "Down to 0 in {}. Take extra care in these years.": [
-  "lib/nimit/screens/calculate_screen.dart:852"
+  "lib/nimit/screens/calculate_screen.dart:862"
  ],
  "Period by Period": [
-  "lib/nimit/screens/calculate_screen.dart:861"
+  "lib/nimit/screens/calculate_screen.dart:871"
  ],
  "Peak: {}–{} (level {}).": [
-  "lib/nimit/screens/calculate_screen.dart:879"
+  "lib/nimit/screens/calculate_screen.dart:889"
  ],
  "Age {}–{}": [
-  "lib/nimit/screens/calculate_screen.dart:925"
+  "lib/nimit/screens/calculate_screen.dart:935",
+  "lib/nimit/widgets/bazi_views.dart:289"
  ],
  " · now": [
-  "lib/nimit/screens/calculate_screen.dart:936"
+  "lib/nimit/screens/calculate_screen.dart:946"
  ],
  "Age on (leave empty for today)": [
-  "lib/nimit/screens/calculate_screen.dart:997"
+  "lib/nimit/screens/calculate_screen.dart:1007"
  ],
  "Pick a birth date to count age the Khmer way: the birth year counts as 1, and a year is added at every Khmer New Year.": [
-  "lib/nimit/screens/calculate_screen.dart:1005"
+  "lib/nimit/screens/calculate_screen.dart:1015"
  ],
  "Khmer age": [
-  "lib/nimit/screens/calculate_screen.dart:1022"
+  "lib/nimit/screens/calculate_screen.dart:1032"
  ],
  "{} years": [
-  "lib/nimit/screens/calculate_screen.dart:1025"
+  "lib/nimit/screens/calculate_screen.dart:1035"
  ],
  "Counted by Khmer year": [
-  "lib/nimit/screens/calculate_screen.dart:1034"
+  "lib/nimit/screens/calculate_screen.dart:1044"
  ],
  "International age: {} {}": [
-  "lib/nimit/screens/calculate_screen.dart:1039"
+  "lib/nimit/screens/calculate_screen.dart:1049"
  ],
  "Born in": [
-  "lib/nimit/screens/calculate_screen.dart:1046"
+  "lib/nimit/screens/calculate_screen.dart:1056"
  ],
  "{} year": [
-  "lib/nimit/screens/calculate_screen.dart:1061",
-  "lib/nimit/widgets/bazi_views.dart:613"
+  "lib/nimit/screens/calculate_screen.dart:1071",
+  "lib/nimit/widgets/bazi_views.dart:995"
  ],
  "{} (Sak {})": [
-  "lib/nimit/screens/calculate_screen.dart:1065"
+  "lib/nimit/screens/calculate_screen.dart:1075"
  ],
  "Chula Sakarat {} · Buddhist Era {}": [
-  "lib/nimit/screens/calculate_screen.dart:1070"
- ],
- "Current Khmer Year": [
   "lib/nimit/screens/calculate_screen.dart:1080"
  ],
+ "Current Khmer Year": [
+  "lib/nimit/screens/calculate_screen.dart:1090"
+ ],
  "Began at Khmer New Year {} · Chula Sakarat {}": [
-  "lib/nimit/screens/calculate_screen.dart:1087"
+  "lib/nimit/screens/calculate_screen.dart:1097"
  ],
  "Turns {} at Khmer New Year, {} ({} days).": [
-  "lib/nimit/screens/calculate_screen.dart:1102"
+  "lib/nimit/screens/calculate_screen.dart:1112"
  ],
  "Born close to Khmer New Year (13–16 April). The exact switch time changes each year. If born before it, the birth year is the {}.": [
-  "lib/nimit/screens/calculate_screen.dart:1118"
+  "lib/nimit/screens/calculate_screen.dart:1128"
  ],
  "The Khmer year starts at Khmer New Year (taken as 14 April). Buddhist Era changes at Visak Bochea, around May.": [
-  "lib/nimit/screens/calculate_screen.dart:1126"
+  "lib/nimit/screens/calculate_screen.dart:1136"
  ],
  "Business name": [
-  "lib/nimit/screens/calculate_screen.dart:1167"
+  "lib/nimit/screens/calculate_screen.dart:1210",
+  "lib/nimit/screens/calculate_screen.dart:1220"
  ],
  "Owner (optional)": [
-  "lib/nimit/screens/calculate_screen.dart:1173"
- ],
- "Owner's full name": [
-  "lib/nimit/screens/calculate_screen.dart:1189"
- ],
- "Owner's date of birth": [
-  "lib/nimit/screens/calculate_screen.dart:1196"
+  "lib/nimit/screens/calculate_screen.dart:1225"
  ],
  "Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.": [
-  "lib/nimit/screens/calculate_screen.dart:1204"
+  "lib/nimit/screens/calculate_screen.dart:1229"
  ],
- "Business name number": [
-  "lib/nimit/screens/calculate_screen.dart:1226"
+ "Owner's full name": [
+  "lib/nimit/screens/calculate_screen.dart:1258"
  ],
- "Best suited for": [
-  "lib/nimit/screens/calculate_screen.dart:1246"
+ "Owner's date of birth": [
+  "lib/nimit/screens/calculate_screen.dart:1265"
  ],
- "Add the owner's name and birth date to see how well this name suits them.": [
-  "lib/nimit/screens/calculate_screen.dart:1297"
+ "A launch or opening date carries its own number: every digit of the date added together. Choose a day whose number suits the owner.": [
+  "lib/nimit/screens/calculate_screen.dart:1299"
  ],
- "Fit With the Owner": [
-  "lib/nimit/screens/calculate_screen.dart:1330"
+ "Planned launch date": [
+  "lib/nimit/screens/calculate_screen.dart:1304"
  ],
- "Owner's {} {}": [
-  "lib/nimit/screens/calculate_screen.dart:1368"
+ "Owner": [
+  "lib/nimit/screens/calculate_screen.dart:1311"
  ],
- "{}% harmony": [
-  "lib/nimit/screens/calculate_screen.dart:1373",
-  "lib/nimit/screens/compatibility_screen.dart:127"
+ "Add the owner's name and birth date to find launch dates that suit them.": [
+  "lib/nimit/screens/calculate_screen.dart:1318"
  ],
- "Best Numbers for This Owner": [
+ "Launch date number": [
+  "lib/nimit/screens/calculate_screen.dart:1348"
+ ],
+ "With the business name {}: {}% harmony": [
   "lib/nimit/screens/calculate_screen.dart:1384"
  ],
+ "This day is not one of the owner's best numbers. Pick one of the dates below if you can.": [
+  "lib/nimit/screens/calculate_screen.dart:1393"
+ ],
+ "Best launch dates": [
+  "lib/nimit/screens/calculate_screen.dart:1422"
+ ],
+ "Days in the next {} days that carry one of the owner's top 3 numbers ({}). Tap one to check it.": [
+  "lib/nimit/screens/calculate_screen.dart:1424"
+ ],
+ "Business name number": [
+  "lib/nimit/screens/calculate_screen.dart:1465"
+ ],
+ "Best suited for": [
+  "lib/nimit/screens/calculate_screen.dart:1485"
+ ],
+ "Add the owner's name and birth date to see how well this name suits them.": [
+  "lib/nimit/screens/calculate_screen.dart:1536"
+ ],
+ "Fit With the Owner": [
+  "lib/nimit/screens/calculate_screen.dart:1569"
+ ],
+ "Owner's {} {}": [
+  "lib/nimit/screens/calculate_screen.dart:1607"
+ ],
+ "{}% harmony": [
+  "lib/nimit/screens/calculate_screen.dart:1612"
+ ],
+ "Best Numbers for This Owner": [
+  "lib/nimit/screens/calculate_screen.dart:1623"
+ ],
  "Use a recommended number in the {}.": [
-  "lib/nimit/screens/calculate_screen.dart:1426"
+  "lib/nimit/screens/calculate_screen.dart:1665"
  ],
  "Add a Person": [
-  "lib/nimit/screens/compatibility_screen.dart:37"
+  "lib/nimit/screens/compatibility_screen.dart:35"
  ],
  "Compare": [
-  "lib/nimit/screens/compatibility_screen.dart:38"
+  "lib/nimit/screens/compatibility_screen.dart:36"
  ],
  "Compare with": [
-  "lib/nimit/screens/compatibility_screen.dart:65"
+  "lib/nimit/screens/compatibility_screen.dart:63"
  ],
  "Life Path {}": [
-  "lib/nimit/screens/compatibility_screen.dart:82",
-  "lib/nimit/screens/compatibility_screen.dart:552",
-  "lib/nimit/screens/numerology_screen.dart:49"
+  "lib/nimit/screens/compatibility_screen.dart:80",
+  "lib/nimit/screens/compatibility_screen.dart:539"
  ],
  "Add someone new": [
-  "lib/nimit/screens/compatibility_screen.dart:98"
- ],
- "Compatibility": [
-  "lib/nimit/screens/compatibility_screen.dart:118",
-  "lib/nimit/screens/home_screen.dart:89",
-  "lib/nimit/screens/profile_screen.dart:255"
+  "lib/nimit/screens/compatibility_screen.dart:96"
  ],
  "Who would you like to compare?": [
-  "lib/nimit/screens/compatibility_screen.dart:133"
+  "lib/nimit/screens/compatibility_screen.dart:120"
  ],
  "Add a partner, family member, colleague or friend to see how your numbers work together.": [
-  "lib/nimit/screens/compatibility_screen.dart:135"
+  "lib/nimit/screens/compatibility_screen.dart:122"
  ],
  "Add a person": [
-  "lib/nimit/screens/compatibility_screen.dart:137"
+  "lib/nimit/screens/compatibility_screen.dart:124"
  ],
  "Romantic": [
-  "lib/nimit/screens/compatibility_screen.dart:164"
+  "lib/nimit/screens/compatibility_screen.dart:151"
  ],
  "Friends": [
-  "lib/nimit/screens/compatibility_screen.dart:167"
+  "lib/nimit/screens/compatibility_screen.dart:154"
  ],
  "You & {}": [
-  "lib/nimit/screens/compatibility_screen.dart:183"
+  "lib/nimit/screens/compatibility_screen.dart:170"
  ],
  "Change": [
-  "lib/nimit/screens/compatibility_screen.dart:188"
+  "lib/nimit/screens/compatibility_screen.dart:175"
  ],
  "Compatibility Score": [
-  "lib/nimit/screens/compatibility_screen.dart:209"
+  "lib/nimit/screens/compatibility_screen.dart:196"
  ],
  "How You Work Together": [
-  "lib/nimit/screens/compatibility_screen.dart:233"
- ],
- "Advice": [
-  "lib/nimit/screens/compatibility_screen.dart:235"
+  "lib/nimit/screens/compatibility_screen.dart:220"
  ],
  "By Relationship": [
-  "lib/nimit/screens/compatibility_screen.dart:240"
+  "lib/nimit/screens/compatibility_screen.dart:227"
  ],
  "Deep Harmony": [
-  "lib/nimit/screens/compatibility_screen.dart:267"
+  "lib/nimit/screens/compatibility_screen.dart:254"
  ],
  "Harmonious": [
-  "lib/nimit/screens/compatibility_screen.dart:268"
+  "lib/nimit/screens/compatibility_screen.dart:255"
  ],
  "Complementary": [
-  "lib/nimit/screens/compatibility_screen.dart:269"
+  "lib/nimit/screens/compatibility_screen.dart:256"
  ],
  "Growth Pairing": [
-  "lib/nimit/screens/compatibility_screen.dart:270"
+  "lib/nimit/screens/compatibility_screen.dart:257"
  ],
  "Bold devotion": [
-  "lib/nimit/screens/compatibility_screen.dart:284"
+  "lib/nimit/screens/compatibility_screen.dart:271"
  ],
  "room to lead": [
-  "lib/nimit/screens/compatibility_screen.dart:284"
+  "lib/nimit/screens/compatibility_screen.dart:271"
  ],
  "Protective drive": [
-  "lib/nimit/screens/compatibility_screen.dart:285"
+  "lib/nimit/screens/compatibility_screen.dart:272"
  ],
  "respect for their independence": [
-  "lib/nimit/screens/compatibility_screen.dart:285"
+  "lib/nimit/screens/compatibility_screen.dart:272"
  ],
  "Vision and initiative": [
-  "lib/nimit/screens/compatibility_screen.dart:286"
+  "lib/nimit/screens/compatibility_screen.dart:273"
  ],
  "clear authority over their part": [
-  "lib/nimit/screens/compatibility_screen.dart:286"
+  "lib/nimit/screens/compatibility_screen.dart:273"
  ],
  "Courage and adventure": [
-  "lib/nimit/screens/compatibility_screen.dart:287"
+  "lib/nimit/screens/compatibility_screen.dart:274"
  ],
  "space to do their own thing": [
-  "lib/nimit/screens/compatibility_screen.dart:287"
+  "lib/nimit/screens/compatibility_screen.dart:274"
  ],
  "Tender attentiveness": [
-  "lib/nimit/screens/compatibility_screen.dart:290"
+  "lib/nimit/screens/compatibility_screen.dart:277"
  ],
  "reassurance and gentleness": [
-  "lib/nimit/screens/compatibility_screen.dart:290"
+  "lib/nimit/screens/compatibility_screen.dart:277"
  ],
  "Keeping the peace": [
-  "lib/nimit/screens/compatibility_screen.dart:291"
+  "lib/nimit/screens/compatibility_screen.dart:278"
  ],
  "to feel appreciated": [
-  "lib/nimit/screens/compatibility_screen.dart:291"
+  "lib/nimit/screens/compatibility_screen.dart:278"
  ],
  "Diplomacy and detail": [
-  "lib/nimit/screens/compatibility_screen.dart:292"
+  "lib/nimit/screens/compatibility_screen.dart:279"
  ],
  "a calm, cooperative pace": [
-  "lib/nimit/screens/compatibility_screen.dart:292"
+  "lib/nimit/screens/compatibility_screen.dart:279"
  ],
  "Loyal listening": [
-  "lib/nimit/screens/compatibility_screen.dart:293"
+  "lib/nimit/screens/compatibility_screen.dart:280"
  ],
  "kindness when you disagree": [
-  "lib/nimit/screens/compatibility_screen.dart:293"
+  "lib/nimit/screens/compatibility_screen.dart:280"
  ],
  "Playful affection": [
-  "lib/nimit/screens/compatibility_screen.dart:296"
+  "lib/nimit/screens/compatibility_screen.dart:283"
  ],
  "fun, laughter and compliments": [
-  "lib/nimit/screens/compatibility_screen.dart:296"
+  "lib/nimit/screens/compatibility_screen.dart:283"
  ],
  "Joy and laughter": [
-  "lib/nimit/screens/compatibility_screen.dart:297"
+  "lib/nimit/screens/compatibility_screen.dart:284"
  ],
  "freedom to express their feelings": [
-  "lib/nimit/screens/compatibility_screen.dart:297"
+  "lib/nimit/screens/compatibility_screen.dart:284"
  ],
  "Ideas and charm with people": [
-  "lib/nimit/screens/compatibility_screen.dart:298"
+  "lib/nimit/screens/compatibility_screen.dart:285"
  ],
  "creative room": [
-  "lib/nimit/screens/compatibility_screen.dart:298"
+  "lib/nimit/screens/compatibility_screen.dart:285"
  ],
  "Humour and energy": [
-  "lib/nimit/screens/compatibility_screen.dart:299"
+  "lib/nimit/screens/compatibility_screen.dart:286"
  ],
  "someone who enjoys their stories": [
-  "lib/nimit/screens/compatibility_screen.dart:299"
+  "lib/nimit/screens/compatibility_screen.dart:286"
  ],
  "Steady commitment": [
-  "lib/nimit/screens/compatibility_screen.dart:302"
+  "lib/nimit/screens/compatibility_screen.dart:289"
  ],
  "reliability and routine": [
-  "lib/nimit/screens/compatibility_screen.dart:302"
+  "lib/nimit/screens/compatibility_screen.dart:289"
  ],
  "Stability and planning": [
-  "lib/nimit/screens/compatibility_screen.dart:303"
+  "lib/nimit/screens/compatibility_screen.dart:290"
  ],
  "order at home": [
-  "lib/nimit/screens/compatibility_screen.dart:303"
+  "lib/nimit/screens/compatibility_screen.dart:290"
  ],
  "Systems and follow-through": [
-  "lib/nimit/screens/compatibility_screen.dart:304"
+  "lib/nimit/screens/compatibility_screen.dart:291"
  ],
  "realistic plans": [
-  "lib/nimit/screens/compatibility_screen.dart:304"
+  "lib/nimit/screens/compatibility_screen.dart:291"
  ],
  "Dependability": [
-  "lib/nimit/screens/compatibility_screen.dart:305"
+  "lib/nimit/screens/compatibility_screen.dart:292"
  ],
  "plans made in advance": [
-  "lib/nimit/screens/compatibility_screen.dart:305"
+  "lib/nimit/screens/compatibility_screen.dart:292"
  ],
  "Excitement and passion": [
-  "lib/nimit/screens/compatibility_screen.dart:308"
+  "lib/nimit/screens/compatibility_screen.dart:295"
  ],
  "freedom and variety": [
-  "lib/nimit/screens/compatibility_screen.dart:308"
+  "lib/nimit/screens/compatibility_screen.dart:295"
  ],
  "Fresh experiences": [
-  "lib/nimit/screens/compatibility_screen.dart:309"
+  "lib/nimit/screens/compatibility_screen.dart:296"
  ],
  "not too many rules": [
-  "lib/nimit/screens/compatibility_screen.dart:309"
+  "lib/nimit/screens/compatibility_screen.dart:296"
  ],
  "Adaptability and sales energy": [
-  "lib/nimit/screens/compatibility_screen.dart:310"
+  "lib/nimit/screens/compatibility_screen.dart:297"
  ],
  "variety and movement": [
-  "lib/nimit/screens/compatibility_screen.dart:310"
+  "lib/nimit/screens/compatibility_screen.dart:297"
  ],
  "Spontaneous adventures": [
-  "lib/nimit/screens/compatibility_screen.dart:311"
+  "lib/nimit/screens/compatibility_screen.dart:298"
  ],
  "space without guilt": [
-  "lib/nimit/screens/compatibility_screen.dart:311"
+  "lib/nimit/screens/compatibility_screen.dart:298"
  ],
  "Devoted care": [
-  "lib/nimit/screens/compatibility_screen.dart:314"
+  "lib/nimit/screens/compatibility_screen.dart:301"
  ],
  "to feel needed and appreciated": [
-  "lib/nimit/screens/compatibility_screen.dart:314"
+  "lib/nimit/screens/compatibility_screen.dart:301"
  ],
  "Warmth and responsibility": [
-  "lib/nimit/screens/compatibility_screen.dart:315"
+  "lib/nimit/screens/compatibility_screen.dart:302"
  ],
  "help sharing the load": [
-  "lib/nimit/screens/compatibility_screen.dart:315"
+  "lib/nimit/screens/compatibility_screen.dart:302"
  ],
  "Service and loyalty": [
-  "lib/nimit/screens/compatibility_screen.dart:316"
+  "lib/nimit/screens/compatibility_screen.dart:303"
  ],
  "a mission they believe in": [
-  "lib/nimit/screens/compatibility_screen.dart:316"
+  "lib/nimit/screens/compatibility_screen.dart:303"
  ],
  "Generous support": [
-  "lib/nimit/screens/compatibility_screen.dart:317"
+  "lib/nimit/screens/compatibility_screen.dart:304"
  ],
  "care given back to them": [
-  "lib/nimit/screens/compatibility_screen.dart:317"
+  "lib/nimit/screens/compatibility_screen.dart:304"
  ],
  "Depth and quiet loyalty": [
-  "lib/nimit/screens/compatibility_screen.dart:320"
+  "lib/nimit/screens/compatibility_screen.dart:307"
  ],
  "trust and time alone": [
-  "lib/nimit/screens/compatibility_screen.dart:320"
+  "lib/nimit/screens/compatibility_screen.dart:307"
  ],
  "Calm and wisdom": [
-  "lib/nimit/screens/compatibility_screen.dart:321"
+  "lib/nimit/screens/compatibility_screen.dart:308"
  ],
  "Analysis and expertise": [
-  "lib/nimit/screens/compatibility_screen.dart:322"
+  "lib/nimit/screens/compatibility_screen.dart:309"
  ],
  "time to think things through": [
-  "lib/nimit/screens/compatibility_screen.dart:322"
+  "lib/nimit/screens/compatibility_screen.dart:309"
  ],
  "Meaningful conversations": [
-  "lib/nimit/screens/compatibility_screen.dart:323"
+  "lib/nimit/screens/compatibility_screen.dart:310"
  ],
  "low-key time together": [
-  "lib/nimit/screens/compatibility_screen.dart:323"
+  "lib/nimit/screens/compatibility_screen.dart:310"
  ],
  "Strength and provision": [
-  "lib/nimit/screens/compatibility_screen.dart:326"
+  "lib/nimit/screens/compatibility_screen.dart:313"
  ],
  "respect for their ambitions": [
-  "lib/nimit/screens/compatibility_screen.dart:326"
+  "lib/nimit/screens/compatibility_screen.dart:313"
  ],
  "Security and direction": [
-  "lib/nimit/screens/compatibility_screen.dart:327"
+  "lib/nimit/screens/compatibility_screen.dart:314"
  ],
  "recognition for their efforts": [
-  "lib/nimit/screens/compatibility_screen.dart:327"
+  "lib/nimit/screens/compatibility_screen.dart:314"
  ],
  "Ambition and money sense": [
-  "lib/nimit/screens/compatibility_screen.dart:328"
+  "lib/nimit/screens/compatibility_screen.dart:315"
  ],
  "measurable goals": [
-  "lib/nimit/screens/compatibility_screen.dart:328"
+  "lib/nimit/screens/compatibility_screen.dart:315"
  ],
  "Motivation and generosity": [
-  "lib/nimit/screens/compatibility_screen.dart:329"
+  "lib/nimit/screens/compatibility_screen.dart:316"
  ],
  "friends who share their drive": [
-  "lib/nimit/screens/compatibility_screen.dart:329"
+  "lib/nimit/screens/compatibility_screen.dart:316"
  ],
  "Compassion and romance": [
-  "lib/nimit/screens/compatibility_screen.dart:332"
+  "lib/nimit/screens/compatibility_screen.dart:319"
  ],
  "a shared higher purpose": [
-  "lib/nimit/screens/compatibility_screen.dart:332"
+  "lib/nimit/screens/compatibility_screen.dart:319"
  ],
  "Tolerance and forgiveness": [
-  "lib/nimit/screens/compatibility_screen.dart:333"
+  "lib/nimit/screens/compatibility_screen.dart:320"
  ],
  "room to help others too": [
-  "lib/nimit/screens/compatibility_screen.dart:333"
+  "lib/nimit/screens/compatibility_screen.dart:320"
  ],
  "Big-picture purpose": [
-  "lib/nimit/screens/compatibility_screen.dart:334"
+  "lib/nimit/screens/compatibility_screen.dart:321"
  ],
  "work that matters": [
-  "lib/nimit/screens/compatibility_screen.dart:334"
+  "lib/nimit/screens/compatibility_screen.dart:321"
  ],
  "Acceptance and wisdom": [
-  "lib/nimit/screens/compatibility_screen.dart:335"
+  "lib/nimit/screens/compatibility_screen.dart:322"
  ],
  "open-minded company": [
-  "lib/nimit/screens/compatibility_screen.dart:335"
+  "lib/nimit/screens/compatibility_screen.dart:322"
  ],
  "Make time for that, and the romance stays alive.": [
-  "lib/nimit/screens/compatibility_screen.dart:340"
+  "lib/nimit/screens/compatibility_screen.dart:327"
  ],
  "Keep both in mind and home stays a calm place.": [
-  "lib/nimit/screens/compatibility_screen.dart:341"
+  "lib/nimit/screens/compatibility_screen.dart:328"
  ],
  "Agree on this early, before money or deadlines are on the line.": [
-  "lib/nimit/screens/compatibility_screen.dart:342"
+  "lib/nimit/screens/compatibility_screen.dart:329"
  ],
  "Give each other that and the friendship lasts.": [
-  "lib/nimit/screens/compatibility_screen.dart:343"
+  "lib/nimit/screens/compatibility_screen.dart:330"
  ],
  "You both need {}. {}": [
-  "lib/nimit/screens/compatibility_screen.dart:354"
+  "lib/nimit/screens/compatibility_screen.dart:341"
  ],
  "{} needs {}, and {} needs {}. {}": [
-  "lib/nimit/screens/compatibility_screen.dart:355"
+  "lib/nimit/screens/compatibility_screen.dart:342"
  ],
  "Natural emotional understanding": [
-  "lib/nimit/screens/compatibility_screen.dart:361"
+  "lib/nimit/screens/compatibility_screen.dart:348"
  ],
  "Shared values and dreams": [
-  "lib/nimit/screens/compatibility_screen.dart:362"
+  "lib/nimit/screens/compatibility_screen.dart:349"
  ],
  "Deep loyalty": [
-  "lib/nimit/screens/compatibility_screen.dart:363"
+  "lib/nimit/screens/compatibility_screen.dart:350"
  ],
  "Warm, effortless bond": [
-  "lib/nimit/screens/compatibility_screen.dart:366"
+  "lib/nimit/screens/compatibility_screen.dart:353"
  ],
  "Mutual care and protection": [
-  "lib/nimit/screens/compatibility_screen.dart:367"
+  "lib/nimit/screens/compatibility_screen.dart:354"
  ],
  "Shared traditions": [
-  "lib/nimit/screens/compatibility_screen.dart:368"
+  "lib/nimit/screens/compatibility_screen.dart:355"
  ],
  "Aligned vision": [
-  "lib/nimit/screens/compatibility_screen.dart:370"
+  "lib/nimit/screens/compatibility_screen.dart:357"
  ],
  "Complementary skills": [
-  "lib/nimit/screens/compatibility_screen.dart:370"
+  "lib/nimit/screens/compatibility_screen.dart:357"
  ],
  "High trust": [
-  "lib/nimit/screens/compatibility_screen.dart:370"
+  "lib/nimit/screens/compatibility_screen.dart:357"
  ],
  "Easy companionship": [
-  "lib/nimit/screens/compatibility_screen.dart:371"
+  "lib/nimit/screens/compatibility_screen.dart:358"
  ],
  "Shared sense of humour": [
-  "lib/nimit/screens/compatibility_screen.dart:371"
+  "lib/nimit/screens/compatibility_screen.dart:358"
  ],
  "Lifelong potential": [
-  "lib/nimit/screens/compatibility_screen.dart:371"
+  "lib/nimit/screens/compatibility_screen.dart:358"
  ],
  "Mutual respect": [
-  "lib/nimit/screens/compatibility_screen.dart:374"
+  "lib/nimit/screens/compatibility_screen.dart:361"
  ],
  "Shared values": [
-  "lib/nimit/screens/compatibility_screen.dart:374"
+  "lib/nimit/screens/compatibility_screen.dart:361"
  ],
  "Emotional support": [
-  "lib/nimit/screens/compatibility_screen.dart:374"
+  "lib/nimit/screens/compatibility_screen.dart:361"
  ],
  "Supportive home life": [
-  "lib/nimit/screens/compatibility_screen.dart:376"
+  "lib/nimit/screens/compatibility_screen.dart:363"
  ],
  "Respect for each other's space": [
-  "lib/nimit/screens/compatibility_screen.dart:377"
+  "lib/nimit/screens/compatibility_screen.dart:364"
  ],
  "Steady affection": [
-  "lib/nimit/screens/compatibility_screen.dart:378"
+  "lib/nimit/screens/compatibility_screen.dart:365"
  ],
  "Good communication": [
-  "lib/nimit/screens/compatibility_screen.dart:380"
+  "lib/nimit/screens/compatibility_screen.dart:367"
  ],
  "Similar work ethic": [
-  "lib/nimit/screens/compatibility_screen.dart:380"
+  "lib/nimit/screens/compatibility_screen.dart:367"
  ],
  "Reliable follow-through": [
-  "lib/nimit/screens/compatibility_screen.dart:380"
+  "lib/nimit/screens/compatibility_screen.dart:367"
  ],
  "Fun together": [
-  "lib/nimit/screens/compatibility_screen.dart:381"
+  "lib/nimit/screens/compatibility_screen.dart:368"
  ],
  "Honest conversations": [
-  "lib/nimit/screens/compatibility_screen.dart:381"
+  "lib/nimit/screens/compatibility_screen.dart:368"
  ],
  "Common interests": [
-  "lib/nimit/screens/compatibility_screen.dart:381"
+  "lib/nimit/screens/compatibility_screen.dart:368"
  ],
  "You fill each other's gaps": [
-  "lib/nimit/screens/compatibility_screen.dart:385"
+  "lib/nimit/screens/compatibility_screen.dart:372"
  ],
  "Balanced strengths": [
-  "lib/nimit/screens/compatibility_screen.dart:386"
+  "lib/nimit/screens/compatibility_screen.dart:373"
  ],
  "Room to grow together": [
-  "lib/nimit/screens/compatibility_screen.dart:387"
+  "lib/nimit/screens/compatibility_screen.dart:374"
  ],
  "Different gifts that help the family": [
-  "lib/nimit/screens/compatibility_screen.dart:390"
+  "lib/nimit/screens/compatibility_screen.dart:377"
  ],
  "Learning from each other": [
-  "lib/nimit/screens/compatibility_screen.dart:391"
+  "lib/nimit/screens/compatibility_screen.dart:378"
  ],
  "Patient care": [
-  "lib/nimit/screens/compatibility_screen.dart:392"
+  "lib/nimit/screens/compatibility_screen.dart:379"
  ],
  "Complementary skill sets": [
-  "lib/nimit/screens/compatibility_screen.dart:394"
+  "lib/nimit/screens/compatibility_screen.dart:381"
  ],
  "Wider perspective": [
-  "lib/nimit/screens/compatibility_screen.dart:394"
+  "lib/nimit/screens/compatibility_screen.dart:381"
  ],
  "Balanced risk-taking": [
-  "lib/nimit/screens/compatibility_screen.dart:394"
+  "lib/nimit/screens/compatibility_screen.dart:381"
  ],
  "New experiences through each other": [
-  "lib/nimit/screens/compatibility_screen.dart:396"
+  "lib/nimit/screens/compatibility_screen.dart:383"
  ],
  "Mutual curiosity": [
-  "lib/nimit/screens/compatibility_screen.dart:397"
+  "lib/nimit/screens/compatibility_screen.dart:384"
  ],
  "Gentle support": [
-  "lib/nimit/screens/compatibility_screen.dart:398"
+  "lib/nimit/screens/compatibility_screen.dart:385"
  ],
  "Strong attraction of opposites": [
-  "lib/nimit/screens/compatibility_screen.dart:403"
+  "lib/nimit/screens/compatibility_screen.dart:390"
  ],
  "Big growth potential": [
-  "lib/nimit/screens/compatibility_screen.dart:404"
+  "lib/nimit/screens/compatibility_screen.dart:391"
  ],
  "Lessons in patience": [
-  "lib/nimit/screens/compatibility_screen.dart:405"
+  "lib/nimit/screens/compatibility_screen.dart:392"
  ],
  "Builds understanding across differences": [
-  "lib/nimit/screens/compatibility_screen.dart:408"
+  "lib/nimit/screens/compatibility_screen.dart:395"
  ],
  "Teaches compromise": [
-  "lib/nimit/screens/compatibility_screen.dart:409"
+  "lib/nimit/screens/compatibility_screen.dart:396"
  ],
  "Resilient ties": [
-  "lib/nimit/screens/compatibility_screen.dart:410"
+  "lib/nimit/screens/compatibility_screen.dart:397"
  ],
  "Healthy challenge to ideas": [
-  "lib/nimit/screens/compatibility_screen.dart:413"
+  "lib/nimit/screens/compatibility_screen.dart:400"
  ],
  "Covers each other's blind spots": [
-  "lib/nimit/screens/compatibility_screen.dart:414"
+  "lib/nimit/screens/compatibility_screen.dart:401"
  ],
  "Clear roles help": [
-  "lib/nimit/screens/compatibility_screen.dart:415"
+  "lib/nimit/screens/compatibility_screen.dart:402"
  ],
  "Honest, stimulating debates": [
-  "lib/nimit/screens/compatibility_screen.dart:418"
+  "lib/nimit/screens/compatibility_screen.dart:405"
  ],
  "Broadens your world": [
-  "lib/nimit/screens/compatibility_screen.dart:419"
+  "lib/nimit/screens/compatibility_screen.dart:406"
  ],
  "Rewarding with effort": [
-  "lib/nimit/screens/compatibility_screen.dart:420"
+  "lib/nimit/screens/compatibility_screen.dart:407"
  ],
  "{} brings ": [
-  "lib/nimit/screens/compatibility_screen.dart:469"
+  "lib/nimit/screens/compatibility_screen.dart:456"
+ ],
+ "Energy of {}": [
+  "lib/nimit/screens/cycle_detail_screen.dart:117"
  ],
  "Daily Guidance": [
-  "lib/nimit/screens/daily_guidance_screen.dart:92",
-  "lib/nimit/screens/profile_screen.dart:259",
+  "lib/nimit/screens/daily_guidance_screen.dart:117",
+  "lib/nimit/screens/profile_screen.dart:268",
   "lib/nimit/services/nimit_store.dart:20"
  ],
- "Personal Day {} · {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:103"
- ],
- "{} Personal Day {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:127"
- ],
- "Auspicious Activities": [
-  "lib/nimit/screens/daily_guidance_screen.dart:220"
- ],
- "Avoid": [
-  "lib/nimit/screens/daily_guidance_screen.dart:244"
- ],
- "Lucky Colour": [
-  "lib/nimit/screens/daily_guidance_screen.dart:257"
- ],
- "Lucky Number": [
-  "lib/nimit/screens/daily_guidance_screen.dart:262"
- ],
- "Reflect in Journal": [
-  "lib/nimit/screens/daily_guidance_screen.dart:293"
- ],
- "Daily Guidance · {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:297"
- ],
- "Today's theme is “{}”. {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:298"
- ],
- "I Ching": [
-  "lib/nimit/screens/divination_screen.dart:35",
-  "lib/nimit/screens/home_screen.dart:97",
-  "lib/nimit/screens/profile_screen.dart:251"
- ],
- "Today's Reading": [
-  "lib/nimit/screens/divination_screen.dart:36"
- ],
- "Ask a Question": [
-  "lib/nimit/screens/divination_screen.dart:36"
- ],
- "Past": [
-  "lib/nimit/screens/divination_screen.dart:36"
- ],
- "Today: {}. {}": [
-  "lib/nimit/screens/divination_screen.dart:43"
- ],
- "{} over {}": [
-  "lib/nimit/screens/divination_screen.dart:147"
- ],
- "Get Deeper Insight": [
-  "lib/nimit/screens/divination_screen.dart:185"
- ],
- "The Two Trigrams": [
-  "lib/nimit/screens/divination_screen.dart:217"
- ],
- "Upper · outer world": [
-  "lib/nimit/screens/divination_screen.dart:222"
- ],
- "Lower · inner world": [
-  "lib/nimit/screens/divination_screen.dart:224"
- ],
- "Changing Lines": [
-  "lib/nimit/screens/divination_screen.dart:227"
- ],
- "Line{} {} {} changing (counted from the bottom). These are the parts of the situation that are in motion. Pay special attention to them.": [
-  "lib/nimit/screens/divination_screen.dart:231"
- ],
- "No lines are changing. The situation is stable, and the reading speaks directly to the present.": [
-  "lib/nimit/screens/divination_screen.dart:234"
- ],
- "Where It Is Heading": [
-  "lib/nimit/screens/divination_screen.dart:239"
- ],
- "Reflect": [
-  "lib/nimit/screens/divination_screen.dart:265"
- ],
- "Ask another question": [
-  "lib/nimit/screens/divination_screen.dart:357"
- ],
- "Hold your question in mind": [
-  "lib/nimit/screens/divination_screen.dart:371"
- ],
- "Open questions work best: “What should I understand about…?” rather than yes or no.": [
-  "lib/nimit/screens/divination_screen.dart:382"
- ],
- "What guidance do I need about…": [
-  "lib/nimit/screens/divination_screen.dart:393"
- ],
- "Casting the coins…": [
-  "lib/nimit/screens/divination_screen.dart:399"
- ],
- "Cast the Coins": [
-  "lib/nimit/screens/divination_screen.dart:399"
- ],
- "No readings yet": [
-  "lib/nimit/screens/divination_screen.dart:429"
- ],
- "Your I Ching readings will appear here.": [
-  "lib/nimit/screens/divination_screen.dart:430"
- ],
- "Where in your life do you feel “{}” right now? Write down one small action that honours this reading.": [
-  "lib/nimit/screens/divination_screen.dart:513"
- ],
- "Reflection saved to your Journal": [
-  "lib/nimit/screens/divination_screen.dart:531"
- ],
- "Write Another": [
-  "lib/nimit/screens/divination_screen.dart:544"
- ],
- "Write a Reflection": [
-  "lib/nimit/screens/divination_screen.dart:544"
- ],
- "I Ching · {}. {}{}": [
-  "lib/nimit/screens/divination_screen.dart:550"
- ],
- "You asked: “{}”\n\n{}": [
-  "lib/nimit/screens/divination_screen.dart:554"
- ],
- "Good morning,": [
-  "lib/nimit/screens/home_screen.dart:36"
- ],
- "Good afternoon,": [
-  "lib/nimit/screens/home_screen.dart:37"
- ],
- "Good evening,": [
-  "lib/nimit/screens/home_screen.dart:38"
- ],
- "Numerology": [
-  "lib/nimit/screens/home_screen.dart:54",
-  "lib/nimit/screens/numerology_screen.dart:40",
-  "lib/nimit/screens/profile_screen.dart:239"
- ],
- "Numbers & Life Path": [
-  "lib/nimit/screens/home_screen.dart:55"
- ],
- "Birth Chart & Planetary Influences": [
-  "lib/nimit/screens/home_screen.dart:63"
- ],
- "Four Pillars & Element Analysis": [
-  "lib/nimit/screens/home_screen.dart:72"
- ],
- "Khmer Calendar": [
-  "lib/nimit/screens/home_screen.dart:80",
-  "lib/nimit/screens/khmer_calendar_screen.dart:90",
-  "lib/nimit/screens/profile_screen.dart:263"
- ],
- "Sacred Days & Holidays": [
-  "lib/nimit/screens/home_screen.dart:81"
- ],
- "Love, Family & Relationships": [
-  "lib/nimit/screens/home_screen.dart:90"
- ],
- "Ancient divination & daily hexagram": [
-  "lib/nimit/screens/home_screen.dart:98"
- ],
- "Today's Guidance": [
-  "lib/nimit/screens/home_screen.dart:264"
+ "More": [
+  "lib/nimit/screens/daily_guidance_screen.dart:180",
+  "lib/nimit/screens/main_shell.dart:97"
  ],
  "Personal Day {}": [
-  "lib/nimit/screens/home_screen.dart:268"
+  "lib/nimit/screens/daily_guidance_screen.dart:205",
+  "lib/nimit/screens/home_screen.dart:200"
+ ],
+ "Auspicious Activities": [
+  "lib/nimit/screens/daily_guidance_screen.dart:242"
+ ],
+ "Avoid": [
+  "lib/nimit/screens/daily_guidance_screen.dart:266"
+ ],
+ "Lucky Colour": [
+  "lib/nimit/screens/daily_guidance_screen.dart:285"
+ ],
+ "Lucky Number": [
+  "lib/nimit/screens/daily_guidance_screen.dart:290"
+ ],
+ "Reflect in Journal": [
+  "lib/nimit/screens/daily_guidance_screen.dart:295"
+ ],
+ "Daily Guidance · {}": [
+  "lib/nimit/screens/daily_guidance_screen.dart:299"
+ ],
+ "Today's theme is “{}”. {}": [
+  "lib/nimit/screens/daily_guidance_screen.dart:300"
+ ],
+ "I Ching": [
+  "lib/nimit/screens/divination_screen.dart:34",
+  "lib/nimit/screens/home_screen.dart:93",
+  "lib/nimit/screens/profile_screen.dart:260"
+ ],
+ "Today's Reading": [
+  "lib/nimit/screens/divination_screen.dart:35"
+ ],
+ "Ask a Question": [
+  "lib/nimit/screens/divination_screen.dart:35"
+ ],
+ "Past": [
+  "lib/nimit/screens/divination_screen.dart:35"
+ ],
+ "{} over {}": [
+  "lib/nimit/screens/divination_screen.dart:136"
+ ],
+ "Get Deeper Insight": [
+  "lib/nimit/screens/divination_screen.dart:174"
+ ],
+ "The Two Trigrams": [
+  "lib/nimit/screens/divination_screen.dart:206"
+ ],
+ "Upper · outer world": [
+  "lib/nimit/screens/divination_screen.dart:211"
+ ],
+ "Lower · inner world": [
+  "lib/nimit/screens/divination_screen.dart:213"
+ ],
+ "Changing Lines": [
+  "lib/nimit/screens/divination_screen.dart:216"
+ ],
+ "Line{} {} {} changing (counted from the bottom). These are the parts of the situation that are in motion. Pay special attention to them.": [
+  "lib/nimit/screens/divination_screen.dart:220"
+ ],
+ "No lines are changing. The situation is stable, and the reading speaks directly to the present.": [
+  "lib/nimit/screens/divination_screen.dart:223"
+ ],
+ "Where It Is Heading": [
+  "lib/nimit/screens/divination_screen.dart:228"
+ ],
+ "Reflect": [
+  "lib/nimit/screens/divination_screen.dart:254"
+ ],
+ "Ask another question": [
+  "lib/nimit/screens/divination_screen.dart:346"
+ ],
+ "Hold your question in mind": [
+  "lib/nimit/screens/divination_screen.dart:360"
+ ],
+ "Open questions work best: “What should I understand about…?” rather than yes or no.": [
+  "lib/nimit/screens/divination_screen.dart:371"
+ ],
+ "What guidance do I need about…": [
+  "lib/nimit/screens/divination_screen.dart:382"
+ ],
+ "Casting the coins…": [
+  "lib/nimit/screens/divination_screen.dart:388"
+ ],
+ "Cast the Coins": [
+  "lib/nimit/screens/divination_screen.dart:388"
+ ],
+ "No readings yet": [
+  "lib/nimit/screens/divination_screen.dart:418"
+ ],
+ "Your I Ching readings will appear here.": [
+  "lib/nimit/screens/divination_screen.dart:419"
+ ],
+ "Where in your life do you feel “{}” right now? Write down one small action that honours this reading.": [
+  "lib/nimit/screens/divination_screen.dart:502"
+ ],
+ "Reflection saved to your Journal": [
+  "lib/nimit/screens/divination_screen.dart:520"
+ ],
+ "Write Another": [
+  "lib/nimit/screens/divination_screen.dart:533"
+ ],
+ "Write a Reflection": [
+  "lib/nimit/screens/divination_screen.dart:533"
+ ],
+ "I Ching · {}. {}{}": [
+  "lib/nimit/screens/divination_screen.dart:539"
+ ],
+ "You asked: “{}”\n\n{}": [
+  "lib/nimit/screens/divination_screen.dart:543"
+ ],
+ "Numerology": [
+  "lib/nimit/screens/guidance_screen.dart:16",
+  "lib/nimit/screens/home_screen.dart:50",
+  "lib/nimit/screens/numerology_screen.dart:34",
+  "lib/nimit/screens/profile_screen.dart:248"
+ ],
+ "Khmer": [
+  "lib/nimit/screens/guidance_screen.dart:16",
+  "lib/nimit/screens/profile_screen.dart:140"
+ ],
+ "Guidance": [
+  "lib/nimit/screens/guidance_screen.dart:51",
+  "lib/nimit/screens/main_shell.dart:94"
+ ],
+ "Good morning,": [
+  "lib/nimit/screens/home_screen.dart:29"
+ ],
+ "Good afternoon,": [
+  "lib/nimit/screens/home_screen.dart:30"
+ ],
+ "Good evening,": [
+  "lib/nimit/screens/home_screen.dart:31"
+ ],
+ "Numbers & Life Path": [
+  "lib/nimit/screens/home_screen.dart:51"
+ ],
+ "Birth Chart & Planetary Influences": [
+  "lib/nimit/screens/home_screen.dart:59"
+ ],
+ "Four Pillars & Element Analysis": [
+  "lib/nimit/screens/home_screen.dart:68"
+ ],
+ "Khmer Metaphysics": [
+  "lib/nimit/screens/home_screen.dart:76",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:324",
+  "lib/nimit/screens/profile_screen.dart:272"
+ ],
+ "Good Days, Calendar & Zodiac": [
+  "lib/nimit/screens/home_screen.dart:77"
+ ],
+ "Love, Family & Relationships": [
+  "lib/nimit/screens/home_screen.dart:86"
+ ],
+ "Ancient divination & daily hexagram": [
+  "lib/nimit/screens/home_screen.dart:94"
+ ],
+ "Today's Guidance": [
+  "lib/nimit/screens/home_screen.dart:196"
+ ],
+ "Upcoming Nobleman Days": [
+  "lib/nimit/screens/home_screen.dart:339"
+ ],
+ "Days when helpful people and support come to you.": [
+  "lib/nimit/screens/home_screen.dart:346"
+ ],
+ "Today": [
+  "lib/nimit/screens/home_screen.dart:405",
+  "lib/nimit/screens/numerology_screen.dart:513",
+  "lib/nimit/screens/numerology_screen.dart:634",
+  "lib/nimit/widgets/bazi_views.dart:1142",
+  "lib/nimit/widgets/guidance_slides.dart:33"
+ ],
+ "New journal entry": [
+  "lib/nimit/screens/journal_screen.dart:21"
+ ],
+ "Journal": [
+  "lib/nimit/screens/journal_screen.dart:25",
+  "lib/nimit/screens/profile_screen.dart:77"
+ ],
+ "journal-{}": [
+  "lib/nimit/screens/journal_screen.dart:39"
+ ],
+ "Your journal is empty": [
+  "lib/nimit/screens/journal_screen.dart:51"
+ ],
+ "Write down your reflections, dreams and the signs you notice.": [
+  "lib/nimit/screens/journal_screen.dart:53"
+ ],
+ "Write first entry": [
+  "lib/nimit/screens/journal_screen.dart:55"
+ ],
+ "New Entry": [
+  "lib/nimit/screens/journal_screen.dart:199"
+ ],
+ "Edit Entry": [
+  "lib/nimit/screens/journal_screen.dart:199"
+ ],
+ "Save": [
+  "lib/nimit/screens/journal_screen.dart:209"
+ ],
+ "Mood  ": [
+  "lib/nimit/screens/journal_screen.dart:249"
+ ],
+ "What did you notice today?": [
+  "lib/nimit/screens/journal_screen.dart:286"
  ],
  "Karmic Debt": [
   "lib/nimit/screens/karmic_detail_screen.dart:33"
@@ -2301,243 +2706,266 @@
   "lib/nimit/screens/karmic_detail_screen.dart:100"
  ],
  "Affirmation": [
-  "lib/nimit/screens/karmic_detail_screen.dart:102"
+  "lib/nimit/screens/karmic_detail_screen.dart:102",
+  "lib/nimit/widgets/cycle_insight_view.dart:146"
  ],
- "Previous month": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:114",
-  "lib/nimit/screens/numerology_screen.dart:514",
-  "lib/nimit/widgets/bazi_views.dart:643"
+ "Happy": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:41"
  ],
- "Next month": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:135",
-  "lib/nimit/screens/numerology_screen.dart:528",
-  "lib/nimit/widgets/bazi_views.dart:665"
+ "Danger": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:42",
+  "lib/nimit/services/khmer_day_omen_service.dart:13"
+ ],
+ "Fortune": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:43",
+  "lib/nimit/services/khmer_day_omen_service.dart:19"
+ ],
+ "Power": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:44",
+  "lib/nimit/services/bazi_service.dart:81"
+ ],
+ "Death": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:46",
+  "lib/nimit/services/khmer_day_omen_service.dart:37"
+ ],
+ "Victory": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:47",
+  "lib/nimit/services/khmer_day_omen_service.dart:43"
+ ],
+ "Upcoming good days": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:153"
  ],
  "Public holiday": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:178"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:259"
  ],
  "Buddhist festival": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:179"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:260"
  ],
  "Sacred day": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:180"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:261"
  ],
- "In {}": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:189"
+ "Good day": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:262"
  ],
- "Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:210"
+ "Bad day": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:263"
  ],
- "in {} days": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:240"
+ "Good and bad days follow the traditional Khmer table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:291"
  ],
- "Today · {}": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:273"
+ "The seven day omens": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:301"
  ],
- "{} · BE {}": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:281"
+ "Find your birth-year animal in the left column and read across: each weekday carries one of seven omens. Four are good (Happiness, Fortune, Authority, Victory) and three are bad (Danger, Misfortune, Death). Each animal's row is the one above shifted by a day, so the pattern repeats every seven years. The Khmer year turns at Khmer New Year in April, not on 1 January.": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:315"
  ],
- "Next sacred day: {}, {}": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:310"
+ "Good days": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:387"
  ],
- "Next holiday: {}, {} ({})": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:319"
+ "Born in the {} year": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:392"
+ ],
+ "For the {} year": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:393"
+ ],
+ "Change year": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:400"
+ ],
+ "BE {}": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:535"
  ],
  "An ordinary day, with no holiday or holy day.": [
-  "lib/nimit/screens/khmer_calendar_screen.dart:502"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:737"
+ ],
+ "{}{} · {} day for the {} year": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:819"
+ ],
+ "Your Khmer zodiac": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1017"
+ ],
+ "{} year · {}": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1021"
+ ],
+ "Khmer age {}": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1027"
+ ],
+ "Good and bad days by year": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1060"
+ ],
+ "Tap a year to use it across the screen.": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1067"
+ ],
+ "New Profile": [
+  "lib/nimit/screens/main_shell.dart:40",
+  "lib/nimit/screens/profile_switcher.dart:75"
+ ],
+ "Add and switch": [
+  "lib/nimit/screens/main_shell.dart:41",
+  "lib/nimit/screens/profile_switcher.dart:76"
  ],
  "Home": [
-  "lib/nimit/screens/main_shell.dart:57"
+  "lib/nimit/screens/main_shell.dart:93"
  ],
- "Readings": [
-  "lib/nimit/screens/main_shell.dart:58"
+ "Add profile": [
+  "lib/nimit/screens/main_shell.dart:95",
+  "lib/nimit/screens/profile_switcher.dart:67"
  ],
- "Journal": [
-  "lib/nimit/screens/main_shell.dart:60",
-  "lib/nimit/screens/readings_screen.dart:51"
- ],
- "More": [
-  "lib/nimit/screens/main_shell.dart:61"
- ],
- "Calendar": [
-  "lib/nimit/screens/numerology_screen.dart:41",
-  "lib/nimit/widgets/bazi_views.dart:19"
- ],
- "Advanced": [
-  "lib/nimit/screens/numerology_screen.dart:41"
- ],
- "Personal Year {}": [
-  "lib/nimit/screens/numerology_screen.dart:48"
+ "Calculation": [
+  "lib/nimit/screens/main_shell.dart:96"
  ],
  "Your path and purpose in this life": [
-  "lib/nimit/screens/numerology_screen.dart:86"
+  "lib/nimit/screens/numerology_screen.dart:71"
  ],
  "What you are here to achieve": [
-  "lib/nimit/screens/numerology_screen.dart:93"
+  "lib/nimit/screens/numerology_screen.dart:78"
  ],
  "What your heart truly desires": [
-  "lib/nimit/screens/numerology_screen.dart:100"
+  "lib/nimit/screens/numerology_screen.dart:85"
  ],
  "How others see you at first": [
-  "lib/nimit/screens/numerology_screen.dart:107"
+  "lib/nimit/screens/numerology_screen.dart:92"
  ],
  "Birthday": [
-  "lib/nimit/screens/numerology_screen.dart:113"
+  "lib/nimit/screens/numerology_screen.dart:98"
  ],
  "A special gift from your birth day": [
-  "lib/nimit/screens/numerology_screen.dart:114"
+  "lib/nimit/screens/numerology_screen.dart:99"
  ],
  "Attitude": [
-  "lib/nimit/screens/numerology_screen.dart:120"
+  "lib/nimit/screens/numerology_screen.dart:105"
  ],
  "How you meet new people and situations": [
-  "lib/nimit/screens/numerology_screen.dart:121"
+  "lib/nimit/screens/numerology_screen.dart:106"
  ],
  "Maturity": [
-  "lib/nimit/screens/numerology_screen.dart:127"
+  "lib/nimit/screens/numerology_screen.dart:112"
  ],
  "Who you grow into in later life": [
-  "lib/nimit/screens/numerology_screen.dart:128"
+  "lib/nimit/screens/numerology_screen.dart:113"
  ],
  "You meet life head-on. In new situations you take charge, decide quickly and prefer to lead rather than wait. Others see you as confident and independent; watch that it does not come across as impatient or bossy.": [
-  "lib/nimit/screens/numerology_screen.dart:137"
+  "lib/nimit/screens/numerology_screen.dart:122"
  ],
  "You approach life gently and cooperatively. You read the room first, look for harmony and put others at ease. People find you warm and tactful; just make sure your own needs are heard too.": [
-  "lib/nimit/screens/numerology_screen.dart:138"
+  "lib/nimit/screens/numerology_screen.dart:123"
  ],
  "You greet the world with optimism and charm. Conversation, humour and creativity come easily, and you lift the mood wherever you go. Keep your focus so the sparkle turns into results.": [
-  "lib/nimit/screens/numerology_screen.dart:139"
+  "lib/nimit/screens/numerology_screen.dart:124"
  ],
  "You are steady, practical and dependable. You like to understand the plan before you act, and others trust you to follow through. Stay open to change so caution does not become rigidity.": [
-  "lib/nimit/screens/numerology_screen.dart:140"
+  "lib/nimit/screens/numerology_screen.dart:125"
  ],
  "You are curious, adaptable and quick to say yes to something new. Variety energises you and you handle surprises well. Give yourself enough structure that restlessness does not scatter your energy.": [
-  "lib/nimit/screens/numerology_screen.dart:141"
+  "lib/nimit/screens/numerology_screen.dart:126"
  ],
  "You lead with care. Your first instinct is to help, protect and make things comfortable for others, and people come to you for support. Remember to look after yourself as kindly as you look after everyone else.": [
-  "lib/nimit/screens/numerology_screen.dart:142"
+  "lib/nimit/screens/numerology_screen.dart:127"
  ],
  "You observe before you engage. Thoughtful and a little reserved at first, you want to understand what lies beneath the surface. Once trust is built, others discover your depth and insight.": [
-  "lib/nimit/screens/numerology_screen.dart:143"
+  "lib/nimit/screens/numerology_screen.dart:128"
  ],
  "You carry natural authority. You size up situations quickly, think in terms of goals and results, and others often see you as capable and ambitious. Balance strength with warmth so people feel included.": [
-  "lib/nimit/screens/numerology_screen.dart:144"
+  "lib/nimit/screens/numerology_screen.dart:129"
  ],
  "You meet life with a broad, compassionate outlook. You are tolerant, generous and see the bigger picture, so people of all kinds feel accepted by you. Let go gracefully of what no longer serves you.": [
-  "lib/nimit/screens/numerology_screen.dart:145"
+  "lib/nimit/screens/numerology_screen.dart:130"
  ],
  "Your Life Path Number": [
-  "lib/nimit/screens/numerology_screen.dart:175"
+  "lib/nimit/screens/numerology_screen.dart:160"
  ],
  "Tap for details →": [
-  "lib/nimit/screens/numerology_screen.dart:206"
+  "lib/nimit/screens/numerology_screen.dart:191"
  ],
  "Core Numbers": [
-  "lib/nimit/screens/numerology_screen.dart:216"
+  "lib/nimit/screens/numerology_screen.dart:201"
  ],
  "Karmic Lessons": [
-  "lib/nimit/screens/numerology_screen.dart:226"
+  "lib/nimit/screens/numerology_screen.dart:220"
  ],
  "Every number from 1 to 9 appears in your name, so there are no missing-number lessons.": [
-  "lib/nimit/screens/numerology_screen.dart:233"
+  "lib/nimit/screens/numerology_screen.dart:227"
  ],
  "Missing from your name: qualities you are here to learn. Tap a number to learn more.": [
-  "lib/nimit/screens/numerology_screen.dart:240"
+  "lib/nimit/screens/numerology_screen.dart:234"
  ],
  "Your {} Number": [
-  "lib/nimit/screens/numerology_screen.dart:325"
+  "lib/nimit/screens/numerology_screen.dart:319"
  ],
  "Key Traits": [
-  "lib/nimit/screens/numerology_screen.dart:357"
+  "lib/nimit/screens/numerology_screen.dart:351"
  ],
  "At a Glance": [
-  "lib/nimit/screens/numerology_screen.dart:375"
- ],
- "Strengths": [
-  "lib/nimit/screens/numerology_screen.dart:382"
- ],
- "Challenges": [
-  "lib/nimit/screens/numerology_screen.dart:388"
+  "lib/nimit/screens/numerology_screen.dart:383"
  ],
  "Best Careers": [
-  "lib/nimit/screens/numerology_screen.dart:394"
+  "lib/nimit/screens/numerology_screen.dart:390"
  ],
  "Gemstone": [
-  "lib/nimit/screens/numerology_screen.dart:400"
+  "lib/nimit/screens/numerology_screen.dart:396"
  ],
  "Element": [
-  "lib/nimit/screens/numerology_screen.dart:406"
+  "lib/nimit/screens/numerology_screen.dart:402"
  ],
  "New starts. Begin something and take the lead.": [
-  "lib/nimit/screens/numerology_screen.dart:421"
+  "lib/nimit/screens/numerology_screen.dart:417"
  ],
  "Patience and partnership. Cooperate and listen.": [
-  "lib/nimit/screens/numerology_screen.dart:422"
+  "lib/nimit/screens/numerology_screen.dart:418"
  ],
  "Expression and joy. Create, share and connect.": [
-  "lib/nimit/screens/numerology_screen.dart:423"
+  "lib/nimit/screens/numerology_screen.dart:419"
  ],
  "Work and order. Build steadily and get organised.": [
-  "lib/nimit/screens/numerology_screen.dart:424"
+  "lib/nimit/screens/numerology_screen.dart:420"
  ],
  "Change and freedom. Stay flexible and try new things.": [
-  "lib/nimit/screens/numerology_screen.dart:425"
+  "lib/nimit/screens/numerology_screen.dart:421"
  ],
  "Home and care. Give time to family and responsibilities.": [
-  "lib/nimit/screens/numerology_screen.dart:426"
+  "lib/nimit/screens/numerology_screen.dart:422"
  ],
  "Reflection. Study, rest and look inward.": [
-  "lib/nimit/screens/numerology_screen.dart:427"
+  "lib/nimit/screens/numerology_screen.dart:423"
  ],
  "Power and money. Push ambitions and handle finances.": [
-  "lib/nimit/screens/numerology_screen.dart:428"
+  "lib/nimit/screens/numerology_screen.dart:424"
  ],
  "Completion. Finish, let go and make room for what is next.": [
-  "lib/nimit/screens/numerology_screen.dart:429"
+  "lib/nimit/screens/numerology_screen.dart:425"
  ],
  "Year ": [
-  "lib/nimit/screens/numerology_screen.dart:434"
- ],
- "Personal Year": [
-  "lib/nimit/screens/numerology_screen.dart:482",
-  "lib/nimit/screens/numerology_screen.dart:495"
- ],
- "Personal Month": [
-  "lib/nimit/screens/numerology_screen.dart:484",
-  "lib/nimit/screens/numerology_screen.dart:504"
+  "lib/nimit/screens/numerology_screen.dart:430"
  ],
  "Personal Day": [
-  "lib/nimit/screens/numerology_screen.dart:487"
+  "lib/nimit/screens/numerology_screen.dart:510",
+  "lib/nimit/widgets/guidance_slides.dart:54"
  ],
- "Today": [
-  "lib/nimit/screens/numerology_screen.dart:490",
-  "lib/nimit/widgets/bazi_views.dart:744"
+ "Personal Month": [
+  "lib/nimit/screens/numerology_screen.dart:526",
+  "lib/nimit/screens/numerology_screen.dart:533",
+  "lib/nimit/widgets/guidance_slides.dart:63",
+  "lib/nimit/widgets/guidance_slides.dart:71"
+ ],
+ "Months ahead": [
+  "lib/nimit/screens/numerology_screen.dart:543"
+ ],
+ "Personal Year": [
+  "lib/nimit/screens/numerology_screen.dart:561",
+  "lib/nimit/screens/numerology_screen.dart:570",
+  "lib/nimit/widgets/guidance_slides.dart:84",
+  "lib/nimit/widgets/guidance_slides.dart:94"
+ ],
+ "Your 9-year cycle": [
+  "lib/nimit/screens/numerology_screen.dart:581"
  ],
  "Small number: the Personal Day": [
-  "lib/nimit/screens/numerology_screen.dart:575"
+  "lib/nimit/screens/numerology_screen.dart:695"
  ],
- "Lucky colour: {}": [
-  "lib/nimit/screens/numerology_screen.dart:601"
+ "Year {} of 9": [
+  "lib/nimit/screens/numerology_screen.dart:773"
  ],
- "My Profile": [
-  "lib/nimit/screens/numerology_screen.dart:823",
-  "lib/nimit/screens/profile_screen.dart:70",
-  "lib/nimit/screens/profile_screen.dart:149"
- ],
- "Save changes": [
-  "lib/nimit/screens/numerology_screen.dart:825",
-  "lib/nimit/screens/profile_screen.dart:151",
-  "lib/nimit/screens/profile_switcher.dart:180"
- ],
- "Blueprint": [
-  "lib/nimit/screens/numerology_screen.dart:843"
- ],
- "Cycles": [
-  "lib/nimit/screens/numerology_screen.dart:847",
-  "lib/nimit/widgets/bazi_views.dart:19"
- ],
- "3×3 Grid": [
-  "lib/nimit/screens/numerology_screen.dart:851"
+ "Next year: {}": [
+  "lib/nimit/screens/numerology_screen.dart:775"
  ],
  "[A-Za-z]": [
   "lib/nimit/screens/profile_form.dart:90"
@@ -2550,7 +2978,7 @@
  ],
  "Gender": [
   "lib/nimit/screens/profile_form.dart:176",
-  "lib/nimit/widgets/bazi_views.dart:169"
+  "lib/nimit/widgets/bazi_views.dart:515"
  ],
  "Time of birth (optional)": [
   "lib/nimit/screens/profile_form.dart:204"
@@ -2643,90 +3071,83 @@
   "lib/nimit/screens/profile_form.dart:291"
  ],
  "Language": [
-  "lib/nimit/screens/profile_screen.dart:55",
-  "lib/nimit/screens/profile_screen.dart:121"
+  "lib/nimit/screens/profile_screen.dart:56",
+  "lib/nimit/screens/profile_screen.dart:129"
+ ],
+ "My Profile": [
+  "lib/nimit/screens/profile_screen.dart:71",
+  "lib/nimit/screens/profile_screen.dart:157"
  ],
  "Settings": [
-  "lib/nimit/screens/profile_screen.dart:76",
-  "lib/nimit/screens/profile_screen.dart:189"
+  "lib/nimit/screens/profile_screen.dart:84",
+  "lib/nimit/screens/profile_screen.dart:197"
  ],
  "Help & Support": [
-  "lib/nimit/screens/profile_screen.dart:81"
+  "lib/nimit/screens/profile_screen.dart:89"
  ],
  "Log Out": [
-  "lib/nimit/screens/profile_screen.dart:86",
-  "lib/nimit/screens/profile_screen.dart:171"
+  "lib/nimit/screens/profile_screen.dart:94",
+  "lib/nimit/screens/profile_screen.dart:179"
  ],
  "Profiles": [
-  "lib/nimit/screens/profile_screen.dart:95",
+  "lib/nimit/screens/profile_screen.dart:103",
   "lib/nimit/screens/profile_switcher.dart:108"
  ],
- "Khmer": [
-  "lib/nimit/screens/profile_screen.dart:132"
+ "Save changes": [
+  "lib/nimit/screens/profile_screen.dart:159",
+  "lib/nimit/screens/profile_switcher.dart:180"
  ],
  "Log out?": [
-  "lib/nimit/screens/profile_screen.dart:160"
+  "lib/nimit/screens/profile_screen.dart:168"
  ],
- "You will return to the welcome screen. Your profiles, readings and journal stay saved on this device.": [
-  "lib/nimit/screens/profile_screen.dart:162"
+ "You will return to the welcome screen. Your profiles, I Ching history and journal stay saved on this device.": [
+  "lib/nimit/screens/profile_screen.dart:170"
  ],
  "Cancel": [
-  "lib/nimit/screens/profile_screen.dart:167",
+  "lib/nimit/screens/profile_screen.dart:175",
   "lib/nimit/screens/profile_switcher.dart:197"
  ],
- "Clear reading history": [
-  "lib/nimit/screens/profile_screen.dart:193"
+ "Clear I Ching history": [
+  "lib/nimit/screens/profile_screen.dart:201"
  ],
- "Saved readings are kept": [
-  "lib/nimit/screens/profile_screen.dart:194"
- ],
- "Reading history cleared": [
-  "lib/nimit/screens/profile_screen.dart:204"
+ "I Ching history cleared": [
+  "lib/nimit/screens/profile_screen.dart:213"
  ],
  "Privacy": [
-  "lib/nimit/screens/profile_screen.dart:210"
+  "lib/nimit/screens/profile_screen.dart:219"
  ],
  "All data is stored only on this device": [
-  "lib/nimit/screens/profile_screen.dart:211"
+  "lib/nimit/screens/profile_screen.dart:220"
  ],
  "Version": [
-  "lib/nimit/screens/profile_screen.dart:215"
+  "lib/nimit/screens/profile_screen.dart:224"
  ],
- "Nimit 1.0.0": [
-  "lib/nimit/screens/profile_screen.dart:216"
+ "Nimit 1.1.0": [
+  "lib/nimit/screens/profile_screen.dart:225"
  ],
  "How Nimit works": [
-  "lib/nimit/screens/profile_screen.dart:236"
+  "lib/nimit/screens/profile_screen.dart:245"
  ],
  "Pythagorean numerology from your full birth name and birth date: Life Path, Destiny, Soul Urge, Personality and your personal cycles.": [
-  "lib/nimit/screens/profile_screen.dart:240"
+  "lib/nimit/screens/profile_screen.dart:249"
  ],
  "Planet positions are calculated for your birth time in your birth time zone. Without a birth time, noon is used, so your Moon sign may be off near a sign boundary. The rising sign is not shown.": [
-  "lib/nimit/screens/profile_screen.dart:244"
+  "lib/nimit/screens/profile_screen.dart:253"
  ],
  "Year, Month and Day pillars come from the Chinese solar calendar. The Hour pillar comes from your birth time, or is left open without one.": [
-  "lib/nimit/screens/profile_screen.dart:248"
+  "lib/nimit/screens/profile_screen.dart:257"
  ],
  "I Ching readings use the traditional three-coin method. Changing lines point to a second hexagram that shows where things are heading.": [
-  "lib/nimit/screens/profile_screen.dart:252"
+  "lib/nimit/screens/profile_screen.dart:261"
  ],
  "Compares Life Path numbers using the classic numerology harmony groups.": [
-  "lib/nimit/screens/profile_screen.dart:256"
+  "lib/nimit/screens/profile_screen.dart:265"
  ],
  "Based on your Personal Day number, which changes every day.": [
-  "lib/nimit/screens/profile_screen.dart:260"
+  "lib/nimit/screens/profile_screen.dart:269"
  ],
- "Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.": [
-  "lib/nimit/screens/profile_screen.dart:264"
- ],
- "Add profile": [
-  "lib/nimit/screens/profile_switcher.dart:67"
- ],
- "New Profile": [
-  "lib/nimit/screens/profile_switcher.dart:75"
- ],
- "Add and switch": [
-  "lib/nimit/screens/profile_switcher.dart:76"
+ "Good and bad days come from the traditional table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.": [
+  "lib/nimit/screens/profile_screen.dart:273"
  ],
  "Tap a person to see their readings": [
   "lib/nimit/screens/profile_switcher.dart:114"
@@ -2746,8 +3167,7 @@
  ],
  "Delete": [
   "lib/nimit/screens/profile_switcher.dart:202",
-  "lib/nimit/screens/profile_switcher.dart:301",
-  "lib/nimit/screens/readings_screen.dart:140"
+  "lib/nimit/screens/profile_switcher.dart:301"
  ],
  "Viewing": [
   "lib/nimit/screens/profile_switcher.dart:268"
@@ -2760,67 +3180,6 @@
  ],
  "Edit": [
   "lib/nimit/screens/profile_switcher.dart:292"
- ],
- "New journal entry": [
-  "lib/nimit/screens/readings_screen.dart:35"
- ],
- "My Readings": [
-  "lib/nimit/screens/readings_screen.dart:46"
- ],
- "Saved": [
-  "lib/nimit/screens/readings_screen.dart:51"
- ],
- "History": [
-  "lib/nimit/screens/readings_screen.dart:51"
- ],
- "Remove from saved": [
-  "lib/nimit/screens/readings_screen.dart:128"
- ],
- "Save reading": [
-  "lib/nimit/screens/readings_screen.dart:128",
-  "lib/nimit/widgets/save_reading.dart:89"
- ],
- "Nothing saved yet": [
-  "lib/nimit/screens/readings_screen.dart:169"
- ],
- "No history yet": [
-  "lib/nimit/screens/readings_screen.dart:169"
- ],
- "Tap the bookmark on any reading to keep it here.": [
-  "lib/nimit/screens/readings_screen.dart:171"
- ],
- "Readings you open will appear here.": [
-  "lib/nimit/screens/readings_screen.dart:172"
- ],
- "View": [
-  "lib/nimit/screens/readings_screen.dart:240"
- ],
- "journal-{}": [
-  "lib/nimit/screens/readings_screen.dart:271"
- ],
- "Your journal is empty": [
-  "lib/nimit/screens/readings_screen.dart:283"
- ],
- "Write down your reflections, dreams and the signs you notice.": [
-  "lib/nimit/screens/readings_screen.dart:285"
- ],
- "Write first entry": [
-  "lib/nimit/screens/readings_screen.dart:287"
- ],
- "New Entry": [
-  "lib/nimit/screens/readings_screen.dart:431"
- ],
- "Edit Entry": [
-  "lib/nimit/screens/readings_screen.dart:431"
- ],
- "Save": [
-  "lib/nimit/screens/readings_screen.dart:441"
- ],
- "Mood  ": [
-  "lib/nimit/screens/readings_screen.dart:481"
- ],
- "What did you notice today?": [
-  "lib/nimit/screens/readings_screen.dart:518"
  ],
  "Discover the signs.\nUnderstand the meaning.\nFind your guidance.": [
   "lib/nimit/screens/splash_screen.dart:64"
@@ -2835,414 +3194,1106 @@
   "lib/nimit/screens/splash_screen.dart:94"
  ],
  "Choose your profile": [
-  "lib/nimit/screens/splash_screen.dart:134"
+  "lib/nimit/screens/splash_screen.dart:144"
  ],
  "Profiles saved on this device": [
-  "lib/nimit/screens/splash_screen.dart:139"
+  "lib/nimit/screens/splash_screen.dart:149"
  ],
  "Born {}{}": [
-  "lib/nimit/screens/splash_screen.dart:167"
+  "lib/nimit/screens/splash_screen.dart:177"
  ],
  "Your Profile": [
-  "lib/nimit/screens/splash_screen.dart:203"
+  "lib/nimit/screens/splash_screen.dart:213"
  ],
  "Tell us about you": [
-  "lib/nimit/screens/splash_screen.dart:210"
+  "lib/nimit/screens/splash_screen.dart:220"
  ],
  "Your full birth name and date of birth unlock your numerology, astrology and BaZi readings. Everything stays on this device.": [
-  "lib/nimit/screens/splash_screen.dart:221"
+  "lib/nimit/screens/splash_screen.dart:231"
  ],
  "Begin my journey": [
-  "lib/nimit/screens/splash_screen.dart:228"
+  "lib/nimit/screens/splash_screen.dart:238"
  ],
- "Aries": [
-  "lib/nimit/services/astrology_service.dart:70"
+ "ca-app-pub-8431438589620483/1138904300": [
+  "lib/nimit/services/ad_service.dart:12"
  ],
- "Mar 21 – Apr 19": [
-  "lib/nimit/services/astrology_service.dart:72"
+ "ca-app-pub-8431438589620483/8422818752": [
+  "lib/nimit/services/ad_service.dart:13"
+ ],
+ "ca-app-pub-8431438589620483/2560117981": [
+  "lib/nimit/services/ad_service.dart:14"
+ ],
+ "ca-app-pub-3940256099942544/9214589741": [
+  "lib/nimit/services/ad_service.dart:17"
+ ],
+ "ca-app-pub-3940256099942544/9257395921": [
+  "lib/nimit/services/ad_service.dart:18"
+ ],
+ "ca-app-pub-3940256099942544/1033173712": [
+  "lib/nimit/services/ad_service.dart:19"
+ ],
+ "AppOpenAd failed: {}": [
+  "lib/nimit/services/ad_service.dart:97"
+ ],
+ "InterstitialAd failed: {}": [
+  "lib/nimit/services/ad_service.dart:137"
+ ],
+ "BannerAd failed: {}": [
+  "lib/nimit/services/ad_service.dart:226"
+ ],
+ "The Moon flows with your Sun sign. Feelings and plans line up, so act on what matters.": [
+  "lib/nimit/services/astro_calendar_service.dart:23"
+ ],
+ "Steady day": [
+  "lib/nimit/services/astro_calendar_service.dart:26"
+ ],
+ "A quiet Moon for you. Keep to your routine and finish what you started.": [
+  "lib/nimit/services/astro_calendar_service.dart:27"
+ ],
+ "The Moon pulls against your Sun sign. Expect friction; slow down and avoid forcing decisions.": [
+  "lib/nimit/services/astro_calendar_service.dart:31"
+ ],
+ "New Moon": [
+  "lib/nimit/services/astro_calendar_service.dart:60"
+ ],
+ "Waxing Crescent": [
+  "lib/nimit/services/astro_calendar_service.dart:61"
+ ],
+ "First Quarter": [
+  "lib/nimit/services/astro_calendar_service.dart:62"
+ ],
+ "Waxing Gibbous": [
+  "lib/nimit/services/astro_calendar_service.dart:63"
+ ],
+ "Full Moon": [
+  "lib/nimit/services/astro_calendar_service.dart:64"
+ ],
+ "Waning Gibbous": [
+  "lib/nimit/services/astro_calendar_service.dart:65"
+ ],
+ "Last Quarter": [
+  "lib/nimit/services/astro_calendar_service.dart:66"
+ ],
+ "Waning Crescent": [
+  "lib/nimit/services/astro_calendar_service.dart:67"
+ ],
+ "in your sign": [
+  "lib/nimit/services/astro_calendar_service.dart:87"
+ ],
+ "sextile your Sun": [
+  "lib/nimit/services/astro_calendar_service.dart:88"
+ ],
+ "trine your Sun": [
+  "lib/nimit/services/astro_calendar_service.dart:89"
+ ],
+ "square your Sun": [
+  "lib/nimit/services/astro_calendar_service.dart:90"
+ ],
+ "opposite your Sun": [
+  "lib/nimit/services/astro_calendar_service.dart:91"
+ ],
+ "quiet to your Sun": [
+  "lib/nimit/services/astro_calendar_service.dart:92"
+ ],
+ "New Moon in {}": [
+  "lib/nimit/services/astro_calendar_service.dart:121"
+ ],
+ "A fresh start. Set intentions and begin new projects, especially around {}.": [
+  "lib/nimit/services/astro_calendar_service.dart:122"
+ ],
+ "Full Moon in {}": [
+  "lib/nimit/services/astro_calendar_service.dart:132"
+ ],
+ "A peak of energy and emotion. Finish things, celebrate progress and let go of what no longer helps you.": [
+  "lib/nimit/services/astro_calendar_service.dart:133"
+ ],
+ "{} enters {}": [
+  "lib/nimit/services/astro_calendar_service.dart:149"
+ ],
+ "{}, the planet of {}, moves into {}: {} colour this area for a while.": [
+  "lib/nimit/services/astro_calendar_service.dart:150"
+ ],
+ "{} turns retrograde": [
+  "lib/nimit/services/astro_calendar_service.dart:163"
+ ],
+ "A time to review rather than launch: revisit plans, contracts and old ties linked to {}.": [
+  "lib/nimit/services/astro_calendar_service.dart:164"
+ ],
+ "{} turns direct": [
+  "lib/nimit/services/astro_calendar_service.dart:172"
+ ],
+ "Things linked to {} start moving forward again.": [
+  "lib/nimit/services/astro_calendar_service.dart:173"
  ],
  "Fire": [
-  "lib/nimit/services/astrology_service.dart:73",
-  "lib/nimit/services/astrology_service.dart:117",
-  "lib/nimit/services/astrology_service.dart:161",
+  "lib/nimit/services/astrology_insights.dart:66",
+  "lib/nimit/services/astrology_insights.dart:67",
+  "lib/nimit/services/astrology_service.dart:82",
+  "lib/nimit/services/astrology_service.dart:126",
+  "lib/nimit/services/astrology_service.dart:170",
   "lib/nimit/services/bazi_service.dart:12",
   "lib/nimit/services/iching_service.dart:64",
   "lib/nimit/widgets/chart_wheel.dart:7"
  ],
- "Cardinal": [
-  "lib/nimit/services/astrology_service.dart:74",
-  "lib/nimit/services/astrology_service.dart:107",
-  "lib/nimit/services/astrology_service.dart:140",
-  "lib/nimit/services/astrology_service.dart:173"
- ],
- "Bold, pioneering and direct. You come alive when you get to start something and lead the way.": [
-  "lib/nimit/services/astrology_service.dart:76"
- ],
- "Courageous": [
-  "lib/nimit/services/astrology_service.dart:77"
- ],
- "Energetic": [
-  "lib/nimit/services/astrology_service.dart:77"
- ],
- "Direct": [
-  "lib/nimit/services/astrology_service.dart:77"
- ],
- "Pioneering": [
-  "lib/nimit/services/astrology_service.dart:77"
- ],
- "Taurus": [
-  "lib/nimit/services/astrology_service.dart:81"
- ],
- "Apr 20 – May 20": [
-  "lib/nimit/services/astrology_service.dart:83"
+ "Air": [
+  "lib/nimit/services/astrology_insights.dart:66",
+  "lib/nimit/services/astrology_insights.dart:67",
+  "lib/nimit/services/astrology_service.dart:104",
+  "lib/nimit/services/astrology_service.dart:148",
+  "lib/nimit/services/astrology_service.dart:192",
+  "lib/nimit/widgets/chart_wheel.dart:9"
  ],
  "Earth": [
-  "lib/nimit/services/astrology_service.dart:84",
-  "lib/nimit/services/astrology_service.dart:128",
-  "lib/nimit/services/astrology_service.dart:172",
+  "lib/nimit/services/astrology_insights.dart:68",
+  "lib/nimit/services/astrology_insights.dart:69",
+  "lib/nimit/services/astrology_service.dart:93",
+  "lib/nimit/services/astrology_service.dart:137",
+  "lib/nimit/services/astrology_service.dart:181",
   "lib/nimit/services/bazi_service.dart:13",
   "lib/nimit/services/iching_service.dart:69",
   "lib/nimit/widgets/chart_wheel.dart:8"
  ],
- "Fixed": [
-  "lib/nimit/services/astrology_service.dart:85",
-  "lib/nimit/services/astrology_service.dart:118",
-  "lib/nimit/services/astrology_service.dart:151",
-  "lib/nimit/services/astrology_service.dart:184"
- ],
- "Steady, sensual and loyal. You build things that last and value comfort, beauty and security.": [
-  "lib/nimit/services/astrology_service.dart:87"
- ],
- "Grounded": [
-  "lib/nimit/services/astrology_service.dart:88"
- ],
- "Patient": [
-  "lib/nimit/services/astrology_service.dart:88"
- ],
- "Loyal": [
-  "lib/nimit/services/astrology_service.dart:88",
-  "lib/nimit/services/astrology_service.dart:154"
- ],
- "Sensual": [
-  "lib/nimit/services/astrology_service.dart:88"
- ],
- "Gemini": [
-  "lib/nimit/services/astrology_service.dart:92"
- ],
- "May 21 – Jun 20": [
-  "lib/nimit/services/astrology_service.dart:94"
- ],
- "Air": [
-  "lib/nimit/services/astrology_service.dart:95",
-  "lib/nimit/services/astrology_service.dart:139",
-  "lib/nimit/services/astrology_service.dart:183",
-  "lib/nimit/widgets/chart_wheel.dart:9"
- ],
- "Mutable": [
-  "lib/nimit/services/astrology_service.dart:96",
-  "lib/nimit/services/astrology_service.dart:129",
-  "lib/nimit/services/astrology_service.dart:162",
-  "lib/nimit/services/astrology_service.dart:195"
- ],
- "Curious, quick and sociable. Ideas, words and connections are where you shine.": [
-  "lib/nimit/services/astrology_service.dart:98"
- ],
- "Curious": [
-  "lib/nimit/services/astrology_service.dart:99"
- ],
- "Witty": [
-  "lib/nimit/services/astrology_service.dart:99"
- ],
- "Adaptable": [
-  "lib/nimit/services/astrology_service.dart:99"
- ],
- "Social": [
-  "lib/nimit/services/astrology_service.dart:99"
- ],
- "Cancer": [
-  "lib/nimit/services/astrology_service.dart:103"
- ],
- "Jun 21 – Jul 22": [
-  "lib/nimit/services/astrology_service.dart:105"
- ],
  "Water": [
-  "lib/nimit/services/astrology_service.dart:106",
-  "lib/nimit/services/astrology_service.dart:150",
-  "lib/nimit/services/astrology_service.dart:194",
+  "lib/nimit/services/astrology_insights.dart:68",
+  "lib/nimit/services/astrology_insights.dart:69",
+  "lib/nimit/services/astrology_service.dart:115",
+  "lib/nimit/services/astrology_service.dart:159",
+  "lib/nimit/services/astrology_service.dart:203",
   "lib/nimit/services/bazi_service.dart:15",
   "lib/nimit/services/iching_service.dart:67"
  ],
- "Caring, intuitive and protective. Home and the people you love are your anchor.": [
-  "lib/nimit/services/astrology_service.dart:109"
+ "Courage to start what others only talk about": [
+  "lib/nimit/services/astrology_insights.dart:89"
  ],
- "Nurturing": [
-  "lib/nimit/services/astrology_service.dart:110"
+ "Honest and direct, so people know where they stand": [
+  "lib/nimit/services/astrology_insights.dart:90"
  ],
- "Intuitive": [
-  "lib/nimit/services/astrology_service.dart:110"
+ "Fast recovery after setbacks": [
+  "lib/nimit/services/astrology_insights.dart:91"
  ],
- "Protective": [
-  "lib/nimit/services/astrology_service.dart:110"
+ "A natural leader in a crisis": [
+  "lib/nimit/services/astrology_insights.dart:92"
  ],
- "Tender": [
-  "lib/nimit/services/astrology_service.dart:110"
+ "Impatience when things move slowly": [
+  "lib/nimit/services/astrology_insights.dart:95",
+  "lib/nimit/services/karmic_content.dart:79"
  ],
- "Leo": [
-  "lib/nimit/services/astrology_service.dart:114"
+ "Starting many projects but finishing few": [
+  "lib/nimit/services/astrology_insights.dart:96"
  ],
- "Jul 23 – Aug 22": [
-  "lib/nimit/services/astrology_service.dart:116"
+ "A quick temper that cools just as fast": [
+  "lib/nimit/services/astrology_insights.dart:97"
  ],
- "Confident, warm and creative. You shine when you express your true self.": [
-  "lib/nimit/services/astrology_service.dart:120"
+ "Acting before thinking through the details": [
+  "lib/nimit/services/astrology_insights.dart:98"
  ],
- "Confident": [
-  "lib/nimit/services/astrology_service.dart:121"
+ "You love the chase and need a partner who can match your energy. Keep the spark alive with shared adventures, and practise listening before reacting.": [
+  "lib/nimit/services/astrology_insights.dart:101"
  ],
- "Generous": [
-  "lib/nimit/services/astrology_service.dart:121"
+ "You thrive where you can lead, compete or launch something new: entrepreneurship, sports, sales, emergency work. Routine without challenge drains you.": [
+  "lib/nimit/services/astrology_insights.dart:103"
  ],
- "Creative": [
-  "lib/nimit/services/astrology_service.dart:121"
+ "Burn off your fire with daily exercise. Watch for headaches and stress from rushing; rest is part of winning.": [
+  "lib/nimit/services/astrology_insights.dart:105"
  ],
- "Warm": [
-  "lib/nimit/services/astrology_service.dart:121"
+ "Count to ten before you charge. Your courage is a gift when it is aimed well.": [
+  "lib/nimit/services/astrology_insights.dart:107"
  ],
- "Virgo": [
-  "lib/nimit/services/astrology_service.dart:125"
+ "Reliable and loyal; you keep your word": [
+  "lib/nimit/services/astrology_insights.dart:112"
  ],
- "Aug 23 – Sep 22": [
-  "lib/nimit/services/astrology_service.dart:127"
+ "Patience to build lasting wealth and skill": [
+  "lib/nimit/services/astrology_insights.dart:113"
  ],
- "Thoughtful, precise and helpful. You find meaning in improving things and serving others.": [
-  "lib/nimit/services/astrology_service.dart:131"
+ "A calm presence others lean on": [
+  "lib/nimit/services/astrology_insights.dart:114"
  ],
- "Analytical": [
-  "lib/nimit/services/astrology_service.dart:132"
+ "Strong sense of beauty, taste and comfort": [
+  "lib/nimit/services/astrology_insights.dart:115"
  ],
- "Helpful": [
-  "lib/nimit/services/astrology_service.dart:132"
+ "Stubbornness once your mind is made up": [
+  "lib/nimit/services/astrology_insights.dart:118"
  ],
- "Precise": [
-  "lib/nimit/services/astrology_service.dart:132"
+ "Resisting change even when it is needed": [
+  "lib/nimit/services/astrology_insights.dart:119"
  ],
- "Modest": [
-  "lib/nimit/services/astrology_service.dart:132"
+ "Over-indulging in food, money or comfort": [
+  "lib/nimit/services/astrology_insights.dart:120"
  ],
- "Libra": [
-  "lib/nimit/services/astrology_service.dart:136"
+ "Possessiveness in relationships": [
+  "lib/nimit/services/astrology_insights.dart:121"
  ],
- "Sep 23 – Oct 22": [
-  "lib/nimit/services/astrology_service.dart:138"
+ "You love slowly and deeply. Security, touch and small acts of care matter more than grand words. Let your partner see your softer side.": [
+  "lib/nimit/services/astrology_insights.dart:124"
  ],
- "Gracious, fair and harmonious. You seek balance, beauty and meaningful partnership.": [
-  "lib/nimit/services/astrology_service.dart:142"
+ "You excel at work that builds tangible results over time: finance, property, food, design, farming, crafts. Stability motivates you.": [
+  "lib/nimit/services/astrology_insights.dart:126"
  ],
- "Diplomatic": [
-  "lib/nimit/services/astrology_service.dart:143"
+ "Your body loves routine, good food and nature. Protect your throat and neck, and keep moving so comfort does not become stagnation.": [
+  "lib/nimit/services/astrology_insights.dart:128"
  ],
- "Charming": [
-  "lib/nimit/services/astrology_service.dart:143"
+ "Change is not a threat; it is how your garden grows. Try one new thing each week.": [
+  "lib/nimit/services/astrology_insights.dart:130"
  ],
- "Fair": [
-  "lib/nimit/services/astrology_service.dart:143"
+ "Quick mind that learns anything fast": [
+  "lib/nimit/services/astrology_insights.dart:135"
  ],
- "Artistic": [
-  "lib/nimit/services/astrology_service.dart:143"
+ "Witty, charming and easy to talk to": [
+  "lib/nimit/services/astrology_insights.dart:136"
  ],
- "Scorpio": [
-  "lib/nimit/services/astrology_service.dart:147"
+ "Adaptable when plans change": [
+  "lib/nimit/services/astrology_insights.dart:137"
  ],
- "Oct 23 – Nov 21": [
-  "lib/nimit/services/astrology_service.dart:149"
+ "Brings people and ideas together": [
+  "lib/nimit/services/astrology_insights.dart:138"
  ],
- "Pluto & Mars": [
-  "lib/nimit/services/astrology_service.dart:152"
+ "Restlessness and difficulty focusing": [
+  "lib/nimit/services/astrology_insights.dart:141"
  ],
- "Intense, perceptive and devoted. You go deep and transform whatever you touch.": [
-  "lib/nimit/services/astrology_service.dart:153"
+ "Spreading yourself too thin": [
+  "lib/nimit/services/astrology_insights.dart:142"
  ],
- "Passionate": [
-  "lib/nimit/services/astrology_service.dart:154"
+ "Saying what people want to hear": [
+  "lib/nimit/services/astrology_insights.dart:143"
  ],
- "Perceptive": [
-  "lib/nimit/services/astrology_service.dart:154"
+ "Overthinking instead of feeling": [
+  "lib/nimit/services/astrology_insights.dart:144"
  ],
- "Resilient": [
-  "lib/nimit/services/astrology_service.dart:154"
+ "You need a partner who is also your best friend and favourite conversation. Variety keeps you interested; honesty about your feelings keeps you close.": [
+  "lib/nimit/services/astrology_insights.dart:147"
  ],
- "Sagittarius": [
-  "lib/nimit/services/astrology_service.dart:158"
+ "Writing, teaching, media, marketing, sales and anything with variety suits you. Two careers or side projects at once can be perfect for you.": [
+  "lib/nimit/services/astrology_insights.dart:149"
  ],
- "Nov 22 – Dec 21": [
-  "lib/nimit/services/astrology_service.dart:160"
+ "Your nerves need rest from screens and chatter. Breathing exercises, walks and good sleep calm a busy mind.": [
+  "lib/nimit/services/astrology_insights.dart:151"
  ],
- "Adventurous, honest and optimistic. You are always reaching for a wider horizon.": [
-  "lib/nimit/services/astrology_service.dart:164"
+ "Choose one thing and finish it. Depth will make your brilliance last.": [
+  "lib/nimit/services/astrology_insights.dart:153"
  ],
- "Adventurous": [
-  "lib/nimit/services/astrology_service.dart:165"
+ "Deep care for family and friends": [
+  "lib/nimit/services/astrology_insights.dart:158"
  ],
- "Optimistic": [
-  "lib/nimit/services/astrology_service.dart:165"
+ "Strong intuition about people": [
+  "lib/nimit/services/astrology_insights.dart:159"
  ],
- "Honest": [
-  "lib/nimit/services/astrology_service.dart:165"
+ "Excellent memory and loyalty": [
+  "lib/nimit/services/astrology_insights.dart:160"
  ],
- "Free": [
-  "lib/nimit/services/astrology_service.dart:165"
+ "Creates a home where everyone feels safe": [
+  "lib/nimit/services/astrology_insights.dart:161"
  ],
- "Capricorn": [
-  "lib/nimit/services/astrology_service.dart:169"
+ "Moodiness that follows the Moon": [
+  "lib/nimit/services/astrology_insights.dart:164"
  ],
- "Dec 22 – Jan 19": [
-  "lib/nimit/services/astrology_service.dart:171"
+ "Holding on to old hurts": [
+  "lib/nimit/services/astrology_insights.dart:165"
  ],
- "Ambitious, disciplined and wise. You climb patiently and build a lasting legacy.": [
-  "lib/nimit/services/astrology_service.dart:175"
+ "Retreating into your shell when upset": [
+  "lib/nimit/services/astrology_insights.dart:166"
  ],
- "Ambitious": [
-  "lib/nimit/services/astrology_service.dart:176"
+ "Worrying about everyone except yourself": [
+  "lib/nimit/services/astrology_insights.dart:167"
  ],
- "Disciplined": [
-  "lib/nimit/services/astrology_service.dart:176"
+ "You love with your whole heart and need to feel emotionally safe. Say what you need instead of hoping it will be guessed.": [
+  "lib/nimit/services/astrology_insights.dart:170"
  ],
- "Responsible": [
-  "lib/nimit/services/astrology_service.dart:176"
+ "Caring and nurturing roles fit you: health care, teaching, hospitality, food, real estate, family business. You do best in a team that feels like family.": [
+  "lib/nimit/services/astrology_insights.dart:172"
  ],
- "Wise": [
-  "lib/nimit/services/astrology_service.dart:176"
+ "Your stomach reacts to your emotions. Eat calmly, journal your feelings and spend time near water.": [
+  "lib/nimit/services/astrology_insights.dart:174"
  ],
- "Aquarius": [
-  "lib/nimit/services/astrology_service.dart:180"
+ "Care for yourself as tenderly as you care for others. Your feelings are valid even when they change.": [
+  "lib/nimit/services/astrology_insights.dart:176"
  ],
- "Jan 20 – Feb 18": [
+ "Warm, generous and big-hearted": [
+  "lib/nimit/services/astrology_insights.dart:181"
+ ],
+ "Confident presence that lifts a room": [
+  "lib/nimit/services/astrology_insights.dart:182"
+ ],
+ "Creative and expressive": [
+  "lib/nimit/services/astrology_insights.dart:183"
+ ],
+ "Fiercely loyal to the people you love": [
+  "lib/nimit/services/astrology_insights.dart:184"
+ ],
+ "Needing praise and attention": [
+  "lib/nimit/services/astrology_insights.dart:187"
+ ],
+ "Pride that makes apologising hard": [
+  "lib/nimit/services/astrology_insights.dart:188"
+ ],
+ "Taking criticism personally": [
+  "lib/nimit/services/astrology_insights.dart:189"
+ ],
+ "Overspending to impress": [
+  "lib/nimit/services/astrology_insights.dart:190"
+ ],
+ "You love grandly and want to feel adored in return. Romance, loyalty and appreciation keep your heart open. Share the spotlight with your partner.": [
+  "lib/nimit/services/astrology_insights.dart:193"
+ ],
+ "You shine in leadership, performance, entertainment, design, teaching and any role where your creativity is seen. Recognition fuels your best work.": [
+  "lib/nimit/services/astrology_insights.dart:195"
+ ],
+ "Your heart and back need care. Joyful exercise like dance or sport keeps your energy high; avoid burning out to please others.": [
+  "lib/nimit/services/astrology_insights.dart:197"
+ ],
+ "Your light is enough without applause. Lead with generosity and others will follow.": [
+  "lib/nimit/services/astrology_insights.dart:199"
+ ],
+ "Sharp eye for detail and quality": [
+  "lib/nimit/services/astrology_insights.dart:204"
+ ],
+ "Practical problem-solver": [
+  "lib/nimit/services/astrology_insights.dart:205"
+ ],
+ "Modest, helpful and dependable": [
+  "lib/nimit/services/astrology_insights.dart:206"
+ ],
+ "Always improving yourself and your craft": [
+  "lib/nimit/services/astrology_insights.dart:207"
+ ],
+ "Perfectionism and self-criticism": [
+  "lib/nimit/services/astrology_insights.dart:210"
+ ],
+ "Worrying over small things": [
+  "lib/nimit/services/astrology_insights.dart:211"
+ ],
+ "Criticising others when stressed": [
+  "lib/nimit/services/astrology_insights.dart:212"
+ ],
+ "Difficulty relaxing or asking for help": [
+  "lib/nimit/services/astrology_insights.dart:213"
+ ],
+ "You show love through acts of service and practical care. Let your partner help you too, and remember that love does not need to be perfect.": [
+  "lib/nimit/services/astrology_insights.dart:216"
+ ],
+ "Health, analysis, editing, accounting, research, craft and service work suit your precision. You are the person who makes systems work.": [
+  "lib/nimit/services/astrology_insights.dart:218"
+ ],
+ "Your digestion follows your stress. Simple routines, clean food and time off your to-do list keep you well.": [
+  "lib/nimit/services/astrology_insights.dart:220"
+ ],
+ "Done is better than perfect. Be as kind to yourself as you are helpful to others.": [
+  "lib/nimit/services/astrology_insights.dart:222"
+ ],
+ "Natural diplomat who sees both sides": [
+  "lib/nimit/services/astrology_insights.dart:227"
+ ],
+ "Charming, gracious and sociable": [
+  "lib/nimit/services/astrology_insights.dart:228"
+ ],
+ "Strong sense of fairness and justice": [
+  "lib/nimit/services/astrology_insights.dart:229"
+ ],
+ "Eye for beauty, harmony and style": [
+  "lib/nimit/services/astrology_insights.dart:230"
+ ],
+ "Indecision when choices are hard": [
+  "lib/nimit/services/astrology_insights.dart:233"
+ ],
+ "Avoiding conflict at your own expense": [
+  "lib/nimit/services/astrology_insights.dart:234"
+ ],
+ "Depending on others for balance": [
+  "lib/nimit/services/astrology_insights.dart:235"
+ ],
+ "People-pleasing": [
+  "lib/nimit/services/astrology_insights.dart:236"
+ ],
+ "Partnership is central to your life. You bring romance and fairness; you need a partner who also gives back. Speak up about what you want.": [
+  "lib/nimit/services/astrology_insights.dart:239"
+ ],
+ "Law, design, fashion, art, counselling, diplomacy, HR and any role that brings people together suit you. Ugly or hostile workplaces drain you.": [
+  "lib/nimit/services/astrology_insights.dart:241"
+ ],
+ "Balance is your medicine: rest and activity, people and solitude. Look after your lower back and kidneys, and drink enough water.": [
+  "lib/nimit/services/astrology_insights.dart:243"
+ ],
+ "Peace that costs your truth is not peace. Your opinion matters too.": [
+  "lib/nimit/services/astrology_insights.dart:245"
+ ],
+ "Emotional depth and powerful intuition": [
+  "lib/nimit/services/astrology_insights.dart:250"
+ ],
+ "Determined; you do not give up": [
+  "lib/nimit/services/astrology_insights.dart:251"
+ ],
+ "Loyal and protective": [
+  "lib/nimit/services/astrology_insights.dart:252"
+ ],
+ "Able to transform and rise after hardship": [
+  "lib/nimit/services/astrology_insights.dart:253"
+ ],
+ "Jealousy and suspicion": [
+  "lib/nimit/services/astrology_insights.dart:256"
+ ],
+ "Holding grudges": [
+  "lib/nimit/services/astrology_insights.dart:257"
+ ],
+ "Secrecy that keeps people out": [
+  "lib/nimit/services/astrology_insights.dart:258"
+ ],
+ "All-or-nothing thinking": [
+  "lib/nimit/services/astrology_insights.dart:259"
+ ],
+ "You want soul-deep connection and total trust. Once committed you are devoted. Let people earn your trust gradually instead of testing them.": [
+  "lib/nimit/services/astrology_insights.dart:262"
+ ],
+ "Research, psychology, medicine, investigation, finance and crisis work suit your depth. You excel where others fear to look.": [
+  "lib/nimit/services/astrology_insights.dart:264"
+ ],
+ "Release intense emotions through exercise, therapy or creative work. Detox habits and good sleep restore you.": [
+  "lib/nimit/services/astrology_insights.dart:266"
+ ],
+ "Letting go is a form of power. Forgiveness frees you more than anyone else.": [
+  "lib/nimit/services/astrology_insights.dart:268"
+ ],
+ "Optimism that inspires others": [
+  "lib/nimit/services/astrology_insights.dart:273"
+ ],
+ "Love of learning, travel and truth": [
+  "lib/nimit/services/astrology_insights.dart:274"
+ ],
+ "Honest, funny and open-minded": [
+  "lib/nimit/services/astrology_insights.dart:275"
+ ],
+ "Generous with ideas and encouragement": [
+  "lib/nimit/services/astrology_insights.dart:276"
+ ],
+ "Restlessness and fear of being tied down": [
+  "lib/nimit/services/astrology_insights.dart:279"
+ ],
+ "Bluntness that hurts without meaning to": [
+  "lib/nimit/services/astrology_insights.dart:280"
+ ],
+ "Over-promising": [
+  "lib/nimit/services/astrology_insights.dart:281"
+ ],
+ "Avoiding responsibility and detail": [
+  "lib/nimit/services/astrology_insights.dart:282"
+ ],
+ "You need freedom and a partner who is also a fellow explorer. Shared adventures and honest talk keep love alive.": [
+  "lib/nimit/services/astrology_insights.dart:285"
+ ],
+ "Teaching, travel, publishing, law, philosophy, sport and international work suit you. You need meaning, not just money.": [
+  "lib/nimit/services/astrology_insights.dart:287"
+ ],
+ "Outdoor movement keeps you happy. Watch your hips and thighs, and do not overindulge just because life is good.": [
+  "lib/nimit/services/astrology_insights.dart:289"
+ ],
+ "Freedom grows stronger with commitment. Follow through on your big ideas.": [
+  "lib/nimit/services/astrology_insights.dart:291"
+ ],
+ "Ambitious, disciplined and hardworking": [
+  "lib/nimit/services/astrology_insights.dart:296"
+ ],
+ "Responsible; people trust you with a lot": [
+  "lib/nimit/services/astrology_insights.dart:297"
+ ],
+ "Patient strategist with long-term vision": [
+  "lib/nimit/services/astrology_insights.dart:298"
+ ],
+ "Dry humour and quiet strength": [
+  "lib/nimit/services/astrology_insights.dart:299"
+ ],
+ "Working too much and resting too little": [
+  "lib/nimit/services/astrology_insights.dart:302"
+ ],
+ "Being too serious or pessimistic": [
+  "lib/nimit/services/astrology_insights.dart:303"
+ ],
+ "Measuring worth by achievement": [
+  "lib/nimit/services/astrology_insights.dart:304"
+ ],
+ "Hiding emotions behind duty": [
+  "lib/nimit/services/astrology_insights.dart:305"
+ ],
+ "You take love seriously and build it to last. You show care through providing and protecting. Make time for tenderness, not just responsibility.": [
+  "lib/nimit/services/astrology_insights.dart:308"
+ ],
+ "Management, business, government, finance, engineering and any field with a ladder to climb suits you. You become more successful with age.": [
+  "lib/nimit/services/astrology_insights.dart:310"
+ ],
+ "Care for your bones, knees and teeth. Schedule rest like an appointment; your body is your longest-term investment.": [
+  "lib/nimit/services/astrology_insights.dart:312"
+ ],
+ "You are worthy before you achieve anything. Enjoy the climb, not only the summit.": [
+  "lib/nimit/services/astrology_insights.dart:314"
+ ],
+ "Original thinker ahead of your time": [
+  "lib/nimit/services/astrology_insights.dart:319"
+ ],
+ "Friendly, fair and humanitarian": [
+  "lib/nimit/services/astrology_insights.dart:320"
+ ],
+ "Independent and true to yourself": [
+  "lib/nimit/services/astrology_insights.dart:321"
+ ],
+ "Good with technology and new ideas": [
+  "lib/nimit/services/astrology_insights.dart:322"
+ ],
+ "Emotional distance": [
+  "lib/nimit/services/astrology_insights.dart:325"
+ ],
+ "Stubborn about your opinions": [
+  "lib/nimit/services/astrology_insights.dart:326"
+ ],
+ "Rebelling just to be different": [
+  "lib/nimit/services/astrology_insights.dart:327"
+ ],
+ "Feeling like an outsider": [
+  "lib/nimit/services/astrology_insights.dart:328"
+ ],
+ "Friendship is the base of your love. You need space and a partner who respects your individuality. Share your feelings, not only your ideas.": [
+  "lib/nimit/services/astrology_insights.dart:331"
+ ],
+ "Technology, science, social causes, innovation, community work and anything future-focused suit you. You do best with freedom to experiment.": [
+  "lib/nimit/services/astrology_insights.dart:333"
+ ],
+ "Circulation and nerves need care. Move often, spend time with your community and switch off from screens.": [
+  "lib/nimit/services/astrology_insights.dart:335"
+ ],
+ "Changing the world starts with the people close to you. Let them in.": [
+  "lib/nimit/services/astrology_insights.dart:337"
+ ],
+ "Compassion and empathy for all": [
+  "lib/nimit/services/astrology_insights.dart:342"
+ ],
+ "Rich imagination and artistic gifts": [
+  "lib/nimit/services/astrology_insights.dart:343"
+ ],
+ "Strong intuition and spiritual sense": [
+  "lib/nimit/services/astrology_insights.dart:344"
+ ],
+ "Gentle, adaptable and forgiving": [
+  "lib/nimit/services/astrology_insights.dart:345"
+ ],
+ "Escaping into fantasy or avoidance": [
+  "lib/nimit/services/astrology_insights.dart:348"
+ ],
+ "Absorbing other people's emotions": [
+  "lib/nimit/services/astrology_insights.dart:349"
+ ],
+ "Weak boundaries": [
+  "lib/nimit/services/astrology_insights.dart:350"
+ ],
+ "Feeling like a victim when overwhelmed": [
+  "lib/nimit/services/astrology_insights.dart:351"
+ ],
+ "You love romantically and selflessly. Choose a partner who protects your sensitivity, and keep your own identity within the relationship.": [
+  "lib/nimit/services/astrology_insights.dart:354"
+ ],
+ "Art, music, healing, spirituality, charity, film and caring professions suit you. You need work with meaning and a calm environment.": [
+  "lib/nimit/services/astrology_insights.dart:356"
+ ],
+ "Your feet and immune system are sensitive. Sleep, meditation, water and time alone help you recharge.": [
+  "lib/nimit/services/astrology_insights.dart:358"
+ ],
+ "Boundaries are an act of compassion too. Protect your gentle heart.": [
+  "lib/nimit/services/astrology_insights.dart:360"
+ ],
+ "Your Sun sign is your core self: your identity, purpose and the energy you are here to grow into. It is what makes you feel most alive.": [
+  "lib/nimit/services/astrology_insights.dart:367"
+ ],
+ "Who am I, and what do I want to create?": [
+  "lib/nimit/services/astrology_insights.dart:368"
+ ],
+ "You feel confident, creative and clear about your direction.": [
+  "lib/nimit/services/astrology_insights.dart:370"
+ ],
+ "You may feel lost, seek approval or overplay the shadow side of your sign.": [
+  "lib/nimit/services/astrology_insights.dart:372"
+ ],
+ "Your Moon sign is your emotional nature: what you need to feel safe, how you react under stress, and what truly comforts you.": [
+  "lib/nimit/services/astrology_insights.dart:376"
+ ],
+ "What do I need to feel at home?": [
+  "lib/nimit/services/astrology_insights.dart:377"
+ ],
+ "You feel calm, nurtured and able to care for others.": [
+  "lib/nimit/services/astrology_insights.dart:378"
+ ],
+ "Moods swing, old habits return and you feel unsettled.": [
+  "lib/nimit/services/astrology_insights.dart:379"
+ ],
+ "Your Rising sign (Ascendant) is the sign rising on the eastern horizon at your birth. It shapes your first impression, your style and how you approach new situations.": [
+  "lib/nimit/services/astrology_insights.dart:383"
+ ],
+ "How do I meet the world?": [
+  "lib/nimit/services/astrology_insights.dart:384"
+ ],
+ "You make a natural, confident first impression and adapt easily.": [
+  "lib/nimit/services/astrology_insights.dart:386"
+ ],
+ "You hide behind a mask and others misread who you really are.": [
+  "lib/nimit/services/astrology_insights.dart:388"
+ ],
+ "Mercury rules your mind: how you think, learn, speak, write and make decisions.": [
+  "lib/nimit/services/astrology_insights.dart:392"
+ ],
+ "How do I think and communicate?": [
+  "lib/nimit/services/astrology_insights.dart:393"
+ ],
+ "Ideas flow, conversations go well and learning is easy.": [
+  "lib/nimit/services/astrology_insights.dart:394"
+ ],
+ "Misunderstandings, nervous worry and scattered focus.": [
+  "lib/nimit/services/astrology_insights.dart:395"
+ ],
+ "Venus shows how you love, what you find beautiful, and how you attract people, pleasure and money.": [
+  "lib/nimit/services/astrology_insights.dart:399"
+ ],
+ "What and how do I love?": [
+  "lib/nimit/services/astrology_insights.dart:400"
+ ],
+ "Relationships feel sweet, finances flow and you feel attractive.": [
+  "lib/nimit/services/astrology_insights.dart:402"
+ ],
+ "People-pleasing, overspending or feeling unloved.": [
+  "lib/nimit/services/astrology_insights.dart:403"
+ ],
+ "Mars is your drive: how you go after what you want, assert yourself, handle anger and use your physical energy.": [
+  "lib/nimit/services/astrology_insights.dart:407"
+ ],
+ "How do I take action?": [
+  "lib/nimit/services/astrology_insights.dart:408"
+ ],
+ "You feel motivated, brave and physically energetic.": [
+  "lib/nimit/services/astrology_insights.dart:409"
+ ],
+ "Anger, impatience, conflict or burnout.": [
+  "lib/nimit/services/astrology_insights.dart:410"
+ ],
+ "Jupiter shows where you grow, find luck and meaning. It is your inner teacher and the source of your optimism.": [
+  "lib/nimit/services/astrology_insights.dart:414"
+ ],
+ "Where do I find growth and luck?": [
+  "lib/nimit/services/astrology_insights.dart:415"
+ ],
+ "Opportunities appear, faith is strong and generosity flows.": [
+  "lib/nimit/services/astrology_insights.dart:416"
+ ],
+ "Overconfidence, excess or promising more than you can give.": [
+  "lib/nimit/services/astrology_insights.dart:418"
+ ],
+ "Saturn shows where life asks for discipline and patience. Its lessons are hard, but they build lasting strength and mastery.": [
+  "lib/nimit/services/astrology_insights.dart:422"
+ ],
+ "What must I build with patience?": [
+  "lib/nimit/services/astrology_insights.dart:423"
+ ],
+ "You feel mature, focused and rewarded for hard work.": [
+  "lib/nimit/services/astrology_insights.dart:424"
+ ],
+ "Delays, fear, self-doubt and heavy responsibility.": [
+  "lib/nimit/services/astrology_insights.dart:425"
+ ],
+ "The two planets sit together and act as one. Their energies fuse and become a strong theme in your life.": [
+  "lib/nimit/services/astrology_insights.dart:432"
+ ],
+ "Focus and intensity: these two parts of you work as a team.": [
+  "lib/nimit/services/astrology_insights.dart:433"
+ ],
+ "It can be hard to separate them or see them objectively.": [
+  "lib/nimit/services/astrology_insights.dart:434"
+ ],
+ "Use this combined power on purpose rather than letting it run you.": [
+  "lib/nimit/services/astrology_insights.dart:435"
+ ],
+ "The planets are 60° apart, a friendly link that opens doors when you make an effort.": [
+  "lib/nimit/services/astrology_insights.dart:439"
+ ],
+ "Easy opportunities and talents that grow with practice.": [
+  "lib/nimit/services/astrology_insights.dart:440"
+ ],
+ "It is easy to overlook because it never forces you to act.": [
+  "lib/nimit/services/astrology_insights.dart:441"
+ ],
+ "Say yes to the chances this link brings; they reward initiative.": [
+  "lib/nimit/services/astrology_insights.dart:442"
+ ],
+ "The planets are 90° apart and pull in different directions, creating tension that pushes you to grow.": [
+  "lib/nimit/services/astrology_insights.dart:446"
+ ],
+ "Drive, resilience and achievement through challenge.": [
+  "lib/nimit/services/astrology_insights.dart:447"
+ ],
+ "Inner conflict, frustration or repeated obstacles.": [
+  "lib/nimit/services/astrology_insights.dart:448"
+ ],
+ "Treat the friction as fuel. Small steady actions resolve it.": [
+  "lib/nimit/services/astrology_insights.dart:449"
+ ],
+ "The planets are 120° apart in the same element, flowing together naturally.": [
+  "lib/nimit/services/astrology_insights.dart:453"
+ ],
+ "Natural talent, ease and luck in this area of life.": [
+  "lib/nimit/services/astrology_insights.dart:454"
+ ],
+ "Comfort can make you take the gift for granted.": [
+  "lib/nimit/services/astrology_insights.dart:455"
+ ],
+ "Develop this talent consciously; it can become your strength.": [
+  "lib/nimit/services/astrology_insights.dart:456"
+ ],
+ "The planets face each other across the zodiac, asking you to balance two sides of your life.": [
+  "lib/nimit/services/astrology_insights.dart:460"
+ ],
+ "Awareness and perspective, often through relationships.": [
+  "lib/nimit/services/astrology_insights.dart:461"
+ ],
+ "Swinging between extremes or projecting onto others.": [
+  "lib/nimit/services/astrology_insights.dart:462"
+ ],
+ "Look for the middle path; both sides have something to teach.": [
+  "lib/nimit/services/astrology_insights.dart:463"
+ ],
+ "Aries": [
+  "lib/nimit/services/astrology_service.dart:79"
+ ],
+ "Mar 21 – Apr 19": [
+  "lib/nimit/services/astrology_service.dart:81"
+ ],
+ "Cardinal": [
+  "lib/nimit/services/astrology_service.dart:83",
+  "lib/nimit/services/astrology_service.dart:116",
+  "lib/nimit/services/astrology_service.dart:149",
   "lib/nimit/services/astrology_service.dart:182"
  ],
- "Uranus & Saturn": [
-  "lib/nimit/services/astrology_service.dart:185"
+ "Bold, pioneering and direct. You come alive when you get to start something and lead the way.": [
+  "lib/nimit/services/astrology_service.dart:85"
  ],
- "Original, humane and forward-thinking. You see the future and care about the collective.": [
-  "lib/nimit/services/astrology_service.dart:186"
+ "Courageous": [
+  "lib/nimit/services/astrology_service.dart:86"
  ],
- "Inventive": [
-  "lib/nimit/services/astrology_service.dart:187"
+ "Energetic": [
+  "lib/nimit/services/astrology_service.dart:86"
  ],
- "Independent": [
-  "lib/nimit/services/astrology_service.dart:187"
+ "Direct": [
+  "lib/nimit/services/astrology_service.dart:86"
  ],
- "Humanitarian": [
-  "lib/nimit/services/astrology_service.dart:187"
+ "Pioneering": [
+  "lib/nimit/services/astrology_service.dart:86"
  ],
- "Pisces": [
-  "lib/nimit/services/astrology_service.dart:191"
+ "Taurus": [
+  "lib/nimit/services/astrology_service.dart:90"
  ],
- "Feb 19 – Mar 20": [
+ "Apr 20 – May 20": [
+  "lib/nimit/services/astrology_service.dart:92"
+ ],
+ "Fixed": [
+  "lib/nimit/services/astrology_service.dart:94",
+  "lib/nimit/services/astrology_service.dart:127",
+  "lib/nimit/services/astrology_service.dart:160",
   "lib/nimit/services/astrology_service.dart:193"
  ],
- "Neptune & Jupiter": [
-  "lib/nimit/services/astrology_service.dart:196"
+ "Steady, sensual and loyal. You build things that last and value comfort, beauty and security.": [
+  "lib/nimit/services/astrology_service.dart:96"
  ],
- "Compassionate, dreamy and artistic. You feel deeply and sense what others cannot.": [
-  "lib/nimit/services/astrology_service.dart:197"
+ "Grounded": [
+  "lib/nimit/services/astrology_service.dart:97"
  ],
- "Compassionate": [
-  "lib/nimit/services/astrology_service.dart:198"
+ "Patient": [
+  "lib/nimit/services/astrology_service.dart:97"
  ],
- "Imaginative": [
-  "lib/nimit/services/astrology_service.dart:198"
+ "Loyal": [
+  "lib/nimit/services/astrology_service.dart:97",
+  "lib/nimit/services/astrology_service.dart:163"
  ],
- "Gentle": [
-  "lib/nimit/services/astrology_service.dart:198"
+ "Sensual": [
+  "lib/nimit/services/astrology_service.dart:97"
  ],
- "Spiritual": [
-  "lib/nimit/services/astrology_service.dart:198"
+ "Gemini": [
+  "lib/nimit/services/astrology_service.dart:101"
  ],
- "Creativity & Identity": [
-  "lib/nimit/services/astrology_service.dart:203"
+ "May 21 – Jun 20": [
+  "lib/nimit/services/astrology_service.dart:103"
  ],
- "Emotional Stability": [
+ "Mutable": [
+  "lib/nimit/services/astrology_service.dart:105",
+  "lib/nimit/services/astrology_service.dart:138",
+  "lib/nimit/services/astrology_service.dart:171",
   "lib/nimit/services/astrology_service.dart:204"
  ],
- "Intuition & Communication": [
+ "Curious, quick and sociable. Ideas, words and connections are where you shine.": [
+  "lib/nimit/services/astrology_service.dart:107"
+ ],
+ "Curious": [
+  "lib/nimit/services/astrology_service.dart:108"
+ ],
+ "Witty": [
+  "lib/nimit/services/astrology_service.dart:108"
+ ],
+ "Adaptable": [
+  "lib/nimit/services/astrology_service.dart:108"
+ ],
+ "Social": [
+  "lib/nimit/services/astrology_service.dart:108"
+ ],
+ "Cancer": [
+  "lib/nimit/services/astrology_service.dart:112"
+ ],
+ "Jun 21 – Jul 22": [
+  "lib/nimit/services/astrology_service.dart:114"
+ ],
+ "Caring, intuitive and protective. Home and the people you love are your anchor.": [
+  "lib/nimit/services/astrology_service.dart:118"
+ ],
+ "Nurturing": [
+  "lib/nimit/services/astrology_service.dart:119"
+ ],
+ "Intuitive": [
+  "lib/nimit/services/astrology_service.dart:119"
+ ],
+ "Protective": [
+  "lib/nimit/services/astrology_service.dart:119"
+ ],
+ "Tender": [
+  "lib/nimit/services/astrology_service.dart:119"
+ ],
+ "Leo": [
+  "lib/nimit/services/astrology_service.dart:123"
+ ],
+ "Jul 23 – Aug 22": [
+  "lib/nimit/services/astrology_service.dart:125"
+ ],
+ "Confident, warm and creative. You shine when you express your true self.": [
+  "lib/nimit/services/astrology_service.dart:129"
+ ],
+ "Confident": [
+  "lib/nimit/services/astrology_service.dart:130"
+ ],
+ "Generous": [
+  "lib/nimit/services/astrology_service.dart:130"
+ ],
+ "Creative": [
+  "lib/nimit/services/astrology_service.dart:130"
+ ],
+ "Warm": [
+  "lib/nimit/services/astrology_service.dart:130"
+ ],
+ "Virgo": [
+  "lib/nimit/services/astrology_service.dart:134"
+ ],
+ "Aug 23 – Sep 22": [
+  "lib/nimit/services/astrology_service.dart:136"
+ ],
+ "Thoughtful, precise and helpful. You find meaning in improving things and serving others.": [
+  "lib/nimit/services/astrology_service.dart:140"
+ ],
+ "Analytical": [
+  "lib/nimit/services/astrology_service.dart:141"
+ ],
+ "Helpful": [
+  "lib/nimit/services/astrology_service.dart:141"
+ ],
+ "Precise": [
+  "lib/nimit/services/astrology_service.dart:141"
+ ],
+ "Modest": [
+  "lib/nimit/services/astrology_service.dart:141"
+ ],
+ "Libra": [
+  "lib/nimit/services/astrology_service.dart:145"
+ ],
+ "Sep 23 – Oct 22": [
+  "lib/nimit/services/astrology_service.dart:147"
+ ],
+ "Gracious, fair and harmonious. You seek balance, beauty and meaningful partnership.": [
+  "lib/nimit/services/astrology_service.dart:151"
+ ],
+ "Diplomatic": [
+  "lib/nimit/services/astrology_service.dart:152"
+ ],
+ "Charming": [
+  "lib/nimit/services/astrology_service.dart:152"
+ ],
+ "Fair": [
+  "lib/nimit/services/astrology_service.dart:152"
+ ],
+ "Artistic": [
+  "lib/nimit/services/astrology_service.dart:152"
+ ],
+ "Scorpio": [
+  "lib/nimit/services/astrology_service.dart:156"
+ ],
+ "Oct 23 – Nov 21": [
+  "lib/nimit/services/astrology_service.dart:158"
+ ],
+ "Pluto & Mars": [
+  "lib/nimit/services/astrology_service.dart:161"
+ ],
+ "Intense, perceptive and devoted. You go deep and transform whatever you touch.": [
+  "lib/nimit/services/astrology_service.dart:162"
+ ],
+ "Passionate": [
+  "lib/nimit/services/astrology_service.dart:163"
+ ],
+ "Perceptive": [
+  "lib/nimit/services/astrology_service.dart:163"
+ ],
+ "Resilient": [
+  "lib/nimit/services/astrology_service.dart:163"
+ ],
+ "Sagittarius": [
+  "lib/nimit/services/astrology_service.dart:167"
+ ],
+ "Nov 22 – Dec 21": [
+  "lib/nimit/services/astrology_service.dart:169"
+ ],
+ "Adventurous, honest and optimistic. You are always reaching for a wider horizon.": [
+  "lib/nimit/services/astrology_service.dart:173"
+ ],
+ "Adventurous": [
+  "lib/nimit/services/astrology_service.dart:174"
+ ],
+ "Optimistic": [
+  "lib/nimit/services/astrology_service.dart:174"
+ ],
+ "Honest": [
+  "lib/nimit/services/astrology_service.dart:174"
+ ],
+ "Free": [
+  "lib/nimit/services/astrology_service.dart:174"
+ ],
+ "Capricorn": [
+  "lib/nimit/services/astrology_service.dart:178"
+ ],
+ "Dec 22 – Jan 19": [
+  "lib/nimit/services/astrology_service.dart:180"
+ ],
+ "Ambitious, disciplined and wise. You climb patiently and build a lasting legacy.": [
+  "lib/nimit/services/astrology_service.dart:184"
+ ],
+ "Ambitious": [
+  "lib/nimit/services/astrology_service.dart:185"
+ ],
+ "Disciplined": [
+  "lib/nimit/services/astrology_service.dart:185"
+ ],
+ "Responsible": [
+  "lib/nimit/services/astrology_service.dart:185"
+ ],
+ "Wise": [
+  "lib/nimit/services/astrology_service.dart:185"
+ ],
+ "Aquarius": [
+  "lib/nimit/services/astrology_service.dart:189"
+ ],
+ "Jan 20 – Feb 18": [
+  "lib/nimit/services/astrology_service.dart:191"
+ ],
+ "Uranus & Saturn": [
+  "lib/nimit/services/astrology_service.dart:194"
+ ],
+ "Original, humane and forward-thinking. You see the future and care about the collective.": [
+  "lib/nimit/services/astrology_service.dart:195"
+ ],
+ "Inventive": [
+  "lib/nimit/services/astrology_service.dart:196"
+ ],
+ "Independent": [
+  "lib/nimit/services/astrology_service.dart:196"
+ ],
+ "Humanitarian": [
+  "lib/nimit/services/astrology_service.dart:196"
+ ],
+ "Pisces": [
+  "lib/nimit/services/astrology_service.dart:200"
+ ],
+ "Feb 19 – Mar 20": [
+  "lib/nimit/services/astrology_service.dart:202"
+ ],
+ "Neptune & Jupiter": [
   "lib/nimit/services/astrology_service.dart:205"
  ],
- "Love & Relationships": [
+ "Compassionate, dreamy and artistic. You feel deeply and sense what others cannot.": [
   "lib/nimit/services/astrology_service.dart:206"
  ],
- "Drive & Courage": [
+ "Compassionate": [
   "lib/nimit/services/astrology_service.dart:207"
  ],
- "Growth & Fortune": [
-  "lib/nimit/services/astrology_service.dart:208"
+ "Imaginative": [
+  "lib/nimit/services/astrology_service.dart:207"
  ],
- "Discipline & Lessons": [
-  "lib/nimit/services/astrology_service.dart:209"
+ "Gentle": [
+  "lib/nimit/services/astrology_service.dart:207"
  ],
- "self, image and new beginnings": [
+ "Spiritual": [
+  "lib/nimit/services/astrology_service.dart:207"
+ ],
+ "Creativity & Identity": [
+  "lib/nimit/services/astrology_service.dart:212"
+ ],
+ "Emotional Stability": [
   "lib/nimit/services/astrology_service.dart:213"
  ],
- "money, values and self-worth": [
+ "Intuition & Communication": [
   "lib/nimit/services/astrology_service.dart:214"
  ],
- "communication, learning and short trips": [
+ "Love & Relationships": [
   "lib/nimit/services/astrology_service.dart:215"
  ],
- "home, family and roots": [
+ "Drive & Courage": [
   "lib/nimit/services/astrology_service.dart:216"
  ],
- "romance, creativity and joy": [
+ "Growth & Fortune": [
   "lib/nimit/services/astrology_service.dart:217"
  ],
- "health, work and daily routines": [
+ "Discipline & Lessons": [
   "lib/nimit/services/astrology_service.dart:218"
  ],
- "partnerships and close relationships": [
-  "lib/nimit/services/astrology_service.dart:219"
- ],
- "shared resources, intimacy and transformation": [
-  "lib/nimit/services/astrology_service.dart:220"
- ],
- "travel, study and higher meaning": [
-  "lib/nimit/services/astrology_service.dart:221"
- ],
- "career, reputation and ambitions": [
+ "self, image and new beginnings": [
   "lib/nimit/services/astrology_service.dart:222"
  ],
- "friends, community and future hopes": [
+ "money, values and self-worth": [
   "lib/nimit/services/astrology_service.dart:223"
  ],
- "rest, reflection and the inner life": [
+ "communication, learning and short trips": [
   "lib/nimit/services/astrology_service.dart:224"
  ],
- "Conjunction": [
-  "lib/nimit/services/astrology_service.dart:441"
+ "home, family and roots": [
+  "lib/nimit/services/astrology_service.dart:225"
  ],
- "Sextile": [
-  "lib/nimit/services/astrology_service.dart:442"
+ "romance, creativity and joy": [
+  "lib/nimit/services/astrology_service.dart:226"
  ],
- "Square": [
-  "lib/nimit/services/astrology_service.dart:443"
+ "health, work and daily routines": [
+  "lib/nimit/services/astrology_service.dart:227"
  ],
- "Trine": [
-  "lib/nimit/services/astrology_service.dart:444"
+ "partnerships and close relationships": [
+  "lib/nimit/services/astrology_service.dart:228"
  ],
- "Opposition": [
-  "lib/nimit/services/astrology_service.dart:445",
-  "lib/nimit/services/iching_service.dart:379"
+ "shared resources, intimacy and transformation": [
+  "lib/nimit/services/astrology_service.dart:229"
+ ],
+ "travel, study and higher meaning": [
+  "lib/nimit/services/astrology_service.dart:230"
+ ],
+ "career, reputation and ambitions": [
+  "lib/nimit/services/astrology_service.dart:231"
+ ],
+ "friends, community and future hopes": [
+  "lib/nimit/services/astrology_service.dart:232"
+ ],
+ "rest, reflection and the inner life": [
+  "lib/nimit/services/astrology_service.dart:233"
  ],
  "{}th": [
-  "lib/nimit/services/astrology_service.dart:472",
-  "lib/nimit/services/astrology_service.dart:477"
+  "lib/nimit/services/astrology_service.dart:513",
+  "lib/nimit/services/astrology_service.dart:518"
  ],
  "{}st": [
-  "lib/nimit/services/astrology_service.dart:474"
+  "lib/nimit/services/astrology_service.dart:515"
  ],
  "{}nd": [
-  "lib/nimit/services/astrology_service.dart:475"
+  "lib/nimit/services/astrology_service.dart:516"
  ],
  "{}rd": [
-  "lib/nimit/services/astrology_service.dart:476"
+  "lib/nimit/services/astrology_service.dart:517"
  ],
  "peers, independence and self-belief": [
   "lib/nimit/services/bazi_reading.dart:9"
@@ -3395,7 +4446,8 @@
   "lib/nimit/services/bazi_reading.dart:150"
  ],
  "This year": [
-  "lib/nimit/services/bazi_reading.dart:155"
+  "lib/nimit/services/bazi_reading.dart:155",
+  "lib/nimit/widgets/bazi_views.dart:308"
  ],
  "This decade": [
   "lib/nimit/services/bazi_reading.dart:155"
@@ -3515,34 +4567,37 @@
   "lib/nimit/services/bazi_reading.dart:312"
  ],
  "Keep a low profile, avoid big gambles and wear red for protection.": [
-  "lib/nimit/services/bazi_reading.dart:313"
+  "lib/nimit/services/bazi_reading.dart:317"
+ ],
+ "Keep a low profile and avoid big gambles.": [
+  "lib/nimit/services/bazi_reading.dart:318"
  ],
  "Lean into {}: {} Colours: {}; direction: {}.": [
-  "lib/nimit/services/bazi_reading.dart:330"
+  "lib/nimit/services/bazi_reading.dart:335"
  ],
  "Balance with {}: wear {}, face {} when you work, and {}": [
-  "lib/nimit/services/bazi_reading.dart:338"
+  "lib/nimit/services/bazi_reading.dart:343"
  ],
  "learn, plan and grow something new; time with plants and nature helps.": [
-  "lib/nimit/services/bazi_reading.dart:351"
+  "lib/nimit/services/bazi_reading.dart:356"
  ],
  "be visible, network, present and share your ideas; seek warmth and light.": [
-  "lib/nimit/services/bazi_reading.dart:353"
+  "lib/nimit/services/bazi_reading.dart:358"
  ],
  "build routines, invest in property or savings, and keep commitments.": [
-  "lib/nimit/services/bazi_reading.dart:355"
+  "lib/nimit/services/bazi_reading.dart:360"
  ],
  "organise, refine your skills, set clear rules and finish what you start.": [
-  "lib/nimit/services/bazi_reading.dart:357"
+  "lib/nimit/services/bazi_reading.dart:362"
  ],
  "travel, research and communicate; rest well and stay flexible.": [
-  "lib/nimit/services/bazi_reading.dart:359"
+  "lib/nimit/services/bazi_reading.dart:364"
  ],
  "{} ({}: {}) is favourable for you. It {}.": [
-  "lib/nimit/services/bazi_reading.dart:367"
+  "lib/nimit/services/bazi_reading.dart:372"
  ],
  "{} ({}: {}) is not one your chart needs. It {}, so pace yourself.": [
-  "lib/nimit/services/bazi_reading.dart:368"
+  "lib/nimit/services/bazi_reading.dart:373"
  ],
  "Wood": [
   "lib/nimit/services/bazi_service.dart:11"
@@ -3625,9 +4680,6 @@
  "Wealth": [
   "lib/nimit/services/bazi_service.dart:80",
   "lib/nimit/services/bazi_service.dart:88"
- ],
- "Power": [
-  "lib/nimit/services/bazi_service.dart:81"
  ],
  "friends, peers and self-reliance": [
   "lib/nimit/services/bazi_service.dart:85"
@@ -3761,32 +4813,681 @@
  "Year": [
   "lib/nimit/services/bazi_service.dart:277",
   "lib/nimit/services/bazi_service.dart:278",
-  "lib/nimit/services/bazi_service.dart:414",
-  "lib/nimit/services/bazi_service.dart:427",
-  "lib/nimit/widgets/bazi_views.dart:78"
+  "lib/nimit/services/bazi_service.dart:430",
+  "lib/nimit/services/bazi_service.dart:443",
+  "lib/nimit/widgets/bazi_views.dart:151",
+  "lib/nimit/widgets/bazi_views.dart:1186"
  ],
  "Month": [
   "lib/nimit/services/bazi_service.dart:277",
   "lib/nimit/services/bazi_service.dart:278",
   "lib/nimit/services/bazi_service.dart:315",
-  "lib/nimit/services/bazi_service.dart:413",
-  "lib/nimit/widgets/bazi_views.dart:76"
+  "lib/nimit/services/bazi_service.dart:429",
+  "lib/nimit/widgets/bazi_views.dart:149",
+  "lib/nimit/widgets/bazi_views.dart:1187"
  ],
  "Day": [
   "lib/nimit/services/bazi_service.dart:277",
   "lib/nimit/services/bazi_service.dart:278",
-  "lib/nimit/services/bazi_service.dart:422",
-  "lib/nimit/widgets/bazi_views.dart:74",
-  "lib/nimit/widgets/bazi_views.dart:868"
+  "lib/nimit/services/bazi_service.dart:438",
+  "lib/nimit/widgets/bazi_views.dart:147",
+  "lib/nimit/widgets/bazi_views.dart:1188",
+  "lib/nimit/widgets/bazi_views.dart:1389"
  ],
  "Hour": [
   "lib/nimit/services/bazi_service.dart:277",
   "lib/nimit/services/bazi_service.dart:278",
-  "lib/nimit/services/bazi_service.dart:484",
-  "lib/nimit/widgets/bazi_views.dart:72"
+  "lib/nimit/services/bazi_service.dart:500",
+  "lib/nimit/widgets/bazi_views.dart:145",
+  "lib/nimit/widgets/bazi_views.dart:1189"
  ],
  "Luck": [
-  "lib/nimit/services/bazi_service.dart:453"
+  "lib/nimit/services/bazi_service.dart:469"
+ ],
+ "This year opens a new nine-year cycle. What you start now sets the tone for years to come, so choose your direction with care and act on it. Independence and courage are rewarded.": [
+  "lib/nimit/services/cycle_insights.dart:48"
+ ],
+ "Launch the project, business or study you have been putting off": [
+  "lib/nimit/services/cycle_insights.dart:50"
+ ],
+ "Set clear goals for the next nine years": [
+  "lib/nimit/services/cycle_insights.dart:51"
+ ],
+ "Make decisions on your own and trust your judgement": [
+  "lib/nimit/services/cycle_insights.dart:52"
+ ],
+ "Waiting for perfect conditions before you begin": [
+  "lib/nimit/services/cycle_insights.dart:55"
+ ],
+ "Clinging to people or habits you have outgrown": [
+  "lib/nimit/services/cycle_insights.dart:56"
+ ],
+ "Impatience and pushing others aside": [
+  "lib/nimit/services/cycle_insights.dart:57"
+ ],
+ "A good year to meet someone new or to bring fresh energy into a relationship. Keep your independence while you stay open.": [
+  "lib/nimit/services/cycle_insights.dart:60"
+ ],
+ "Ideal for a new job, promotion or venture. Take the lead and pitch your ideas; spending to start something is worthwhile if it is planned.": [
+  "lib/nimit/services/cycle_insights.dart:62"
+ ],
+ "Energy runs high. Start a new exercise routine and channel restlessness into movement.": [
+  "lib/nimit/services/cycle_insights.dart:64"
+ ],
+ "I begin with courage and trust the path I choose.": [
+  "lib/nimit/services/cycle_insights.dart:65"
+ ],
+ "Last year you planted seeds; this year they grow quietly beneath the surface. Progress is slower and comes through patience, cooperation and attention to detail.": [
+  "lib/nimit/services/cycle_insights.dart:69"
+ ],
+ "Build partnerships and work closely with others": [
+  "lib/nimit/services/cycle_insights.dart:71"
+ ],
+ "Listen more and use tact in difficult conversations": [
+  "lib/nimit/services/cycle_insights.dart:72"
+ ],
+ "Polish the details of what you started last year": [
+  "lib/nimit/services/cycle_insights.dart:73"
+ ],
+ "Forcing results before they are ready": [
+  "lib/nimit/services/cycle_insights.dart:76"
+ ],
+ "Taking criticism too personally": [
+  "lib/nimit/services/cycle_insights.dart:77"
+ ],
+ "Giving in just to avoid conflict": [
+  "lib/nimit/services/cycle_insights.dart:78"
+ ],
+ "A strong year for romance, commitment and deepening bonds. Small gestures and honest feelings matter more than grand plans.": [
+  "lib/nimit/services/cycle_insights.dart:81"
+ ],
+ "Teamwork and diplomacy bring results. Support roles and collaborations pay off; keep money steady and avoid big risks.": [
+  "lib/nimit/services/cycle_insights.dart:83"
+ ],
+ "You may feel more sensitive than usual. Protect your sleep and calm, and choose gentle activities such as walking or yoga.": [
+  "lib/nimit/services/cycle_insights.dart:85"
+ ],
+ "I trust divine timing and grow through patience.": [
+  "lib/nimit/services/cycle_insights.dart:86"
+ ],
+ "Your growth becomes visible and joyful. This year is for self-expression, creativity and connection. Share your ideas and enjoy what you have built.": [
+  "lib/nimit/services/cycle_insights.dart:90"
+ ],
+ "Write, speak, create or perform": [
+  "lib/nimit/services/cycle_insights.dart:92"
+ ],
+ "Widen your circle and say yes to invitations": [
+  "lib/nimit/services/cycle_insights.dart:93"
+ ],
+ "Celebrate your progress and enjoy life": [
+  "lib/nimit/services/cycle_insights.dart:94"
+ ],
+ "Scattering your energy across too many things": [
+  "lib/nimit/services/cycle_insights.dart:97"
+ ],
+ "Overspending on pleasure": [
+  "lib/nimit/services/cycle_insights.dart:98"
+ ],
+ "Gossip and careless words": [
+  "lib/nimit/services/cycle_insights.dart:99"
+ ],
+ "Social and flirtatious. Romance can bloom from friendship, and laughter keeps relationships light.": [
+  "lib/nimit/services/cycle_insights.dart:102"
+ ],
+ "Creative, communication and marketing work shines. Promote yourself, but keep a budget so fun does not become debt.": [
+  "lib/nimit/services/cycle_insights.dart:104"
+ ],
+ "Good health overall. Watch indulgence in food and late nights, and let creativity relieve stress.": [
+  "lib/nimit/services/cycle_insights.dart:106"
+ ],
+ "I express my true self with joy.": [
+  "lib/nimit/services/cycle_insights.dart:107"
+ ],
+ "Time to roll up your sleeves. This is a year of work, order and building solid foundations. Effort now creates security that lasts.": [
+  "lib/nimit/services/cycle_insights.dart:111"
+ ],
+ "Organise your finances, home and schedule": [
+  "lib/nimit/services/cycle_insights.dart:113"
+ ],
+ "Commit to steady work and long-term plans": [
+  "lib/nimit/services/cycle_insights.dart:114"
+ ],
+ "Learn practical skills and finish what you started": [
+  "lib/nimit/services/cycle_insights.dart:115"
+ ],
+ "Rigidity and resisting needed change": [
+  "lib/nimit/services/cycle_insights.dart:118"
+ ],
+ "Overwork that leads to burnout": [
+  "lib/nimit/services/cycle_insights.dart:119"
+ ],
+ "Shortcuts that weaken what you are building": [
+  "lib/nimit/services/cycle_insights.dart:120"
+ ],
+ "Steady and practical. Show love through loyalty and dependable support; good for planning a shared future.": [
+  "lib/nimit/services/cycle_insights.dart:123"
+ ],
+ "Hard work is noticed. Build systems, save money and invest for the long term rather than gambling.": [
+  "lib/nimit/services/cycle_insights.dart:125"
+ ],
+ "Your body needs care. Keep regular routines, watch your back and joints, and make time to rest.": [
+  "lib/nimit/services/cycle_insights.dart:127"
+ ],
+ "Step by step, I build a life that lasts.": [
+  "lib/nimit/services/cycle_insights.dart:128"
+ ],
+ "The midpoint of your cycle brings change, movement and freedom. Expect the unexpected, and be ready to adapt and explore new paths.": [
+  "lib/nimit/services/cycle_insights.dart:132"
+ ],
+ "Travel, learn and meet new people": [
+  "lib/nimit/services/cycle_insights.dart:134"
+ ],
+ "Make the changes you have been considering": [
+  "lib/nimit/services/cycle_insights.dart:135"
+ ],
+ "Stay flexible and open to surprises": [
+  "lib/nimit/services/cycle_insights.dart:136"
+ ],
+ "Restless, impulsive decisions": [
+  "lib/nimit/services/cycle_insights.dart:139"
+ ],
+ "Excess in food, drink or spending": [
+  "lib/nimit/services/cycle_insights.dart:140"
+ ],
+ "Abandoning commitments when they get dull": [
+  "lib/nimit/services/cycle_insights.dart:141"
+ ],
+ "Exciting and unpredictable. New romance may come quickly; existing couples should bring adventure into the relationship.": [
+  "lib/nimit/services/cycle_insights.dart:144"
+ ],
+ "Good for a career change, sales or travel-related work. Income may go up and down, so keep savings ready.": [
+  "lib/nimit/services/cycle_insights.dart:146"
+ ],
+ "Restlessness can wear on the nerves. Keep active, stay grounded and avoid overindulgence.": [
+  "lib/nimit/services/cycle_insights.dart:148"
+ ],
+ "I welcome change and grow with every new experience.": [
+  "lib/nimit/services/cycle_insights.dart:149"
+ ],
+ "Home, family and responsibility take centre stage. This is a year of love, service and making things right with the people who matter most.": [
+  "lib/nimit/services/cycle_insights.dart:153"
+ ],
+ "Spend quality time with family and loved ones": [
+  "lib/nimit/services/cycle_insights.dart:155"
+ ],
+ "Improve or beautify your home": [
+  "lib/nimit/services/cycle_insights.dart:156"
+ ],
+ "Help your community and those who need you": [
+  "lib/nimit/services/cycle_insights.dart:157"
+ ],
+ "Taking on everyone else's problems": [
+  "lib/nimit/services/cycle_insights.dart:160"
+ ],
+ "Perfectionism and trying to control others": [
+  "lib/nimit/services/cycle_insights.dart:161"
+ ],
+ "Neglecting your own needs": [
+  "lib/nimit/services/cycle_insights.dart:162"
+ ],
+ "A favoured year for commitment, marriage and family. Healing old hurts in a relationship is possible.": [
+  "lib/nimit/services/cycle_insights.dart:165"
+ ],
+ "Service, teaching, care and design work thrive. Money comes steadily through responsibility; budget for home and family costs.": [
+  "lib/nimit/services/cycle_insights.dart:167"
+ ],
+ "You may feel tired from caring for others. Set boundaries and look after your own heart and body.": [
+  "lib/nimit/services/cycle_insights.dart:169"
+ ],
+ "I give love freely and receive it with an open heart.": [
+  "lib/nimit/services/cycle_insights.dart:170"
+ ],
+ "A sabbatical year for the soul. Step back from the rush to study, reflect and deepen your understanding of yourself and life. Inner growth matters more than outer success.": [
+  "lib/nimit/services/cycle_insights.dart:174"
+ ],
+ "Study, research or deepen a skill": [
+  "lib/nimit/services/cycle_insights.dart:176"
+ ],
+ "Spend time alone in nature, meditation or prayer": [
+  "lib/nimit/services/cycle_insights.dart:177"
+ ],
+ "Trust your intuition": [
+  "lib/nimit/services/cycle_insights.dart:178"
+ ],
+ "Isolation and pushing people away": [
+  "lib/nimit/services/cycle_insights.dart:181"
+ ],
+ "Overthinking and cynicism": [
+  "lib/nimit/services/cycle_insights.dart:182"
+ ],
+ "Forcing worldly results": [
+  "lib/nimit/services/cycle_insights.dart:183"
+ ],
+ "Quieter and more reflective. You need space and honest, deep conversation; patient partners are a gift.": [
+  "lib/nimit/services/cycle_insights.dart:186"
+ ],
+ "Specialise, research and refine rather than expand. Avoid risky investments and big financial moves.": [
+  "lib/nimit/services/cycle_insights.dart:188"
+ ],
+ "Rest is medicine this year. Restore your energy with sleep, quiet and spiritual practice.": [
+  "lib/nimit/services/cycle_insights.dart:190"
+ ],
+ "In stillness, I find my wisdom.": [
+  "lib/nimit/services/cycle_insights.dart:191"
+ ],
+ "Harvest time. The effort of past years can bring recognition, authority and financial reward. Think big and step into your power.": [
+  "lib/nimit/services/cycle_insights.dart:195"
+ ],
+ "Go after promotion, investment or business growth": [
+  "lib/nimit/services/cycle_insights.dart:197"
+ ],
+ "Take charge and make confident decisions": [
+  "lib/nimit/services/cycle_insights.dart:198"
+ ],
+ "Manage money wisely and plan for abundance": [
+  "lib/nimit/services/cycle_insights.dart:199"
+ ],
+ "Greed or ruthlessness": [
+  "lib/nimit/services/cycle_insights.dart:202"
+ ],
+ "Burnout from chasing success": [
+  "lib/nimit/services/cycle_insights.dart:203"
+ ],
+ "Ignoring relationships for work": [
+  "lib/nimit/services/cycle_insights.dart:204"
+ ],
+ "Partnerships with shared goals thrive. Balance ambition with time and attention for the people you love.": [
+  "lib/nimit/services/cycle_insights.dart:207"
+ ],
+ "One of the strongest years for career and money. Negotiate, invest and expand, while keeping your dealings honest.": [
+  "lib/nimit/services/cycle_insights.dart:209"
+ ],
+ "Pressure can build up. Manage stress, keep exercising and do not trade your health for wealth.": [
+  "lib/nimit/services/cycle_insights.dart:211"
+ ],
+ "I welcome abundance and use my power wisely.": [
+  "lib/nimit/services/cycle_insights.dart:212"
+ ],
+ "The end of your nine-year cycle. Complete, release and forgive so you can enter the new cycle lightly. Endings this year make room for what comes next.": [
+  "lib/nimit/services/cycle_insights.dart:216"
+ ],
+ "Finish unfinished business": [
+  "lib/nimit/services/cycle_insights.dart:218"
+ ],
+ "Clear out clutter, old habits and grudges": [
+  "lib/nimit/services/cycle_insights.dart:219"
+ ],
+ "Give back through kindness and service": [
+  "lib/nimit/services/cycle_insights.dart:220"
+ ],
+ "Starting big new ventures too early": [
+  "lib/nimit/services/cycle_insights.dart:223"
+ ],
+ "Holding on to what is already over": [
+  "lib/nimit/services/cycle_insights.dart:224"
+ ],
+ "Sadness or loneliness taking over": [
+  "lib/nimit/services/cycle_insights.dart:225"
+ ],
+ "Relationships are tested. Some deepen through compassion; others may end. Let go with grace.": [
+  "lib/nimit/services/cycle_insights.dart:228"
+ ],
+ "Wrap up projects and tie loose ends. Hold off on major launches until next year; settle debts.": [
+  "lib/nimit/services/cycle_insights.dart:230"
+ ],
+ "Emotions can run deep. Allow grief and release, and be gentle with yourself.": [
+  "lib/nimit/services/cycle_insights.dart:232"
+ ],
+ "I release the past with gratitude and make room for the new.": [
+  "lib/nimit/services/cycle_insights.dart:234"
+ ],
+ "A month of fresh starts within your year. Act on new ideas and take the first step without waiting for permission.": [
+  "lib/nimit/services/cycle_insights.dart:241"
+ ],
+ "Start one important task or habit": [
+  "lib/nimit/services/cycle_insights.dart:243"
+ ],
+ "Speak up for what you want": [
+  "lib/nimit/services/cycle_insights.dart:244"
+ ],
+ "Hesitation and self-doubt": [
+  "lib/nimit/services/cycle_insights.dart:246"
+ ],
+ "Being too headstrong with others": [
+  "lib/nimit/services/cycle_insights.dart:246"
+ ],
+ "Take the initiative: plan a date, reach out or start an honest conversation.": [
+  "lib/nimit/services/cycle_insights.dart:248"
+ ],
+ "Pitch ideas, apply for opportunities and begin new projects.": [
+  "lib/nimit/services/cycle_insights.dart:249"
+ ],
+ "Channel your extra energy into a new exercise routine this month.": [
+  "lib/nimit/services/cycle_insights.dart:251"
+ ],
+ "This month, I take the first step.": [
+  "lib/nimit/services/cycle_insights.dart:252"
+ ],
+ "A slower, gentler month. Cooperate, listen and let things develop at their own pace.": [
+  "lib/nimit/services/cycle_insights.dart:256"
+ ],
+ "Work with others and share credit": [
+  "lib/nimit/services/cycle_insights.dart:258"
+ ],
+ "Pay attention to details and feelings": [
+  "lib/nimit/services/cycle_insights.dart:259"
+ ],
+ "Rushing decisions": [
+  "lib/nimit/services/cycle_insights.dart:261"
+ ],
+ "Hiding your needs to keep the peace": [
+  "lib/nimit/services/cycle_insights.dart:261"
+ ],
+ "A tender month for closeness. Listen deeply and show appreciation.": [
+  "lib/nimit/services/cycle_insights.dart:263"
+ ],
+ "Teamwork and negotiation go well. Be patient with slow progress.": [
+  "lib/nimit/services/cycle_insights.dart:264"
+ ],
+ "Feelings run deeper this month. Make time for calm and enough sleep.": [
+  "lib/nimit/services/cycle_insights.dart:266"
+ ],
+ "This month, I move with patience and grace.": [
+  "lib/nimit/services/cycle_insights.dart:267"
+ ],
+ "A lively, social month. Express yourself, create and enjoy the company of others.": [
+  "lib/nimit/services/cycle_insights.dart:271"
+ ],
+ "Share your ideas, writing or art": [
+  "lib/nimit/services/cycle_insights.dart:272"
+ ],
+ "Meet friends and network": [
+  "lib/nimit/services/cycle_insights.dart:272"
+ ],
+ "Scattering your focus": [
+  "lib/nimit/services/cycle_insights.dart:273"
+ ],
+ "Overspending on fun": [
+  "lib/nimit/services/cycle_insights.dart:273"
+ ],
+ "Playful and romantic. Laughter and shared fun bring you closer this month.": [
+  "lib/nimit/services/cycle_insights.dart:275"
+ ],
+ "Good for presentations, marketing and creative work this month.": [
+  "lib/nimit/services/cycle_insights.dart:276"
+ ],
+ "Enjoy yourself, but go easy on late nights and treats.": [
+  "lib/nimit/services/cycle_insights.dart:277"
+ ],
+ "This month, I share my light with joy.": [
+  "lib/nimit/services/cycle_insights.dart:278"
+ ],
+ "A practical, hard-working month. Get organised and make solid progress on your plans.": [
+  "lib/nimit/services/cycle_insights.dart:282"
+ ],
+ "Plan, organise and clear your backlog": [
+  "lib/nimit/services/cycle_insights.dart:284"
+ ],
+ "Review your budget and paperwork": [
+  "lib/nimit/services/cycle_insights.dart:285"
+ ],
+ "Working without breaks": [
+  "lib/nimit/services/cycle_insights.dart:287"
+ ],
+ "Show love through reliability and practical help this month.": [
+  "lib/nimit/services/cycle_insights.dart:288"
+ ],
+ "Steady effort brings results. Focus on systems and deadlines.": [
+  "lib/nimit/services/cycle_insights.dart:289"
+ ],
+ "Keep a regular routine and give your body proper rest.": [
+  "lib/nimit/services/cycle_insights.dart:290"
+ ],
+ "This month, I build with focus and care.": [
+  "lib/nimit/services/cycle_insights.dart:291"
+ ],
+ "A month of change and movement. Expect surprises and stay open to new experiences.": [
+  "lib/nimit/services/cycle_insights.dart:295"
+ ],
+ "Travel or try something new": [
+  "lib/nimit/services/cycle_insights.dart:296"
+ ],
+ "Adapt quickly to changes": [
+  "lib/nimit/services/cycle_insights.dart:296"
+ ],
+ "Impulsive choices": [
+  "lib/nimit/services/cycle_insights.dart:297"
+ ],
+ "Neglecting your responsibilities": [
+  "lib/nimit/services/cycle_insights.dart:297"
+ ],
+ "Add adventure to your love life. Something new and exciting may appear.": [
+  "lib/nimit/services/cycle_insights.dart:299"
+ ],
+ "Good for sales, networking and change. Read contracts carefully.": [
+  "lib/nimit/services/cycle_insights.dart:300"
+ ],
+ "Stay active, but avoid excess and get enough rest this month.": [
+  "lib/nimit/services/cycle_insights.dart:302"
+ ],
+ "This month, I flow with change.": [
+  "lib/nimit/services/cycle_insights.dart:303"
+ ],
+ "A month centred on home, family and responsibility. Care for others and create harmony.": [
+  "lib/nimit/services/cycle_insights.dart:307"
+ ],
+ "Spend time with family and fix things at home": [
+  "lib/nimit/services/cycle_insights.dart:309"
+ ],
+ "Offer help where it is needed": [
+  "lib/nimit/services/cycle_insights.dart:310"
+ ],
+ "Taking on too much for others": [
+  "lib/nimit/services/cycle_insights.dart:312"
+ ],
+ "Being critical or controlling": [
+  "lib/nimit/services/cycle_insights.dart:312"
+ ],
+ "A warm month for commitment and family. Heal misunderstandings.": [
+  "lib/nimit/services/cycle_insights.dart:313"
+ ],
+ "Responsibilities increase. Service and teamwork bring rewards.": [
+  "lib/nimit/services/cycle_insights.dart:314"
+ ],
+ "Do not neglect yourself while caring for others this month.": [
+  "lib/nimit/services/cycle_insights.dart:315"
+ ],
+ "This month, I care for others and myself.": [
+  "lib/nimit/services/cycle_insights.dart:316"
+ ],
+ "A reflective month. Slow down, study and listen to your inner voice.": [
+  "lib/nimit/services/cycle_insights.dart:320"
+ ],
+ "Read, learn or research": [
+  "lib/nimit/services/cycle_insights.dart:322"
+ ],
+ "Spend quiet time alone or in nature": [
+  "lib/nimit/services/cycle_insights.dart:323"
+ ],
+ "Isolating yourself": [
+  "lib/nimit/services/cycle_insights.dart:325"
+ ],
+ "Overanalysing everything": [
+  "lib/nimit/services/cycle_insights.dart:325"
+ ],
+ "You may need space this month. Be honest about it and share your thoughts.": [
+  "lib/nimit/services/cycle_insights.dart:327"
+ ],
+ "Analyse, plan and refine. Avoid big financial decisions this month.": [
+  "lib/nimit/services/cycle_insights.dart:329"
+ ],
+ "Rest and recharge. Meditation and sleep are your best medicine.": [
+  "lib/nimit/services/cycle_insights.dart:331"
+ ],
+ "This month, I listen to my inner wisdom.": [
+  "lib/nimit/services/cycle_insights.dart:332"
+ ],
+ "A powerful month for achievement and money. Take charge and pursue your goals with confidence.": [
+  "lib/nimit/services/cycle_insights.dart:336"
+ ],
+ "Negotiate, invest or ask for a raise": [
+  "lib/nimit/services/cycle_insights.dart:338"
+ ],
+ "Make bold, well-planned decisions": [
+  "lib/nimit/services/cycle_insights.dart:339"
+ ],
+ "Being too controlling": [
+  "lib/nimit/services/cycle_insights.dart:341"
+ ],
+ "Letting work crowd out loved ones": [
+  "lib/nimit/services/cycle_insights.dart:341"
+ ],
+ "Share your goals with your partner and make time for each other this month.": [
+  "lib/nimit/services/cycle_insights.dart:343"
+ ],
+ "A strong month for career moves, deals and financial planning.": [
+  "lib/nimit/services/cycle_insights.dart:344"
+ ],
+ "Manage stress and keep balance between work and rest this month.": [
+  "lib/nimit/services/cycle_insights.dart:346"
+ ],
+ "This month, I step into my power.": [
+  "lib/nimit/services/cycle_insights.dart:347"
+ ],
+ "A month of completion. Finish tasks, let go of what no longer serves you and prepare for a new start.": [
+  "lib/nimit/services/cycle_insights.dart:351"
+ ],
+ "Complete unfinished tasks": [
+  "lib/nimit/services/cycle_insights.dart:352"
+ ],
+ "Declutter and forgive": [
+  "lib/nimit/services/cycle_insights.dart:352"
+ ],
+ "Starting major new projects": [
+  "lib/nimit/services/cycle_insights.dart:353"
+ ],
+ "Clinging to the past": [
+  "lib/nimit/services/cycle_insights.dart:353"
+ ],
+ "Let go of old hurts. Compassion and forgiveness heal relationships this month.": [
+  "lib/nimit/services/cycle_insights.dart:355"
+ ],
+ "Wrap up projects and clear your desk before the next cycle.": [
+  "lib/nimit/services/cycle_insights.dart:356"
+ ],
+ "Let your emotions flow and rest well; release brings relief.": [
+  "lib/nimit/services/cycle_insights.dart:357"
+ ],
+ "This month, I let go with gratitude.": [
+  "lib/nimit/services/cycle_insights.dart:358"
+ ],
+ "Make the first move; a sincere message goes a long way today.": [
+  "lib/nimit/services/cycle_insights.dart:364"
+ ],
+ "Start the hardest task first and make decisions with confidence.": [
+  "lib/nimit/services/cycle_insights.dart:365"
+ ],
+ "Use your energy: a brisk walk or workout clears the mind.": [
+  "lib/nimit/services/cycle_insights.dart:366"
+ ],
+ "Today, I lead with confidence.": [
+  "lib/nimit/services/cycle_insights.dart:367"
+ ],
+ "Listen closely and show appreciation to the people you love.": [
+  "lib/nimit/services/cycle_insights.dart:370"
+ ],
+ "Collaborate and be diplomatic; details matter today.": [
+  "lib/nimit/services/cycle_insights.dart:371"
+ ],
+ "Keep the day calm and drink plenty of water.": [
+  "lib/nimit/services/cycle_insights.dart:372"
+ ],
+ "Today, I choose harmony.": [
+  "lib/nimit/services/cycle_insights.dart:373"
+ ],
+ "Share a laugh and say what you feel with warmth.": [
+  "lib/nimit/services/cycle_insights.dart:376"
+ ],
+ "Communicate, present and brainstorm; your words carry weight.": [
+  "lib/nimit/services/cycle_insights.dart:377"
+ ],
+ "Do something creative to lift your mood.": [
+  "lib/nimit/services/cycle_insights.dart:378"
+ ],
+ "Today, I express myself freely.": [
+  "lib/nimit/services/cycle_insights.dart:379"
+ ],
+ "Show love through practical help and keeping your word.": [
+  "lib/nimit/services/cycle_insights.dart:382"
+ ],
+ "Organise, plan and work through your to-do list.": [
+  "lib/nimit/services/cycle_insights.dart:383"
+ ],
+ "Stick to routine meals and stretch your body.": [
+  "lib/nimit/services/cycle_insights.dart:384"
+ ],
+ "Today, I build something solid.": [
+  "lib/nimit/services/cycle_insights.dart:385"
+ ],
+ "Do something spontaneous together and keep it light.": [
+  "lib/nimit/services/cycle_insights.dart:388"
+ ],
+ "Stay flexible; plans may change, so adapt quickly.": [
+  "lib/nimit/services/cycle_insights.dart:389"
+ ],
+ "Move your body, but avoid excess and haste.": [
+  "lib/nimit/services/cycle_insights.dart:390"
+ ],
+ "Today, I embrace the unexpected.": [
+  "lib/nimit/services/cycle_insights.dart:391"
+ ],
+ "Spend time with family and offer care where it is needed.": [
+  "lib/nimit/services/cycle_insights.dart:394"
+ ],
+ "Help colleagues and handle responsibilities with care.": [
+  "lib/nimit/services/cycle_insights.dart:395"
+ ],
+ "Nourish yourself with good food and a tidy space.": [
+  "lib/nimit/services/cycle_insights.dart:396"
+ ],
+ "Today, I give and receive love.": [
+  "lib/nimit/services/cycle_insights.dart:397"
+ ],
+ "Give yourself and others a little space; have one deep conversation.": [
+  "lib/nimit/services/cycle_insights.dart:401"
+ ],
+ "Research, analyse and think things through before acting.": [
+  "lib/nimit/services/cycle_insights.dart:402"
+ ],
+ "Take quiet time alone; rest and meditate.": [
+  "lib/nimit/services/cycle_insights.dart:403"
+ ],
+ "Today, I trust my inner voice.": [
+  "lib/nimit/services/cycle_insights.dart:404"
+ ],
+ "Be generous and make time for loved ones despite a busy day.": [
+  "lib/nimit/services/cycle_insights.dart:407"
+ ],
+ "Handle money matters, negotiate and make big decisions.": [
+  "lib/nimit/services/cycle_insights.dart:408"
+ ],
+ "Watch your stress level and take short breaks.": [
+  "lib/nimit/services/cycle_insights.dart:409"
+ ],
+ "Today, I act with power and integrity.": [
+  "lib/nimit/services/cycle_insights.dart:410"
+ ],
+ "Forgive, let go of small hurts and show kindness.": [
+  "lib/nimit/services/cycle_insights.dart:413"
+ ],
+ "Finish and tidy up tasks rather than starting new ones.": [
+  "lib/nimit/services/cycle_insights.dart:414"
+ ],
+ "Release tension through rest, stretching or a good cry.": [
+  "lib/nimit/services/cycle_insights.dart:415"
+ ],
+ "Today, I let go of what no longer serves me.": [
+  "lib/nimit/services/cycle_insights.dart:416"
  ],
  "New Beginnings": [
   "lib/nimit/services/guidance_service.dart:63"
@@ -4884,9 +6585,6 @@
  "Paying attention to small details and feelings": [
   "lib/nimit/services/karmic_content.dart:76"
  ],
- "Impatience when things move slowly": [
-  "lib/nimit/services/karmic_content.dart:79"
- ],
  "Missing the emotional undercurrent in a room": [
   "lib/nimit/services/karmic_content.dart:80"
  ],
@@ -5557,35 +7255,65 @@
  "A holy day. Keep the precepts, give alms and spend time in quiet reflection.": [
   "lib/nimit/services/khmer_calendar_service.dart:390"
  ],
+ "Happiness": [
+  "lib/nimit/services/khmer_day_omen_service.dart:7"
+ ],
+ "A peaceful, happy day. Good for family matters, moving house, weddings and meeting people.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:10"
+ ],
+ "A day of hazards. Avoid travel, risky work and big decisions; take extra care.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:16"
+ ],
+ "A day of gain. Good for business, trading, asking for money or a raise, and opening a shop.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:22"
+ ],
+ "Authority": [
+  "lib/nimit/services/khmer_day_omen_service.dart:25"
+ ],
+ "A day of power and success. Good for starting work, signing papers, exams and asking favours of superiors.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:28"
+ ],
+ "Misfortune": [
+  "lib/nimit/services/khmer_day_omen_service.dart:31"
+ ],
+ "A day of setbacks and quarrels. Avoid starting anything important and keep a low profile.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:34"
+ ],
+ "The worst day. Avoid travel, ceremonies, surgery and new ventures; rest and make merit instead.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:40"
+ ],
+ "A day of triumph. Good for competitions, negotiations, court matters and launching plans.": [
+  "lib/nimit/services/khmer_day_omen_service.dart:46"
+ ],
  "Tosak": [
-  "lib/nimit/services/khmer_year_service.dart:52"
+  "lib/nimit/services/khmer_year_service.dart:70"
  ],
  "Treisak": [
-  "lib/nimit/services/khmer_year_service.dart:53"
+  "lib/nimit/services/khmer_year_service.dart:71"
  ],
  "Chattvasak": [
-  "lib/nimit/services/khmer_year_service.dart:54"
+  "lib/nimit/services/khmer_year_service.dart:72"
  ],
  "Panchasak": [
-  "lib/nimit/services/khmer_year_service.dart:55"
+  "lib/nimit/services/khmer_year_service.dart:73"
  ],
  "Chhasak": [
-  "lib/nimit/services/khmer_year_service.dart:56"
+  "lib/nimit/services/khmer_year_service.dart:74"
  ],
  "Saptasak": [
-  "lib/nimit/services/khmer_year_service.dart:57"
+  "lib/nimit/services/khmer_year_service.dart:75"
  ],
  "Atthasak": [
-  "lib/nimit/services/khmer_year_service.dart:58"
+  "lib/nimit/services/khmer_year_service.dart:76"
  ],
  "Noppasak": [
-  "lib/nimit/services/khmer_year_service.dart:59"
+  "lib/nimit/services/khmer_year_service.dart:77"
  ],
  "Samrithisak": [
-  "lib/nimit/services/khmer_year_service.dart:60"
+  "lib/nimit/services/khmer_year_service.dart:78"
  ],
  "{} year, {} (Sak {})": [
-  "lib/nimit/services/khmer_year_service.dart:67"
+  "lib/nimit/services/khmer_year_service.dart:85"
  ],
  "Crisis point": [
   "lib/nimit/services/life_graph_service.dart:68"
@@ -5601,7 +7329,7 @@
  ],
  "Strong": [
   "lib/nimit/services/life_graph_service.dart:72",
-  "lib/nimit/widgets/bazi_views.dart:459"
+  "lib/nimit/widgets/bazi_views.dart:805"
  ],
  "Peak": [
   "lib/nimit/services/life_graph_service.dart:73"
@@ -5696,132 +7424,219 @@
  "NIMIT": [
   "lib/nimit/widgets/art.dart:165"
  ],
- "Pillars": [
-  "lib/nimit/widgets/bazi_views.dart:19"
+ "Strength": [
+  "lib/nimit/widgets/bazi_views.dart:105"
+ ],
+ "Cycles": [
+  "lib/nimit/widgets/bazi_views.dart:105"
  ],
  "Four Pillars": [
-  "lib/nimit/widgets/bazi_views.dart:69"
+  "lib/nimit/widgets/bazi_views.dart:142"
  ],
  "{} The highlighted Day stem is the Day Master.": [
-  "lib/nimit/widgets/bazi_views.dart:83"
+  "lib/nimit/widgets/bazi_views.dart:156"
  ],
- "Luck pillars run forward or backward depending on gender and the year stem.": [
-  "lib/nimit/widgets/bazi_views.dart:186"
+ "Luck Cycles": [
+  "lib/nimit/widgets/bazi_views.dart:247"
  ],
  "Choose a gender to see the ten-year luck pillars.": [
-  "lib/nimit/widgets/bazi_views.dart:194"
- ],
- "Annual Pillars": [
-  "lib/nimit/widgets/bazi_views.dart:206"
- ],
- "{} Annual Pillar": [
-  "lib/nimit/widgets/bazi_views.dart:218"
- ],
- "Age {} · from Li Chun, 4 Feb {}": [
-  "lib/nimit/widgets/bazi_views.dart:220"
- ],
- "Each solar year begins at Li Chun, around 4 February.": [
-  "lib/nimit/widgets/bazi_views.dart:229"
- ],
- "Ten-Year Luck Pillars": [
-  "lib/nimit/widgets/bazi_views.dart:244"
- ],
- "Your luck pillars step {} from the month pillar {}. The first begins around age {}, then each lasts ten years.": [
-  "lib/nimit/widgets/bazi_views.dart:248"
- ],
- "Age {}–{} · {}–{}{}": [
-  "lib/nimit/widgets/bazi_views.dart:264"
+  "lib/nimit/widgets/bazi_views.dart:254",
+  "lib/nimit/widgets/bazi_views.dart:540"
  ],
  "Luck Pillar": [
-  "lib/nimit/widgets/bazi_views.dart:268"
- ],
- "Age {}–{} · {}–{}": [
-  "lib/nimit/widgets/bazi_views.dart:270"
- ],
- "Day Master Strength": [
-  "lib/nimit/widgets/bazi_views.dart:364"
- ],
- "Season Strength": [
-  "lib/nimit/widgets/bazi_views.dart:366"
- ],
- "Element Balance": [
-  "lib/nimit/widgets/bazi_views.dart:368"
- ],
- "The Five Elements Cycle": [
-  "lib/nimit/widgets/bazi_views.dart:379"
- ],
- "Outer arrows nourish · inner lines restrain": [
-  "lib/nimit/widgets/bazi_views.dart:382"
- ],
- "Colours: {}\nDirections: {}": [
-  "lib/nimit/widgets/bazi_views.dart:408"
- ],
- "Missing: {}.": [
-  "lib/nimit/widgets/bazi_views.dart:415"
- ],
- "an Earth month (the turn between seasons)": [
-  "lib/nimit/widgets/bazi_views.dart:428"
- ],
- "a {} month": [
-  "lib/nimit/widgets/bazi_views.dart:429"
- ],
- "Weak": [
-  "lib/nimit/widgets/bazi_views.dart:459"
- ],
- "{}% support": [
-  "lib/nimit/widgets/bazi_views.dart:478"
- ],
- "Born in {} ({} {}), when {} rules. Your {} is {} {}: {}, so it {} the month's support ({}).": [
-  "lib/nimit/widgets/bazi_views.dart:485"
- ],
- "Overall the Day Master is strong and benefits from elements that drain or channel it.": [
-  "lib/nimit/widgets/bazi_views.dart:495"
- ],
- "Overall the Day Master is weak and benefits from elements that feed and support it.": [
-  "lib/nimit/widgets/bazi_views.dart:496"
- ],
- "{} → {} year": [
+  "lib/nimit/widgets/bazi_views.dart:292",
   "lib/nimit/widgets/bazi_views.dart:614"
  ],
- "{} month": [
+ "Age {}–{} · {}–{}": [
+  "lib/nimit/widgets/bazi_views.dart:294",
   "lib/nimit/widgets/bazi_views.dart:616"
  ],
- "{} → {} month from {} {}": [
-  "lib/nimit/widgets/bazi_views.dart:617"
+ "Year Cycles": [
+  "lib/nimit/widgets/bazi_views.dart:301"
  ],
- "Nobleman day": [
-  "lib/nimit/widgets/bazi_views.dart:721"
+ "Age {}": [
+  "lib/nimit/widgets/bazi_views.dart:308"
  ],
- "Nobleman Days": [
+ "{} Annual Pillar": [
+  "lib/nimit/widgets/bazi_views.dart:314",
+  "lib/nimit/widgets/bazi_views.dart:564",
+  "lib/nimit/widgets/guidance_slides.dart:254"
+ ],
+ "Age {} · from Li Chun, 4 Feb {}": [
+  "lib/nimit/widgets/bazi_views.dart:315",
+  "lib/nimit/widgets/bazi_views.dart:566",
+  "lib/nimit/widgets/guidance_slides.dart:255"
+ ],
+ "Luck pillars run forward or backward depending on gender and the year stem.": [
+  "lib/nimit/widgets/bazi_views.dart:532"
+ ],
+ "Annual Pillars": [
+  "lib/nimit/widgets/bazi_views.dart:552"
+ ],
+ "Each solar year begins at Li Chun, around 4 February.": [
+  "lib/nimit/widgets/bazi_views.dart:575"
+ ],
+ "Ten-Year Luck Pillars": [
+  "lib/nimit/widgets/bazi_views.dart:590"
+ ],
+ "Your luck pillars step {} from the month pillar {}. The first begins around age {}, then each lasts ten years.": [
+  "lib/nimit/widgets/bazi_views.dart:594"
+ ],
+ "Age {}–{} · {}–{}{}": [
+  "lib/nimit/widgets/bazi_views.dart:610"
+ ],
+ "Day Master Strength": [
+  "lib/nimit/widgets/bazi_views.dart:710"
+ ],
+ "Season Strength": [
+  "lib/nimit/widgets/bazi_views.dart:712"
+ ],
+ "Element Balance": [
+  "lib/nimit/widgets/bazi_views.dart:714"
+ ],
+ "The Five Elements Cycle": [
+  "lib/nimit/widgets/bazi_views.dart:725"
+ ],
+ "Outer arrows nourish · inner lines restrain": [
   "lib/nimit/widgets/bazi_views.dart:728"
  ],
- "Nobleman day: helpful people are close. ": [
-  "lib/nimit/widgets/bazi_views.dart:896"
+ "Colours: {}\nDirections: {}": [
+  "lib/nimit/widgets/bazi_views.dart:754"
  ],
- "No Nobleman on this day. ": [
-  "lib/nimit/widgets/bazi_views.dart:897"
+ "Missing: {}.": [
+  "lib/nimit/widgets/bazi_views.dart:761"
  ],
- "For a {} Day Master, the Nobleman (天乙贵人) arrives on {} days, which favour asking for help, meeting mentors and important introductions.": [
-  "lib/nimit/widgets/bazi_views.dart:905"
+ "an Earth month (the turn between seasons)": [
+  "lib/nimit/widgets/bazi_views.dart:774"
+ ],
+ "a {} month": [
+  "lib/nimit/widgets/bazi_views.dart:775"
+ ],
+ "Weak": [
+  "lib/nimit/widgets/bazi_views.dart:805"
+ ],
+ "{}% support": [
+  "lib/nimit/widgets/bazi_views.dart:824"
+ ],
+ "Born in {season} ({branch}), when {ruler} rules. Your {dm} is {state}: {meaning}, so it {verb} the month's support ({tag}).": [
+  "lib/nimit/widgets/bazi_views.dart:832"
+ ],
+ "It is rooted (得地) in the {pillar} branch {branch}, which holds its own element.": [
+  "lib/nimit/widgets/bazi_views.dart:851"
+ ],
+ "Overall the Day Master is strong and benefits from elements that drain or channel it.": [
+  "lib/nimit/widgets/bazi_views.dart:863"
+ ],
+ "Overall the Day Master is weak and benefits from elements that feed and support it.": [
+  "lib/nimit/widgets/bazi_views.dart:864"
+ ],
+ "{} → {} year": [
+  "lib/nimit/widgets/bazi_views.dart:996"
+ ],
+ "{} month": [
+  "lib/nimit/widgets/bazi_views.dart:998"
+ ],
+ "{} → {} month from {} {}": [
+  "lib/nimit/widgets/bazi_views.dart:999"
+ ],
+ "Nobleman day": [
+  "lib/nimit/widgets/bazi_views.dart:1119"
+ ],
+ "Nobleman Days": [
+  "lib/nimit/widgets/bazi_views.dart:1126"
+ ],
+ "People who are your Nobleman": [
+  "lib/nimit/widgets/bazi_views.dart:1200"
+ ],
+ "Saved profiles whose chart holds your Nobleman sign:": [
+  "lib/nimit/widgets/bazi_views.dart:1207"
+ ],
+ "None of your saved profiles has your Nobleman sign yet. Add family and friends to find yours.": [
+  "lib/nimit/widgets/bazi_views.dart:1246"
+ ],
+ "Nobleman day: a good day to ask for help and meet mentors.": [
+  "lib/nimit/widgets/bazi_views.dart:1409"
  ],
  "Noto Sans Symbols": [
   "lib/nimit/widgets/chart_wheel.dart:92",
   "lib/nimit/widgets/chart_wheel.dart:148"
  ],
+ "EN": [
+  "lib/nimit/widgets/common.dart:605"
+ ],
+ "Embrace": [
+  "lib/nimit/widgets/cycle_insight_view.dart:17"
+ ],
+ "Watch out for": [
+  "lib/nimit/widgets/cycle_insight_view.dart:26"
+ ],
+ "Moon in {}": [
+  "lib/nimit/widgets/guidance_slides.dart:150"
+ ],
+ "Sun in {}": [
+  "lib/nimit/widgets/guidance_slides.dart:159"
+ ],
+ "Jupiter in {}": [
+  "lib/nimit/widgets/guidance_slides.dart:167"
+ ],
+ "Today brings elements your chart needs. A good day to move forward.": [
+  "lib/nimit/widgets/guidance_slides.dart:183"
+ ],
+ "This month brings elements your chart needs. A good month to move forward.": [
+  "lib/nimit/widgets/guidance_slides.dart:185"
+ ],
+ "A mixed day: one element supports you while the other asks for balance.": [
+  "lib/nimit/widgets/guidance_slides.dart:187"
+ ],
+ "A mixed month: one element supports you while the other asks for balance.": [
+  "lib/nimit/widgets/guidance_slides.dart:189"
+ ],
+ "Today brings elements your chart does not need. Go steadily and keep things simple.": [
+  "lib/nimit/widgets/guidance_slides.dart:191"
+ ],
+ "This month brings elements your chart does not need. Go steadily and lean on your favourable elements.": [
+  "lib/nimit/widgets/guidance_slides.dart:193"
+ ],
+ "Day Pillar": [
+  "lib/nimit/widgets/guidance_slides.dart:214",
+  "lib/nimit/widgets/guidance_slides.dart:224"
+ ],
+ "{} · Nobleman day": [
+  "lib/nimit/widgets/guidance_slides.dart:218"
+ ],
+ "Month Pillar": [
+  "lib/nimit/widgets/guidance_slides.dart:229",
+  "lib/nimit/widgets/guidance_slides.dart:239"
+ ],
+ "Year Pillar": [
+  "lib/nimit/widgets/guidance_slides.dart:244"
+ ],
+ "Your own animal year. Move carefully, protect your health and money, and avoid big risks.": [
+  "lib/nimit/widgets/guidance_slides.dart:269"
+ ],
+ "The year animal opposes yours. Expect change; stay flexible and do not force things.": [
+  "lib/nimit/widgets/guidance_slides.dart:271"
+ ],
+ "The year animal is in harmony with yours. Support comes easily, so build on it.": [
+  "lib/nimit/widgets/guidance_slides.dart:273"
+ ],
+ "A steady year for your animal. Keep working towards your goals.": [
+  "lib/nimit/widgets/guidance_slides.dart:274"
+ ],
+ "A good day": [
+  "lib/nimit/widgets/guidance_slides.dart:299"
+ ],
+ "A day to be careful": [
+  "lib/nimit/widgets/guidance_slides.dart:299"
+ ],
+ "Good days this month": [
+  "lib/nimit/widgets/guidance_slides.dart:305"
+ ],
+ "No good days for your animal this month.": [
+  "lib/nimit/widgets/guidance_slides.dart:309"
+ ],
  "age {}": [
   "lib/nimit/widgets/life_graph_chart.dart:157"
- ],
- "Could not log reading: {}": [
-  "lib/nimit/widgets/save_reading.dart:63"
- ],
- "Saved to your readings": [
-  "lib/nimit/widgets/save_reading.dart:79"
- ],
- "Removed from saved": [
-  "lib/nimit/widgets/save_reading.dart:79"
- ],
- "Unsave reading": [
-  "lib/nimit/widgets/save_reading.dart:89"
  ],
  "No valid letters found": [
   "lib/services/numerology_calculator.dart:156"
@@ -6402,62 +8217,14 @@
  "ACTIVE YEAR": [
   "lib/views/cycles_tab.dart:310"
  ],
- "The Pythagorean Grid plots every digit from your date of birth into 3 cosmic planes to reveal your innate strengths and life challenges.": [
-  "lib/views/grid_tab.dart:31"
- ],
- "The 3 Planes of Expression": [
-  "lib/views/grid_tab.dart:52"
- ],
  "The Mind Plane (Row: 3 - 6 - 9)": [
   "lib/views/grid_tab.dart:62"
- ],
- "Governs intellectual memory, logical thinking, imagination, and analytical capabilities.": [
-  "lib/views/grid_tab.dart:64"
  ],
  "The Soul Plane (Row: 2 - 5 - 8)": [
   "lib/views/grid_tab.dart:69"
  ],
- "Governs emotional sensitivity, empathy, spiritual intuition, artistic appreciation, and heart wisdom.": [
-  "lib/views/grid_tab.dart:71"
- ],
  "The Physical Plane (Row: 1 - 4 - 7)": [
   "lib/views/grid_tab.dart:76"
- ],
- "Governs practical manifestation, physical stamina, patience, verbal articulation, and material execution.": [
-  "lib/views/grid_tab.dart:78"
- ],
- "Karmic Debt Numbers": [
-  "lib/views/karmic_tab.dart:24"
- ],
- "CLEAR": [
-  "lib/views/karmic_tab.dart:48"
- ],
- "{} FOUND": [
-  "lib/views/karmic_tab.dart:49"
- ],
- "Karmic debts (13, 14, 16, 19) highlight past-life imbalances that require conscious mastery in this incarnation.": [
-  "lib/views/karmic_tab.dart:63"
- ],
- "No Major Karmic Debts Detected": [
-  "lib/views/karmic_tab.dart:85"
- ],
- "Your core numbers are clear of the 13/4, 14/5, 16/7, and 19/1 karmic burdens. You can build forward without past karmic resistance.": [
-  "lib/views/karmic_tab.dart:94"
- ],
- "Karmic Lessons (Missing Numbers)": [
-  "lib/views/karmic_tab.dart:121"
- ],
- "{} Missing": [
-  "lib/views/karmic_tab.dart:130"
- ],
- "Numbers 1 through 9 absent from your birth name represent virtues your soul did not prioritize in the past and is invited to master now.": [
-  "lib/views/karmic_tab.dart:141"
- ],
- "Complete Name Spectrum (All 1-9 Present)": [
-  "lib/views/karmic_tab.dart:163"
- ],
- "Your name contains every digit from 1 to 9 at least once. You possess a well-rounded toolkit of human experiences.": [
-  "lib/views/karmic_tab.dart:172"
  ],
  "Tap to learn more →": [
   "lib/views/karmic_tab.dart:253"
@@ -6543,14 +8310,8 @@
  "Compatible Business Numbers": [
   "lib/views/overview_tab.dart:315"
  ],
- "Numbers 1–9 ranked by how well they support your Life Path, Destiny, and Soul Urge. Steer a trading name, domain, registration number, or launch date toward the top of this list.": [
-  "lib/views/overview_tab.dart:327"
- ],
  "REMAINING NUMBERS": [
   "lib/views/overview_tab.dart:357"
- ],
- "Where to apply your number": [
-  "lib/views/overview_tab.dart:389"
  ],
  "Business {}": [
   "lib/views/overview_tab.dart:489",

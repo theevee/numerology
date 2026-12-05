@@ -3,16 +3,18 @@ import 'package:numerology/nimit/l10n/text.dart';
 import 'package:intl/intl.dart';
 import '../../services/numerology_calculator.dart';
 import '../app_state.dart';
+import '../services/cycle_insights.dart';
 import '../services/guidance_service.dart';
-import '../services/nimit_store.dart';
 import '../theme.dart';
-import '../widgets/art.dart';
 import '../widgets/common.dart';
-import '../widgets/save_reading.dart';
-import 'readings_screen.dart';
+import '../widgets/cycle_insight_view.dart';
+import 'numerology_screen.dart';
+import 'journal_screen.dart';
 
 class DailyGuidanceScreen extends StatefulWidget {
-  const DailyGuidanceScreen({super.key});
+  /// Day to show first; today when null.
+  final DateTime? initialDate;
+  const DailyGuidanceScreen({super.key, this.initialDate});
 
   @override
   State<DailyGuidanceScreen> createState() => _DailyGuidanceScreenState();
@@ -20,7 +22,7 @@ class DailyGuidanceScreen extends StatefulWidget {
 
 class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
   final DateTime _today = DateTime.now();
-  late DateTime _selected = DateTime(_today.year, _today.month, _today.day);
+  late DateTime _selected = DateUtils.dateOnly(widget.initialDate ?? _today);
 
   int _personalDayFor(DateTime birth, DateTime d) {
     final py = NumerologyCalculator.calculatePersonalYear(
@@ -32,15 +34,62 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
     return NumerologyCalculator.calculatePersonalDay(pm, d.day);
   }
 
+  Widget _dayTile(DateTime birth, DateTime d) {
+    final sel = DateUtils.isSameDay(d, _selected);
+    return GestureDetector(
+      onTap: () => setState(() => _selected = d),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 200),
+        decoration: BoxDecoration(
+          color: sel ? NimitColors.gold : NimitColors.card,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(
+            color: sel ? NimitColors.gold : NimitColors.border,
+          ),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              DateFormat('E').format(d),
+              style: TextStyle(
+                fontSize: 11,
+                color: sel ? Colors.white : NimitColors.inkMuted,
+              ),
+            ),
+            Text(
+              '${d.day}',
+              style: TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.w600,
+                color: sel ? Colors.white : NimitColors.ink,
+              ),
+            ),
+            Text(
+              '${_personalDayFor(birth, d)}',
+              style: TextStyle(
+                fontSize: 10,
+                color: sel ? Colors.white70 : NimitColors.goldDeep,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final birth = state.active!.birthDate;
     final pd = _personalDayFor(birth, _selected);
     final g = GuidanceService.forPersonalDay(pd);
-    final isToday = DateUtils.isSameDay(_selected, _today);
+    final insight = CycleInsights.of(
+      CycleKind.day,
+      NumerologyCalculator.toSingleDigitBase(pd),
+    );
     final week = List.generate(
-      7,
+      5,
       (i) => DateTime(_today.year, _today.month, _today.day + i),
     );
 
@@ -48,89 +97,39 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
       body: CustomScrollView(
         slivers: [
           SliverToBoxAdapter(
-            child: SizedBox(
-              height: 230 + MediaQuery.of(context).padding.top,
-              child: Stack(
-                children: [
-                  const Positioned.fill(
-                    child: TempleScene(
-                      mood: SceneMood.mist,
-                      templeScale: 0.7,
-                      showWater: false,
-                    ),
-                  ),
-                  Positioned.fill(
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        gradient: LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          colors: [
-                            NimitColors.cream.withValues(alpha: 0),
-                            NimitColors.cream,
-                          ],
-                          stops: const [0.6, 1],
-                        ),
+            child: SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.only(bottom: 16),
+                child: Column(
+                  children: [
+                    SizedBox(
+                      height: 52,
+                      child: Row(
+                        children: [
+                          IconButton(
+                            icon: const Icon(Icons.chevron_left, size: 28),
+                            color: NimitColors.ink,
+                            onPressed: () => Navigator.of(context).maybePop(),
+                          ),
+                          const Expanded(
+                            child: Text(
+                              'Daily Guidance',
+                              textAlign: TextAlign.center,
+                              style: NimitText.title,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                  ),
-                  SafeArea(
-                    child: Column(
-                      children: [
-                        SizedBox(
-                          height: 52,
-                          child: Row(
-                            children: [
-                              IconButton(
-                                icon: const Icon(Icons.chevron_left, size: 28),
-                                color: NimitColors.ink,
-                                onPressed: () =>
-                                    Navigator.of(context).maybePop(),
-                              ),
-                              const Expanded(
-                                child: Text(
-                                  'Daily Guidance',
-                                  textAlign: TextAlign.center,
-                                  style: NimitText.title,
-                                ),
-                              ),
-                              SizedBox(
-                                width: 48,
-                                child: SaveReadingButton(
-                                  kind: ReadingKind.guidance,
-                                  title:
-                                      '${DateFormat('MMM d').format(_selected)}: ${g.theme}',
-                                  summary: 'Personal Day $pd · ${g.message}',
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        Text(
-                          DateFormat('EEEE, MMM d, yyyy').format(_selected),
-                          style: NimitText.caption.copyWith(
-                            color: NimitColors.inkSoft,
-                          ),
-                        ),
-                        const SizedBox(height: 18),
-                        Text(
-                          g.theme,
-                          style: const TextStyle(
-                            fontFamily: kSerif,
-                            fontFamilyFallback: kSerifFallback,
-                            fontSize: 26,
-                            color: NimitColors.ink,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          '${isToday ? 'Today is' : 'This is'} Personal Day $pd',
-                          style: NimitText.body,
-                        ),
-                      ],
+                    Text(
+                      DateFormat('EEEE, MMMM d, yyyy').format(_selected),
+                      style: NimitText.caption.copyWith(
+                        color: NimitColors.inkSoft,
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),
@@ -144,66 +143,89 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
             ),
             sliver: SliverList.list(
               children: [
+                // Next 5 days, then a tile that opens the full numerology
+                // calendar.
                 SizedBox(
                   height: 72,
-                  child: ListView.separated(
-                    scrollDirection: Axis.horizontal,
-                    itemCount: week.length,
-                    separatorBuilder: (_, _) => const SizedBox(width: 8),
-                    itemBuilder: (context, i) {
-                      final d = week[i];
-                      final sel = DateUtils.isSameDay(d, _selected);
-                      return GestureDetector(
-                        onTap: () => setState(() => _selected = d),
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 200),
-                          width: 52,
-                          decoration: BoxDecoration(
-                            color: sel ? NimitColors.gold : NimitColors.card,
-                            borderRadius: BorderRadius.circular(16),
-                            border: Border.all(
-                              color: sel
-                                  ? NimitColors.gold
-                                  : NimitColors.border,
+                  child: Row(
+                    children: [
+                      for (final d in week) ...[
+                        Expanded(child: _dayTile(birth, d)),
+                        const SizedBox(width: 8),
+                      ],
+                      Expanded(
+                        child: GestureDetector(
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (_) =>
+                                  const NumerologyScreen(initialTab: 1),
                             ),
                           ),
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                DateFormat('E').format(d),
-                                style: TextStyle(
-                                  fontSize: 11,
-                                  color: sel
-                                      ? Colors.white
-                                      : NimitColors.inkMuted,
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: NimitColors.card,
+                              borderRadius: BorderRadius.circular(16),
+                              border: Border.all(color: NimitColors.border),
+                            ),
+                            child: const Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Icon(
+                                  Icons.calendar_month_outlined,
+                                  size: 22,
+                                  color: NimitColors.goldDeep,
                                 ),
-                              ),
-                              Text(
-                                '${d.day}',
-                                style: TextStyle(
-                                  fontSize: 18,
-                                  fontWeight: FontWeight.w600,
-                                  color: sel ? Colors.white : NimitColors.ink,
+                                SizedBox(height: 4),
+                                Text(
+                                  'More',
+                                  style: TextStyle(
+                                    fontSize: 11,
+                                    color: NimitColors.inkMuted,
+                                  ),
                                 ),
-                              ),
-                              Text(
-                                '${_personalDayFor(birth, d)}',
-                                style: TextStyle(
-                                  fontSize: 10,
-                                  color: sel
-                                      ? Colors.white70
-                                      : NimitColors.goldDeep,
-                                ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ),
-                      );
-                    },
+                      ),
+                    ],
                   ),
                 ),
                 const SizedBox(height: 14),
+                NimitCard(
+                  color: NimitColors.goldWash,
+                  child: Column(
+                    children: [
+                      TintCircle(
+                        text: '$pd',
+                        color: NimitColors.goldDeep,
+                        size: 56,
+                      ),
+                      const SizedBox(height: 6),
+                      Text('Personal Day $pd', style: NimitText.caption),
+                      const SizedBox(height: 10),
+                      Text(
+                        '“${g.quote}”',
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(
+                          fontFamily: kSerif,
+                          fontFamilyFallback: kSerifFallback,
+                          fontStyle: FontStyle.italic,
+                          fontSize: 16,
+                          height: 1.4,
+                          color: NimitColors.ink,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        g.message,
+                        textAlign: TextAlign.center,
+                        style: NimitText.body,
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
                 NimitCard(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -250,6 +272,12 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
                     ],
                   ),
                 ),
+                if (insight != null) ...[
+                  const SizedBox(height: 12),
+                  InsightAreasCard(insight: insight),
+                  const SizedBox(height: 12),
+                  AffirmationCard(text: insight.affirmation),
+                ],
                 const SizedBox(height: 12),
                 Row(
                   children: [
@@ -261,32 +289,6 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
                     const SizedBox(width: 10),
                     _Lucky('Lucky Number', '${g.luckyNumber}', Icons.tag),
                   ],
-                ),
-                const SizedBox(height: 12),
-                NimitCard(
-                  color: NimitColors.goldWash,
-                  child: Column(
-                    children: [
-                      Text(
-                        '“${g.quote}”',
-                        textAlign: TextAlign.center,
-                        style: const TextStyle(
-                          fontFamily: kSerif,
-                          fontFamilyFallback: kSerifFallback,
-                          fontStyle: FontStyle.italic,
-                          fontSize: 16,
-                          height: 1.4,
-                          color: NimitColors.ink,
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      Text(
-                        g.message,
-                        textAlign: TextAlign.center,
-                        style: NimitText.body,
-                      ),
-                    ],
-                  ),
                 ),
                 const SizedBox(height: 18),
                 GoldButton(

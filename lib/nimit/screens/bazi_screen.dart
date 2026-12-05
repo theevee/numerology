@@ -3,11 +3,9 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:numerology/nimit/l10n/text.dart';
 import '../app_state.dart';
 import '../services/bazi_service.dart';
-import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/bazi_views.dart';
-import '../widgets/save_reading.dart';
 
 Color colorOf(WuXing e) => switch (e) {
   WuXing.wood => NimitColors.wood,
@@ -18,20 +16,25 @@ Color colorOf(WuXing e) => switch (e) {
 };
 
 class BaziScreen extends StatefulWidget {
-  const BaziScreen({super.key});
+  /// Tab to open on (0 Overview, 1 Calendar, 2 Advanced).
+  final int initialTab;
+
+  /// Day to select on the Calendar tab.
+  final DateTime? initialDate;
+
+  const BaziScreen({super.key, this.initialTab = 0, this.initialDate});
 
   @override
   State<BaziScreen> createState() => _BaziScreenState();
 }
 
 class _BaziScreenState extends State<BaziScreen> {
-  int _tab = 0;
+  late int _tab = widget.initialTab;
 
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final chart = state.bazi!;
-    final dm = chart.dayMaster;
     final profile = state.active!;
 
     return DetailScaffold(
@@ -39,19 +42,13 @@ class _BaziScreenState extends State<BaziScreen> {
       tabs: baziTabs,
       selectedTab: _tab,
       onTabChanged: (i) => setState(() => _tab = i),
-      actions: [
-        SaveReadingButton(
-          kind: ReadingKind.bazi,
-          title: '${dm.polarity} ${dm.element.label} Day Master',
-          summary:
-              '${chart.year.chars} ${chart.month.chars} ${chart.day.chars} · ${profile.fullName}',
-        ),
-      ],
       body: ListView(
+        key: PageStorageKey('bazi-$_tab'),
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
           BaziTabContent(
             tab: _tab,
+            calendarDate: widget.initialDate,
             chart: chart,
             birth: profile.birthDate,
             hourNote: chart.hour == null

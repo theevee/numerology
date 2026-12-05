@@ -31,7 +31,9 @@ class L10n {
     kmStrings.forEach((en, km) {
       if (!en.contains('{}')) return;
       // Need some fixed text to anchor on; '{} {}' alone matches anything.
-      final fixed = en.replaceAll('{}', '').replaceAll(RegExp(r'[\s·,:()]'), '');
+      final fixed = en
+          .replaceAll('{}', '')
+          .replaceAll(RegExp(r'[\s·,:()]'), '');
       if (fixed.isEmpty) return;
       final pattern = RegExp(
         '^${en.split('{}').map(RegExp.escape).join('(.+?)')}\$',

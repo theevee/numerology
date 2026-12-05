@@ -9,9 +9,8 @@ import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/art.dart';
 import '../widgets/common.dart';
-import 'readings_screen.dart';
+import 'journal_screen.dart';
 import '../widgets/versioned_future.dart';
-import '../widgets/save_reading.dart';
 
 class DivinationScreen extends StatefulWidget {
   const DivinationScreen({super.key});
@@ -36,16 +35,6 @@ class _DivinationScreenState extends State<DivinationScreen> {
       tabs: const ["Today's Reading", 'Ask a Question', 'Past'],
       selectedTab: _tab,
       onTabChanged: (i) => setState(() => _tab = i),
-      actions: _tab == 0
-          ? [
-              SaveReadingButton(
-                kind: ReadingKind.divination,
-                title: "Today: ${today.primary.number}. ${today.primary.name}",
-                summary: today.primary.keywords,
-                payload: today.encode(),
-              ),
-            ]
-          : null,
       body: switch (_tab) {
         0 => _CastView(cast: today),
         1 => const _AskTab(),

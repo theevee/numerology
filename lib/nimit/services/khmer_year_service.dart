@@ -8,7 +8,7 @@ class KhmerYear {
   final int startYear;
   const KhmerYear(this.startYear);
 
-  static const _animals = [
+  static const animals = [
     ('Rat', 'ជូត'),
     ('Ox', 'ឆ្លូវ'),
     ('Tiger', 'ខាល'),
@@ -36,9 +36,27 @@ class KhmerYear {
     'សំរឹទ្ធិស័ក',
   ];
 
-  int get _animalIndex => (startYear - 4) % 12;
-  String get animal => _animals[_animalIndex].$1;
-  String get animalKhmer => _animals[_animalIndex].$2;
+  /// Emoji for each animal, in the same order as [animals].
+  static const animalEmoji = [
+    '🐀',
+    '🐂',
+    '🐅',
+    '🐇',
+    '🐉',
+    '🐍',
+    '🐎',
+    '🐐',
+    '🐒',
+    '🐓',
+    '🐕',
+    '🐖',
+  ];
+
+  String get emoji => animalEmoji[animalIndex];
+
+  int get animalIndex => (startYear - 4) % 12;
+  String get animal => animals[animalIndex].$1;
+  String get animalKhmer => animals[animalIndex].$2;
 
   /// Chula Sakarat (ចុល្លសករាជ) year number.
   int get chulaSakarat => startYear - 638;

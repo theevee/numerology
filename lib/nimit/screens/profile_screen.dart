@@ -4,7 +4,6 @@ import '../app_state.dart';
 import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/art.dart';
-import 'profile_form.dart';
 import 'profile_switcher.dart';
 
 const _onDark = Color(0xFFEDE4D6);
@@ -64,11 +63,6 @@ class ProfileScreen extends StatelessWidget {
                     ],
                   ),
                   onTap: () => _chooseLanguage(context),
-                ),
-                _MenuTile(
-                  icon: Icons.person_outline,
-                  label: 'My Profile',
-                  onTap: () => _editProfile(context),
                 ),
                 // Daily reminders are hidden until notifications are scheduled.
                 _MenuTile(
@@ -142,24 +136,13 @@ class ProfileScreen extends StatelessWidget {
     );
   }
 
-  void _editProfile(BuildContext context) {
-    final state = AppScope.read(context);
-    ProfileForm.showSheet(
-      context,
-      title: 'My Profile',
-      initial: state.active,
-      submitLabel: 'Save changes',
-      onSubmit: (p) => state.saveProfile(p),
-    );
-  }
-
   Future<void> _confirmLogOut(BuildContext context) async {
     final ok = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: const Text('Log out?'),
         content: const Text(
-          'You will return to the welcome screen. Your profiles, readings and journal stay saved on this device.',
+          'You will return to the welcome screen. Your profiles, I Ching history and journal stay saved on this device.',
         ),
         actions: [
           TextButton(
@@ -190,18 +173,19 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 8),
             ListTile(
               leading: const Icon(Icons.history, color: NimitColors.gold),
-              title: const Text('Clear reading history'),
-              subtitle: const Text('Saved readings are kept'),
+              title: const Text('Clear I Ching history'),
               onTap: () async {
-                final all = await NimitStore.readings();
-                for (final r in all.where((r) => !r.saved)) {
+                final all = await NimitStore.readings(
+                  kind: ReadingKind.divination,
+                );
+                for (final r in all) {
                   await NimitStore.deleteReading(r.id);
                 }
                 if (!ctx.mounted) return;
                 AppScope.read(ctx).touchData();
                 Navigator.pop(ctx);
                 ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Reading history cleared')),
+                  const SnackBar(content: Text('I Ching history cleared')),
                 );
               },
             ),
@@ -213,7 +197,7 @@ class ProfileScreen extends StatelessWidget {
             const ListTile(
               leading: Icon(Icons.info_outline, color: NimitColors.gold),
               title: Text('Version'),
-              subtitle: Text('Nimit 1.1.0'),
+              subtitle: Text('Nimit 1.3.0'),
             ),
           ],
         ),
@@ -260,8 +244,8 @@ class ProfileScreen extends StatelessWidget {
               'Based on your Personal Day number, which changes every day.',
             ),
             _HelpItem(
-              'Khmer Calendar',
-              'Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.',
+              'Khmer Metaphysics',
+              'Good and bad days come from the traditional table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.',
             ),
           ],
         ),
