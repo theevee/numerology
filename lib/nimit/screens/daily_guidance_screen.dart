@@ -9,7 +9,6 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/cycle_insight_view.dart';
 import 'numerology_screen.dart';
-import 'journal_screen.dart';
 
 class DailyGuidanceScreen extends StatefulWidget {
   /// Day to show first; today when null.
@@ -278,28 +277,6 @@ class _DailyGuidanceScreenState extends State<DailyGuidanceScreen> {
                   const SizedBox(height: 12),
                   AffirmationCard(text: insight.affirmation),
                 ],
-                const SizedBox(height: 12),
-                Row(
-                  children: [
-                    _Lucky(
-                      'Lucky Colour',
-                      g.luckyColor,
-                      Icons.palette_outlined,
-                    ),
-                    const SizedBox(width: 10),
-                    _Lucky('Lucky Number', '${g.luckyNumber}', Icons.tag),
-                  ],
-                ),
-                const SizedBox(height: 18),
-                GoldButton(
-                  label: 'Reflect in Journal',
-                  icon: Icons.edit_note,
-                  onPressed: () => JournalEditor.open(
-                    context,
-                    refTitle: 'Daily Guidance · ${g.theme}',
-                    prompt: 'Today\'s theme is “${g.theme}”. ${g.message}',
-                  ),
-                ),
               ],
             ),
           ),
@@ -339,44 +316,6 @@ class _ActivityRow extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _Lucky extends StatelessWidget {
-  final String label;
-  final String value;
-  final IconData icon;
-  const _Lucky(this.label, this.value, this.icon);
-
-  @override
-  Widget build(BuildContext context) {
-    return Expanded(
-      child: NimitCard(
-        padding: const EdgeInsets.all(14),
-        child: Row(
-          children: [
-            Icon(icon, color: NimitColors.gold, size: 20),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(label, style: NimitText.caption),
-                  Text(
-                    value,
-                    style: const TextStyle(
-                      fontWeight: FontWeight.w600,
-                      color: NimitColors.ink,
-                      fontSize: 15,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ],
-        ),
       ),
     );
   }

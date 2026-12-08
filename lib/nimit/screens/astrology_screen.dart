@@ -190,6 +190,76 @@ class _AstrologyScreenState extends State<AstrologyScreen> {
     ];
   }
 
+  /// One calendar year: Jupiter's sign at mid-year and the house it lights
+  /// up for [sun]. Tapping opens the full Jupiter placement reading.
+  Widget _jupiterYearRow(ZodiacSign sun, int year, {required bool current}) {
+    final jupiter = AstrologyService.positionsAt(DateTime(year, 7, 1, 12))[5];
+    final h = AstrologyService.solarHouse(sun, jupiter.longitude);
+    final note = _seasonNote(sun, jupiter);
+    return InkWell(
+      onTap: () => _openPlacement(
+        'Jupiter',
+        jupiter.sign,
+        '$year',
+        degree: jupiter.degreeInSign,
+        note: note,
+      ),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+        decoration: current
+            ? BoxDecoration(
+                color: NimitColors.goldWash,
+                borderRadius: BorderRadius.circular(10),
+              )
+            : null,
+        child: Row(
+          children: [
+            SizedBox(
+              width: 44,
+              child: Text(
+                L10n.digits(year),
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: current ? FontWeight.w700 : FontWeight.w600,
+                  color: current ? NimitColors.goldDeep : NimitColors.inkSoft,
+                ),
+              ),
+            ),
+            TintCircle(
+              text: jupiter.sign.symbol,
+              color: NimitColors.violet,
+              size: 32,
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (current)
+                    const Text('This year', style: NimitText.caption),
+                  Text(
+                    'Jupiter in ${jupiter.sign.name}',
+                    style: NimitText.body.copyWith(
+                      fontWeight: FontWeight.w600,
+                      color: NimitColors.ink,
+                    ),
+                  ),
+                  Text(
+                    AstrologyService.houseThemes[h - 1],
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: NimitText.caption,
+                  ),
+                ],
+              ),
+            ),
+            const Icon(Icons.chevron_right, color: NimitColors.inkMuted),
+          ],
+        ),
+      ),
+    );
+  }
+
   void _openPlacement(
     String placement,
     ZodiacSign sign,
@@ -339,6 +409,21 @@ class _AstrologyScreenState extends State<AstrologyScreen> {
           ),
         ),
       ],
+      const SectionTitle('Your years'),
+      const Text(
+        'Jupiter spends about a year in each sign and shows where life opens up for you. Five years back and five ahead, so you can plan what comes next.',
+        style: NimitText.caption,
+      ),
+      const SizedBox(height: 8),
+      NimitCard(
+        padding: const EdgeInsets.all(6),
+        child: Column(
+          children: [
+            for (var y = _today.year - 5; y <= _today.year + 5; y++)
+              _jupiterYearRow(sun, y, current: y == _today.year),
+          ],
+        ),
+      ),
       const SizedBox(height: 14),
       const Text(
         'The day tone compares the Moon\'s sign at noon with your Sun sign. '

@@ -4,12 +4,12 @@ import 'package:numerology/nimit/l10n/text.dart';
 import 'package:numerology/nimit/l10n/l10n.dart';
 import 'package:intl/intl.dart';
 import '../app_state.dart';
+import '../services/iching_reading.dart';
 import '../services/iching_service.dart';
 import '../services/nimit_store.dart';
 import '../theme.dart';
 import '../widgets/art.dart';
 import '../widgets/common.dart';
-import 'journal_screen.dart';
 import '../widgets/versioned_future.dart';
 
 class DivinationScreen extends StatefulWidget {
@@ -184,46 +184,107 @@ class _CastView extends StatelessWidget {
 void showInsightSheet(BuildContext context, IChingCast cast) {
   final hex = cast.primary;
   final rel = cast.relating;
+  final reading = IChingReading(cast);
+  final main = reading.mainLine;
+  final nuclear = reading.nuclear;
+  final question = cast.question?.trim() ?? '';
   showModalBottomSheet(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
     builder: (ctx) => DraggableScrollableSheet(
       expand: false,
-      initialChildSize: 0.75,
-      maxChildSize: 0.92,
+      initialChildSize: 0.85,
+      maxChildSize: 0.95,
       builder: (ctx, controller) => ListView(
         controller: controller,
         padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
         children: [
+          Center(
+            child: Padding(
+              padding: const EdgeInsets.only(left: 16),
+              child: HexagramGlyph(
+                yang: cast.primaryYang,
+                changing: cast.changingLines,
+                width: 48,
+              ),
+            ),
+          ),
+          const SizedBox(height: 10),
           Text(
             '${hex.number}. ${hex.name}',
             style: NimitText.title,
             textAlign: TextAlign.center,
           ),
-          const SizedBox(height: 16),
-          const SectionTitle(
-            'The Two Trigrams',
-            padding: EdgeInsets.only(bottom: 8),
+          Text(
+            hex.keywords,
+            style: NimitText.caption,
+            textAlign: TextAlign.center,
           ),
-          Row(
-            children: [
-              _TrigramCard('Upper · outer world', cast.upper),
-              const SizedBox(width: 10),
-              _TrigramCard('Lower · inner world', cast.lower),
-            ],
+          const SizedBox(height: 2),
+          Text(
+            'Cast on ${DateFormat.yMMMd().format(cast.castAt)}',
+            style: NimitText.caption,
+            textAlign: TextAlign.center,
           ),
-          const SectionTitle('Changing Lines'),
+
+          // ---- The answer ------------------------------------------------
+          const SectionTitle('The Answer'),
           NimitCard(
-            child: Text(
-              cast.hasChanges
-                  ? 'Line${cast.changingLines.length > 1 ? 's' : ''} ${cast.changingLines.join(', ')} '
-                        '${cast.changingLines.length > 1 ? 'are' : 'is'} changing (counted from the bottom). '
-                        'These are the parts of the situation that are in motion. Pay special attention to them.'
-                  : 'No lines are changing. The situation is stable, and the reading speaks directly to the present.',
-              style: NimitText.body,
+            color: NimitColors.goldWash,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (question.isNotEmpty) ...[
+                  Text(
+                    'You asked: “$question”',
+                    style: NimitText.body.copyWith(fontStyle: FontStyle.italic),
+                  ),
+                  const SizedBox(height: 10),
+                ],
+                if (reading.outcomeLeads && rel != null)
+                  Text(rel.message, style: NimitText.body)
+                else
+                  Text(hex.message, style: NimitText.body),
+                if (reading.changing.length == 3 && rel != null) ...[
+                  const SizedBox(height: 8),
+                  Text(rel.message, style: NimitText.body),
+                ],
+                if (main != null) ...[
+                  const SizedBox(height: 10),
+                  Text(
+                    'Line ${main.position} · ${main.place.title}',
+                    style: NimitText.section,
+                  ),
+                  const SizedBox(height: 2),
+                  Text(main.change, style: NimitText.body),
+                ],
+                const SizedBox(height: 10),
+                Text(reading.focus, style: NimitText.caption),
+              ],
             ),
           ),
+
+          // ---- Changing lines --------------------------------------------
+          const SectionTitle('Changing Lines'),
+          if (!cast.hasChanges)
+            const NimitCard(
+              child: Text(
+                'No lines are changing. The situation is stable, and the reading speaks directly to the present.',
+                style: NimitText.body,
+              ),
+            )
+          else
+            for (final l in reading.changing.reversed) ...[
+              _ChangingLineCard(
+                line: l,
+                partnerNote: reading.partnerNote(l),
+                isMain: l.position == main?.position,
+              ),
+              const SizedBox(height: 10),
+            ],
+
+          // ---- Where it is heading ---------------------------------------
           if (rel != null) ...[
             const SectionTitle('Where It Is Heading'),
             NimitCard(
@@ -251,12 +312,187 @@ void showInsightSheet(BuildContext context, IChingCast cast) {
               ),
             ),
           ],
-          const SectionTitle('Reflect'),
-          _ReflectCard(cast: cast),
+
+          // ---- Additional details ----------------------------------------
+          const SectionTitle('Your Six Lines'),
+          NimitCard(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            child: Column(
+              children: [
+                for (final l in reading.lines.reversed) _LineRow(line: l),
+              ],
+            ),
+          ),
+          const SectionTitle(
+            'The Two Trigrams',
+            padding: EdgeInsets.fromLTRB(0, 22, 0, 8),
+          ),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                _TrigramCard('Upper · outer world', cast.upper),
+                const SizedBox(width: 10),
+                _TrigramCard('Lower · inner world', cast.lower),
+              ],
+            ),
+          ),
+          const SectionTitle('Hidden Influence'),
+          NimitCard(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                HexagramGlyph(
+                  yang: () {
+                    final y = cast.primaryYang;
+                    return [y[1], y[2], y[3], y[2], y[3], y[4]];
+                  }(),
+                  width: 40,
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${nuclear.number}. ${nuclear.name}',
+                        style: NimitText.section,
+                      ),
+                      const SizedBox(height: 2),
+                      Text(nuclear.keywords, style: NimitText.caption),
+                      const SizedBox(height: 6),
+                      const Text(
+                        'The inner lines of your hexagram form a second one. It shows the quieter force at work beneath the surface.',
+                        style: NimitText.body,
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
         ],
       ),
     ),
   );
+}
+
+class _ChangingLineCard extends StatelessWidget {
+  final LineReading line;
+  final String partnerNote;
+  final bool isMain;
+
+  const _ChangingLineCard({
+    required this.line,
+    required this.partnerNote,
+    required this.isMain,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return NimitCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 8,
+                height: 8,
+                decoration: const BoxDecoration(
+                  color: NimitColors.fire,
+                  shape: BoxShape.circle,
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  'Line ${line.position} · ${line.place.title}',
+                  style: NimitText.section,
+                ),
+              ),
+              if (isMain)
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 3,
+                  ),
+                  decoration: BoxDecoration(
+                    color: NimitColors.goldWash,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: const Text(
+                    'Main line',
+                    style: TextStyle(
+                      fontSize: 11,
+                      fontWeight: FontWeight.w600,
+                      color: NimitColors.goldDeep,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 2),
+          Text(line.kind, style: NimitText.caption),
+          const SizedBox(height: 8),
+          Text(line.change, style: NimitText.body),
+          const SizedBox(height: 6),
+          Text(line.place.meaning, style: NimitText.body),
+          const SizedBox(height: 6),
+          Text(line.placeNote, style: NimitText.caption),
+          const SizedBox(height: 2),
+          Text(partnerNote, style: NimitText.caption),
+        ],
+      ),
+    );
+  }
+}
+
+class _LineRow extends StatelessWidget {
+  final LineReading line;
+  const _LineRow({required this.line});
+
+  @override
+  Widget build(BuildContext context) {
+    final color = line.isChanging ? NimitColors.fire : NimitColors.ink;
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Row(
+        children: [
+          SizedBox(
+            width: 36,
+            height: 5,
+            child: line.isYang
+                ? Container(color: color)
+                : Row(
+                    children: [
+                      Expanded(child: Container(color: color)),
+                      const SizedBox(width: 6),
+                      Expanded(child: Container(color: color)),
+                    ],
+                  ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'Line ${line.position} · ${line.place.title}',
+                  style: NimitText.body.copyWith(
+                    fontWeight: line.isChanging
+                        ? FontWeight.w600
+                        : FontWeight.w400,
+                  ),
+                ),
+                Text(line.kind, style: NimitText.caption),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 class _TrigramCard extends StatelessWidget {
@@ -277,6 +513,12 @@ class _TrigramCard extends StatelessWidget {
             ),
             Text(trigram.image, style: NimitText.section),
             Text(trigram.name, style: NimitText.caption),
+            const SizedBox(height: 4),
+            Text(
+              IChingReading.natureOf(trigram),
+              style: NimitText.caption.copyWith(color: NimitColors.goldDeep),
+              textAlign: TextAlign.center,
+            ),
             const SizedBox(height: 4),
             Text(
               label,
@@ -478,75 +720,5 @@ IChingCast? decodeCast(Reading r) {
     );
   } catch (_) {
     return null;
-  }
-}
-
-/// The Reflect prompt for a reading, with a button that writes a journal
-/// entry linked to it.
-class _ReflectCard extends StatefulWidget {
-  final IChingCast cast;
-  const _ReflectCard({required this.cast});
-
-  @override
-  State<_ReflectCard> createState() => _ReflectCardState();
-}
-
-class _ReflectCardState extends State<_ReflectCard> {
-  bool _saved = false;
-
-  @override
-  Widget build(BuildContext context) {
-    final hex = widget.cast.primary;
-    final rel = widget.cast.relating;
-    final prompt =
-        'Where in your life do you feel “${hex.keywords.split(',').first.trim().toLowerCase()}” right now? '
-        'Write down one small action that honours this reading.';
-    final question = widget.cast.question?.trim() ?? '';
-    return NimitCard(
-      color: NimitColors.goldWash,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(prompt, style: NimitText.body),
-          const SizedBox(height: 14),
-          if (_saved) ...[
-            const Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(Icons.check_circle, size: 18, color: NimitColors.jade),
-                SizedBox(width: 6),
-                Flexible(
-                  child: Text(
-                    'Reflection saved to your Journal',
-                    style: TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
-                      color: NimitColors.jade,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 10),
-          ],
-          GoldButton(
-            label: _saved ? 'Write Another' : 'Write a Reflection',
-            icon: Icons.edit_note,
-            onPressed: () async {
-              final saved = await JournalEditor.open(
-                context,
-                refTitle:
-                    'I Ching · ${hex.number}. ${hex.name}'
-                    '${rel == null ? '' : ' → ${rel.number}. ${rel.name}'}',
-                prompt: question.isEmpty
-                    ? prompt
-                    : 'You asked: “$question”\n\n$prompt',
-              );
-              if (saved && mounted) setState(() => _saved = true);
-            },
-          ),
-        ],
-      ),
-    );
   }
 }

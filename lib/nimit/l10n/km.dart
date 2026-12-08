@@ -2,193 +2,111 @@
 // ignore_for_file: lines_longer_than_80_chars
 const Map<String, String> kmStrings = {
   '"{}"': '"{}"',
-  '1 brings boldness and drive; 2 brings empathy, intuition, and warmth.':
-      '១ នាំមកនូវភាពក្លាហាន និងឆន្ទៈ ២ នាំមកនូវការយល់ចិត្ត វិចារណញ្ញាណ និងភាពកក់ក្តៅ។',
-  '1 brings individual focus; 9 brings global compassion.':
-      '១ នាំមកនូវការផ្តោតលើបុគ្គល ៩ នាំមកនូវក្តីមេត្តាសកល។',
-  '1 is worldly and proactive; 7 is introspective and philosophical.':
-      '១ ស្គាល់លោក និងសកម្ម ៧ ចូលចិត្តពិចារណាខ្លួនឯង និងទស្សនវិជ្ជា។',
-  '1 likes to rush forward; 4 prefers careful planning and steady rules.':
-      '១ ចូលចិត្តប្រញាប់ទៅមុខ ៤ ចូលចិត្តការរៀបផែនការប្រុងប្រយ័ត្ន និងច្បាប់ទៀងទាត់។',
-  '1 must be gentle and respectful of 2’s emotional feelings.':
-      '១ ត្រូវទន់ភ្លន់ និងគោរពអារម្មណ៍របស់ ២។',
-  '1 turns 3’s brilliant ideas into concrete achievements.':
-      '១ ប្រែគំនិតដ៏ល្អរបស់ ៣ ទៅជាសមិទ្ធផលជាក់ស្តែង។',
+  '1 brings boldness and drive; 2 brings empathy, intuition, and warmth.': '១ នាំមកនូវភាពក្លាហាន និងឆន្ទៈ ២ នាំមកនូវការយល់ចិត្ត វិចារណញ្ញាណ និងភាពកក់ក្តៅ។',
+  '1 brings individual focus; 9 brings global compassion.': '១ នាំមកនូវការផ្តោតលើបុគ្គល ៩ នាំមកនូវក្តីមេត្តាសកល។',
+  '1 is worldly and proactive; 7 is introspective and philosophical.': '១ ស្គាល់លោក និងសកម្ម ៧ ចូលចិត្តពិចារណាខ្លួនឯង និងទស្សនវិជ្ជា។',
+  '1 likes to rush forward; 4 prefers careful planning and steady rules.': '១ ចូលចិត្តប្រញាប់ទៅមុខ ៤ ចូលចិត្តការរៀបផែនការប្រុងប្រយ័ត្ន និងច្បាប់ទៀងទាត់។',
+  '1 must be gentle and respectful of 2’s emotional feelings.': '១ ត្រូវទន់ភ្លន់ និងគោរពអារម្មណ៍របស់ ២។',
+  '1 turns 3’s brilliant ideas into concrete achievements.': '១ ប្រែគំនិតដ៏ល្អរបស់ ៣ ទៅជាសមិទ្ធផលជាក់ស្តែង។',
   '10th': 'ទី១០',
   '11th': 'ទី១១',
   '12th': 'ទី១២',
-  '13, 14, 16 or 19 appearing while a number is reduced. Tap one to learn more.':
-      'លេខ ១៣ ១៤ ១៦ ឬ ១៩ លេចឡើងពេលកាត់បន្ថយលេខ។ ចុចលើលេខណាមួយ ដើម្បីដឹងបន្ថែម។',
+  '13, 14, 16 or 19 appearing while a number is reduced. Tap one to learn more.': 'លេខ ១៣ ១៤ ១៦ ឬ ១៩ លេចឡើងពេលកាត់បន្ថយលេខ។ ចុចលើលេខណាមួយ ដើម្បីដឹងបន្ថែម។',
   '1st': 'ទី១',
-  '2 craves closeness and steady roots; 5 craves wild unpredictability.':
-      '២ ប្រាថ្នាភាពជិតស្និទ្ធ និងឫសគល់ស្ថិរ ៥ ប្រាថ្នាភាពមិនអាចទាយទុកជាមុន។',
-  '2 understands the heart; 7 analyzes the spirit and mysteries.':
-      '២ យល់ពីបេះដូង ៧ វិភាគវិញ្ញាណ និងអាថ៌កំបាំង។',
+  '2 craves closeness and steady roots; 5 craves wild unpredictability.': '២ ប្រាថ្នាភាពជិតស្និទ្ធ និងឫសគល់ស្ថិរ ៥ ប្រាថ្នាភាពមិនអាចទាយទុកជាមុន។',
+  '2 understands the heart; 7 analyzes the spirit and mysteries.': '២ យល់ពីបេះដូង ៧ វិភាគវិញ្ញាណ និងអាថ៌កំបាំង។',
   '2nd': 'ទី២',
-  '3 brings humor and cheer; 2 brings understanding and grounding.':
-      '៣ នាំមកនូវភាពកំប្លែង និងសេចក្តីរីករាយ ២ នាំមកនូវការយល់ដឹង និងស្ថិរភាព។',
-  '3 expresses openly; 7 dives into silent contemplation.':
-      '៣ បញ្ចេញដោយបើកចំហ ៧ ជ្រមុជចូលក្នុងការពិចារណាស្ងៀមស្ងាត់។',
-  '3 provides inspiration and publicity; 8 delivers execution and capital.':
-      '៣ ផ្តល់ការបំផុសគំនិត និងការផ្សព្វផ្សាយ ៨ ផ្តល់ការអនុវត្ត និងដើមទុន។',
-  '3 thrives in spontaneous expression; 4 demands structure and routine.':
-      '៣ រីកចម្រើនក្នុងការបញ្ចេញភ្លាមៗ ៤ ទាមទាររបៀបរៀបរយ និងទម្លាប់។',
+  '3 brings humor and cheer; 2 brings understanding and grounding.': '៣ នាំមកនូវភាពកំប្លែង និងសេចក្តីរីករាយ ២ នាំមកនូវការយល់ដឹង និងស្ថិរភាព។',
+  '3 expresses openly; 7 dives into silent contemplation.': '៣ បញ្ចេញដោយបើកចំហ ៧ ជ្រមុជចូលក្នុងការពិចារណាស្ងៀមស្ងាត់។',
+  '3 provides inspiration and publicity; 8 delivers execution and capital.': '៣ ផ្តល់ការបំផុសគំនិត និងការផ្សព្វផ្សាយ ៨ ផ្តល់ការអនុវត្ត និងដើមទុន។',
+  '3 thrives in spontaneous expression; 4 demands structure and routine.': '៣ រីកចម្រើនក្នុងការបញ្ចេញភ្លាមៗ ៤ ទាមទាររបៀបរៀបរយ និងទម្លាប់។',
   '3rd': 'ទី៣',
   '3×3 Grid': 'ក្រឡា ៣×៣',
-  '4 focuses on the immediate concrete facts; 9 focuses on cosmic ideals.':
-      '៤ ផ្តោតលើការពិតជាក់ស្តែងភ្លាមៗ ៩ ផ្តោតលើឧត្តមគតិចក្រវាឡ។',
-  '4 manages operations and structure; 8 leads vision and expansion.':
-      '៤ គ្រប់គ្រងប្រតិបត្តិការ និងរចនាសម្ព័ន្ធ ៨ ដឹកនាំចក្ខុវិស័យ និងការពង្រីក។',
-  '4 provides unwavering loyalty and security; 2 fills the home with warmth.':
-      '៤ ផ្តល់ភាពស្មោះត្រង់ និងសុវត្ថិភាពមិនរង្គោះរង្គើ ២ បំពេញផ្ទះដោយភាពកក់ក្តៅ។',
-  '4 values tradition and predictability; 5 craves total change.':
-      '៤ ឱ្យតម្លៃប្រពៃណី និងភាពអាចទាយទុកជាមុន ៥ ប្រាថ្នាការផ្លាស់ប្តូរទាំងស្រុង។',
+  '4 focuses on the immediate concrete facts; 9 focuses on cosmic ideals.': '៤ ផ្តោតលើការពិតជាក់ស្តែងភ្លាមៗ ៩ ផ្តោតលើឧត្តមគតិចក្រវាឡ។',
+  '4 manages operations and structure; 8 leads vision and expansion.': '៤ គ្រប់គ្រងប្រតិបត្តិការ និងរចនាសម្ព័ន្ធ ៨ ដឹកនាំចក្ខុវិស័យ និងការពង្រីក។',
+  '4 provides unwavering loyalty and security; 2 fills the home with warmth.': '៤ ផ្តល់ភាពស្មោះត្រង់ និងសុវត្ថិភាពមិនរង្គោះរង្គើ ២ បំពេញផ្ទះដោយភាពកក់ក្តៅ។',
+  '4 values tradition and predictability; 5 craves total change.': '៤ ឱ្យតម្លៃប្រពៃណី និងភាពអាចទាយទុកជាមុន ៥ ប្រាថ្នាការផ្លាស់ប្តូរទាំងស្រុង។',
   '4th': 'ទី៤',
-  '5 explores the physical world; 7 explores spiritual realms.':
-      '៥ រុករកពិភពរូបី ៧ រុករកពិភពវិញ្ញាណ។',
+  '5 explores the physical world; 7 explores spiritual realms.': '៥ រុករកពិភពរូបី ៧ រុករកពិភពវិញ្ញាណ។',
   '5th': 'ទី៥',
-  '6 loves the immediate circle; 9 loves humanity at large.':
-      '៦ ស្រលាញ់រង្វង់ជិតស្និទ្ធ ៩ ស្រលាញ់មនុស្សជាតិទាំងមូល។',
-  '6 must avoid hovering or controlling 1’s independent pursuits.':
-      '៦ ត្រូវជៀសវាងការតាមដានជាប់ ឬគ្រប់គ្រងការងារឯករាជ្យរបស់ ១។',
-  '6 nurtures and creates a cozy haven; 1 provides strength and direction.':
-      '៦ ថែរក្សា និងបង្កើតជម្រកកក់ក្តៅ ១ ផ្តល់កម្លាំង និងទិសដៅ។',
-  '6 provides the comfortable stage; 3 shines brightly upon it.':
-      '៦ ផ្តល់ឆាកដ៏ស្រួល ៣ ភ្លឺចែងចាំងនៅលើវា។',
-  '6 seeks closeness; 7 requires quiet solitary space.':
-      '៦ ស្វែងរកភាពជិតស្និទ្ធ ៧ ត្រូវការលំហស្ងប់ស្ងាត់តែម្នាក់ឯង។',
-  '6 wants commitment and home base; 5 wants the open horizon.':
-      '៦ ចង់បានការប្តេជ្ញាចិត្ត និងផ្ទះ ៥ ចង់បានជើងមេឃបើកចំហ។',
+  '6 loves the immediate circle; 9 loves humanity at large.': '៦ ស្រលាញ់រង្វង់ជិតស្និទ្ធ ៩ ស្រលាញ់មនុស្សជាតិទាំងមូល។',
+  '6 must avoid hovering or controlling 1’s independent pursuits.': '៦ ត្រូវជៀសវាងការតាមដានជាប់ ឬគ្រប់គ្រងការងារឯករាជ្យរបស់ ១។',
+  '6 nurtures and creates a cozy haven; 1 provides strength and direction.': '៦ ថែរក្សា និងបង្កើតជម្រកកក់ក្តៅ ១ ផ្តល់កម្លាំង និងទិសដៅ។',
+  '6 provides the comfortable stage; 3 shines brightly upon it.': '៦ ផ្តល់ឆាកដ៏ស្រួល ៣ ភ្លឺចែងចាំងនៅលើវា។',
+  '6 seeks closeness; 7 requires quiet solitary space.': '៦ ស្វែងរកភាពជិតស្និទ្ធ ៧ ត្រូវការលំហស្ងប់ស្ងាត់តែម្នាក់ឯង។',
+  '6 wants commitment and home base; 5 wants the open horizon.': '៦ ចង់បានការប្តេជ្ញាចិត្ត និងផ្ទះ ៥ ចង់បានជើងមេឃបើកចំហ។',
   '6th': 'ទី៦',
-  '7 must remember to express verbal affection to reassure 2.':
-      '៧ ត្រូវចងចាំបញ្ចេញក្តីស្រលាញ់ជាពាក្យសម្តី ដើម្បីធានាចិត្ត ២។',
-  '7 pursues inner truth; 8 pursues outer mastery and wealth.':
-      '៧ ស្វែងរកសច្ចភាពខាងក្នុង ៨ ស្វែងរកភាពស្ទាត់ជំនាញ និងទ្រព្យសម្បត្តិខាងក្រៅ។',
+  '7 must remember to express verbal affection to reassure 2.': '៧ ត្រូវចងចាំបញ្ចេញក្តីស្រលាញ់ជាពាក្យសម្តី ដើម្បីធានាចិត្ត ២។',
+  '7 pursues inner truth; 8 pursues outer mastery and wealth.': '៧ ស្វែងរកសច្ចភាពខាងក្នុង ៨ ស្វែងរកភាពស្ទាត់ជំនាញ និងទ្រព្យសម្បត្តិខាងក្រៅ។',
   '7th': 'ទី៧',
-  '8 builds wealth; 9 shares it with the universe.':
-      '៨ កសាងទ្រព្យសម្បត្តិ ៩ ចែករំលែកវាជាមួយចក្រវាឡ។',
-  '8 is the master builder and provider; 2 is the diplomat and heart.':
-      '៨ ជាអ្នកកសាង និងអ្នកផ្គត់ផ្គង់ ២ ជាអ្នកការទូត និងបេះដូង។',
-  '8 provides abundant security; 6 infuses comfort, style, and care.':
-      '៨ ផ្តល់សុវត្ថិភាពបរិបូរណ៍ ៦ បញ្ចូលផាសុកភាព រចនាប័ទ្ម និងការយកចិត្តទុកដាក់។',
-  '8 provides financial prowess; 5 provides versatility and flair.':
-      '៨ ផ្តល់ជំនាញហិរញ្ញវត្ថុ ៥ ផ្តល់ភាពចម្រុះ និងទេពកោសល្យ។',
+  '8 builds wealth; 9 shares it with the universe.': '៨ កសាងទ្រព្យសម្បត្តិ ៩ ចែករំលែកវាជាមួយចក្រវាឡ។',
+  '8 is the master builder and provider; 2 is the diplomat and heart.': '៨ ជាអ្នកកសាង និងអ្នកផ្គត់ផ្គង់ ២ ជាអ្នកការទូត និងបេះដូង។',
+  '8 provides abundant security; 6 infuses comfort, style, and care.': '៨ ផ្តល់សុវត្ថិភាពបរិបូរណ៍ ៦ បញ្ចូលផាសុកភាព រចនាប័ទ្ម និងការយកចិត្តទុកដាក់។',
+  '8 provides financial prowess; 5 provides versatility and flair.': '៨ ផ្តល់ជំនាញហិរញ្ញវត្ថុ ៥ ផ្តល់ភាពចម្រុះ និងទេពកោសល្យ។',
   '8th': 'ទី៨',
   '9th': 'ទី៩',
-  'A balanced, stable period. Effort brings fair results; a good time to consolidate.':
-      'រយៈពេលមានតុល្យភាព និងស្ថិរភាព។ ការខិតខំនាំមកនូវលទ្ធផលសមរម្យ ជាពេលល្អដើម្បីពង្រឹង។',
-  'A breakthrough is near. Speak the truth openly and resolve the matter firmly but without violence.':
-      'ការទម្លុះនៅជិតហើយ។ និយាយការពិតដោយបើកចំហ ហើយដោះស្រាយបញ្ហាដោយម៉ឺងម៉ាត់ តែគ្មានហិង្សា។',
+  'A balanced, stable period. Effort brings fair results; a good time to consolidate.': 'រយៈពេលមានតុល្យភាព និងស្ថិរភាព។ ការខិតខំនាំមកនូវលទ្ធផលសមរម្យ ជាពេលល្អដើម្បីពង្រឹង។',
+  'A breakthrough is near. Speak the truth openly and resolve the matter firmly but without violence.': 'ការទម្លុះនៅជិតហើយ។ និយាយការពិតដោយបើកចំហ ហើយដោះស្រាយបញ្ហាដោយម៉ឺងម៉ាត់ តែគ្មានហិង្សា។',
   'A calm presence others lean on': 'វត្តមានស្ងប់ស្ងាត់ដែលអ្នកដទៃពឹងផ្អែកបាន',
-  'A cycle closes. Finish, forgive and clear space for what comes next.':
-      'វដ្តមួយបិទ។ បញ្ចប់ អភ័យទោស និងទុកកន្លែងសម្រាប់អ្វីដែលនឹងមកដល់។',
-  'A day for steady work. Organise, plan and build something solid.':
-      'ថ្ងៃសម្រាប់ការងារខ្ជាប់ខ្ជួន។ រៀបចំ រៀបផែនការ និងកសាងអ្វីដែលរឹងមាំ។',
-  'A day of gain. Good for business, trading, asking for money or a raise, and opening a shop.':
-      'ថ្ងៃមានលាភ។ ល្អសម្រាប់ជំនួញ ការលក់ដូរ ការសុំប្រាក់ ឬដំឡើងប្រាក់ខែ និងការបើកហាង។',
-  'A day of giving: offer food to monks, give gifts to elders and help the poor.':
-      'ថ្ងៃនៃការផ្តល់ឱ្យ៖ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ ជូនអំណោយដល់ចាស់ទុំ និងជួយជនក្រីក្រ។',
-  'A day of hazards. Avoid travel, risky work and big decisions; take extra care.':
-      'ថ្ងៃមានគ្រោះថ្នាក់។ ជៀសវាងការធ្វើដំណើរ ការងារប្រថុយប្រថាន និងការសម្រេចចិត្តធំៗ ហើយត្រូវប្រុងប្រយ័ត្នបន្ថែម។',
-  'A day of power and success. Good for starting work, signing papers, exams and asking favours of superiors.':
-      'ថ្ងៃមានអំណាច និងជោគជ័យ។ ល្អសម្រាប់ចាប់ផ្តើមការងារ ចុះហត្ថលេខាឯកសារ ប្រឡង និងសុំការអនុគ្រោះពីថ្នាក់លើ។',
-  'A day of setbacks and quarrels. Avoid starting anything important and keep a low profile.':
-      'ថ្ងៃមានឧបសគ្គ និងជម្លោះ។ ជៀសវាងការចាប់ផ្តើមកិច្ចការសំខាន់ៗ ហើយរស់នៅដោយស្ងប់ស្ងៀម។',
-  'A day of triumph. Good for competitions, negotiations, court matters and launching plans.':
-      'ថ្ងៃមានជ័យជម្នះ។ ល្អសម្រាប់ការប្រកួត ការចរចា រឿងក្តី និងការចាប់ផ្តើមផែនការ។',
+  'A cycle closes. Finish, forgive and clear space for what comes next.': 'វដ្តមួយបិទ។ បញ្ចប់ អភ័យទោស និងទុកកន្លែងសម្រាប់អ្វីដែលនឹងមកដល់។',
+  'A day for steady work. Organise, plan and build something solid.': 'ថ្ងៃសម្រាប់ការងារខ្ជាប់ខ្ជួន។ រៀបចំ រៀបផែនការ និងកសាងអ្វីដែលរឹងមាំ។',
+  'A day of gain. Good for business, trading, asking for money or a raise, and opening a shop.': 'ថ្ងៃមានលាភ។ ល្អសម្រាប់ជំនួញ ការលក់ដូរ ការសុំប្រាក់ ឬដំឡើងប្រាក់ខែ និងការបើកហាង។',
+  'A day of giving: offer food to monks, give gifts to elders and help the poor.': 'ថ្ងៃនៃការផ្តល់ឱ្យ៖ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ ជូនអំណោយដល់ចាស់ទុំ និងជួយជនក្រីក្រ។',
+  'A day of hazards. Avoid travel, risky work and big decisions; take extra care.': 'ថ្ងៃមានគ្រោះថ្នាក់។ ជៀសវាងការធ្វើដំណើរ ការងារប្រថុយប្រថាន និងការសម្រេចចិត្តធំៗ ហើយត្រូវប្រុងប្រយ័ត្នបន្ថែម។',
+  'A day of power and success. Good for starting work, signing papers, exams and asking favours of superiors.': 'ថ្ងៃមានអំណាច និងជោគជ័យ។ ល្អសម្រាប់ចាប់ផ្តើមការងារ ចុះហត្ថលេខាឯកសារ ប្រឡង និងសុំការអនុគ្រោះពីថ្នាក់លើ។',
+  'A day of setbacks and quarrels. Avoid starting anything important and keep a low profile.': 'ថ្ងៃមានឧបសគ្គ និងជម្លោះ។ ជៀសវាងការចាប់ផ្តើមកិច្ចការសំខាន់ៗ ហើយរស់នៅដោយស្ងប់ស្ងៀម។',
+  'A day of triumph. Good for competitions, negotiations, court matters and launching plans.': 'ថ្ងៃមានជ័យជម្នះ។ ល្អសម្រាប់ការប្រកួត ការចរចា រឿងក្តី និងការចាប់ផ្តើមផែនការ។',
   'A day to be careful': 'ថ្ងៃត្រូវប្រុងប្រយ័ត្ន',
-  'A deep pull towards spiritual understanding':
-      'ការទាក់ទាញយ៉ាងជ្រៅទៅរកការយល់ដឹងខាងវិញ្ញាណ',
-  'A deeply reliable, long-lasting, and serene union.':
-      'ការរួមគ្នាដែលអាចទុកចិត្តបាន យូរអង្វែង និងស្ងប់ស្ងាត់។',
-  'A favoured year for commitment, marriage and family. Healing old hurts in a relationship is possible.':
-      'ជាឆ្នាំល្អសម្រាប់ការប្តេជ្ញាចិត្ត អាពាហ៍ពិពាហ៍ និងគ្រួសារ។ ការព្យាបាលរបួសចាស់ៗក្នុងទំនាក់ទំនងគឺអាចធ្វើទៅបាន។',
-  'A fresh cycle opens today. Take the first step on something that matters to you.':
-      'វដ្តថ្មីបើកនៅថ្ងៃនេះ។ បោះជំហានដំបូងលើអ្វីដែលសំខាន់សម្រាប់អ្នក។',
-  'A fresh start. Set intentions and begin new projects, especially around {}.':
-      'ការចាប់ផ្តើមថ្មី។ កំណត់គោលបំណង ហើយចាប់ផ្តើមគម្រោងថ្មី ជាពិសេសទាក់ទងនឹង{}។',
+  'A deep pull towards spiritual understanding': 'ការទាក់ទាញយ៉ាងជ្រៅទៅរកការយល់ដឹងខាងវិញ្ញាណ',
+  'A deeply reliable, long-lasting, and serene union.': 'ការរួមគ្នាដែលអាចទុកចិត្តបាន យូរអង្វែង និងស្ងប់ស្ងាត់។',
+  'A favoured year for commitment, marriage and family. Healing old hurts in a relationship is possible.': 'ជាឆ្នាំល្អសម្រាប់ការប្តេជ្ញាចិត្ត អាពាហ៍ពិពាហ៍ និងគ្រួសារ។ ការព្យាបាលរបួសចាស់ៗក្នុងទំនាក់ទំនងគឺអាចធ្វើទៅបាន។',
+  'A fresh cycle opens today. Take the first step on something that matters to you.': 'វដ្តថ្មីបើកនៅថ្ងៃនេះ។ បោះជំហានដំបូងលើអ្វីដែលសំខាន់សម្រាប់អ្នក។',
+  'A fresh start. Set intentions and begin new projects, especially around {}.': 'ការចាប់ផ្តើមថ្មី។ កំណត់គោលបំណង ហើយចាប់ផ្តើមគម្រោងថ្មី ជាពិសេសទាក់ទងនឹង{}។',
   'A good day': 'ថ្ងៃល្អ',
-  'A good time for commitments, partnerships and agreements.':
-      'ជាពេលល្អសម្រាប់ការប្តេជ្ញាចិត្ត ភាពជាដៃគូ និងកិច្ចព្រមព្រៀង។',
-  'A good year to meet someone new or to bring fresh energy into a relationship. Keep your independence while you stay open.':
-      'ជាឆ្នាំល្អដើម្បីជួបមនុស្សថ្មី ឬនាំថាមពលថ្មីចូលក្នុងទំនាក់ទំនង។ រក្សាភាពឯករាជ្យ ខណៈពេលបើកចិត្តទទួល។',
-  'A holy day. Keep the precepts, give alms and spend time in quiet reflection.':
-      'ថ្ងៃសីល។ កាន់សីល ធ្វើទាន និងចំណាយពេលពិចារណាដោយស្ងប់ស្ងាត់។',
-  'A launch or opening date carries its own number: every digit of the date added together. Choose a day whose number suits the owner.':
-      'ថ្ងៃបើកដំណើរការ ឬថ្ងៃបើកហាង មានលេខរបស់វាផ្ទាល់៖ បូកលេខទាំងអស់នៃកាលបរិច្ឆេទបញ្ចូលគ្នា។ ជ្រើសរើសថ្ងៃដែលលេខរបស់វាសមនឹងម្ចាស់។',
-  'A lively, social month. Express yourself, create and enjoy the company of others.':
-      'ជាខែដ៏រស់រវើក និងសង្គម។ បង្ហាញខ្លួន បង្កើត ហើយរីករាយជាមួយអ្នកដទៃ។',
-  'A major holy day. Keep the five or eight precepts, offer food to monks and avoid starting risky ventures.':
-      'ថ្ងៃសីលធំ។ កាន់សីល ៥ ឬសីល ៨ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ និងជៀសវាងការចាប់ផ្តើមគម្រោងប្រថុយប្រថាន។',
-  'A mixed day: one element supports you while the other asks for balance.':
-      'ថ្ងៃចម្រុះ៖ ធាតុមួយគាំទ្រអ្នក ខណៈធាតុមួយទៀតទាមទារតុល្យភាព។',
-  'A mixed month: one element supports you while the other asks for balance.':
-      'ខែចម្រុះ៖ ធាតុមួយគាំទ្រអ្នក ខណៈធាតុមួយទៀតទាមទារតុល្យភាព។',
-  'A month centred on home, family and responsibility. Care for others and create harmony.':
-      'ជាខែដែលផ្តោតលើផ្ទះ គ្រួសារ និងការទទួលខុសត្រូវ។ មើលថែអ្នកដទៃ ហើយបង្កើតភាពសុខដុម។',
-  'A month of change and movement. Expect surprises and stay open to new experiences.':
-      'ជាខែនៃការផ្លាស់ប្តូរ និងចលនា។ រំពឹងទុកនូវការភ្ញាក់ផ្អើល ហើយបើកចិត្តទទួលបទពិសោធន៍ថ្មី។',
-  'A month of completion. Finish tasks, let go of what no longer serves you and prepare for a new start.':
-      'ជាខែនៃការបញ្ចប់។ បញ្ចប់កិច្ចការ លែងលះអ្វីដែលលែងមានប្រយោជន៍ ហើយត្រៀមសម្រាប់ការចាប់ផ្តើមថ្មី។',
-  'A month of fresh starts within your year. Act on new ideas and take the first step without waiting for permission.':
-      'ជាខែនៃការចាប់ផ្តើមថ្មីក្នុងឆ្នាំរបស់អ្នក។ អនុវត្តគំនិតថ្មី ហើយបោះជំហានដំបូងដោយមិនរង់ចាំការអនុញ្ញាត។',
+  'A good time for commitments, partnerships and agreements.': 'ជាពេលល្អសម្រាប់ការប្តេជ្ញាចិត្ត ភាពជាដៃគូ និងកិច្ចព្រមព្រៀង។',
+  'A good year to meet someone new or to bring fresh energy into a relationship. Keep your independence while you stay open.': 'ជាឆ្នាំល្អដើម្បីជួបមនុស្សថ្មី ឬនាំថាមពលថ្មីចូលក្នុងទំនាក់ទំនង។ រក្សាភាពឯករាជ្យ ខណៈពេលបើកចិត្តទទួល។',
+  'A holy day. Keep the precepts, give alms and spend time in quiet reflection.': 'ថ្ងៃសីល។ កាន់សីល ធ្វើទាន និងចំណាយពេលពិចារណាដោយស្ងប់ស្ងាត់។',
+  'A launch or opening date carries its own number: every digit of the date added together. Choose a day whose number suits the owner.': 'ថ្ងៃបើកដំណើរការ ឬថ្ងៃបើកហាង មានលេខរបស់វាផ្ទាល់៖ បូកលេខទាំងអស់នៃកាលបរិច្ឆេទបញ្ចូលគ្នា។ ជ្រើសរើសថ្ងៃដែលលេខរបស់វាសមនឹងម្ចាស់។',
+  'A lively, social month. Express yourself, create and enjoy the company of others.': 'ជាខែដ៏រស់រវើក និងសង្គម។ បង្ហាញខ្លួន បង្កើត ហើយរីករាយជាមួយអ្នកដទៃ។',
+  'A major holy day. Keep the five or eight precepts, offer food to monks and avoid starting risky ventures.': 'ថ្ងៃសីលធំ។ កាន់សីល ៥ ឬសីល ៨ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ និងជៀសវាងការចាប់ផ្តើមគម្រោងប្រថុយប្រថាន។',
+  'A mixed day: one element supports you while the other asks for balance.': 'ថ្ងៃចម្រុះ៖ ធាតុមួយគាំទ្រអ្នក ខណៈធាតុមួយទៀតទាមទារតុល្យភាព។',
+  'A mixed month: one element supports you while the other asks for balance.': 'ខែចម្រុះ៖ ធាតុមួយគាំទ្រអ្នក ខណៈធាតុមួយទៀតទាមទារតុល្យភាព។',
+  'A month centred on home, family and responsibility. Care for others and create harmony.': 'ជាខែដែលផ្តោតលើផ្ទះ គ្រួសារ និងការទទួលខុសត្រូវ។ មើលថែអ្នកដទៃ ហើយបង្កើតភាពសុខដុម។',
+  'A month of change and movement. Expect surprises and stay open to new experiences.': 'ជាខែនៃការផ្លាស់ប្តូរ និងចលនា។ រំពឹងទុកនូវការភ្ញាក់ផ្អើល ហើយបើកចិត្តទទួលបទពិសោធន៍ថ្មី។',
+  'A month of completion. Finish tasks, let go of what no longer serves you and prepare for a new start.': 'ជាខែនៃការបញ្ចប់។ បញ្ចប់កិច្ចការ លែងលះអ្វីដែលលែងមានប្រយោជន៍ ហើយត្រៀមសម្រាប់ការចាប់ផ្តើមថ្មី។',
+  'A month of fresh starts within your year. Act on new ideas and take the first step without waiting for permission.': 'ជាខែនៃការចាប់ផ្តើមថ្មីក្នុងឆ្នាំរបស់អ្នក។ អនុវត្តគំនិតថ្មី ហើយបោះជំហានដំបូងដោយមិនរង់ចាំការអនុញ្ញាត។',
   'A natural leader in a crisis': 'អ្នកដឹកនាំពីកំណើតនៅពេលមានវិបត្តិ',
-  'A natural-born startup founder and solo entrepreneur. Your name vibrates with pioneering energy, making you ideal for launching innovative ventures, leading from the front, and carving entirely new markets.':
-      'អ្នកកើតមកជាស្ថាបនិកអាជីវកម្មថ្មី និងសហគ្រិនឯករាជ្យ។ ឈ្មោះរបស់អ្នករំញ័រដោយថាមពលត្រួសត្រាយ ធ្វើឱ្យអ្នកល្អបំផុតសម្រាប់ការចាប់ផ្តើមអាជីវកម្មច្នៃប្រឌិត ដឹកនាំពីខាងមុខ និងបង្កើតទីផ្សារថ្មីទាំងស្រុង។',
-  'A peaceful, happy day. Good for family matters, moving house, weddings and meeting people.':
-      'ថ្ងៃសុខសាន្ត រីករាយ។ ល្អសម្រាប់កិច្ចការគ្រួសារ ឡើងផ្ទះថ្មី រៀបការ និងជួបមនុស្ស។',
-  'A peak of energy and emotion. Finish things, celebrate progress and let go of what no longer helps you.':
-      'ពេលថាមពល និងអារម្មណ៍ឡើងដល់កំពូល។ បញ្ចប់កិច្ចការ អបអរវឌ្ឍនភាព ហើយបោះបង់អ្វីដែលលែងជួយអ្នក។',
-  'A peak period. Energy and luck are high. Make the most of it, and save for quieter times ahead.':
-      'រយៈពេលកំពូល។ ថាមពល និងសំណាងខ្ពស់។ ប្រើប្រាស់វាឱ្យអស់លទ្ធភាព ហើយសន្សំទុកសម្រាប់ពេលស្ងប់ស្ងាត់ខាងមុខ។',
-  'A powerful month for achievement and money. Take charge and pursue your goals with confidence.':
-      'ជាខែដ៏មានឥទ្ធិពលសម្រាប់សមិទ្ធផល និងលុយកាក់។ ទទួលបន្ទុកដឹកនាំ ហើយដេញតាមគោលដៅដោយទំនុកចិត្ត។',
-  'A practical, hard-working month. Get organised and make solid progress on your plans.':
-      'ជាខែជាក់ស្តែង និងខិតខំធ្វើការ។ រៀបចំខ្លួន ហើយធ្វើឱ្យផែនការរបស់អ្នករីកចម្រើនយ៉ាងរឹងមាំ។',
+  'A natural-born startup founder and solo entrepreneur. Your name vibrates with pioneering energy, making you ideal for launching innovative ventures, leading from the front, and carving entirely new markets.': 'អ្នកកើតមកជាស្ថាបនិកអាជីវកម្មថ្មី និងសហគ្រិនឯករាជ្យ។ ឈ្មោះរបស់អ្នករំញ័រដោយថាមពលត្រួសត្រាយ ធ្វើឱ្យអ្នកល្អបំផុតសម្រាប់ការចាប់ផ្តើមអាជីវកម្មច្នៃប្រឌិត ដឹកនាំពីខាងមុខ និងបង្កើតទីផ្សារថ្មីទាំងស្រុង។',
+  'A peaceful, happy day. Good for family matters, moving house, weddings and meeting people.': 'ថ្ងៃសុខសាន្ត រីករាយ។ ល្អសម្រាប់កិច្ចការគ្រួសារ ឡើងផ្ទះថ្មី រៀបការ និងជួបមនុស្ស។',
+  'A peak of energy and emotion. Finish things, celebrate progress and let go of what no longer helps you.': 'ពេលថាមពល និងអារម្មណ៍ឡើងដល់កំពូល។ បញ្ចប់កិច្ចការ អបអរវឌ្ឍនភាព ហើយបោះបង់អ្វីដែលលែងជួយអ្នក។',
+  'A peak period. Energy and luck are high. Make the most of it, and save for quieter times ahead.': 'រយៈពេលកំពូល។ ថាមពល និងសំណាងខ្ពស់។ ប្រើប្រាស់វាឱ្យអស់លទ្ធភាព ហើយសន្សំទុកសម្រាប់ពេលស្ងប់ស្ងាត់ខាងមុខ។',
+  'A powerful month for achievement and money. Take charge and pursue your goals with confidence.': 'ជាខែដ៏មានឥទ្ធិពលសម្រាប់សមិទ្ធផល និងលុយកាក់។ ទទួលបន្ទុកដឹកនាំ ហើយដេញតាមគោលដៅដោយទំនុកចិត្ត។',
+  'A practical, hard-working month. Get organised and make solid progress on your plans.': 'ជាខែជាក់ស្តែង និងខិតខំធ្វើការ។ រៀបចំខ្លួន ហើយធ្វើឱ្យផែនការរបស់អ្នករីកចម្រើនយ៉ាងរឹងមាំ។',
   'A quick temper that cools just as fast': 'ឆាប់ខឹង ប៉ុន្តែក៏ឆាប់ស្ងប់វិញដែរ',
-  'A quiet Moon for you. Keep to your routine and finish what you started.':
-      'ព្រះចន្ទស្ងប់ស្ងាត់សម្រាប់អ្នក។ រក្សាទម្លាប់ ហើយបញ្ចប់អ្វីដែលបានចាប់ផ្តើម។',
-  'A reflective month. Slow down, study and listen to your inner voice.':
-      'ជាខែនៃការពិចារណា។ បន្ថយល្បឿន សិក្សា ហើយស្តាប់សំឡេងខាងក្នុងរបស់អ្នក។',
-  'A sabbatical year for the soul. Step back from the rush to study, reflect and deepen your understanding of yourself and life. Inner growth matters more than outer success.':
-      'ជាឆ្នាំសម្រាកសម្រាប់ព្រលឹង។ ដកខ្លួនចេញពីភាពប្រញាប់ប្រញាល់ ដើម្បីសិក្សា ពិចារណា និងស្វែងយល់ឱ្យកាន់តែជ្រៅអំពីខ្លួនឯង និងជីវិត។ ការលូតលាស់ខាងក្នុងសំខាន់ជាងភាពជោគជ័យខាងក្រៅ។',
-  'A slower, gentler month. Cooperate, listen and let things develop at their own pace.':
-      'ជាខែដែលយឺត និងទន់ភ្លន់ជាង។ សហការ ស្តាប់ ហើយទុកឱ្យអ្វីៗវិវត្តតាមល្បឿនរបស់វា។',
+  'A quiet Moon for you. Keep to your routine and finish what you started.': 'ព្រះចន្ទស្ងប់ស្ងាត់សម្រាប់អ្នក។ រក្សាទម្លាប់ ហើយបញ្ចប់អ្វីដែលបានចាប់ផ្តើម។',
+  'A reflective month. Slow down, study and listen to your inner voice.': 'ជាខែនៃការពិចារណា។ បន្ថយល្បឿន សិក្សា ហើយស្តាប់សំឡេងខាងក្នុងរបស់អ្នក។',
+  'A sabbatical year for the soul. Step back from the rush to study, reflect and deepen your understanding of yourself and life. Inner growth matters more than outer success.': 'ជាឆ្នាំសម្រាកសម្រាប់ព្រលឹង។ ដកខ្លួនចេញពីភាពប្រញាប់ប្រញាល់ ដើម្បីសិក្សា ពិចារណា និងស្វែងយល់ឱ្យកាន់តែជ្រៅអំពីខ្លួនឯង និងជីវិត។ ការលូតលាស់ខាងក្នុងសំខាន់ជាងភាពជោគជ័យខាងក្រៅ។',
+  'A slower, gentler month. Cooperate, listen and let things develop at their own pace.': 'ជាខែដែលយឺត និងទន់ភ្លន់ជាង។ សហការ ស្តាប់ ហើយទុកឱ្យអ្វីៗវិវត្តតាមល្បឿនរបស់វា។',
   'A special gift from your birth day': 'អំណោយពិសេសពីថ្ងៃកំណើតរបស់អ្នក',
-  'A steady year for your animal. Keep working towards your goals.':
-      'ជាឆ្នាំនឹងនរសម្រាប់សត្វរបស់អ្នក។ បន្តខិតខំឆ្ពោះទៅគោលដៅរបស់អ្នក។',
-  'A strong Day Master: well supported, ready to give and act.':
-      'ម្ចាស់ថ្ងៃខ្លាំង៖ មានការគាំទ្រល្អ ត្រៀមខ្លួនផ្តល់ និងធ្វើសកម្មភាព។',
-  'A strong month for career moves, deals and financial planning.':
-      'ជាខែខ្លាំងសម្រាប់ការផ្លាស់ប្តូរអាជីព កិច្ចព្រមព្រៀង និងការរៀបចំផែនការហិរញ្ញវត្ថុ។',
-  'A strong year for romance, commitment and deepening bonds. Small gestures and honest feelings matter more than grand plans.':
-      'ជាឆ្នាំខ្លាំងសម្រាប់ស្នេហា ការប្តេជ្ញាចិត្ត និងការពង្រឹងចំណង។ ទង្វើតូចៗ និងអារម្មណ៍ស្មោះត្រង់ សំខាន់ជាងផែនការធំៗ។',
-  'A strong, favourable period. Opportunities come more easily; take initiative and grow.':
-      'រយៈពេលខ្លាំង និងល្អ។ ឱកាសមកងាយស្រួលជាង ចូរផ្តួចផ្តើម និងរីកចម្រើន។',
-  'A sudden shock awakens you. Stay composed and it becomes a source of growth rather than fear.':
-      'ការភ្ញាក់ផ្អើលភ្លាមៗដាស់អ្នក។ នៅឱ្យស្ងប់ ហើយវានឹងក្លាយជាប្រភពនៃការរីកចម្រើន ជាជាងការភ័យខ្លាច។',
-  'A tender month for closeness. Listen deeply and show appreciation.':
-      'ជាខែដ៏ទន់ភ្លន់សម្រាប់ភាពស្និទ្ធស្នាល។ ស្តាប់ឱ្យជ្រាលជ្រៅ ហើយបង្ហាញការដឹងគុណ។',
-  'A testing period. Plans may stall, and health, money or relationships need extra care. Go slowly, avoid big risks, and lean on the people you trust.':
-      'រយៈពេលនៃការសាកល្បង។ ផែនការអាចជាប់គាំង ហើយសុខភាព លុយ ឬទំនាក់ទំនងត្រូវការការយកចិត្តទុកដាក់បន្ថែម។ ដើរយឺតៗ ជៀសវាងហានិភ័យធំ និងពឹងលើមនុស្សដែលអ្នកទុកចិត្ត។',
-  'A time of increase. Use it to help others and make bold improvements while the wind is favourable.':
-      'ពេលនៃការកើនឡើង។ ប្រើវាដើម្បីជួយអ្នកដទៃ និងកែលម្អដោយក្លាហាន ខណៈខ្យល់អំណោយផល។',
-  'A time to review rather than launch: revisit plans, contracts and old ties linked to {}.':
-      'ពេលសម្រាប់ពិនិត្យឡើងវិញ ជាជាងចាប់ផ្តើមថ្មី៖ ពិនិត្យផែនការ កិច្ចសន្យា និងទំនាក់ទំនងចាស់ៗ ដែលទាក់ទងនឹង{}។',
+  'A steady year for your animal. Keep working towards your goals.': 'ជាឆ្នាំនឹងនរសម្រាប់សត្វរបស់អ្នក។ បន្តខិតខំឆ្ពោះទៅគោលដៅរបស់អ្នក។',
+  'A strong Day Master: well supported, ready to give and act.': 'ម្ចាស់ថ្ងៃខ្លាំង៖ មានការគាំទ្រល្អ ត្រៀមខ្លួនផ្តល់ និងធ្វើសកម្មភាព។',
+  'A strong month for career moves, deals and financial planning.': 'ជាខែខ្លាំងសម្រាប់ការផ្លាស់ប្តូរអាជីព កិច្ចព្រមព្រៀង និងការរៀបចំផែនការហិរញ្ញវត្ថុ។',
+  'A strong year for romance, commitment and deepening bonds. Small gestures and honest feelings matter more than grand plans.': 'ជាឆ្នាំខ្លាំងសម្រាប់ស្នេហា ការប្តេជ្ញាចិត្ត និងការពង្រឹងចំណង។ ទង្វើតូចៗ និងអារម្មណ៍ស្មោះត្រង់ សំខាន់ជាងផែនការធំៗ។',
+  'A strong, favourable period. Opportunities come more easily; take initiative and grow.': 'រយៈពេលខ្លាំង និងល្អ។ ឱកាសមកងាយស្រួលជាង ចូរផ្តួចផ្តើម និងរីកចម្រើន។',
+  'A sudden shock awakens you. Stay composed and it becomes a source of growth rather than fear.': 'ការភ្ញាក់ផ្អើលភ្លាមៗដាស់អ្នក។ នៅឱ្យស្ងប់ ហើយវានឹងក្លាយជាប្រភពនៃការរីកចម្រើន ជាជាងការភ័យខ្លាច។',
+  'A tender month for closeness. Listen deeply and show appreciation.': 'ជាខែដ៏ទន់ភ្លន់សម្រាប់ភាពស្និទ្ធស្នាល។ ស្តាប់ឱ្យជ្រាលជ្រៅ ហើយបង្ហាញការដឹងគុណ។',
+  'A testing period. Plans may stall, and health, money or relationships need extra care. Go slowly, avoid big risks, and lean on the people you trust.': 'រយៈពេលនៃការសាកល្បង។ ផែនការអាចជាប់គាំង ហើយសុខភាព លុយ ឬទំនាក់ទំនងត្រូវការការយកចិត្តទុកដាក់បន្ថែម។ ដើរយឺតៗ ជៀសវាងហានិភ័យធំ និងពឹងលើមនុស្សដែលអ្នកទុកចិត្ត។',
+  'A time of increase. Use it to help others and make bold improvements while the wind is favourable.': 'ពេលនៃការកើនឡើង។ ប្រើវាដើម្បីជួយអ្នកដទៃ និងកែលម្អដោយក្លាហាន ខណៈខ្យល់អំណោយផល។',
+  'A time to review rather than launch: revisit plans, contracts and old ties linked to {}.': 'ពេលសម្រាប់ពិនិត្យឡើងវិញ ជាជាងចាប់ផ្តើមថ្មី៖ ពិនិត្យផែនការ កិច្ចសន្យា និងទំនាក់ទំនងចាស់ៗ ដែលទាក់ទងនឹង{}។',
   'A transformative cycle of growth.': 'វដ្តនៃការរីកចម្រើន និងការផ្លាស់ប្តូរ។',
-  'A warm month for commitment and family. Heal misunderstandings.':
-      'ជាខែដ៏កក់ក្តៅសម្រាប់ការប្តេជ្ញាចិត្ត និងគ្រួសារ។ ដោះស្រាយការយល់ច្រឡំ។',
-  'A weak Day Master: thrives with support and good timing.':
-      'ម្ចាស់ថ្ងៃខ្សោយ៖ រីកចម្រើនបានល្អពេលមានការគាំទ្រ និងពេលវេលាត្រឹមត្រូវ។',
+  'A warm month for commitment and family. Heal misunderstandings.': 'ជាខែដ៏កក់ក្តៅសម្រាប់ការប្តេជ្ញាចិត្ត និងគ្រួសារ។ ដោះស្រាយការយល់ច្រឡំ។',
+  'A weak Day Master: thrives with support and good timing.': 'ម្ចាស់ថ្ងៃខ្សោយ៖ រីកចម្រើនបានល្អពេលមានការគាំទ្រ និងពេលវេលាត្រឹមត្រូវ។',
   'ACTIVE YEAR': 'ឆ្នាំបច្ចុប្បន្ន',
-  'Abandoning commitments when they get dull':
-      'បោះបង់ការប្តេជ្ញាចិត្តនៅពេលវាគួរឱ្យធុញ',
-  'Able to transform and rise after hardship':
-      'អាចផ្លាស់ប្តូរខ្លួន និងងើបឡើងវិញក្រោយការលំបាក',
+  'Abandoning commitments when they get dull': 'បោះបង់ការប្តេជ្ញាចិត្តនៅពេលវាគួរឱ្យធុញ',
+  'Able to transform and rise after hardship': 'អាចផ្លាស់ប្តូរខ្លួន និងងើបឡើងវិញក្រោយការលំបាក',
   'Absorbing other people\'s emotions': 'ស្រូបយកអារម្មណ៍របស់អ្នកដទៃ',
   'Abundance': 'ភាពបរិបូរណ៍',
-  'Abundance flows toward clear intention.':
-      'ភាពបរិបូរណ៍ហូរទៅរកគោលបំណងច្បាស់លាស់។',
+  'Abundance flows toward clear intention.': 'ភាពបរិបូរណ៍ហូរទៅរកគោលបំណងច្បាស់លាស់។',
   'Abundance, Generosity, Clarity': 'ភាពបរិបូរណ៍ ចិត្តទូលាយ ភាពច្បាស់លាស់',
   'Abundant creativity': 'ការច្នៃប្រឌិតបរិបូរណ៍',
   'Academic Star': 'ផ្កាយចំណេះដឹង',
@@ -196,10 +114,8 @@ const Map<String, String> kmStrings = {
   'Accepting responsibility willingly': 'ការទទួលខុសត្រូវដោយស្ម័គ្រចិត្ត',
   'Accepting that there are no shortcuts': 'ការទទួលស្គាល់ថាគ្មានផ្លូវកាត់',
   'Accepting things at face value': 'ការទទួលយកអ្វីៗតាមរូបរាងខាងក្រៅ',
-  'Act from a clear heart without hidden motives. Natural and honest action meets with success.':
-      'ធ្វើសកម្មភាពពីបេះដូងថ្លាស្អាត ដោយគ្មានចេតនាលាក់កំបាំង។ សកម្មភាពធម្មជាតិ និងស្មោះត្រង់នឹងជួបជោគជ័យ។',
-  'Acting before thinking through the details':
-      'ធ្វើមុនពេលគិតពិចារណាឱ្យបានលម្អិត',
+  'Act from a clear heart without hidden motives. Natural and honest action meets with success.': 'ធ្វើសកម្មភាពពីបេះដូងថ្លាស្អាត ដោយគ្មានចេតនាលាក់កំបាំង។ សកម្មភាពធម្មជាតិ និងស្មោះត្រង់នឹងជួបជោគជ័យ។',
+  'Acting before thinking through the details': 'ធ្វើមុនពេលគិតពិចារណាឱ្យបានលម្អិត',
   'Actor / Performer': 'តារាសម្តែង / អ្នកសម្តែង',
   'Adapt quickly to changes': 'សម្របខ្លួនយ៉ាងរហ័សទៅនឹងការផ្លាស់ប្តូរ',
   'Adaptability': 'ភាពបត់បែន',
@@ -209,38 +125,28 @@ const Map<String, String> kmStrings = {
   'Adaptation, Trust, Flow': 'ការសម្របខ្លួន ការទុកចិត្ត លំហូរ',
   'Adapting when plans change': 'ការសម្របខ្លួនពេលផែនការផ្លាស់ប្តូរ',
   'Add a Person': 'បន្ថែមមនុស្ស',
-  'Add a partner, family member, colleague or friend to see how your numbers work together.':
-      'បន្ថែមដៃគូ សមាជិកគ្រួសារ មិត្តរួមការងារ ឬមិត្តភក្តិ ដើម្បីមើលថាលេខរបស់អ្នកដំណើរការជាមួយគ្នាយ៉ាងដូចម្តេច។',
+  'Add a partner, family member, colleague or friend to see how your numbers work together.': 'បន្ថែមដៃគូ សមាជិកគ្រួសារ មិត្តរួមការងារ ឬមិត្តភក្តិ ដើម្បីមើលថាលេខរបស់អ្នកដំណើរការជាមួយគ្នាយ៉ាងដូចម្តេច។',
   'Add a person': 'បន្ថែមមនុស្ស',
-  'Add adventure to your love life. Something new and exciting may appear.':
-      'បន្ថែមភាពថ្មីថ្មោងក្នុងជីវិតស្នេហា។ អ្វីដែលថ្មី និងគួរឱ្យរំភើបអាចលេចឡើង។',
+  'Add adventure to your love life. Something new and exciting may appear.': 'បន្ថែមភាពថ្មីថ្មោងក្នុងជីវិតស្នេហា។ អ្វីដែលថ្មី និងគួរឱ្យរំភើបអាចលេចឡើង។',
   'Add and switch': 'បន្ថែម និងប្តូរ',
   'Add profile': 'បន្ថែមប្រវត្តិរូប',
   'Add someone new': 'បន្ថែមមនុស្សថ្មី',
-  'Add the birth hour to see the Hour pillar.':
-      'បញ្ចូលម៉ោងកំណើត ដើម្បីមើលសសរម៉ោង។',
-  'Add the owner\'s name and birth date to find launch dates that suit them.':
-      'បញ្ចូលឈ្មោះ និងថ្ងៃកំណើតរបស់ម្ចាស់ ដើម្បីរកថ្ងៃបើកដំណើរការដែលសមនឹងពួកគេ។',
-  'Add the owner\'s name and birth date to see how well this name suits them.':
-      'បញ្ចូលឈ្មោះ និងថ្ងៃកំណើតរបស់ម្ចាស់ ដើម្បីមើលថាឈ្មោះនេះសមនឹងគាត់កម្រិតណា។',
-  'Add your birth time to your profile to reveal your Rising sign.':
-      'បញ្ចូលម៉ោងកំណើតក្នុងប្រវត្តិរូបរបស់អ្នក ដើម្បីមើលលគ្នរបស់អ្នក។',
-  'Add your time of birth in My Profile to see the Hour pillar.':
-      'បញ្ចូលម៉ោងកំណើតក្នុង ប្រវត្តិរូបរបស់ខ្ញុំ ដើម្បីមើលសសរម៉ោង។',
+  'Add the birth hour to see the Hour pillar.': 'បញ្ចូលម៉ោងកំណើត ដើម្បីមើលសសរម៉ោង។',
+  'Add the owner\'s name and birth date to find launch dates that suit them.': 'បញ្ចូលឈ្មោះ និងថ្ងៃកំណើតរបស់ម្ចាស់ ដើម្បីរកថ្ងៃបើកដំណើរការដែលសមនឹងពួកគេ។',
+  'Add the owner\'s name and birth date to see how well this name suits them.': 'បញ្ចូលឈ្មោះ និងថ្ងៃកំណើតរបស់ម្ចាស់ ដើម្បីមើលថាឈ្មោះនេះសមនឹងគាត់កម្រិតណា។',
+  'Add your birth time to your profile to reveal your Rising sign.': 'បញ្ចូលម៉ោងកំណើតក្នុងប្រវត្តិរូបរបស់អ្នក ដើម្បីមើលលគ្នរបស់អ្នក។',
+  'Add your time of birth in My Profile to see the Hour pillar.': 'បញ្ចូលម៉ោងកំណើតក្នុង ប្រវត្តិរូបរបស់ខ្ញុំ ដើម្បីមើលសសរម៉ោង។',
   'Adelaide': 'អាដេឡែដ',
   'Advanced': 'កម្រិតខ្ពស់',
   'Advancement, Recognition, Light': 'ការឈានទៅមុខ ការទទួលស្គាល់ ពន្លឺ',
   'Adventure': 'ការផ្សងព្រេង',
   'Adventurous': 'ចូលចិត្តផ្សងព្រេង',
-  'Adventurous, honest and optimistic. You are always reaching for a wider horizon.':
-      'ចូលចិត្តផ្សងព្រេង ស្មោះត្រង់ និងសុទិដ្ឋិនិយម។ អ្នកតែងតែឈោងទៅរកជើងមេឃដ៏ធំទូលាយ។',
-  'Adversity, Discretion, Inner Light':
-      'ទុក្ខលំបាក ការប្រុងប្រយ័ត្ន ពន្លឺខាងក្នុង',
+  'Adventurous, honest and optimistic. You are always reaching for a wider horizon.': 'ចូលចិត្តផ្សងព្រេង ស្មោះត្រង់ និងសុទិដ្ឋិនិយម។ អ្នកតែងតែឈោងទៅរកជើងមេឃដ៏ធំទូលាយ។',
+  'Adversity, Discretion, Inner Light': 'ទុក្ខលំបាក ការប្រុងប្រយ័ត្ន ពន្លឺខាងក្នុង',
   'Advice': 'ដំបូន្មាន',
   'Affirmation': 'ពាក្យបញ្ជាក់ចិត្ត',
   'After Completion': 'ក្រោយការបញ្ចប់',
-  'After darkness, the light returns. Let new energy grow naturally; rest and rebuild step by step.':
-      'ក្រោយភាពងងឹត ពន្លឺត្រឡប់មកវិញ។ ឱ្យថាមពលថ្មីលូតលាស់ដោយធម្មជាតិ សម្រាក និងកសាងឡើងវិញមួយជំហានម្តងៗ។',
+  'After darkness, the light returns. Let new energy grow naturally; rest and rebuild step by step.': 'ក្រោយភាពងងឹត ពន្លឺត្រឡប់មកវិញ។ ឱ្យថាមពលថ្មីលូតលាស់ដោយធម្មជាតិ សម្រាក និងកសាងឡើងវិញមួយជំហានម្តងៗ។',
   'Age by Khmer year, animal & Sak': 'អាយុតាមឆ្នាំខ្មែរ សត្វ និងស័ក',
   'Age on (leave empty for today)': 'អាយុនៅថ្ងៃ (ទុកទទេសម្រាប់ថ្ងៃនេះ)',
   'Age {}': 'អាយុ {}',
@@ -248,56 +154,41 @@ const Map<String, String> kmStrings = {
   'Age {}–{}': 'អាយុ {}–{}',
   'Age {}–{} · {}–{}': 'អាយុ {}–{} · {}–{}',
   'Age {}–{} · {}–{}{}': 'អាយុ {}–{} · {}–{}{}',
-  'Agree on this early, before money or deadlines are on the line.':
-      'ព្រមព្រៀងគ្នាលើរឿងនេះតាំងពីដំបូង មុនពេលលុយ ឬពេលកំណត់ជាប់ពាក់ព័ន្ធ។',
-  'Agreement, partnership and smooth cooperation in this area.':
-      'ការព្រមព្រៀង ភាពជាដៃគូ និងកិច្ចសហការរលូនក្នុងផ្នែកនេះ។',
+  'Agree on this early, before money or deadlines are on the line.': 'ព្រមព្រៀងគ្នាលើរឿងនេះតាំងពីដំបូង មុនពេលលុយ ឬពេលកំណត់ជាប់ពាក់ព័ន្ធ។',
+  'Agreement, partnership and smooth cooperation in this area.': 'ការព្រមព្រៀង ភាពជាដៃគូ និងកិច្ចសហការរលូនក្នុងផ្នែកនេះ។',
   'Air': 'ខ្យល់',
   'Air & Spirit / Uranus': 'ខ្យល់ និងវិញ្ញាណ / ភពអ៊ុយរ៉ានុស',
   'Air / Jupiter': 'ខ្យល់ / ភពព្រហស្បតិ៍',
   'Air / Mercury': 'ខ្យល់ / ភពពុធ',
   'Alaska': 'អាឡាស្កា',
   'Aligned vision': 'ចក្ខុវិស័យដូចគ្នា',
+  'All': 'ទាំងអស់',
   'All Elements / Divine Spirit': 'ធាតុទាំងអស់ / វិញ្ញាណទេវភាព',
-  'All data is stored only on this device':
-      'ទិន្នន័យទាំងអស់ត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍នេះប៉ុណ្ណោះ',
+  'All data is stored only on this device': 'ទិន្នន័យទាំងអស់ត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍នេះប៉ុណ្ណោះ',
+  'All six lines are changing. The situation is turning into its opposite, so the outcome hexagram is the answer.': 'បន្ទាត់ទាំងប្រាំមួយកំពុងប្រែប្រួល។ ស្ថានការណ៍កំពុងប្រែទៅជាផ្ទុយពីខ្លួនវា ដូច្នេះហិចសាក្រាមលទ្ធផលជាចម្លើយ។',
   'All-or-nothing thinking': 'គំនិតជ្រុល៖ បើមិនបានទាំងអស់ គឺមិនយកអ្វីសោះ',
-  'Allow 5 freedom while 5 reassures 6 of genuine loyalty.':
-      'ផ្តល់សេរីភាពដល់ ៥ ខណៈ ៥ ធានាចិត្ត ៦ ពីភាពស្មោះត្រង់ពិតប្រាកដ។',
+  'Allow 5 freedom while 5 reassures 6 of genuine loyalty.': 'ផ្តល់សេរីភាពដល់ ៥ ខណៈ ៥ ធានាចិត្ត ៦ ពីភាពស្មោះត្រង់ពិតប្រាកដ។',
   'Aloofness / cynicism': 'ភាពឯកោ / ទស្សនៈអវិជ្ជមាន',
   'Already have a profile?': 'មានប្រវត្តិរូបរួចហើយ?',
-  'Always improving yourself and your craft':
-      'តែងតែកែលម្អខ្លួនឯង និងជំនាញរបស់អ្នក',
+  'Always improving yourself and your craft': 'តែងតែកែលម្អខ្លួនឯង និងជំនាញរបស់អ្នក',
   'Ambition': 'មហិច្ឆតា',
   'Ambition and money sense': 'មហិច្ឆតា និងការយល់ដឹងពីលុយ',
-  'Ambition is rewarded. Make the confident move you have been considering.':
-      'មហិច្ឆតាទទួលបានរង្វាន់។ ធ្វើការសម្រេចចិត្តដោយទំនុកចិត្ត ដែលអ្នកបានគិតពិចារណា។',
+  'Ambition is rewarded. Make the confident move you have been considering.': 'មហិច្ឆតាទទួលបានរង្វាន់។ ធ្វើការសម្រេចចិត្តដោយទំនុកចិត្ត ដែលអ្នកបានគិតពិចារណា។',
   'Ambitious': 'មានមហិច្ឆតា',
-  'Ambitious, disciplined and hardworking':
-      'មានមហិច្ឆតា មានវិន័យ និងឧស្សាហ៍ព្យាយាម',
-  'Ambitious, disciplined and wise. You climb patiently and build a lasting legacy.':
-      'មានមហិច្ឆតា មានវិន័យ និងឈ្លាសវៃ។ អ្នកឡើងដោយអត់ធ្មត់ និងកសាងកេរ្តិ៍ដំណែលដែលស្ថិតស្ថេរ។',
+  'Ambitious, disciplined and hardworking': 'មានមហិច្ឆតា មានវិន័យ និងឧស្សាហ៍ព្យាយាម',
+  'Ambitious, disciplined and wise. You climb patiently and build a lasting legacy.': 'មានមហិច្ឆតា មានវិន័យ និងឈ្លាសវៃ។ អ្នកឡើងដោយអត់ធ្មត់ និងកសាងកេរ្តិ៍ដំណែលដែលស្ថិតស្ថេរ។',
   'Amethyst / Lapis Lazuli': 'ត្បូងស្វាយ / ត្បូងឡាពីស',
-  'An obstacle blocks the way. Turn inward, seek helpers, and find the path around rather than through.':
-      'ឧបសគ្គមួយបិទផ្លូវ។ បែរមើលខាងក្នុង ស្វែងរកអ្នកជួយ ហើយរកផ្លូវជុំវិញ ជាជាងឆ្លងកាត់វា។',
-  'An obstacle stands between you and harmony. Bite through it with clear, fair and decisive action.':
-      'មានឧបសគ្គមួយនៅចន្លោះអ្នក និងភាពចុះសម្រុង។ ខាំវាឱ្យដាច់ដោយសកម្មភាពច្បាស់លាស់ យុត្តិធម៌ និងម៉ឺងម៉ាត់។',
-  'An ordinary day, with no holiday or holy day.':
-      'ថ្ងៃធម្មតា គ្មានថ្ងៃឈប់សម្រាក ឬថ្ងៃសីលទេ។',
-  'An unexpected influence appears. Welcome contact, but be aware of what you allow to take root.':
-      'ឥទ្ធិពលមិនរំពឹងទុកលេចឡើង។ ស្វាគមន៍ទំនាក់ទំនង ប៉ុន្តែដឹងខ្លួនពីអ្វីដែលអ្នកអនុញ្ញាតឱ្យចាក់ឫស។',
-  'Analyse, plan and refine. Avoid big financial decisions this month.':
-      'វិភាគ រៀបចំផែនការ និងកែលម្អ។ ជៀសវាងការសម្រេចចិត្តហិរញ្ញវត្ថុធំៗនៅខែនេះ។',
+  'An obstacle blocks the way. Turn inward, seek helpers, and find the path around rather than through.': 'ឧបសគ្គមួយបិទផ្លូវ។ បែរមើលខាងក្នុង ស្វែងរកអ្នកជួយ ហើយរកផ្លូវជុំវិញ ជាជាងឆ្លងកាត់វា។',
+  'An obstacle stands between you and harmony. Bite through it with clear, fair and decisive action.': 'មានឧបសគ្គមួយនៅចន្លោះអ្នក និងភាពចុះសម្រុង។ ខាំវាឱ្យដាច់ដោយសកម្មភាពច្បាស់លាស់ យុត្តិធម៌ និងម៉ឺងម៉ាត់។',
+  'An unexpected influence appears. Welcome contact, but be aware of what you allow to take root.': 'ឥទ្ធិពលមិនរំពឹងទុកលេចឡើង។ ស្វាគមន៍ទំនាក់ទំនង ប៉ុន្តែដឹងខ្លួនពីអ្វីដែលអ្នកអនុញ្ញាតឱ្យចាក់ឫស។',
+  'Analyse, plan and refine. Avoid big financial decisions this month.': 'វិភាគ រៀបចំផែនការ និងកែលម្អ។ ជៀសវាងការសម្រេចចិត្តហិរញ្ញវត្ថុធំៗនៅខែនេះ។',
   'Analysis': 'ការវិភាគ',
   'Analysis and expertise': 'ការវិភាគ និងជំនាញ',
   'Analytical': 'ចេះវិភាគ',
   'Anchor meets Whirlwind.': 'យុថ្កាជួបខ្យល់កួច។',
-  'Ancient divination & daily hexagram':
-      'ការទស្សន៍ទាយបុរាណ និងហិចសាក្រាមប្រចាំថ្ងៃ',
-  'Anger, impatience, conflict or burnout.':
-      'កំហឹង ការអន្ទះសារ ជម្លោះ ឬការអស់កម្លាំង។',
-  'Anniversary of King Norodom Sihamoni\'s coronation in 2004.':
-      'ខួបនៃការគ្រងរាជ្យរបស់ព្រះករុណាព្រះបាទ នរោត្តម សីហមុនី ក្នុងឆ្នាំ២០០៤។',
+  'Ancient divination & daily hexagram': 'ការទស្សន៍ទាយបុរាណ និងហិចសាក្រាមប្រចាំថ្ងៃ',
+  'Anger, impatience, conflict or burnout.': 'កំហឹង ការអន្ទះសារ ជម្លោះ ឬការអស់កម្លាំង។',
+  'Anniversary of King Norodom Sihamoni\'s coronation in 2004.': 'ខួបនៃការគ្រងរាជ្យរបស់ព្រះករុណាព្រះបាទ នរោត្តម សីហមុនី ក្នុងឆ្នាំ២០០៤។',
   'Annual Pillars': 'សសរប្រចាំឆ្នាំ',
   'Approach': 'ការខិតជិត',
   'Apr 20 – May 20': '២០ មេសា – ២០ ឧសភា',
@@ -324,35 +215,29 @@ const Map<String, String> kmStrings = {
   'Arrow of Willpower': 'ព្រួញនៃឆន្ទៈ',
   'Arrows of Strength': 'ព្រួញនៃកម្លាំង',
   'Arrows to Grow': 'ព្រួញដែលត្រូវអភិវឌ្ឍ',
-  'Art, music, healing, spirituality, charity, film and caring professions suit you. You need work with meaning and a calm environment.':
-      'សិល្បៈ តន្ត្រី ការព្យាបាល វិញ្ញាណ សប្បុរសធម៌ ភាពយន្ត និងវិជ្ជាជីវៈថែទាំ សមនឹងអ្នក។ អ្នកត្រូវការការងារដែលមានអត្ថន័យ និងបរិយាកាសស្ងប់ស្ងាត់។',
+  'Art, music, healing, spirituality, charity, film and caring professions suit you. You need work with meaning and a calm environment.': 'សិល្បៈ តន្ត្រី ការព្យាបាល វិញ្ញាណ សប្បុរសធម៌ ភាពយន្ត និងវិជ្ជាជីវៈថែទាំ សមនឹងអ្នក។ អ្នកត្រូវការការងារដែលមានអត្ថន័យ និងបរិយាកាសស្ងប់ស្ងាត់។',
   'Artist': 'សិល្បករ',
   'Artistic': 'មានសិល្បៈ',
   'Artistic aesthetics': 'សោភ័ណភាពសិល្បៈ',
   'Artistic brilliance': 'ភាពប៉ិនប្រសប់ខាងសិល្បៈ',
   'Artistry': 'សិល្បៈ',
-  'As a Master Number 11, you are a spiritual antenna transmitting high-frequency insight into the world. You bridge the mundane and divine, inspiring thousands through your intuitive clarity and visionary ideas.':
-      'ក្នុងនាមជាលេខមេ ១១ អ្នកគឺជាអង់តែនខាងវិញ្ញាណ ដែលបញ្ជូនការយល់ដឹងកម្រិតខ្ពស់ទៅកាន់ពិភពលោក។ អ្នកភ្ជាប់លោកិយ និងទេវភាព បំផុសគំនិតមនុស្សរាប់ពាន់ តាមរយៈភាពច្បាស់លាស់នៃវិចារណញ្ញាណ និងគំនិតមានចក្ខុវិស័យរបស់អ្នក។',
+  'As a Master Number 11, you are a spiritual antenna transmitting high-frequency insight into the world. You bridge the mundane and divine, inspiring thousands through your intuitive clarity and visionary ideas.': 'ក្នុងនាមជាលេខមេ ១១ អ្នកគឺជាអង់តែនខាងវិញ្ញាណ ដែលបញ្ជូនការយល់ដឹងកម្រិតខ្ពស់ទៅកាន់ពិភពលោក។ អ្នកភ្ជាប់លោកិយ និងទេវភាព បំផុសគំនិតមនុស្សរាប់ពាន់ តាមរយៈភាពច្បាស់លាស់នៃវិចារណញ្ញាណ និងគំនិតមានចក្ខុវិស័យរបស់អ្នក។',
   'As a business name': 'ជាឈ្មោះអាជីវកម្ម',
-  'As the old falls away, my true self rises.':
-      'ពេលរបស់ចាស់រលាយបាត់ ខ្លួនពិតរបស់ខ្ញុំងើបឡើង។',
+  'As the old falls away, my true self rises.': 'ពេលរបស់ចាស់រលាយបាត់ ខ្លួនពិតរបស់ខ្ញុំងើបឡើង។',
   'Asalha Bochea': 'អាសាឡ្ហបូជា',
   'Asath': 'អាសាឍ',
   'Ask a Question': 'សួរសំណួរ',
   'Ask another question': 'សួរសំណួរផ្សេងទៀត',
-  'Ask for fair pay or price for your work':
-      'សុំប្រាក់ឈ្នួល ឬតម្លៃសមរម្យសម្រាប់ការងាររបស់អ្នក',
+  'Ask for fair pay or price for your work': 'សុំប្រាក់ឈ្នួល ឬតម្លៃសមរម្យសម្រាប់ការងាររបស់អ្នក',
   'Ask for help with one thing each week': 'សុំជំនួយលើរឿងមួយរៀងរាល់សប្តាហ៍',
-  'Ask for help, meet mentors and network. Doors open through others.':
-      'សុំជំនួយ ជួបគ្រូណែនាំ និងពង្រីកទំនាក់ទំនង។ ទ្វារបើកតាមរយៈអ្នកដទៃ។',
+  'Ask for help, meet mentors and network. Doors open through others.': 'សុំជំនួយ ជួបគ្រូណែនាំ និងពង្រីកទំនាក់ទំនង។ ទ្វារបើកតាមរយៈអ្នកដទៃ។',
   'Asking for help without feeling weak': 'ការសុំជំនួយដោយមិនមានអារម្មណ៍ថាខ្សោយ',
   'Aspects': 'ទំនាក់ទំនងភព',
   'Assoch': 'អស្សុជ',
   'Astrology': 'តារាសាស្ត្រ',
   'Astrology Reading': 'ការទស្សន៍ទាយតារាសាស្ត្រ',
   'At a Glance': 'សង្ខេប',
-  'At your core, you yearn for free self-expression, creative recognition, playful laughter, and an affectionate social circle.':
-      'នៅក្នុងស្នូលរបស់អ្នក អ្នកប្រាថ្នាការបញ្ចេញខ្លួនដោយសេរី ការទទួលស្គាល់ការច្នៃប្រឌិត សំណើចសប្បាយ និងរង្វង់មិត្តដែលពោរពេញដោយក្តីស្រលាញ់។',
+  'At your core, you yearn for free self-expression, creative recognition, playful laughter, and an affectionate social circle.': 'នៅក្នុងស្នូលរបស់អ្នក អ្នកប្រាថ្នាការបញ្ចេញខ្លួនដោយសេរី ការទទួលស្គាល់ការច្នៃប្រឌិត សំណើចសប្បាយ និងរង្វង់មិត្តដែលពោរពេញដោយក្តីស្រលាញ់។',
   'Atthasak': 'អដ្ឋស័ក',
   'Attitude': 'អាកប្បកិរិយា',
   'Attitude / Sun Number': 'លេខអាកប្បកិរិយា / ព្រះអាទិត្យ',
@@ -360,69 +245,49 @@ const Map<String, String> kmStrings = {
   'Aug 23 – Sep 22': '២៣ សីហា – ២២ កញ្ញា',
   'Auspicious Activities': 'សកម្មភាពមង្គល',
   'Author / Journalist': 'អ្នកនិពន្ធ / អ្នកសារព័ត៌មាន',
-  'Authoritative, polished, dignified, and undeniably powerful. You carry yourself with the natural gravitas of a global leader.':
-      'មានអំណាច រលោងរលាស់ ថ្លៃថ្នូរ និងខ្លាំងពិតប្រាកដ។ អ្នកមានឥរិយាបថធ្ងន់ធ្ងរដោយធម្មជាតិដូចអ្នកដឹកនាំពិភពលោក។',
+  'Authoritative, polished, dignified, and undeniably powerful. You carry yourself with the natural gravitas of a global leader.': 'មានអំណាច រលោងរលាស់ ថ្លៃថ្នូរ និងខ្លាំងពិតប្រាកដ។ អ្នកមានឥរិយាបថធ្ងន់ធ្ងរដោយធម្មជាតិដូចអ្នកដឹកនាំពិភពលោក។',
   'Autumn': 'រដូវស្លឹកឈើជ្រុះ',
   'Avoid': 'គួរជៀសវាង',
-  'Avoid mutual hovering or martyr complexes.':
-      'ជៀសវាងការតាមដានគ្នាជាប់ ឬការលះបង់ខ្លួនហួសហេតុ។',
-  'Avoid power struggles. Clear division of responsibilities is vital.':
-      'ជៀសវាងការដណ្តើមអំណាច។ ការបែងចែកការទទួលខុសត្រូវឱ្យច្បាស់គឺសំខាន់ណាស់។',
-  'Avoid risky investments and lending money. Channel the drive into a clear goal.':
-      'ជៀសវាងការវិនិយោគប្រថុយប្រថាន និងការឱ្យខ្ចីលុយ។ ដឹកនាំឆន្ទៈទៅកាន់គោលដៅច្បាស់លាស់។',
-  'Avoiding commitment or family duties':
-      'ការគេចពីការប្តេជ្ញាចិត្ត ឬកាតព្វកិច្ចគ្រួសារ',
-  'Avoiding conflict at your own expense':
-      'ជៀសវាងជម្លោះ ទោះបីខ្លួនឯងត្រូវខាតក៏ដោយ',
+  'Avoid mutual hovering or martyr complexes.': 'ជៀសវាងការតាមដានគ្នាជាប់ ឬការលះបង់ខ្លួនហួសហេតុ។',
+  'Avoid power struggles. Clear division of responsibilities is vital.': 'ជៀសវាងការដណ្តើមអំណាច។ ការបែងចែកការទទួលខុសត្រូវឱ្យច្បាស់គឺសំខាន់ណាស់។',
+  'Avoid risky investments and lending money. Channel the drive into a clear goal.': 'ជៀសវាងការវិនិយោគប្រថុយប្រថាន និងការឱ្យខ្ចីលុយ។ ដឹកនាំឆន្ទៈទៅកាន់គោលដៅច្បាស់លាស់។',
+  'Avoiding commitment or family duties': 'ការគេចពីការប្តេជ្ញាចិត្ត ឬកាតព្វកិច្ចគ្រួសារ',
+  'Avoiding conflict at your own expense': 'ជៀសវាងជម្លោះ ទោះបីខ្លួនឯងត្រូវខាតក៏ដោយ',
   'Avoiding confrontation': 'ការគេចពីការប្រឈមមុខ',
   'Avoiding responsibility and detail': 'គេចពីការទទួលខុសត្រូវ និងព័ត៌មានលម្អិត',
-  'Awareness and perspective, often through relationships.':
-      'ការយល់ដឹង និងទស្សនៈ ជាញឹកញាប់តាមរយៈទំនាក់ទំនង។',
+  'Awareness and perspective, often through relationships.': 'ការយល់ដឹង និងទស្សនៈ ជាញឹកញាប់តាមរយៈទំនាក់ទំនង។',
   'BaZi': 'ប៉ាជឺ',
   'BaZi Analysis': 'ការវិភាគប៉ាជឺ',
   'Back': 'ត្រឡប់',
   'Bad day': 'ថ្ងៃមិនល្អ',
-  'Balance is your medicine: rest and activity, people and solitude. Look after your lower back and kidneys, and drink enough water.':
-      'តុល្យភាពគឺជាឱសថរបស់អ្នក៖ ការសម្រាក និងសកម្មភាព ការនៅជាមួយមនុស្ស និងការនៅម្នាក់ឯង។ ថែរក្សាចង្កេះ និងតម្រងនោម ហើយផឹកទឹកឱ្យបានគ្រប់គ្រាន់។',
-  'Balance with {}: wear {}, face {} when you work, and {}':
-      'ធ្វើតុល្យភាពជាមួយធាតុ{}៖ ស្លៀកពណ៌{} បែរមុខទៅទិស{}ពេលធ្វើការ ហើយ{}',
+  'Balance is your medicine: rest and activity, people and solitude. Look after your lower back and kidneys, and drink enough water.': 'តុល្យភាពគឺជាឱសថរបស់អ្នក៖ ការសម្រាក និងសកម្មភាព ការនៅជាមួយមនុស្ស និងការនៅម្នាក់ឯង។ ថែរក្សាចង្កេះ និងតម្រងនោម ហើយផឹកទឹកឱ្យបានគ្រប់គ្រាន់។',
+  'Balance with {}: wear {}, face {} when you work, and {}': 'ធ្វើតុល្យភាពជាមួយធាតុ{}៖ ស្លៀកពណ៌{} បែរមុខទៅទិស{}ពេលធ្វើការ ហើយ{}',
   'Balanced': 'មានតុល្យភាព',
   'Balanced risk-taking': 'ការប្រថុយប្រថានមានតុល្យភាព',
   'Balanced strengths': 'ចំណុចខ្លាំងមានតុល្យភាព',
-  'Balancing independence with connection':
-      'ការរក្សាតុល្យភាពរវាងឯករាជ្យភាព និងទំនាក់ទំនង',
-  'Based on your Personal Day number, which changes every day.':
-      'ផ្អែកលើលេខថ្ងៃផ្ទាល់ខ្លួនរបស់អ្នក ដែលប្តូររៀងរាល់ថ្ងៃ។',
-  'Be generous and make time for loved ones despite a busy day.':
-      'មានចិត្តសប្បុរស ហើយចំណាយពេលឱ្យមនុស្សជាទីស្រលាញ់ ទោះបីជាថ្ងៃរវល់ក៏ដោយ។',
-  'Be mindful of financial risks and overextension.':
-      'ប្រុងប្រយ័ត្នហានិភ័យហិរញ្ញវត្ថុ និងការពង្រីកហួសកម្លាំង។',
-  'Be still like a mountain. Quiet your thoughts, rest where you are, and act only when it is time.':
-      'នៅស្ងៀមដូចភ្នំ។ ធ្វើឱ្យគំនិតស្ងប់ សម្រាកនៅកន្លែងដែលអ្នកនៅ ហើយធ្វើសកម្មភាពតែពេលដល់ពេល។',
+  'Balancing independence with connection': 'ការរក្សាតុល្យភាពរវាងឯករាជ្យភាព និងទំនាក់ទំនង',
+  'Based on your Personal Day number, which changes every day.': 'ផ្អែកលើលេខថ្ងៃផ្ទាល់ខ្លួនរបស់អ្នក ដែលប្តូររៀងរាល់ថ្ងៃ។',
+  'Be generous and make time for loved ones despite a busy day.': 'មានចិត្តសប្បុរស ហើយចំណាយពេលឱ្យមនុស្សជាទីស្រលាញ់ ទោះបីជាថ្ងៃរវល់ក៏ដោយ។',
+  'Be mindful of financial risks and overextension.': 'ប្រុងប្រយ័ត្នហានិភ័យហិរញ្ញវត្ថុ និងការពង្រីកហួសកម្លាំង។',
+  'Be still like a mountain. Quiet your thoughts, rest where you are, and act only when it is time.': 'នៅស្ងៀមដូចភ្នំ។ ធ្វើឱ្យគំនិតស្ងប់ សម្រាកនៅកន្លែងដែលអ្នកនៅ ហើយធ្វើសកម្មភាពតែពេលដល់ពេល។',
   'Beautify your space': 'តុបតែងកន្លែងរបស់អ្នក',
-  'Beauty and form add grace to life. Enjoy them, but let substance guide the important decisions.':
-      'សម្រស់ និងរូបរាងបន្ថែមភាពស្រស់ស្អាតដល់ជីវិត។ រីករាយនឹងវា ប៉ុន្តែឱ្យខ្លឹមសារដឹកនាំការសម្រេចចិត្តសំខាន់ៗ។',
+  'Beauty and form add grace to life. Enjoy them, but let substance guide the important decisions.': 'សម្រស់ និងរូបរាងបន្ថែមភាពស្រស់ស្អាតដល់ជីវិត។ រីករាយនឹងវា ប៉ុន្តែឱ្យខ្លឹមសារដឹកនាំការសម្រេចចិត្តសំខាន់ៗ។',
   'Beauty, Form, Elegance': 'សម្រស់ រូបរាង ភាពថ្លៃថ្នូរ',
   'Before Completion': 'មុនការបញ្ចប់',
-  'Began at Khmer New Year {} · Chula Sakarat {}':
-      'ចាប់ផ្តើមនៅចូលឆ្នាំខ្មែរ {} · ចុល្លសករាជ {}',
+  'Began at Khmer New Year {} · Chula Sakarat {}': 'ចាប់ផ្តើមនៅចូលឆ្នាំខ្មែរ {} · ចុល្លសករាជ {}',
   'Begin a new habit': 'ចាប់ផ្តើមទម្លាប់ថ្មី',
   'Begin my journey': 'ចាប់ផ្តើមដំណើររបស់ខ្ញុំ',
+  'Beginning': 'ការចាប់ផ្តើម',
   'Being critical or controlling': 'ការរិះគន់ ឬការចង់គ្រប់គ្រង',
-  'Being patient with timing and with people':
-      'ការអត់ធ្មត់ជាមួយពេលវេលា និងមនុស្ស',
+  'Being patient with timing and with people': 'ការអត់ធ្មត់ជាមួយពេលវេលា និងមនុស្ស',
   'Being reliable and on time': 'ការជឿទុកចិត្តបាន និងទាន់ពេល',
-  'Being too careful or tight can make you miss bigger chances.':
-      'ការប្រុងប្រយ័ត្នពេក ឬកំណាញ់ពេក អាចធ្វើឱ្យអ្នកខកខានឱកាសធំៗ។',
+  'Being too careful or tight can make you miss bigger chances.': 'ការប្រុងប្រយ័ត្នពេក ឬកំណាញ់ពេក អាចធ្វើឱ្យអ្នកខកខានឱកាសធំៗ។',
   'Being too controlling': 'ការចង់គ្រប់គ្រងខ្លាំងពេក',
   'Being too headstrong with others': 'ការរឹងរូសពេកជាមួយអ្នកដទៃ',
   'Being too serious or pessimistic': 'ម៉ឺងម៉ាត់ពេក ឬទុទិដ្ឋិនិយម',
-  'Being too serious or self-critical about creative work':
-      'ការម៉ឺងម៉ាត់ពេក ឬរិះគន់ខ្លួនឯងពេកចំពោះស្នាដៃច្នៃប្រឌិត',
-  'Believing in your own ideas and voicing them clearly':
-      'ការជឿលើគំនិតរបស់ខ្លួន និងបញ្ចេញវាឱ្យច្បាស់',
-  'Believing your creative work has value':
-      'ការជឿថាស្នាដៃច្នៃប្រឌិតរបស់អ្នកមានតម្លៃ',
+  'Being too serious or self-critical about creative work': 'ការម៉ឺងម៉ាត់ពេក ឬរិះគន់ខ្លួនឯងពេកចំពោះស្នាដៃច្នៃប្រឌិត',
+  'Believing in your own ideas and voicing them clearly': 'ការជឿលើគំនិតរបស់ខ្លួន និងបញ្ចេញវាឱ្យច្បាស់',
+  'Believing your creative work has value': 'ការជឿថាស្នាដៃច្នៃប្រឌិតរបស់អ្នកមានតម្លៃ',
   'Benefit, Growth, Generosity': 'អត្ថប្រយោជន៍ ការរីកចម្រើន ចិត្តទូលាយ',
   'Best Careers': 'អាជីពល្អបំផុត',
   'Best Numbers for This Owner': 'លេខល្អបំផុតសម្រាប់ម្ចាស់នេះ',
@@ -431,8 +296,7 @@ const Map<String, String> kmStrings = {
   'Best suited for': 'សមបំផុតសម្រាប់',
   'Better to begin tomorrow': 'ល្អជាងចាប់ផ្តើមនៅថ្ងៃស្អែក',
   'Big growth potential': 'សក្តានុពលរីកចម្រើនធំ',
-  'Big moves are blocked for now. Use gentle persuasion and attend to small things; the clouds gather before rain.':
-      'ការផ្លាស់ប្តូរធំៗត្រូវបានរាំងស្ទះសម្រាប់ពេលនេះ។ ប្រើការបញ្ចុះបញ្ចូលទន់ភ្លន់ និងយកចិត្តទុកដាក់លើរឿងតូចៗ ពពកប្រមូលផ្តុំមុនភ្លៀង។',
+  'Big moves are blocked for now. Use gentle persuasion and attend to small things; the clouds gather before rain.': 'ការផ្លាស់ប្តូរធំៗត្រូវបានរាំងស្ទះសម្រាប់ពេលនេះ។ ប្រើការបញ្ចុះបញ្ចូលទន់ភ្លន់ និងយកចិត្តទុកដាក់លើរឿងតូចៗ ពពកប្រមូលផ្តុំមុនភ្លៀង។',
   'Big-picture purpose': 'គោលបំណងធំទូលាយ',
   'Binding commitments': 'ការប្តេជ្ញាចិត្តដែលចងភ្ជាប់',
   'Bing': 'ពីង',
@@ -445,98 +309,65 @@ const Map<String, String> kmStrings = {
   'Birth, Chaos, Perseverance': 'កំណើត ភាពច្របូកច្របល់ ការតស៊ូ',
   'Birthday': 'ថ្ងៃកំណើត',
   'Birthday Number': 'លេខថ្ងៃកំណើត',
-  'Birthday of His Majesty the King.':
-      'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្មព្រះមហាក្សត្រ។',
-  'Birthday of Queen Mother Norodom Monineath Sihanouk.':
-      'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ។',
+  'Birthday of His Majesty the King.': 'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្មព្រះមហាក្សត្រ។',
+  'Birthday of Queen Mother Norodom Monineath Sihanouk.': 'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ។',
   'Biting Through': 'ការខាំឱ្យដាច់',
   'Black, navy, blue': 'ខ្មៅ, ខៀវចាស់, ខៀវ',
-  'Blessed with spontaneous wit, verbal flair, artistic ingenuity, and an eternally youthful zest for life.':
-      'មានពរជាភាពឆ្លាតភ្លាមៗ ទេពកោសល្យនិយាយ ភាពប៉ិនប្រសប់ខាងសិល្បៈ និងចំណង់ចំណូលចិត្តក្នុងជីវិតដែលនៅក្មេងជានិច្ច។',
+  'Blessed with spontaneous wit, verbal flair, artistic ingenuity, and an eternally youthful zest for life.': 'មានពរជាភាពឆ្លាតភ្លាមៗ ទេពកោសល្យនិយាយ ភាពប៉ិនប្រសប់ខាងសិល្បៈ និងចំណង់ចំណូលចិត្តក្នុងជីវិតដែលនៅក្មេងជានិច្ច។',
   'Blueprint': 'ប្លង់ជីវិត',
-  'Bluntness that hurts without meaning to':
-      'និយាយត្រង់ពេក ធ្វើឱ្យគេឈឺចិត្តដោយមិនចេតនា',
-  'Boat races begin on the river as the Tonle Sap reverses its flow.':
-      'ការប្រណាំងទូកចាប់ផ្តើមនៅលើទន្លេ ពេលទន្លេសាបហូរបញ្ច្រាសទិស។',
-  'Bold ambition paired with fearless adaptability.':
-      'មហិច្ឆតាក្លាហាន រួមជាមួយភាពបត់បែនមិនខ្លាច។',
+  'Bluntness that hurts without meaning to': 'និយាយត្រង់ពេក ធ្វើឱ្យគេឈឺចិត្តដោយមិនចេតនា',
+  'Boat races begin on the river as the Tonle Sap reverses its flow.': 'ការប្រណាំងទូកចាប់ផ្តើមនៅលើទន្លេ ពេលទន្លេសាបហូរបញ្ច្រាសទិស។',
+  'Bold ambition paired with fearless adaptability.': 'មហិច្ឆតាក្លាហាន រួមជាមួយភាពបត់បែនមិនខ្លាច។',
   'Bold devotion': 'ការលះបង់ដោយក្លាហាន',
-  'Bold, pioneering and direct. You come alive when you get to start something and lead the way.':
-      'ក្លាហាន ជាអ្នកត្រួសត្រាយ និងត្រង់ៗ។ អ្នកមានជីវិតរស់រវើកបំផុត ពេលបានចាប់ផ្តើមអ្វីមួយ និងដឹកនាំផ្លូវ។',
+  'Bold, pioneering and direct. You come alive when you get to start something and lead the way.': 'ក្លាហាន ជាអ្នកត្រួសត្រាយ និងត្រង់ៗ។ អ្នកមានជីវិតរស់រវើកបំផុត ពេលបានចាប់ផ្តើមអ្វីមួយ និងដឹកនាំផ្លូវ។',
   'Bonds deepen': 'ចំណងកាន់តែជ្រៅ',
-  'Born close to Khmer New Year (13–16 April). The exact switch time changes each year. If born before it, the birth year is the {}.':
-      'កើតជិតចូលឆ្នាំខ្មែរ (១៣–១៦ មេសា)។ ពេលវេលាប្តូរឆ្នាំពិតប្រាកដប្រែប្រួលរៀងរាល់ឆ្នាំ។ ប្រសិនបើកើតមុនពេលនោះ ឆ្នាំកំណើតគឺឆ្នាំ{}។',
+  'Born close to Khmer New Year (13–16 April). The exact switch time changes each year. If born before it, the birth year is the {}.': 'កើតជិតចូលឆ្នាំខ្មែរ (១៣–១៦ មេសា)។ ពេលវេលាប្តូរឆ្នាំពិតប្រាកដប្រែប្រួលរៀងរាល់ឆ្នាំ។ ប្រសិនបើកើតមុនពេលនោះ ឆ្នាំកំណើតគឺឆ្នាំ{}។',
   'Born in': 'កើតក្នុង',
-  'Born in a {} {} year of the {} ({}{}).':
-      'កើតក្នុងឆ្នាំ{} ធាតុ{}{} ឆ្នាំ{} ({}{})។',
+  'Born in a {} {} year of the {} ({}{}).': 'កើតក្នុងឆ្នាំ{} ធាតុ{}{} ឆ្នាំ{} ({}{})។',
   'Born in the {} year': 'កើតឆ្នាំ{}',
-  'Born in {season} ({branch}), when {ruler} rules. Your {dm} is {state}: {meaning}, so it {verb} the month\'s support ({tag}).':
-      'កើតក្នុង{season} ({branch}) ពេលដែលធាតុ{ruler}គ្រប់គ្រង។ ធាតុ{dm}របស់អ្នកស្ថិតក្នុងភាព {state}៖ {meaning} ដូច្នេះវា{verb}ការគាំទ្ររបស់ខែ ({tag})។',
-  'Born in {} ({} {}), when {} rules. Your {} is {} {}: {}, so it {} the month\'s support ({}).':
-      'កើតក្នុង{} ({} {}) ពេលដែលធាតុ{}គ្រប់គ្រង។ {}របស់អ្នកគឺ {} {}៖ {} ដូច្នេះវា{}ការគាំទ្ររបស់ខែ ({})។',
+  'Born in {season} ({branch}), when {ruler} rules. Your {dm} is {state}: {meaning}, so it {verb} the month\'s support ({tag}).': 'កើតក្នុង{season} ({branch}) ពេលដែលធាតុ{ruler}គ្រប់គ្រង។ ធាតុ{dm}របស់អ្នកស្ថិតក្នុងភាព {state}៖ {meaning} ដូច្នេះវា{verb}ការគាំទ្ររបស់ខែ ({tag})។',
+  'Born in {} ({} {}), when {} rules. Your {} is {} {}: {}, so it {} the month\'s support ({}).': 'កើតក្នុង{} ({} {}) ពេលដែលធាតុ{}គ្រប់គ្រង។ {}របស់អ្នកគឺ {} {}៖ {} ដូច្នេះវា{}ការគាំទ្ររបស់ខែ ({})។',
   'Born on Day {}': 'កើតនៅថ្ងៃទី {}',
   'Born {}{}': 'កើត {}{}',
   'Bos': 'បុស្ស',
-  'Both are ambitious powerhouses with immense executive capabilities.':
-      'ទាំងពីរមានមហិច្ឆតាខ្លាំង និងសមត្ថភាពប្រតិបត្តិដ៏ធំ។',
-  'Both are expressive, generous, and dreamers of better worlds.':
-      'ទាំងពីរចេះបញ្ចេញ ចិត្តទូលាយ និងស្រមៃពីពិភពលោកដែលប្រសើរជាង។',
-  'Both are industrious, principled, and utterly trustworthy.':
-      'ទាំងពីរឧស្សាហ៍ មានគោលការណ៍ និងគួរឱ្យទុកចិត្តទាំងស្រុង។',
-  'Both bring unique strengths to the partnership.':
-      'ទាំងពីរនាំយកចំណុចខ្លាំងពិសេសមកក្នុងភាពជាដៃគូ។',
-  'Both celebrate life, adventure, humor, and personal growth.':
-      'ទាំងពីរអបអរជីវិត ការផ្សងព្រេង ភាពកំប្លែង និងការរីកចម្រើនផ្ទាល់ខ្លួន។',
-  'Both despise limitations and love broad intercultural horizons.':
-      'ទាំងពីរស្អប់ការដាក់កម្រិត និងស្រលាញ់ជើងមេឃអន្តរវប្បធម៌ទូលំទូលាយ។',
-  'Both halves are {}, so its energy is doubled. {}':
-      'ផ្នែកទាំងពីរជាធាតុ{} ដូច្នេះថាមពលរបស់វាកើនទ្វេដង។ {}',
-  'Both love breakthroughs, travel, and personal growth.':
-      'ទាំងពីរចូលចិត្តការបំបែកថ្មីៗ ការធ្វើដំណើរ និងការរីកចម្រើនផ្ទាល់ខ្លួន។',
-  'Both possess gentle spirits and deep concern for welfare of others.':
-      'ទាំងពីរមានចិត្តទន់ភ្លន់ និងយកចិត្តទុកដាក់យ៉ាងជ្រៅចំពោះសុខុមាលភាពអ្នកដទៃ។',
-  'Both respect facts, analytical rigor, and intellectual honesty.':
-      'ទាំងពីរគោរពការពិត ការវិភាគម៉ត់ចត់ និងភាពស្មោះត្រង់ខាងបញ្ញា។',
-  'Both share fierce independence. Watch out for clashes of ego or competitive rivalry.':
-      'ទាំងពីរមានឯករាជ្យភាពខ្លាំង។ ប្រយ័ត្នការប៉ះទង្គិចអត្តា ឬការប្រកួតប្រជែងគ្នា។',
-  'Boundaries are an act of compassion too. Protect your gentle heart.':
-      'ការកំណត់ព្រំដែនក៏ជាទង្វើនៃក្តីមេត្តាដែរ។ ចូរការពារបេះដូងទន់ភ្លន់របស់អ្នក។',
+  'Both are ambitious powerhouses with immense executive capabilities.': 'ទាំងពីរមានមហិច្ឆតាខ្លាំង និងសមត្ថភាពប្រតិបត្តិដ៏ធំ។',
+  'Both are expressive, generous, and dreamers of better worlds.': 'ទាំងពីរចេះបញ្ចេញ ចិត្តទូលាយ និងស្រមៃពីពិភពលោកដែលប្រសើរជាង។',
+  'Both are industrious, principled, and utterly trustworthy.': 'ទាំងពីរឧស្សាហ៍ មានគោលការណ៍ និងគួរឱ្យទុកចិត្តទាំងស្រុង។',
+  'Both bring unique strengths to the partnership.': 'ទាំងពីរនាំយកចំណុចខ្លាំងពិសេសមកក្នុងភាពជាដៃគូ។',
+  'Both celebrate life, adventure, humor, and personal growth.': 'ទាំងពីរអបអរជីវិត ការផ្សងព្រេង ភាពកំប្លែង និងការរីកចម្រើនផ្ទាល់ខ្លួន។',
+  'Both despise limitations and love broad intercultural horizons.': 'ទាំងពីរស្អប់ការដាក់កម្រិត និងស្រលាញ់ជើងមេឃអន្តរវប្បធម៌ទូលំទូលាយ។',
+  'Both halves are {}, so its energy is doubled. {}': 'ផ្នែកទាំងពីរជាធាតុ{} ដូច្នេះថាមពលរបស់វាកើនទ្វេដង។ {}',
+  'Both love breakthroughs, travel, and personal growth.': 'ទាំងពីរចូលចិត្តការបំបែកថ្មីៗ ការធ្វើដំណើរ និងការរីកចម្រើនផ្ទាល់ខ្លួន។',
+  'Both possess gentle spirits and deep concern for welfare of others.': 'ទាំងពីរមានចិត្តទន់ភ្លន់ និងយកចិត្តទុកដាក់យ៉ាងជ្រៅចំពោះសុខុមាលភាពអ្នកដទៃ។',
+  'Both respect facts, analytical rigor, and intellectual honesty.': 'ទាំងពីរគោរពការពិត ការវិភាគម៉ត់ចត់ និងភាពស្មោះត្រង់ខាងបញ្ញា។',
+  'Both share fierce independence. Watch out for clashes of ego or competitive rivalry.': 'ទាំងពីរមានឯករាជ្យភាពខ្លាំង។ ប្រយ័ត្នការប៉ះទង្គិចអត្តា ឬការប្រកួតប្រជែងគ្នា។',
+  'Boundaries are an act of compassion too. Protect your gentle heart.': 'ការកំណត់ព្រំដែនក៏ជាទង្វើនៃក្តីមេត្តាដែរ។ ចូរការពារបេះដូងទន់ភ្លន់របស់អ្នក។',
   'Boundaries, Moderation, Structure': 'ព្រំដែន ភាពល្មមល្មើយ រចនាសម្ព័ន្ធ',
   'Boundary dissolution': 'ការបាត់បង់ព្រំដែនផ្ទាល់ខ្លួន',
   'Boundless generosity': 'ចិត្តទូលាយគ្មានព្រំដែន',
-  'Boundless generosity, artistic refinement, and compassion.':
-      'ចិត្តទូលាយគ្មានព្រំដែន ភាពល្អិតល្អន់ខាងសិល្បៈ និងក្តីមេត្តា។',
+  'Boundless generosity, artistic refinement, and compassion.': 'ចិត្តទូលាយគ្មានព្រំដែន ភាពល្អិតល្អន់ខាងសិល្បៈ និងក្តីមេត្តា។',
   'Branch': 'មែក',
   'Branch {}': 'មែក {}',
   'Brand Strategist': 'អ្នកយុទ្ធសាស្ត្រម៉ាក',
   'Breakthrough': 'ការទម្លុះ',
-  'Bridge the gap between personal ambition and altruistic giving.':
-      'ភ្ជាប់គម្លាតរវាងមហិច្ឆតាផ្ទាល់ខ្លួន និងការផ្តល់ដោយចិត្តសប្បុរស។',
+  'Bridge the gap between personal ambition and altruistic giving.': 'ភ្ជាប់គម្លាតរវាងមហិច្ឆតាផ្ទាល់ខ្លួន និងការផ្តល់ដោយចិត្តសប្បុរស។',
   'Brings': 'នាំមក',
   'Brings new opportunities': 'នាំមកនូវឱកាសថ្មីៗ',
   'Brings people and ideas together': 'ភ្ជាប់មនុស្ស និងគំនិតឱ្យជួបគ្នា',
   'Broad perspective': 'ទស្សនៈទូលំទូលាយ',
   'Broadens your world': 'ពង្រីកពិភពលោករបស់អ្នក',
   'Buddhist festival': 'បុណ្យព្រះពុទ្ធសាសនា',
-  'Budget, save and build. Reliable effort is rewarded this time.':
-      'រៀបថវិកា សន្សំ និងកសាង។ ការខិតខំដែលទុកចិត្តបាន នឹងទទួលបានរង្វាន់នៅពេលនេះ។',
+  'Budget, save and build. Reliable effort is rewarded this time.': 'រៀបថវិកា សន្សំ និងកសាង។ ការខិតខំដែលទុកចិត្តបាន នឹងទទួលបានរង្វាន់នៅពេលនេះ។',
   'Build a daily routine and protect it': 'កសាងទម្លាប់ប្រចាំថ្ងៃ ហើយការពារវា',
-  'Build partnerships and work closely with others':
-      'កសាងភាពជាដៃគូ និងធ្វើការយ៉ាងជិតស្និទ្ធជាមួយអ្នកដទៃ',
-  'Build your career and income; your efforts are well supported.':
-      'កសាងអាជីព និងចំណូលរបស់អ្នក ការខិតខំរបស់អ្នកមានការគាំទ្រល្អ។',
+  'Build partnerships and work closely with others': 'កសាងភាពជាដៃគូ និងធ្វើការយ៉ាងជិតស្និទ្ធជាមួយអ្នកដទៃ',
+  'Build your career and income; your efforts are well supported.': 'កសាងអាជីព និងចំណូលរបស់អ្នក ការខិតខំរបស់អ្នកមានការគាំទ្រល្អ។',
   'Building': 'កំពុងកសាង',
-  'Building a personal spiritual practice':
-      'ការកសាងការអនុវត្តខាងវិញ្ញាណផ្ទាល់ខ្លួន',
-  'Building inner stability instead of seeking escape':
-      'ការកសាងស្ថិរភាពខាងក្នុង ជាជាងស្វែងរកការគេចខ្លួន',
+  'Building a personal spiritual practice': 'ការកសាងការអនុវត្តខាងវិញ្ញាណផ្ទាល់ខ្លួន',
+  'Building inner stability instead of seeking escape': 'ការកសាងស្ថិរភាពខាងក្នុង ជាជាងស្វែងរកការគេចខ្លួន',
   'Builds understanding across differences': 'កសាងការយល់ដឹងឆ្លងកាត់ភាពខុសគ្នា',
-  'Built for enterprises of scale—infrastructure, international expansion, institution-building, and legacy ventures. Your name vibrates with master-builder authority, equipping you to turn sweeping visions into durable organizations that outlast you.':
-      'សមស្របសម្រាប់សហគ្រាសខ្នាតធំ ដូចជាហេដ្ឋារចនាសម្ព័ន្ធ ការពង្រីកអន្តរជាតិ ការកសាងស្ថាប័ន និងអាជីវកម្មកេរ្តិ៍ដំណែល។ ឈ្មោះរបស់អ្នករំញ័រដោយអំណាចមេអ្នកកសាង ជួយអ្នកប្រែចក្ខុវិស័យធំៗទៅជាអង្គភាពរឹងមាំដែលស្ថិតនៅយូរជាងអ្នក។',
-  'Built for structured, process-driven enterprises—construction, engineering, accounting, and logistics. Your name carries the vibration of stability and reliability, making your business one that clients trust with their most critical operations.':
-      'សមស្របសម្រាប់សហគ្រាសដែលមានរចនាសម្ព័ន្ធ និងដំណើរការច្បាស់ ដូចជាសំណង់ វិស្វកម្ម គណនេយ្យ និងភស្តុភារ។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃស្ថិរភាព និងភាពជឿទុកចិត្តបាន ធ្វើឱ្យអាជីវកម្មរបស់អ្នកជាកន្លែងដែលអតិថិជនទុកចិត្តប្រគល់ការងារសំខាន់បំផុត។',
-  'Burn off your fire with daily exercise. Watch for headaches and stress from rushing; rest is part of winning.':
-      'បញ្ចេញភ្លើងក្នុងខ្លួនតាមរយៈការហាត់ប្រាណជារៀងរាល់ថ្ងៃ។ ប្រយ័ត្នការឈឺក្បាល និងស្ត្រេសដោយសារការប្រញាប់ប្រញាល់ ការសម្រាកក៏ជាផ្នែកមួយនៃជ័យជម្នះដែរ។',
+  'Built for enterprises of scale—infrastructure, international expansion, institution-building, and legacy ventures. Your name vibrates with master-builder authority, equipping you to turn sweeping visions into durable organizations that outlast you.': 'សមស្របសម្រាប់សហគ្រាសខ្នាតធំ ដូចជាហេដ្ឋារចនាសម្ព័ន្ធ ការពង្រីកអន្តរជាតិ ការកសាងស្ថាប័ន និងអាជីវកម្មកេរ្តិ៍ដំណែល។ ឈ្មោះរបស់អ្នករំញ័រដោយអំណាចមេអ្នកកសាង ជួយអ្នកប្រែចក្ខុវិស័យធំៗទៅជាអង្គភាពរឹងមាំដែលស្ថិតនៅយូរជាងអ្នក។',
+  'Built for structured, process-driven enterprises—construction, engineering, accounting, and logistics. Your name carries the vibration of stability and reliability, making your business one that clients trust with their most critical operations.': 'សមស្របសម្រាប់សហគ្រាសដែលមានរចនាសម្ព័ន្ធ និងដំណើរការច្បាស់ ដូចជាសំណង់ វិស្វកម្ម គណនេយ្យ និងភស្តុភារ។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃស្ថិរភាព និងភាពជឿទុកចិត្តបាន ធ្វើឱ្យអាជីវកម្មរបស់អ្នកជាកន្លែងដែលអតិថិជនទុកចិត្តប្រគល់ការងារសំខាន់បំផុត។',
+  'Burn off your fire with daily exercise. Watch for headaches and stress from rushing; rest is part of winning.': 'បញ្ចេញភ្លើងក្នុងខ្លួនតាមរយៈការហាត់ប្រាណជារៀងរាល់ថ្ងៃ។ ប្រយ័ត្នការឈឺក្បាល និងស្ត្រេសដោយសារការប្រញាប់ប្រញាល់ ការសម្រាកក៏ជាផ្នែកមួយនៃជ័យជម្នះដែរ។',
   'Burnout from chasing success': 'ការអស់កម្លាំងដោយសារដេញតាមភាពជោគជ័យ',
   'Business': 'អាជីវកម្ម',
   'Business Number': 'លេខអាជីវកម្ម',
@@ -552,12 +383,9 @@ const Map<String, String> kmStrings = {
   'Calculate': 'គណនា',
   'Calculation': 'ការគណនា',
   'Calendar': 'ប្រតិទិន',
-  'Called to be a beacon of unconditional love, guiding communities through profound collective transformation and healing.':
-      'ត្រូវបានហៅឱ្យធ្វើជាពន្លឺនៃក្តីស្រលាញ់គ្មានលក្ខខណ្ឌ ដឹកនាំសហគមន៍ឆ្លងកាត់ការផ្លាស់ប្តូរ និងការព្យាបាលរួមដ៏ជ្រាលជ្រៅ។',
-  'Called to influence humanity on a broad global scale through art, social reform, humanitarian initiatives, and spiritual teachings.':
-      'ត្រូវបានហៅឱ្យមានឥទ្ធិពលលើមនុស្សជាតិក្នុងកម្រិតពិភពលោក តាមរយៈសិល្បៈ ការកែទម្រង់សង្គម គំនិតផ្តួចផ្តើមមនុស្សធម៌ និងការបង្រៀនខាងវិញ្ញាណ។',
-  'Calls for overcoming shortcuts and laziness. Success comes through consistent hard work, focused discipline, and building solid foundations.':
-      'ទាមទារឱ្យយកឈ្នះផ្លូវកាត់ និងភាពខ្ជិលច្រអូស។ ជោគជ័យមកតាមរយៈការខិតខំជាប់លាប់ វិន័យផ្តោត និងការកសាងមូលដ្ឋានរឹងមាំ។',
+  'Called to be a beacon of unconditional love, guiding communities through profound collective transformation and healing.': 'ត្រូវបានហៅឱ្យធ្វើជាពន្លឺនៃក្តីស្រលាញ់គ្មានលក្ខខណ្ឌ ដឹកនាំសហគមន៍ឆ្លងកាត់ការផ្លាស់ប្តូរ និងការព្យាបាលរួមដ៏ជ្រាលជ្រៅ។',
+  'Called to influence humanity on a broad global scale through art, social reform, humanitarian initiatives, and spiritual teachings.': 'ត្រូវបានហៅឱ្យមានឥទ្ធិពលលើមនុស្សជាតិក្នុងកម្រិតពិភពលោក តាមរយៈសិល្បៈ ការកែទម្រង់សង្គម គំនិតផ្តួចផ្តើមមនុស្សធម៌ និងការបង្រៀនខាងវិញ្ញាណ។',
+  'Calls for overcoming shortcuts and laziness. Success comes through consistent hard work, focused discipline, and building solid foundations.': 'ទាមទារឱ្យយកឈ្នះផ្លូវកាត់ និងភាពខ្ជិលច្រអូស។ ជោគជ័យមកតាមរយៈការខិតខំជាប់លាប់ វិន័យផ្តោត និងការកសាងមូលដ្ឋានរឹងមាំ។',
   'Calm and wisdom': 'ភាពស្ងប់ និងប្រាជ្ញា',
   'Cambodia, Thailand, Vietnam, Laos': 'កម្ពុជា, ថៃ, វៀតណាម, ឡាវ',
   'Cancel': 'បោះបង់',
@@ -565,58 +393,42 @@ const Map<String, String> kmStrings = {
   'Canopy': 'ដំបូលមេឃ',
   'Capricorn': 'មករ',
   'Cardinal': 'ចាប់ផ្តើម',
-  'Care for your bones, knees and teeth. Schedule rest like an appointment; your body is your longest-term investment.':
-      'ថែរក្សាឆ្អឹង ជង្គង់ និងធ្មេញ។ កំណត់ពេលសម្រាកដូចការណាត់ជួបមួយ រាងកាយរបស់អ្នកគឺជាការវិនិយោគរយៈពេលវែងបំផុត។',
-  'Care for yourself as tenderly as you care for others. Your feelings are valid even when they change.':
-      'ថែរក្សាខ្លួនឯងដោយទន់ភ្លន់ ដូចដែលអ្នកថែរក្សាអ្នកដទៃ។ អារម្មណ៍របស់អ្នកមានតម្លៃ ទោះបីវាប្រែប្រួលក៏ដោយ។',
+  'Care for your bones, knees and teeth. Schedule rest like an appointment; your body is your longest-term investment.': 'ថែរក្សាឆ្អឹង ជង្គង់ និងធ្មេញ។ កំណត់ពេលសម្រាកដូចការណាត់ជួបមួយ រាងកាយរបស់អ្នកគឺជាការវិនិយោគរយៈពេលវែងបំផុត។',
+  'Care for yourself as tenderly as you care for others. Your feelings are valid even when they change.': 'ថែរក្សាខ្លួនឯងដោយទន់ភ្លន់ ដូចដែលអ្នកថែរក្សាអ្នកដទៃ។ អារម្មណ៍របស់អ្នកមានតម្លៃ ទោះបីវាប្រែប្រួលក៏ដោយ។',
   'Care, Health, Mindful Words': 'ការថែទាំ សុខភាព ពាក្យសម្តីប្រុងប្រយ័ត្ន',
   'Career moves': 'ការផ្លាស់ប្តូរអាជីព',
-  'Caring and nurturing roles fit you: health care, teaching, hospitality, food, real estate, family business. You do best in a team that feels like family.':
-      'តួនាទីថែទាំ និងចិញ្ចឹមបីបាច់សមនឹងអ្នក៖ សុខាភិបាល ការបង្រៀន បដិសណ្ឋារកិច្ច អាហារ អចលនទ្រព្យ អាជីវកម្មគ្រួសារ។ អ្នកធ្វើការបានល្អបំផុតក្នុងក្រុមដែលដូចជាគ្រួសារ។',
-  'Caring for others without losing yourself':
-      'ការថែរក្សាអ្នកដទៃ ដោយមិនបាត់បង់ខ្លួនឯង',
-  'Caring, intuitive and protective. Home and the people you love are your anchor.':
-      'យកចិត្តទុកដាក់ មានវិចារណញ្ញាណ និងចូលចិត្តការពារ។ ផ្ទះ និងមនុស្សដែលអ្នកស្រលាញ់ គឺជាយុថ្ការបស់អ្នក។',
-  'Carrying the emotional weight of the world':
-      'ការលីបន្ទុកផ្លូវអារម្មណ៍របស់ពិភពលោក',
+  'Caring and nurturing roles fit you: health care, teaching, hospitality, food, real estate, family business. You do best in a team that feels like family.': 'តួនាទីថែទាំ និងចិញ្ចឹមបីបាច់សមនឹងអ្នក៖ សុខាភិបាល ការបង្រៀន បដិសណ្ឋារកិច្ច អាហារ អចលនទ្រព្យ អាជីវកម្មគ្រួសារ។ អ្នកធ្វើការបានល្អបំផុតក្នុងក្រុមដែលដូចជាគ្រួសារ។',
+  'Caring for others without losing yourself': 'ការថែរក្សាអ្នកដទៃ ដោយមិនបាត់បង់ខ្លួនឯង',
+  'Caring, intuitive and protective. Home and the people you love are your anchor.': 'យកចិត្តទុកដាក់ មានវិចារណញ្ញាណ និងចូលចិត្តការពារ។ ផ្ទះ និងមនុស្សដែលអ្នកស្រលាញ់ គឺជាយុថ្ការបស់អ្នក។',
+  'Carrying the emotional weight of the world': 'ការលីបន្ទុកផ្លូវអារម្មណ៍របស់ពិភពលោក',
   'Carrying world grief': 'ការលីទុក្ខព្រួយរបស់ពិភពលោក',
+  'Cast on {}': 'បានបោះនៅ {}',
   'Cast the Coins': 'បោះកាក់',
   'Casting the coins…': 'កំពុងបោះកាក់…',
-  'Celebrate differences: 4 grounds 5, while 5 helps 4 spread their wings.':
-      'អបអរភាពខុសគ្នា៖ ៤ ធ្វើឱ្យ ៥ មានស្ថិរភាព ខណៈ ៥ ជួយ ៤ លាតស្លាប។',
+  'Celebrate differences: 4 grounds 5, while 5 helps 4 spread their wings.': 'អបអរភាពខុសគ្នា៖ ៤ ធ្វើឱ្យ ៥ មានស្ថិរភាព ខណៈ ៥ ជួយ ៤ លាតស្លាប។',
   'Celebrate progress, not just results': 'អបអរការរីកចម្រើន មិនមែនតែលទ្ធផលទេ',
-  'Celebrate your progress and enjoy life':
-      'អបអរវឌ្ឍនភាពរបស់អ្នក ហើយរីករាយនឹងជីវិត',
+  'Celebrate your progress and enjoy life': 'អបអរវឌ្ឍនភាពរបស់អ្នក ហើយរីករាយនឹងជីវិត',
   'Centre': 'កណ្តាល',
   'Challenge': 'បញ្ហាប្រឈម',
   'Challenges': 'បញ្ហាប្រឈម',
   'Challenging': 'មានបញ្ហាប្រឈម',
   'Change': 'ប្តូរ',
   'Change & Adventure': 'ការផ្លាស់ប្តូរ និងការផ្សងព្រេង',
-  'Change and disruption in this area of life.':
-      'ការផ្លាស់ប្តូរ និងការរំខានក្នុងផ្នែកនេះនៃជីវិត។',
-  'Change and freedom. Stay flexible and try new things.':
-      'ការផ្លាស់ប្តូរ និងសេរីភាព។ បត់បែន និងសាកល្បងរឿងថ្មីៗ។',
-  'Change is not a threat; it is how your garden grows. Try one new thing each week.':
-      'ការផ្លាស់ប្តូរមិនមែនជាការគំរាមកំហែងទេ វាជារបៀបដែលសួនច្បាររបស់អ្នកលូតលាស់។ សាកល្បងរឿងថ្មីមួយរៀងរាល់សប្តាហ៍។',
+  'Change and disruption in this area of life.': 'ការផ្លាស់ប្តូរ និងការរំខានក្នុងផ្នែកនេះនៃជីវិត។',
+  'Change and freedom. Stay flexible and try new things.': 'ការផ្លាស់ប្តូរ និងសេរីភាព។ បត់បែន និងសាកល្បងរឿងថ្មីៗ។',
+  'Change is not a threat; it is how your garden grows. Try one new thing each week.': 'ការផ្លាស់ប្តូរមិនមែនជាការគំរាមកំហែងទេ វាជារបៀបដែលសួនច្បាររបស់អ្នកលូតលាស់។ សាកល្បងរឿងថ្មីមួយរៀងរាល់សប្តាហ៍។',
   'Change year': 'ប្តូរឆ្នាំ',
   'Change, Transformation, Timing': 'ការផ្លាស់ប្តូរ ការប្រែប្រួល ពេលវេលា',
   'Changing Lines': 'បន្ទាត់ដែលកំពុងប្រែប្រួល',
-  'Changing the world starts with the people close to you. Let them in.':
-      'ការផ្លាស់ប្តូរពិភពលោក ចាប់ផ្តើមពីមនុស្សដែលនៅជិតអ្នក។ ចូរបើកចិត្តឱ្យពួកគេចូលមកជិត។',
-  'Channel your extra energy into a new exercise routine this month.':
-      'បង្វែរថាមពលបន្ថែមរបស់អ្នកទៅក្នុងទម្លាប់ហាត់ប្រាណថ្មីនៅខែនេះ។',
+  'Changing the world starts with the people close to you. Let them in.': 'ការផ្លាស់ប្តូរពិភពលោក ចាប់ផ្តើមពីមនុស្សដែលនៅជិតអ្នក។ ចូរបើកចិត្តឱ្យពួកគេចូលមកជិត។',
+  'Channel your extra energy into a new exercise routine this month.': 'បង្វែរថាមពលបន្ថែមរបស់អ្នកទៅក្នុងទម្លាប់ហាត់ប្រាណថ្មីនៅខែនេះ។',
   'Channeling': 'ការទទួលសារខាងវិញ្ញាណ',
   'Charisma': 'មន្តស្នេហ៍',
-  'Charismatic, magnetic, modern, and exciting. You radiate youthful curiosity, worldliness, and fearless enthusiasm.':
-      'មានមន្តស្នេហ៍ ទាក់ទាញ ទំនើប និងរំភើប។ អ្នកបញ្ចេញការចង់ដឹងចង់ឃើញបែបយុវវ័យ ការស្គាល់លោក និងភាពរីករាយគ្មានការភ័យខ្លាច។',
-  'Charm, attraction and popularity rise. Romance and social life are active.':
-      'មន្តស្នេហ៍ ការទាក់ទាញ និងប្រជាប្រិយភាពកើនឡើង។ ស្នេហា និងជីវិតសង្គមសកម្ម។',
+  'Charismatic, magnetic, modern, and exciting. You radiate youthful curiosity, worldliness, and fearless enthusiasm.': 'មានមន្តស្នេហ៍ ទាក់ទាញ ទំនើប និងរំភើប។ អ្នកបញ្ចេញការចង់ដឹងចង់ឃើញបែបយុវវ័យ ការស្គាល់លោក និងភាពរីករាយគ្មានការភ័យខ្លាច។',
+  'Charm, attraction and popularity rise. Romance and social life are active.': 'មន្តស្នេហ៍ ការទាក់ទាញ និងប្រជាប្រិយភាពកើនឡើង។ ស្នេហា និងជីវិតសង្គមសកម្ម។',
   'Charming': 'មានមន្តស្នេហ៍',
-  'Charming, gracious and sociable':
-      'មានមន្តស្នេហ៍ សុភាពរម្យទម និងរួសរាយរាក់ទាក់',
-  'Charming, witty, stylish, and effervescent. Your presence lights up a room, and people are drawn to your humor and effortless sparkle.':
-      'មានមន្តស្នេហ៍ ឆ្លាតវៃ ទាន់សម័យ និងរស់រវើក។ វត្តមានរបស់អ្នកបំភ្លឺបន្ទប់ ហើយមនុស្សត្រូវបានទាក់ទាញដោយភាពកំប្លែង និងពន្លឺដោយធម្មជាតិរបស់អ្នក។',
+  'Charming, gracious and sociable': 'មានមន្តស្នេហ៍ សុភាពរម្យទម និងរួសរាយរាក់ទាក់',
+  'Charming, witty, stylish, and effervescent. Your presence lights up a room, and people are drawn to your humor and effortless sparkle.': 'មានមន្តស្នេហ៍ ឆ្លាតវៃ ទាន់សម័យ និងរស់រវើក។ វត្តមានរបស់អ្នកបំភ្លឺបន្ទប់ ហើយមនុស្សត្រូវបានទាក់ទាញដោយភាពកំប្លែង និងពន្លឺដោយធម្មជាតិរបស់អ្នក។',
   'Chattvasak': 'ចត្វាស័ក',
   'Check my business': 'ពិនិត្យអាជីវកម្មខ្ញុំ',
   'Check name': 'ពិនិត្យឈ្មោះ',
@@ -626,89 +438,67 @@ const Map<String, String> kmStrings = {
   'Chicago, Mexico City': 'ឈីកាហ្គោ, ទីក្រុងម៉ិកស៊ិក',
   'China, Singapore, Philippines, Perth': 'ចិន, សិង្ហបុរី, ហ្វីលីពីន, ភើធ',
   'Chol Vassa · rains retreat begins': 'ចូលវស្សា · ការចាំព្រះវស្សាចាប់ផ្តើម',
-  'Choose a gender to see the ten-year luck pillars.':
-      'ជ្រើសរើសភេទ ដើម្បីមើលសសរសំណាងដប់ឆ្នាំ។',
-  'Choose a shared project where you play a supporting role':
-      'ជ្រើសគម្រោងរួមដែលអ្នកដើរតួជាអ្នកគាំទ្រ',
-  'Choose one thing and finish it. Depth will make your brilliance last.':
-      'ជ្រើសរើសរឿងមួយ ហើយធ្វើវាឱ្យចប់។ ភាពស៊ីជម្រៅនឹងធ្វើឱ្យទេពកោសល្យរបស់អ្នកស្ថិតស្ថេរ។',
+  'Choose a gender to see the ten-year luck pillars.': 'ជ្រើសរើសភេទ ដើម្បីមើលសសរសំណាងដប់ឆ្នាំ។',
+  'Choose a shared project where you play a supporting role': 'ជ្រើសគម្រោងរួមដែលអ្នកដើរតួជាអ្នកគាំទ្រ',
+  'Choose one thing and finish it. Depth will make your brilliance last.': 'ជ្រើសរើសរឿងមួយ ហើយធ្វើវាឱ្យចប់។ ភាពស៊ីជម្រៅនឹងធ្វើឱ្យទេពកោសល្យរបស់អ្នកស្ថិតស្ថេរ។',
   'Choose your profile': 'ជ្រើសរើសប្រវត្តិរូបរបស់អ្នក',
   'Christ Consciousness': 'ស្មារតីនៃសេចក្តីស្រលាញ់ដ៏បរិសុទ្ធ',
   'Chula Sakarat {} · Buddhist Era {}': 'ចុល្លសករាជ {} · ពុទ្ធសករាជ {}',
-  'Circulation and nerves need care. Move often, spend time with your community and switch off from screens.':
-      'ចរន្តឈាម និងប្រព័ន្ធប្រសាទត្រូវការការថែទាំ។ ធ្វើចលនាឱ្យបានញឹកញាប់ ចំណាយពេលជាមួយសហគមន៍ ហើយសម្រាកពីអេក្រង់ខ្លះ។',
+  'Circulation and nerves need care. Move often, spend time with your community and switch off from screens.': 'ចរន្តឈាម និងប្រព័ន្ធប្រសាទត្រូវការការថែទាំ។ ធ្វើចលនាឱ្យបានញឹកញាប់ ចំណាយពេលជាមួយសហគមន៍ ហើយសម្រាកពីអេក្រង់ខ្លះ។',
   'Citrine / Topaz': 'ត្បូងស៊ីទ្រីន / ត្បូងបុស្សរាគ',
   'Civil Engineer': 'វិស្វករសំណង់ស៊ីវិល',
+  'Clarity': 'ភាពច្បាស់លាស់',
   'Clarity comes in silence': 'ភាពច្បាស់លាស់មកក្នុងភាពស្ងាត់',
   'Clarity, Illumination, Dependence': 'ភាពច្បាស់លាស់ ការបំភ្លឺ ការពឹងពាក់',
-  'Clarity, discipline and integrity. Metal people are decisive and hold high standards.':
-      'ភាពច្បាស់លាស់ វិន័យ និងសុចរិតភាព។ មនុស្សធាតុលោហៈម៉ឺងម៉ាត់ និងមានស្តង់ដារខ្ពស់។',
+  'Clarity, discipline and integrity. Metal people are decisive and hold high standards.': 'ភាពច្បាស់លាស់ វិន័យ និងសុចរិតភាព។ មនុស្សធាតុលោហៈម៉ឺងម៉ាត់ និងមានស្តង់ដារខ្ពស់។',
   'Clash with your {}': 'ប៉ះទង្គិចជាមួយ{}របស់អ្នក',
-  'Clashing with authority, harsh words and legal or reputation trouble.':
-      'ការប៉ះទង្គិចជាមួយអ្នកមានអំណាច ពាក្យសម្តីគ្រោតគ្រាត និងបញ្ហាច្បាប់ ឬកេរ្តិ៍ឈ្មោះ។',
-  'Classic leader and diplomat union.':
-      'ការរួមគ្នាបុរាណរវាងអ្នកដឹកនាំ និងអ្នកការទូត។',
+  'Clashing with authority, harsh words and legal or reputation trouble.': 'ការប៉ះទង្គិចជាមួយអ្នកមានអំណាច ពាក្យសម្តីគ្រោតគ្រាត និងបញ្ហាច្បាប់ ឬកេរ្តិ៍ឈ្មោះ។',
+  'Classic leader and diplomat union.': 'ការរួមគ្នាបុរាណរវាងអ្នកដឹកនាំ និងអ្នកការទូត។',
   'Clear I Ching history': 'លុបប្រវត្តិ I Ching',
-  'Clear out clutter, old habits and grudges':
-      'សម្អាតរបស់រញ៉េរញ៉ៃ ទម្លាប់ចាស់ៗ និងការចងគំនុំ',
+  'Clear out clutter, old habits and grudges': 'សម្អាតរបស់រញ៉េរញ៉ៃ ទម្លាប់ចាស់ៗ និងការចងគំនុំ',
   'Clear reading history': 'សម្អាតប្រវត្តិការទស្សន៍ទាយ',
   'Clear roles help': 'តួនាទីច្បាស់លាស់ជួយបាន',
-  'Clear thinking, study and writing are favoured.':
-      'ការគិតច្បាស់លាស់ ការសិក្សា និងការសរសេរ គឺល្អ។',
+  'Clear thinking, study and writing are favoured.': 'ការគិតច្បាស់លាស់ ការសិក្សា និងការសរសេរ គឺល្អ។',
   'Clear time': 'លុបម៉ោង',
-  'Clinging to people or habits you have outgrown':
-      'ជាប់ជំពាក់នឹងមនុស្ស ឬទម្លាប់ដែលលែងសមនឹងអ្នក',
+  'Clinging to people or habits you have outgrown': 'ជាប់ជំពាក់នឹងមនុស្ស ឬទម្លាប់ដែលលែងសមនឹងអ្នក',
   'Clinging to the past': 'ការជាប់ជំពាក់នឹងអតីតកាល',
   'Close': 'បិទ',
+  'Close to the centre of influence. Move carefully and work with those in charge.': 'នៅជិតមជ្ឈមណ្ឌលនៃឥទ្ធិពល។ ធ្វើចលនាដោយប្រុងប្រយ័ត្ន ហើយសហការជាមួយអ្នកដែលទទួលខុសត្រូវ។',
   'Codependency': 'ការពឹងផ្អែកគ្នាហួសហេតុ',
   'Collaborate': 'សហការ',
-  'Collaborate and be diplomatic; details matter today.':
-      'សហការ និងប្រើការទូត ព័ត៌មានលម្អិតសំខាន់នៅថ្ងៃនេះ។',
-  'Collective effort needs order and a trustworthy leader. Be disciplined and clear about your purpose.':
-      'ការខិតខំរួមគ្នាត្រូវការសណ្តាប់ធ្នាប់ និងអ្នកដឹកនាំដែលគួរឱ្យទុកចិត្ត។ មានវិន័យ និងច្បាស់លាស់អំពីគោលបំណង។',
+  'Collaborate and be diplomatic; details matter today.': 'សហការ និងប្រើការទូត ព័ត៌មានលម្អិតសំខាន់នៅថ្ងៃនេះ។',
+  'Collective effort needs order and a trustworthy leader. Be disciplined and clear about your purpose.': 'ការខិតខំរួមគ្នាត្រូវការសណ្តាប់ធ្នាប់ និងអ្នកដឹកនាំដែលគួរឱ្យទុកចិត្ត។ មានវិន័យ និងច្បាស់លាស់អំពីគោលបំណង។',
   'Colours: {}\nDirections: {}': 'ពណ៌៖ {}\nទិស៖ {}',
-  'Combine 3’s imagination with 4’s ability to build lasting form.':
-      'បញ្ចូលការស្រមើស្រមៃរបស់ ៣ ជាមួយសមត្ថភាពកសាងរបស់ ៤ ឱ្យស្ថិតស្ថេរ។',
-  'Comfort can make you take the gift for granted.':
-      'ភាពសុខស្រួលអាចធ្វើឱ្យអ្នកមើលរំលងតម្លៃនៃអំណោយទាននេះ។',
+  'Combine 3’s imagination with 4’s ability to build lasting form.': 'បញ្ចូលការស្រមើស្រមៃរបស់ ៣ ជាមួយសមត្ថភាពកសាងរបស់ ៤ ឱ្យស្ថិតស្ថេរ។',
+  'Comfort can make you take the gift for granted.': 'ភាពសុខស្រួលអាចធ្វើឱ្យអ្នកមើលរំលងតម្លៃនៃអំណោយទាននេះ។',
   'Coming to Meet': 'ការមកជួប',
   'Coming up in the sky': 'ព្រឹត្តិការណ៍លើមេឃខាងមុខ',
-  'Commanding, composed, remarkably capable, and possessing quiet monumental strength. When you speak, people know reality will shift.':
-      'មានអំណាច ស្ងប់ស្ងាត់ មានសមត្ថភាពខ្ពស់ និងមានកម្លាំងធំធេងស្ងៀមស្ងាត់។ ពេលអ្នកនិយាយ មនុស្សដឹងថាការពិតនឹងផ្លាស់ប្តូរ។',
-  'Commit to steady work and long-term plans':
-      'ប្តេជ្ញាចិត្តលើការងារទៀងទាត់ និងផែនការរយៈពេលវែង',
-  'Commitment, Consistency, Endurance':
-      'ការប្តេជ្ញាចិត្ត ភាពជាប់លាប់ ការអត់ទ្រាំ',
+  'Commanding, composed, remarkably capable, and possessing quiet monumental strength. When you speak, people know reality will shift.': 'មានអំណាច ស្ងប់ស្ងាត់ មានសមត្ថភាពខ្ពស់ និងមានកម្លាំងធំធេងស្ងៀមស្ងាត់។ ពេលអ្នកនិយាយ មនុស្សដឹងថាការពិតនឹងផ្លាស់ប្តូរ។',
+  'Commit to steady work and long-term plans': 'ប្តេជ្ញាចិត្តលើការងារទៀងទាត់ និងផែនការរយៈពេលវែង',
+  'Commitment, Consistency, Endurance': 'ការប្តេជ្ញាចិត្ត ភាពជាប់លាប់ ការអត់ទ្រាំ',
   'Common interests': 'ចំណាប់អារម្មណ៍រួម',
-  'Communicate openly and support each other’s dreams.':
-      'ប្រាស្រ័យទាក់ទងដោយបើកចំហ និងគាំទ្រក្តីស្រមៃរបស់គ្នាទៅវិញទៅមក។',
-  'Communicate, present and brainstorm; your words carry weight.':
-      'ទំនាក់ទំនង ធ្វើបទបង្ហាញ និងបញ្ចេញគំនិត ពាក្យសម្តីរបស់អ្នកមានទម្ងន់។',
-  'Communication has stalled. Stay true to your principles, keep a low profile, and wait for the season to turn.':
-      'ការប្រាស្រ័យទាក់ទងបានជាប់គាំង។ រក្សាគោលការណ៍របស់អ្នក រស់នៅស្ងៀមស្ងាត់ ហើយរង់ចាំរដូវផ្លាស់ប្តូរ។',
+  'Communicate openly and support each other’s dreams.': 'ប្រាស្រ័យទាក់ទងដោយបើកចំហ និងគាំទ្រក្តីស្រមៃរបស់គ្នាទៅវិញទៅមក។',
+  'Communicate, present and brainstorm; your words carry weight.': 'ទំនាក់ទំនង ធ្វើបទបង្ហាញ និងបញ្ចេញគំនិត ពាក្យសម្តីរបស់អ្នកមានទម្ងន់។',
+  'Communication has stalled. Stay true to your principles, keep a low profile, and wait for the season to turn.': 'ការប្រាស្រ័យទាក់ទងបានជាប់គាំង។ រក្សាគោលការណ៍របស់អ្នក រស់នៅស្ងៀមស្ងាត់ ហើយរង់ចាំរដូវផ្លាស់ប្តូរ។',
   'Community leadership': 'ការដឹកនាំសហគមន៍',
   'Community, Celebration, Purpose': 'សហគមន៍ ការអបអរ គោលបំណង',
   'Community, Shared Goals, Openness': 'សហគមន៍ គោលដៅរួម ភាពបើកចំហ',
   'Companion': 'មិត្តរួម',
   'Compare': 'ប្រៀបធៀប',
   'Compare with': 'ប្រៀបធៀបជាមួយ',
-  'Compares Life Path numbers using the classic numerology harmony groups.':
-      'ប្រៀបធៀបលេខផ្លូវជីវិត ដោយប្រើក្រុមភាពចុះសម្រុងបុរាណនៃលេខវិទ្យា។',
+  'Compares Life Path numbers using the classic numerology harmony groups.': 'ប្រៀបធៀបលេខផ្លូវជីវិត ដោយប្រើក្រុមភាពចុះសម្រុងបុរាណនៃលេខវិទ្យា។',
   'Compassion': 'ក្តីមេត្តា',
   'Compassion & Letting Go': 'ក្តីមេត្តា និងការដោះលែង',
   'Compassion and empathy for all': 'មេត្តាករុណា និងការយល់ចិត្តចំពោះគ្រប់គ្នា',
   'Compassion and romance': 'ក្តីមេត្តា និងមនោសញ្ចេតនា',
   'Compassion is your strength': 'ក្តីមេត្តាគឺជាកម្លាំងរបស់អ្នក',
   'Compassionate': 'មានមេត្តា',
-  'Compassionate and humanitarian harmony.':
-      'ភាពចុះសម្រុងប្រកបដោយក្តីមេត្តា និងមនុស្សធម៌។',
-  'Compassionate, dreamy and artistic. You feel deeply and sense what others cannot.':
-      'មានមេត្តា ចូលចិត្តស្រមៃ និងមានសិល្បៈ។ អ្នកមានអារម្មណ៍ជ្រាលជ្រៅ និងដឹងនូវអ្វីដែលអ្នកដទៃមិនដឹង។',
+  'Compassionate and humanitarian harmony.': 'ភាពចុះសម្រុងប្រកបដោយក្តីមេត្តា និងមនុស្សធម៌។',
+  'Compassionate, dreamy and artistic. You feel deeply and sense what others cannot.': 'មានមេត្តា ចូលចិត្តស្រមៃ និងមានសិល្បៈ។ អ្នកមានអារម្មណ៍ជ្រាលជ្រៅ និងដឹងនូវអ្វីដែលអ្នកដទៃមិនដឹង។',
   'Compatibility': 'ភាពត្រូវគ្នា',
   'Compatibility Score': 'ពិន្ទុភាពត្រូវគ្នា',
   'Compatible Business Numbers': 'លេខអាជីវកម្មដែលត្រូវគ្នា',
-  'Competition and stubbornness. Money can slip away through sharing or rivals.':
-      'ការប្រកួតប្រជែង និងភាពរឹងរូស។ លុយអាចបាត់បង់តាមរយៈការចែករំលែក ឬគូប្រជែង។',
+  'Competition and stubbornness. Money can slip away through sharing or rivals.': 'ការប្រកួតប្រជែង និងភាពរឹងរូស។ លុយអាចបាត់បង់តាមរយៈការចែករំលែក ឬគូប្រជែង។',
   'Complementary': 'បំពេញគ្នា',
   'Complementary skill sets': 'ជំនាញដែលបំពេញគ្នា',
   'Complementary skills': 'ជំនាញបំពេញគ្នា',
@@ -718,76 +508,59 @@ const Map<String, String> kmStrings = {
   'Completion & Release': 'ការបញ្ចប់ និងការដោះលែង',
   'Completion brings relief': 'ការបញ្ចប់នាំមកនូវការធូរស្រាល',
   'Completion, Order, Vigilance': 'ការបញ្ចប់ សណ្តាប់ធ្នាប់ ការប្រុងស្មារតី',
-  'Completion. Finish, let go and make room for what is next.':
-      'ការបញ្ចប់។ បញ្ចប់ ដោះលែង និងទុកកន្លែងសម្រាប់អ្វីដែលនឹងមកដល់។',
+  'Completion. Finish, let go and make room for what is next.': 'ការបញ្ចប់។ បញ្ចប់ ដោះលែង និងទុកកន្លែងសម្រាប់អ្វីដែលនឹងមកដល់។',
   'Conduct, Care, Courtesy': 'ឥរិយាបថ ការប្រុងប្រយ័ត្ន ការគួរសម',
   'Confident': 'មានទំនុកចិត្ត',
-  'Confident presence that lifts a room':
-      'វត្តមានប្រកបដោយទំនុកចិត្ត ដែលធ្វើឱ្យបរិយាកាសជុំវិញរស់រវើក',
-  'Confident, warm and creative. You shine when you express your true self.':
-      'មានទំនុកចិត្ត កក់ក្តៅ និងច្នៃប្រឌិត។ អ្នកភ្លឺចែងចាំង ពេលបង្ហាញពីខ្លួនពិតរបស់អ្នក។',
+  'Confident presence that lifts a room': 'វត្តមានប្រកបដោយទំនុកចិត្ត ដែលធ្វើឱ្យបរិយាកាសជុំវិញរស់រវើក',
+  'Confident, warm and creative. You shine when you express your true self.': 'មានទំនុកចិត្ត កក់ក្តៅ និងច្នៃប្រឌិត។ អ្នកភ្លឺចែងចាំង ពេលបង្ហាញពីខ្លួនពិតរបស់អ្នក។',
   'Conflict': 'ជម្លោះ',
   'Confrontations': 'ការប្រឈមមុខដាក់គ្នា',
   'Conjunction': 'ការរួមគ្នា',
   'Considering others when making decisions': 'ការគិតពីអ្នកដទៃពេលសម្រេចចិត្ត',
-  'Constant festival of laughter, storytelling, and creativity.':
-      'ពិធីបុណ្យឥតឈប់ឈរនៃសំណើច ការនិទានរឿង និងការច្នៃប្រឌិត។',
+  'Constant festival of laughter, storytelling, and creativity.': 'ពិធីបុណ្យឥតឈប់ឈរនៃសំណើច ការនិទានរឿង និងការច្នៃប្រឌិត។',
   'Constitution Day': 'ទិវាប្រកាសរដ្ឋធម្មនុញ្ញ',
   'Contemplation': 'ការពិចារណា',
   'Continue': 'បន្ត',
-  'Cooperation beats force today. Listen closely and let things unfold.':
-      'កិច្ចសហការឈ្នះកម្លាំងនៅថ្ងៃនេះ។ ស្តាប់ដោយយកចិត្តទុកដាក់ ហើយឱ្យអ្វីៗលាតត្រដាងដោយខ្លួនឯង។',
+  'Cooperation beats force today. Listen closely and let things unfold.': 'កិច្ចសហការឈ្នះកម្លាំងនៅថ្ងៃនេះ។ ស្តាប់ដោយយកចិត្តទុកដាក់ ហើយឱ្យអ្វីៗលាតត្រដាងដោយខ្លួនឯង។',
   'Core Blueprint Numbers': 'លេខប្លង់ស្នូល',
   'Core Numbers': 'លេខស្នូល',
   'Corporate CEO': 'នាយកប្រតិបត្តិក្រុមហ៊ុន',
   'Could not log reading: {}': 'មិនអាចកត់ត្រាការទស្សន៍ទាយបានទេ៖ {}',
   'Counselor': 'អ្នកប្រឹក្សា',
-  'Count to ten before you charge. Your courage is a gift when it is aimed well.':
-      'រាប់ដល់ដប់សិន មុននឹងស្ទុះទៅមុខ។ ភាពក្លាហានរបស់អ្នកជាអំណោយទាន នៅពេលវាតម្រង់ទៅទិសត្រឹមត្រូវ។',
+  'Count to ten before you charge. Your courage is a gift when it is aimed well.': 'រាប់ដល់ដប់សិន មុននឹងស្ទុះទៅមុខ។ ភាពក្លាហានរបស់អ្នកជាអំណោយទាន នៅពេលវាតម្រង់ទៅទិសត្រឹមត្រូវ។',
   'Counted by Khmer year': 'រាប់តាមឆ្នាំខ្មែរ',
   'Courage': 'ភាពក្លាហាន',
   'Courage and adventure': 'ភាពក្លាហាន និងការផ្សងព្រេង',
-  'Courage to start what others only talk about':
-      'ភាពក្លាហានក្នុងការចាប់ផ្តើមអ្វីដែលអ្នកដទៃត្រឹមតែនិយាយ',
-  'Courage, drive and quick action. You can win people over and push through obstacles.':
-      'ភាពក្លាហាន ឆន្ទៈ និងសកម្មភាពរហ័ស។ អ្នកអាចទាក់ទាញមនុស្ស និងឆ្លងកាត់ឧបសគ្គ។',
+  'Courage to start what others only talk about': 'ភាពក្លាហានក្នុងការចាប់ផ្តើមអ្វីដែលអ្នកដទៃត្រឹមតែនិយាយ',
+  'Courage, drive and quick action. You can win people over and push through obstacles.': 'ភាពក្លាហាន ឆន្ទៈ និងសកម្មភាពរហ័ស។ អ្នកអាចទាក់ទាញមនុស្ស និងឆ្លងកាត់ឧបសគ្គ។',
   'Courageous': 'ក្លាហាន',
   'Covers each other\'s blind spots': 'គ្របដណ្តប់ចំណុចខ្វាក់របស់គ្នា',
   'Create profile': 'បង្កើតប្រវត្តិរូប',
   'Create something': 'បង្កើតអ្វីមួយ',
-  'Create steady financial safeguards so excitement stays joyful.':
-      'បង្កើតការការពារហិរញ្ញវត្ថុឱ្យខ្ជាប់ខ្ជួន ដើម្បីឱ្យភាពរំភើបនៅតែរីករាយ។',
-  'Create, teach, cook, perform. Share your skills and let them earn for you.':
-      'បង្កើត បង្រៀន ធ្វើម្ហូប សម្តែង។ ចែករំលែកជំនាញរបស់អ្នក ហើយឱ្យវារកប្រាក់ឱ្យអ្នក។',
-  'Creates a home where everyone feels safe':
-      'បង្កើតផ្ទះដែលគ្រប់គ្នាមានអារម្មណ៍សុវត្ថិភាព',
-  'Creating harmony and beauty at home':
-      'ការបង្កើតភាពចុះសម្រុង និងសម្រស់នៅផ្ទះ',
+  'Create steady financial safeguards so excitement stays joyful.': 'បង្កើតការការពារហិរញ្ញវត្ថុឱ្យខ្ជាប់ខ្ជួន ដើម្បីឱ្យភាពរំភើបនៅតែរីករាយ។',
+  'Create, teach, cook, perform. Share your skills and let them earn for you.': 'បង្កើត បង្រៀន ធ្វើម្ហូប សម្តែង។ ចែករំលែកជំនាញរបស់អ្នក ហើយឱ្យវារកប្រាក់ឱ្យអ្នក។',
+  'Creates a home where everyone feels safe': 'បង្កើតផ្ទះដែលគ្រប់គ្នាមានអារម្មណ៍សុវត្ថិភាព',
+  'Creating harmony and beauty at home': 'ការបង្កើតភាពចុះសម្រុង និងសម្រស់នៅផ្ទះ',
   'Creating routines, plans and budgets': 'ការបង្កើតទម្លាប់ ផែនការ និងថវិកា',
   'Creative': 'ច្នៃប្រឌិត',
   'Creative Producer': 'ផលិតករច្នៃប្រឌិត',
   'Creative and expressive': 'មានគំនិតច្នៃប្រឌិត និងចេះបញ្ចេញខ្លួន',
   'Creative genius': 'ទេពកោសល្យច្នៃប្រឌិត',
-  'Creative ingenuity backed by executive power.':
-      'ភាពប៉ិនប្រសប់ច្នៃប្រឌិត ដែលគាំទ្រដោយអំណាចប្រតិបត្តិ។',
-  'Creative studios, media, hospitality, and any brand that sells through charm and visibility.':
-      'ស្ទូឌីយោច្នៃប្រឌិត ប្រព័ន្ធផ្សព្វផ្សាយ បដិសណ្ឋារកិច្ច និងម៉ាកណាដែលលក់តាមរយៈមន្តស្នេហ៍ និងការលេចធ្លោ។',
-  'Creative, communication and marketing work shines. Promote yourself, but keep a budget so fun does not become debt.':
-      'ការងារច្នៃប្រឌិត ទំនាក់ទំនង និងទីផ្សារភ្លឺស្វាង។ ផ្សព្វផ្សាយខ្លួនឯង ប៉ុន្តែរក្សាថវិកា កុំឱ្យការកម្សាន្តក្លាយជាបំណុល។',
+  'Creative ingenuity backed by executive power.': 'ភាពប៉ិនប្រសប់ច្នៃប្រឌិត ដែលគាំទ្រដោយអំណាចប្រតិបត្តិ។',
+  'Creative studios, media, hospitality, and any brand that sells through charm and visibility.': 'ស្ទូឌីយោច្នៃប្រឌិត ប្រព័ន្ធផ្សព្វផ្សាយ បដិសណ្ឋារកិច្ច និងម៉ាកណាដែលលក់តាមរយៈមន្តស្នេហ៍ និងការលេចធ្លោ។',
+  'Creative, communication and marketing work shines. Promote yourself, but keep a budget so fun does not become debt.': 'ការងារច្នៃប្រឌិត ទំនាក់ទំនង និងទីផ្សារភ្លឺស្វាង។ ផ្សព្វផ្សាយខ្លួនឯង ប៉ុន្តែរក្សាថវិកា កុំឱ្យការកម្សាន្តក្លាយជាបំណុល។',
   'Creativity': 'ការច្នៃប្រឌិត',
   'Creativity & Identity': 'ការច្នៃប្រឌិត និងអត្តសញ្ញាណ',
-  'Creativity and conversation are favoured. Share what you feel.':
-      'ការច្នៃប្រឌិត និងការសន្ទនាគឺល្អ។ ចែករំលែកអ្វីដែលអ្នកមានអារម្មណ៍។',
+  'Creativity and conversation are favoured. Share what you feel.': 'ការច្នៃប្រឌិត និងការសន្ទនាគឺល្អ។ ចែករំលែកអ្វីដែលអ្នកមានអារម្មណ៍។',
   'Crisis point': 'ចំណុចវិបត្តិ',
   'Criticising others when stressed': 'រិះគន់អ្នកដទៃ ពេលមានស្ត្រេស',
   'Crushing internal pressure': 'សម្ពាធខាងក្នុងខ្លាំង',
-  'Cultivate financial discipline and follow through with obligations.':
-      'បណ្តុះវិន័យហិរញ្ញវត្ថុ និងបំពេញកាតព្វកិច្ចដល់ទីបញ្ចប់។',
+  'Culmination': 'ចំណុចកំពូល',
+  'Cultivate financial discipline and follow through with obligations.': 'បណ្តុះវិន័យហិរញ្ញវត្ថុ និងបំពេញកាតព្វកិច្ចដល់ទីបញ្ចប់។',
   'Curiosity': 'ការចង់ដឹងចង់ឃើញ',
   'Curiosity is rewarded': 'ការចង់ដឹងចង់ឃើញទទួលបានរង្វាន់',
   'Curious': 'ចង់ដឹងចង់ឃើញ',
-  'Curious, quick and sociable. Ideas, words and connections are where you shine.':
-      'ចង់ដឹងចង់ឃើញ រហ័ស និងរួសរាយ។ គំនិត ពាក្យសម្តី និងទំនាក់ទំនង គឺជាកន្លែងដែលអ្នកភ្លឺចែងចាំង។',
+  'Curious, quick and sociable. Ideas, words and connections are where you shine.': 'ចង់ដឹងចង់ឃើញ រហ័ស និងរួសរាយ។ គំនិត ពាក្យសម្តី និងទំនាក់ទំនង គឺជាកន្លែងដែលអ្នកភ្លឺចែងចាំង។',
   'Current Khmer Year': 'ឆ្នាំខ្មែរបច្ចុប្បន្ន',
   'Current Planet Positions': 'ទីតាំងភពបច្ចុប្បន្ន',
   'Cutting corners backfires': 'ការធ្វើការងារមិនពេញលេញនឹងផ្តល់ផលអាក្រក់វិញ',
@@ -799,12 +572,11 @@ const Map<String, String> kmStrings = {
   'Daily Guidance · {}': 'ការណែនាំប្រចាំថ្ងៃ · {}',
   'Daily Rhythm': 'ចង្វាក់ប្រចាំថ្ងៃ',
   'Daily practices': 'ការអនុវត្តប្រចាំថ្ងៃ',
-  'Danger repeats itself. Like water, keep flowing and stay true to your heart; this carries you through.':
-      'គ្រោះថ្នាក់កើតឡើងម្តងហើយម្តងទៀត។ ដូចទឹក ចូរហូរជានិច្ច និងស្មោះត្រង់នឹងបេះដូងរបស់អ្នក វានឹងនាំអ្នកឆ្លងកាត់។',
+  'Danger and depth': 'គ្រោះថ្នាក់ និងជម្រៅ',
+  'Danger repeats itself. Like water, keep flowing and stay true to your heart; this carries you through.': 'គ្រោះថ្នាក់កើតឡើងម្តងហើយម្តងទៀត។ ដូចទឹក ចូរហូរជានិច្ច និងស្មោះត្រង់នឹងបេះដូងរបស់អ្នក វានឹងនាំអ្នកឆ្លងកាត់។',
   'Danger, Flow, Sincerity': 'គ្រោះថ្នាក់ លំហូរ ភាពស្មោះត្រង់',
   'Darkening of the Light': 'ពន្លឺងងឹត',
-  'Data Scientist / Cryptographer':
-      'អ្នកវិទ្យាសាស្ត្រទិន្នន័យ / អ្នកសរសេរកូដសម្ងាត់',
+  'Data Scientist / Cryptographer': 'អ្នកវិទ្យាសាស្ត្រទិន្នន័យ / អ្នកសរសេរកូដសម្ងាត់',
   'Date of birth': 'ថ្ងៃខែឆ្នាំកំណើត',
   'Day': 'ថ្ងៃ',
   'Day & month × birth year': 'ថ្ងៃ និងខែ × ឆ្នាំកំណើត',
@@ -812,10 +584,8 @@ const Map<String, String> kmStrings = {
   'Day Pillar': 'សសរថ្ងៃ',
   'Day branch (spouse and home)': 'មែកថ្ងៃ (ប្តីប្រពន្ធ និងផ្ទះ)',
   'Day {} reduced = {}': 'ថ្ងៃ {} កាត់បន្ថយ = {}',
-  'Days in the next {} days that carry one of the owner\'s top 3 numbers ({}). Tap one to check it.':
-      'ថ្ងៃក្នុងរយៈពេល {} ថ្ងៃខាងមុខ ដែលមានលេខល្អបំផុតទាំង ៣ របស់ម្ចាស់ ({})។ ចុចលើថ្ងៃណាមួយដើម្បីពិនិត្យ។',
-  'Days when helpful people and support come to you.':
-      'ថ្ងៃដែលមនុស្សល្អ និងជំនួយមករកអ្នក។',
+  'Days in the next {} days that carry one of the owner\'s top 3 numbers ({}). Tap one to check it.': 'ថ្ងៃក្នុងរយៈពេល {} ថ្ងៃខាងមុខ ដែលមានលេខល្អបំផុតទាំង ៣ របស់ម្ចាស់ ({})។ ចុចលើថ្ងៃណាមួយដើម្បីពិនិត្យ។',
+  'Days when helpful people and support come to you.': 'ថ្ងៃដែលមនុស្សល្អ និងជំនួយមករកអ្នក។',
   'Dead': 'ខ្សោយបំផុត',
   'Dec 22 – Jan 19': '២២ ធ្នូ – ១៩ មករា',
   'Decision, Justice, Clarity': 'ការសម្រេចចិត្ត យុត្តិធម៌ ភាពច្បាស់លាស់',
@@ -825,58 +595,42 @@ const Map<String, String> kmStrings = {
   'Declutter and forgive': 'សម្អាតរបស់រញ៉េរញ៉ៃ និងអភ័យទោស',
   'Decrease': 'ការថយចុះ',
   'Deep Harmony': 'ចុះសម្រុងយ៉ាងជ្រាលជ្រៅ',
-  'Deep care for family and friends':
-      'យកចិត្តទុកដាក់យ៉ាងជ្រាលជ្រៅចំពោះគ្រួសារ និងមិត្តភក្តិ',
+  'Deep care for family and friends': 'យកចិត្តទុកដាក់យ៉ាងជ្រាលជ្រៅចំពោះគ្រួសារ និងមិត្តភក្តិ',
   'Deep contemplative intellect': 'បញ្ញាពិចារណាជ្រាលជ្រៅ',
   'Deep empathy': 'ការយល់ចិត្តជ្រាលជ្រៅ',
   'Deep focus pays off': 'ការផ្តោតអារម្មណ៍ជ្រៅទទួលបានផល',
-  'Deep inside, your soul craves sovereignty, creative freedom, and the ability to dictate your own destiny without constraint or micromanagement.':
-      'នៅជ្រៅក្នុងចិត្ត ព្រលឹងរបស់អ្នកប្រាថ្នាអធិបតេយ្យភាព សេរីភាពច្នៃប្រឌិត និងសមត្ថភាពកំណត់វាសនាខ្លួនឯង ដោយគ្មានការរឹតត្បិត ឬការគ្រប់គ្រងលម្អិតពីអ្នកដទៃ។',
+  'Deep inside, your soul craves sovereignty, creative freedom, and the ability to dictate your own destiny without constraint or micromanagement.': 'នៅជ្រៅក្នុងចិត្ត ព្រលឹងរបស់អ្នកប្រាថ្នាអធិបតេយ្យភាព សេរីភាពច្នៃប្រឌិត និងសមត្ថភាពកំណត់វាសនាខ្លួនឯង ដោយគ្មានការរឹតត្បិត ឬការគ្រប់គ្រងលម្អិតពីអ្នកដទៃ។',
   'Deep loyalty': 'ភាពស្មោះត្រង់យ៉ាងជ្រាលជ្រៅ',
-  'Deep philosophical insight, mystical intuition, and profound serenity.':
-      'ការយល់ដឹងទស្សនវិជ្ជាជ្រាលជ្រៅ វិចារណញ្ញាណអាថ៌កំបាំង និងភាពស្ងប់ស្ងាត់ជ្រាលជ្រៅ។',
-  'Deep respect for silence, study, nature, and spirituality.':
-      'ការគោរពយ៉ាងជ្រៅចំពោះភាពស្ងាត់ ការសិក្សា ធម្មជាតិ និងវិញ្ញាណ។',
-  'Deep spiritual alignment, intuitive understanding, and depth.':
-      'ការតម្រឹមខាងវិញ្ញាណជ្រាលជ្រៅ ការយល់ដឹងដោយវិចារណញ្ញាណ និងភាពជ្រាលជ្រៅ។',
-  'Deeply tender, empathetic, and telepathic bond.':
-      'ចំណងទន់ភ្លន់ យល់ចិត្ត និងដឹងចិត្តគ្នាយ៉ាងជ្រាលជ្រៅ។',
-  'Delays, fear, self-doubt and heavy responsibility.':
-      'ការពន្យារពេល ការភ័យខ្លាច ការសង្ស័យលើខ្លួនឯង និងការទទួលខុសត្រូវធ្ងន់។',
+  'Deep philosophical insight, mystical intuition, and profound serenity.': 'ការយល់ដឹងទស្សនវិជ្ជាជ្រាលជ្រៅ វិចារណញ្ញាណអាថ៌កំបាំង និងភាពស្ងប់ស្ងាត់ជ្រាលជ្រៅ។',
+  'Deep respect for silence, study, nature, and spirituality.': 'ការគោរពយ៉ាងជ្រៅចំពោះភាពស្ងាត់ ការសិក្សា ធម្មជាតិ និងវិញ្ញាណ។',
+  'Deep spiritual alignment, intuitive understanding, and depth.': 'ការតម្រឹមខាងវិញ្ញាណជ្រាលជ្រៅ ការយល់ដឹងដោយវិចារណញ្ញាណ និងភាពជ្រាលជ្រៅ។',
+  'Deeply tender, empathetic, and telepathic bond.': 'ចំណងទន់ភ្លន់ យល់ចិត្ត និងដឹងចិត្តគ្នាយ៉ាងជ្រាលជ្រៅ។',
+  'Delays, fear, self-doubt and heavy responsibility.': 'ការពន្យារពេល ការភ័យខ្លាច ការសង្ស័យលើខ្លួនឯង និងការទទួលខុសត្រូវធ្ងន់។',
   'Delete': 'លុប',
   'Delete {}?': 'លុប {}?',
-  'Delightful chemistry of playfulness and affection.':
-      'ភាពចុះសម្រុងគួរឱ្យរីករាយនៃភាពលេងសើច និងក្តីស្រលាញ់។',
+  'Delightful chemistry of playfulness and affection.': 'ភាពចុះសម្រុងគួរឱ្យរីករាយនៃភាពលេងសើច និងក្តីស្រលាញ់។',
   'Deliverance': 'ការរំដោះ',
   'Denver, Phoenix': 'ដែនវើ, ហ្វីនិច',
   'Dependability': 'ភាពអាចពឹងពាក់បាន',
   'Depending on others for balance': 'ពឹងផ្អែកលើអ្នកដទៃដើម្បីមានតុល្យភាព',
   'Depth and quiet loyalty': 'ភាពជ្រាលជ្រៅ និងភាពស្មោះត្រង់ស្ងៀមស្ងាត់',
   'Designer': 'អ្នករចនា',
-  'Destined to be a cultural voice, storyteller, or creative luminary. Your words and artistic creations possess transformative power to illuminate dark days.':
-      'កើតមកដើម្បីជាសំឡេងវប្បធម៌ អ្នកនិទានរឿង ឬពន្លឺនៃការច្នៃប្រឌិត។ ពាក្យសម្តី និងស្នាដៃសិល្បៈរបស់អ្នកមានអំណាចផ្លាស់ប្តូរ ដើម្បីបំភ្លឺថ្ងៃងងឹត។',
-  'Destined to be an authority in specialized knowledge, scientific research, mystical philosophy, or esoteric understanding.':
-      'កើតមកដើម្បីជាអ្នកជំនាញក្នុងចំណេះដឹងឯកទេស ការស្រាវជ្រាវវិទ្យាសាស្ត្រ ទស្សនវិជ្ជាអាថ៌កំបាំង ឬការយល់ដឹងដ៏ជ្រាលជ្រៅ។',
-  'Destined to be an inspirational guide, spiritual reformer, or creative genius whose work awakens human consciousness.':
-      'កើតមកដើម្បីជាមគ្គុទ្ទេសក៍បំផុសគំនិត អ្នកកែទម្រង់ខាងវិញ្ញាណ ឬទេពកោសល្យច្នៃប្រឌិត ដែលស្នាដៃដាស់ស្មារតីមនុស្សជាតិ។',
-  'Destined to catalyze progressive change, shatter stale dogmas, and teach humanity the art of adaptable, fear-free living.':
-      'កើតមកដើម្បីជំរុញការផ្លាស់ប្តូររីកចម្រើន បំបែកជំនឿចាស់គំរិល និងបង្រៀនមនុស្សជាតិពីសិល្បៈនៃការរស់នៅបត់បែន និងគ្មានការភ័យខ្លាច។',
-  'Destined to construct tangible systems, global institutions, or technological infrastructure that serve generations to come.':
-      'កើតមកដើម្បីកសាងប្រព័ន្ធជាក់ស្តែង ស្ថាប័នសកល ឬហេដ្ឋារចនាសម្ព័ន្ធបច្ចេកវិទ្យា ដែលបម្រើមនុស្សជំនាន់ក្រោយ។',
+  'Destined to be a cultural voice, storyteller, or creative luminary. Your words and artistic creations possess transformative power to illuminate dark days.': 'កើតមកដើម្បីជាសំឡេងវប្បធម៌ អ្នកនិទានរឿង ឬពន្លឺនៃការច្នៃប្រឌិត។ ពាក្យសម្តី និងស្នាដៃសិល្បៈរបស់អ្នកមានអំណាចផ្លាស់ប្តូរ ដើម្បីបំភ្លឺថ្ងៃងងឹត។',
+  'Destined to be an authority in specialized knowledge, scientific research, mystical philosophy, or esoteric understanding.': 'កើតមកដើម្បីជាអ្នកជំនាញក្នុងចំណេះដឹងឯកទេស ការស្រាវជ្រាវវិទ្យាសាស្ត្រ ទស្សនវិជ្ជាអាថ៌កំបាំង ឬការយល់ដឹងដ៏ជ្រាលជ្រៅ។',
+  'Destined to be an inspirational guide, spiritual reformer, or creative genius whose work awakens human consciousness.': 'កើតមកដើម្បីជាមគ្គុទ្ទេសក៍បំផុសគំនិត អ្នកកែទម្រង់ខាងវិញ្ញាណ ឬទេពកោសល្យច្នៃប្រឌិត ដែលស្នាដៃដាស់ស្មារតីមនុស្សជាតិ។',
+  'Destined to catalyze progressive change, shatter stale dogmas, and teach humanity the art of adaptable, fear-free living.': 'កើតមកដើម្បីជំរុញការផ្លាស់ប្តូររីកចម្រើន បំបែកជំនឿចាស់គំរិល និងបង្រៀនមនុស្សជាតិពីសិល្បៈនៃការរស់នៅបត់បែន និងគ្មានការភ័យខ្លាច។',
+  'Destined to construct tangible systems, global institutions, or technological infrastructure that serve generations to come.': 'កើតមកដើម្បីកសាងប្រព័ន្ធជាក់ស្តែង ស្ថាប័នសកល ឬហេដ្ឋារចនាសម្ព័ន្ធបច្ចេកវិទ្យា ដែលបម្រើមនុស្សជំនាន់ក្រោយ។',
   'Destiny': 'វាសនា',
   'Destiny / Expression Number': 'លេខវាសនា / ការបញ្ចេញ',
   'Destiny {}': 'វាសនា {}',
-  'Destiny, Soul Urge & Personality of any name':
-      'វាសនា បំណងព្រលឹង និងបុគ្គលិកលក្ខណៈនៃឈ្មោះណាមួយ',
+  'Destiny, Soul Urge & Personality of any name': 'វាសនា បំណងព្រលឹង និងបុគ្គលិកលក្ខណៈនៃឈ្មោះណាមួយ',
   'Detail, Modesty, Caution': 'ព័ត៌មានលម្អិត ភាពសុភាពរាបសា ការប្រុងប្រយ័ត្ន',
   'Details may shift': 'ព័ត៌មានលម្អិតអាចផ្លាស់ប្តូរ',
   'Determined; you do not give up': 'ម៉ឺងម៉ាត់ អ្នកមិនចេះបោះបង់',
-  'Develop this talent consciously; it can become your strength.':
-      'អភិវឌ្ឍទេពកោសល្យនេះដោយដឹងខ្លួន វាអាចក្លាយជាចំណុចខ្លាំងរបស់អ្នក។',
+  'Develop this talent consciously; it can become your strength.': 'អភិវឌ្ឍទេពកោសល្យនេះដោយដឹងខ្លួន វាអាចក្លាយជាចំណុចខ្លាំងរបស់អ្នក។',
   'Development': 'ការអភិវឌ្ឍ',
   'Devoted care': 'ការថែទាំដោយលះបង់',
-  'Devoted partners and parents, creating a peaceful sanctuary.':
-      'ដៃគូ និងឪពុកម្តាយដែលលះបង់ បង្កើតជម្រកសន្តិភាព។',
+  'Devoted partners and parents, creating a peaceful sanctuary.': 'ដៃគូ និងឪពុកម្តាយដែលលះបង់ បង្កើតជម្រកសន្តិភាព។',
   'Devotion, Support, Patience': 'ការលះបង់ ការគាំទ្រ ការអត់ធ្មត់',
   'Dhaka': 'ដាកា',
   'Diamond / Clear Quartz': 'ពេជ្រ / ត្បូងក្វាតថ្លា',
@@ -906,63 +660,45 @@ const Map<String, String> kmStrings = {
   'Discipline & Perseverance': 'វិន័យ និងការតស៊ូ',
   'Discipline, Organisation, Leadership': 'វិន័យ ការរៀបចំ ភាពជាអ្នកដឹកនាំ',
   'Disciplined': 'មានវិន័យ',
-  'Discomfort being in charge or asking for what you are worth':
-      'ការមិនស្រួលពេលទទួលបន្ទុក ឬសុំអ្វីដែលសមនឹងតម្លៃរបស់អ្នក',
+  'Discomfort being in charge or asking for what you are worth': 'ការមិនស្រួលពេលទទួលបន្ទុក ឬសុំអ្វីដែលសមនឹងតម្លៃរបស់អ្នក',
   'Discomfort with silence or solitude': 'ការមិនស្រួលជាមួយភាពស្ងាត់ ឬភាពឯកោ',
-  'Discover the signs.\nUnderstand the meaning.\nFind your guidance.':
-      'ស្វែងរកនិមិត្តសញ្ញា។\nយល់ពីអត្ថន័យ។\nរកឃើញការណែនាំសម្រាប់អ្នក។',
+  'Discover the signs.\nUnderstand the meaning.\nFind your guidance.': 'ស្វែងរកនិមិត្តសញ្ញា។\nយល់ពីអត្ថន័យ។\nរកឃើញការណែនាំសម្រាប់អ្នក។',
   'Discreet diplomacy': 'ការទូតដោយសុភាព',
   'Dispersion': 'ការរលាយ',
   'Dispute, Caution, Compromise': 'វិវាទ ការប្រុងប្រយ័ត្ន ការសម្របសម្រួល',
   'Dissolving, Release, Reunion': 'ការរលាយ ការដោះលែង ការជួបជុំគ្នាវិញ',
-  'Do not neglect yourself while caring for others this month.':
-      'កុំភ្លេចថែខ្លួនឯង ខណៈពេលមើលថែអ្នកដទៃនៅខែនេះ។',
-  'Do one caring act for a family member each week':
-      'ធ្វើទង្វើថែរក្សាមួយសម្រាប់សមាជិកគ្រួសារ រៀងរាល់សប្តាហ៍',
-  'Do one thing purely for fun with no goal attached':
-      'ធ្វើរឿងមួយសម្រាប់តែភាពសប្បាយ ដោយគ្មានគោលដៅ',
-  'Do something creative to lift your mood.':
-      'ធ្វើអ្វីមួយដែលច្នៃប្រឌិតដើម្បីលើកស្ទួយអារម្មណ៍។',
-  'Do something spontaneous together and keep it light.':
-      'ធ្វើអ្វីមួយភ្លាមៗជាមួយគ្នា ហើយរក្សាភាពស្រាលស្រួល។',
+  'Do not neglect yourself while caring for others this month.': 'កុំភ្លេចថែខ្លួនឯង ខណៈពេលមើលថែអ្នកដទៃនៅខែនេះ។',
+  'Do one caring act for a family member each week': 'ធ្វើទង្វើថែរក្សាមួយសម្រាប់សមាជិកគ្រួសារ រៀងរាល់សប្តាហ៍',
+  'Do one thing purely for fun with no goal attached': 'ធ្វើរឿងមួយសម្រាប់តែភាពសប្បាយ ដោយគ្មានគោលដៅ',
+  'Do something creative to lift your mood.': 'ធ្វើអ្វីមួយដែលច្នៃប្រឌិតដើម្បីលើកស្ទួយអារម្មណ៍។',
+  'Do something spontaneous together and keep it light.': 'ធ្វើអ្វីមួយភ្លាមៗជាមួយគ្នា ហើយរក្សាភាពស្រាលស្រួល។',
   'Doctor / Nurse': 'វេជ្ជបណ្ឌិត / គិលានុបដ្ឋាក',
   'Dog': 'ច',
   'Domain or handle': 'ដូមែន ឬឈ្មោះគណនី',
   'Domineering attitude': 'អាកប្បកិរិយាចូលចិត្តត្រួតត្រា',
   'Done': 'រួចរាល់',
-  'Done is better than perfect. Be as kind to yourself as you are helpful to others.':
-      'ធ្វើបានចប់ ល្អជាងល្អឥតខ្ចោះ។ ចូរចិត្តល្អចំពោះខ្លួនឯង ដូចដែលអ្នកជួយអ្នកដទៃ។',
-  'Doubting yourself even when you are right':
-      'ការសង្ស័យខ្លួនឯង ទោះបីអ្នកត្រូវក៏ដោយ',
-  'Down to 0 in {}. Take extra care in these years.':
-      'ចុះដល់ ០ ក្នុង {}។ សូមប្រុងប្រយ័ត្នបន្ថែមក្នុងឆ្នាំទាំងនេះ។',
+  'Done is better than perfect. Be as kind to yourself as you are helpful to others.': 'ធ្វើបានចប់ ល្អជាងល្អឥតខ្ចោះ។ ចូរចិត្តល្អចំពោះខ្លួនឯង ដូចដែលអ្នកជួយអ្នកដទៃ។',
+  'Doubting yourself even when you are right': 'ការសង្ស័យខ្លួនឯង ទោះបីអ្នកត្រូវក៏ដោយ',
+  'Down to 0 in {}. Take extra care in these years.': 'ចុះដល់ ០ ក្នុង {}។ សូមប្រុងប្រយ័ត្នបន្ថែមក្នុងឆ្នាំទាំងនេះ។',
   'Dragon': 'រោង',
   'Drive & Courage': 'ឆន្ទៈ និងភាពក្លាហាន',
-  'Drive, resilience and achievement through challenge.':
-      'កម្លាំងជំរុញ ភាពធន់ និងសមិទ្ធផលតាមរយៈបញ្ហាប្រឈម។',
-  'Dry humour and quiet strength':
-      'ភាពកំប្លែងបែបស្ងៀមៗ និងកម្លាំងខាងក្នុងដ៏ស្ងប់ស្ងាត់',
+  'Drive, resilience and achievement through challenge.': 'កម្លាំងជំរុញ ភាពធន់ និងសមិទ្ធផលតាមរយៈបញ្ហាប្រឈម។',
+  'Dry humour and quiet strength': 'ភាពកំប្លែងបែបស្ងៀមៗ និងកម្លាំងខាងក្នុងដ៏ស្ងប់ស្ងាត់',
   'Dubai': 'ឌូបៃ',
   'Duration': 'ភាពយូរអង្វែង',
   'Dynamic': 'សកម្ម',
-  'Dynamic between swift action and cautious structure.':
-      'ចលនារវាងសកម្មភាពរហ័ស និងរបៀបរៀបរយប្រុងប្រយ័ត្ន។',
-  'Dynamic energy, physical expression, and eagerness to take direct action.':
-      'ថាមពលសកម្ម ការបញ្ចេញតាមរាងកាយ និងចំណង់ធ្វើសកម្មភាពភ្លាមៗ។',
-  'Each digit is one 12-year period of life, from birth':
-      'ខ្ទង់នីមួយៗជារយៈពេល ១២ឆ្នាំនៃជីវិត ចាប់ពីកំណើត',
-  'Each solar year begins at Li Chun, around 4 February.':
-      'ឆ្នាំសុរិយគតិនីមួយៗចាប់ផ្តើមនៅលីឈុន ប្រហែលថ្ងៃទី៤ ខែកុម្ភៈ។',
+  'Dynamic between swift action and cautious structure.': 'ចលនារវាងសកម្មភាពរហ័ស និងរបៀបរៀបរយប្រុងប្រយ័ត្ន។',
+  'Dynamic energy, physical expression, and eagerness to take direct action.': 'ថាមពលសកម្ម ការបញ្ចេញតាមរាងកាយ និងចំណង់ធ្វើសកម្មភាពភ្លាមៗ។',
+  'Each digit is one 12-year period of life, from birth': 'ខ្ទង់នីមួយៗជារយៈពេល ១២ឆ្នាំនៃជីវិត ចាប់ពីកំណើត',
+  'Each solar year begins at Li Chun, around 4 February.': 'ឆ្នាំសុរិយគតិនីមួយៗចាប់ផ្តើមនៅលីឈុន ប្រហែលថ្ងៃទី៤ ខែកុម្ភៈ។',
   'Earth': 'ដី',
   'Earth & Spirit / Vulcan': 'ដី និងវិញ្ញាណ / វុលកាន',
   'Earth / Saturn': 'ដី / ភពសៅរ៍',
   'Earth / Venus': 'ដី / ភពសុក្រ',
   'East': 'ខាងកើត',
-  'Easy come, easy go. Speculation and overspending.':
-      'បានមកងាយ ក៏បាត់ទៅងាយ។ ការប៉ាន់ស្មានប្រថុយ និងការចំណាយលើស។',
+  'Easy come, easy go. Speculation and overspending.': 'បានមកងាយ ក៏បាត់ទៅងាយ។ ការប៉ាន់ស្មានប្រថុយ និងការចំណាយលើស។',
   'Easy companionship': 'ភាពជាដៃគូងាយស្រួល',
-  'Easy opportunities and talents that grow with practice.':
-      'ឱកាសងាយៗ និងទេពកោសល្យដែលរីកចម្រើនតាមការហ្វឹកហាត់។',
+  'Easy opportunities and talents that grow with practice.': 'ឱកាសងាយៗ និងទេពកោសល្យដែលរីកចម្រើនតាមការហ្វឹកហាត់។',
   'Eating God': 'ទេពបរិភោគ',
   'Edit': 'កែ',
   'Edit Entry': 'កែកំណត់ហេតុ',
@@ -971,10 +707,8 @@ const Map<String, String> kmStrings = {
   'Ego Release & Awakening': 'ការដោះលែងអត្តា និងការភ្ញាក់រលឹក',
   'Ego resistance': 'ការតស៊ូរបស់អត្តា',
   'Ekasak': 'ឯកស័ក',
-  'Electric, charismatic, and endlessly entertaining duo.':
-      'គូដែលរំភើប មានមន្តស្នេហ៍ និងកម្សាន្តមិនចេះចប់។',
-  'Electrifying synergy of high power and grand ambitions.':
-      'ការរួមគ្នាដ៏រំភើបនៃអំណាចខ្ពស់ និងមហិច្ឆតាធំ។',
+  'Electric, charismatic, and endlessly entertaining duo.': 'គូដែលរំភើប មានមន្តស្នេហ៍ និងកម្សាន្តមិនចេះចប់។',
+  'Electrifying synergy of high power and grand ambitions.': 'ការរួមគ្នាដ៏រំភើបនៃអំណាចខ្ពស់ និងមហិច្ឆតាធំ។',
   'Element': 'ធាតុ',
   'Element Balance': 'តុល្យភាពធាតុ',
   'Element Energy': 'ថាមពលធាតុ',
@@ -983,109 +717,71 @@ const Map<String, String> kmStrings = {
   'Embrace': 'គួរធ្វើ',
   'Emerald / Jade': 'ត្បូងមរកត / ត្បូងយក្ស',
   'Emotional Stability': 'ស្ថិរភាពផ្លូវអារម្មណ៍',
-  'Emotional depth and powerful intuition':
-      'អារម្មណ៍ជ្រាលជ្រៅ និងវិចារណញ្ញាណខ្លាំងក្លា',
+  'Emotional depth and powerful intuition': 'អារម្មណ៍ជ្រាលជ្រៅ និងវិចារណញ្ញាណខ្លាំងក្លា',
   'Emotional detachment': 'ការមិនជាប់ជំពាក់ផ្លូវអារម្មណ៍',
   'Emotional distance': 'រក្សាគម្លាតផ្លូវអារម្មណ៍',
   'Emotional superficiality when stressed': 'អារម្មណ៍មិនស៊ីជម្រៅពេលតានតឹង',
   'Emotional support': 'ការគាំទ្រផ្លូវចិត្ត',
-  'Emotions can run deep. Allow grief and release, and be gentle with yourself.':
-      'អារម្មណ៍អាចជ្រាលជ្រៅ។ អនុញ្ញាតឱ្យខ្លួនសោកសៅ និងលែងលះ ហើយទន់ភ្លន់ចំពោះខ្លួនឯង។',
-  'Empathetic, deep emotional intelligence, and artistic sensitivity.':
-      'យល់ចិត្តអ្នកដទៃ បញ្ញាផ្លូវអារម្មណ៍ជ្រាលជ្រៅ និងភាពរសើបខាងសិល្បៈ។',
+  'Emotions can run deep. Allow grief and release, and be gentle with yourself.': 'អារម្មណ៍អាចជ្រាលជ្រៅ។ អនុញ្ញាតឱ្យខ្លួនសោកសៅ និងលែងលះ ហើយទន់ភ្លន់ចំពោះខ្លួនឯង។',
+  'Empathetic, deep emotional intelligence, and artistic sensitivity.': 'យល់ចិត្តអ្នកដទៃ បញ្ញាផ្លូវអារម្មណ៍ជ្រាលជ្រៅ និងភាពរសើបខាងសិល្បៈ។',
   'Empathy': 'ការយល់ចិត្ត',
   'Encounter, Temptation, Awareness': 'ការជួបប្រទះ ការល្បួង ការដឹងខ្លួន',
-  'Endings that ask you to release and move on':
-      'ការបញ្ចប់ដែលទាមទារឱ្យអ្នកដោះលែង និងបន្តទៅមុខ',
-  'Endless curiosity, freedom, and sensory joy.':
-      'ការចង់ដឹងចង់ឃើញមិនចេះចប់ សេរីភាព និងសេចក្តីរីករាយនៃញាណ។',
-  'Endless fun, artistic passion, and social vibrancy.':
-      'ភាពសប្បាយមិនចេះចប់ ចំណង់សិល្បៈ និងភាពរស់រវើកក្នុងសង្គម។',
-  'Endowed with lightning-flash intuition, prophetic dreams, poetic inspiration, and intense nervous energy.':
-      'មានវិចារណញ្ញាណរហ័សដូចផ្លេកបន្ទោរ សុបិនទស្សន៍ទាយ ការបំផុសគំនិតបែបកំណាព្យ និងថាមពលសរសៃប្រសាទខ្លាំង។',
-  'Endowed with methodical precision, logistical mastery, exceptional work ethic, and unwavering loyalty.':
-      'មានភាពច្បាស់លាស់ជាវិធីសាស្ត្រ ការស្ទាត់ជំនាញក្នុងការរៀបចំ ក្រមសីលធម៌ការងារពិសេស និងភាពស្មោះត្រង់មិនរង្គោះរង្គើ។',
-  'Endowed with natural executive abilities, high vitality, and a relentless drive to initiate action.':
-      'មានសមត្ថភាពដឹកនាំដោយធម្មជាតិ ថាមពលខ្ពស់ និងឆន្ទៈមិនចេះនឿយហត់ក្នុងការផ្តួចផ្តើមសកម្មភាព។',
-  'Endowed with razor-sharp analytical powers, profound intuition, technical acumen, and an independent meditative mind.':
-      'មានសមត្ថភាពវិភាគមុតស្រួច វិចារណញ្ញាណជ្រាលជ្រៅ ចំណេះបច្ចេកទេស និងចិត្តសមាធិឯករាជ្យ។',
-  'Endowed with universal empathy, dramatic artistic talent, intuitive vision, and broad philosophical tolerance.':
-      'មានការយល់ចិត្តសកល ទេពកោសល្យសិល្បៈលេចធ្លោ ចក្ខុវិស័យវិចារណញ្ញាណ និងការអត់ឱនបែបទស្សនវិជ្ជាទូលំទូលាយ។',
+  'Endings that ask you to release and move on': 'ការបញ្ចប់ដែលទាមទារឱ្យអ្នកដោះលែង និងបន្តទៅមុខ',
+  'Endless curiosity, freedom, and sensory joy.': 'ការចង់ដឹងចង់ឃើញមិនចេះចប់ សេរីភាព និងសេចក្តីរីករាយនៃញាណ។',
+  'Endless fun, artistic passion, and social vibrancy.': 'ភាពសប្បាយមិនចេះចប់ ចំណង់សិល្បៈ និងភាពរស់រវើកក្នុងសង្គម។',
+  'Endowed with lightning-flash intuition, prophetic dreams, poetic inspiration, and intense nervous energy.': 'មានវិចារណញ្ញាណរហ័សដូចផ្លេកបន្ទោរ សុបិនទស្សន៍ទាយ ការបំផុសគំនិតបែបកំណាព្យ និងថាមពលសរសៃប្រសាទខ្លាំង។',
+  'Endowed with methodical precision, logistical mastery, exceptional work ethic, and unwavering loyalty.': 'មានភាពច្បាស់លាស់ជាវិធីសាស្ត្រ ការស្ទាត់ជំនាញក្នុងការរៀបចំ ក្រមសីលធម៌ការងារពិសេស និងភាពស្មោះត្រង់មិនរង្គោះរង្គើ។',
+  'Endowed with natural executive abilities, high vitality, and a relentless drive to initiate action.': 'មានសមត្ថភាពដឹកនាំដោយធម្មជាតិ ថាមពលខ្ពស់ និងឆន្ទៈមិនចេះនឿយហត់ក្នុងការផ្តួចផ្តើមសកម្មភាព។',
+  'Endowed with razor-sharp analytical powers, profound intuition, technical acumen, and an independent meditative mind.': 'មានសមត្ថភាពវិភាគមុតស្រួច វិចារណញ្ញាណជ្រាលជ្រៅ ចំណេះបច្ចេកទេស និងចិត្តសមាធិឯករាជ្យ។',
+  'Endowed with universal empathy, dramatic artistic talent, intuitive vision, and broad philosophical tolerance.': 'មានការយល់ចិត្តសកល ទេពកោសល្យសិល្បៈលេចធ្លោ ចក្ខុវិស័យវិចារណញ្ញាណ និងការអត់ឱនបែបទស្សនវិជ្ជាទូលំទូលាយ។',
   'Energetic': 'ពោរពេញដោយថាមពល',
-  'Energy is low. Focus on learning, rest and small steady steps rather than big launches.':
-      'ថាមពលទាប។ ផ្តោតលើការរៀនសូត្រ ការសម្រាក និងជំហានតូចៗខ្ជាប់ខ្ជួន ជាជាងការចាប់ផ្តើមធំៗ។',
+  'Energy is low. Focus on learning, rest and small steady steps rather than big launches.': 'ថាមពលទាប។ ផ្តោតលើការរៀនសូត្រ ការសម្រាក និងជំហានតូចៗខ្ជាប់ខ្ជួន ជាជាងការចាប់ផ្តើមធំៗ។',
   'Energy of {}': 'ថាមពលនៃលេខ {}',
-  'Energy runs high. Start a new exercise routine and channel restlessness into movement.':
-      'ថាមពលខ្ពស់។ ចាប់ផ្តើមទម្លាប់ហាត់ប្រាណថ្មី ហើយបង្វែរភាពមិនស្ងប់ទៅជាចលនា។',
+  'Energy runs high. Start a new exercise routine and channel restlessness into movement.': 'ថាមពលខ្ពស់។ ចាប់ផ្តើមទម្លាប់ហាត់ប្រាណថ្មី ហើយបង្វែរភាពមិនស្ងប់ទៅជាចលនា។',
   'English': 'English',
-  'Enigmatic, dignified, perceptive, and thoughtful. You possess a quiet depth that makes others feel you can see through their facades.':
-      'អាថ៌កំបាំង ថ្លៃថ្នូរ យល់ដឹងស៊ីជម្រៅ និងគិតពិចារណា។ អ្នកមានភាពជ្រាលជ្រៅស្ងប់ស្ងាត់ ដែលធ្វើឱ្យអ្នកដទៃមានអារម្មណ៍ថាអ្នកអាចមើលឆ្លុះរូបរាងខាងក្រៅរបស់ពួកគេ។',
-  'Enjoy yourself, but go easy on late nights and treats.':
-      'រីករាយ ប៉ុន្តែកាត់បន្ថយការគេងយប់ជ្រៅ និងបង្អែម។',
-  'Enjoying pleasures in healthy moderation':
-      'ការរីករាយនឹងភាពសប្បាយក្នុងកម្រិតសមរម្យ',
-  'Enormous warmth, hospitality, and unconditional love.':
-      'ភាពកក់ក្តៅដ៏ធំធេង បដិសណ្ឋារកិច្ច និងក្តីស្រលាញ់គ្មានលក្ខខណ្ឌ។',
-  'Ensure mutual commitment remains anchor during turbulent times.':
-      'ធានាថាការប្តេជ្ញាចិត្តរួមគ្នានៅតែជាយុថ្កា ក្នុងពេលមានភាពច្របូកច្របល់។',
-  'Ensure practical daily chores do not get ignored.':
-      'ធានាថាការងារប្រចាំថ្ងៃជាក់ស្តែងមិនត្រូវបានបំភ្លេចចោល។',
-  'Ensure you step outside your inner sanctuary into the world.':
-      'ធានាថាអ្នកចេញពីជម្រកខាងក្នុង មកកាន់ពិភពលោកខាងក្រៅផង។',
-  'Enter a name and tap Check name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.':
-      'បញ្ចូលឈ្មោះ ហើយចុច «ពិនិត្យឈ្មោះ» ដើម្បីមើលលេខវាសនា បំណងព្រលឹង និងបុគ្គលិកលក្ខណៈ។ បញ្ចូលថ្ងៃកំណើត ដើម្បីមើលផ្លូវជីវិតផងដែរ។',
+  'Enigmatic, dignified, perceptive, and thoughtful. You possess a quiet depth that makes others feel you can see through their facades.': 'អាថ៌កំបាំង ថ្លៃថ្នូរ យល់ដឹងស៊ីជម្រៅ និងគិតពិចារណា។ អ្នកមានភាពជ្រាលជ្រៅស្ងប់ស្ងាត់ ដែលធ្វើឱ្យអ្នកដទៃមានអារម្មណ៍ថាអ្នកអាចមើលឆ្លុះរូបរាងខាងក្រៅរបស់ពួកគេ។',
+  'Enjoy yourself, but go easy on late nights and treats.': 'រីករាយ ប៉ុន្តែកាត់បន្ថយការគេងយប់ជ្រៅ និងបង្អែម។',
+  'Enjoying pleasures in healthy moderation': 'ការរីករាយនឹងភាពសប្បាយក្នុងកម្រិតសមរម្យ',
+  'Enormous warmth, hospitality, and unconditional love.': 'ភាពកក់ក្តៅដ៏ធំធេង បដិសណ្ឋារកិច្ច និងក្តីស្រលាញ់គ្មានលក្ខខណ្ឌ។',
+  'Ensure mutual commitment remains anchor during turbulent times.': 'ធានាថាការប្តេជ្ញាចិត្តរួមគ្នានៅតែជាយុថ្កា ក្នុងពេលមានភាពច្របូកច្របល់។',
+  'Ensure practical daily chores do not get ignored.': 'ធានាថាការងារប្រចាំថ្ងៃជាក់ស្តែងមិនត្រូវបានបំភ្លេចចោល។',
+  'Ensure you step outside your inner sanctuary into the world.': 'ធានាថាអ្នកចេញពីជម្រកខាងក្នុង មកកាន់ពិភពលោកខាងក្រៅផង។',
+  'Enter a name and tap Check name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.': 'បញ្ចូលឈ្មោះ ហើយចុច «ពិនិត្យឈ្មោះ» ដើម្បីមើលលេខវាសនា បំណងព្រលឹង និងបុគ្គលិកលក្ខណៈ។ បញ្ចូលថ្ងៃកំណើត ដើម្បីមើលផ្លូវជីវិតផងដែរ។',
   'Enthusiasm': 'ភាពរីករាយ',
-  'Enthusiasm moves people. Rally support with music, vision and joy, and prepare well for what follows.':
-      'ភាពរីករាយជំរុញមនុស្ស។ ប្រមូលការគាំទ្រដោយតន្ត្រី ចក្ខុវិស័យ និងសេចក្តីរីករាយ ហើយរៀបចំឱ្យបានល្អសម្រាប់អ្វីដែលនឹងមកដល់។',
+  'Enthusiasm moves people. Rally support with music, vision and joy, and prepare well for what follows.': 'ភាពរីករាយជំរុញមនុស្ស។ ប្រមូលការគាំទ្រដោយតន្ត្រី ចក្ខុវិស័យ និងសេចក្តីរីករាយ ហើយរៀបចំឱ្យបានល្អសម្រាប់អ្វីដែលនឹងមកដល់។',
   'Entrepreneur': 'សហគ្រិន',
   'Environmental Leader': 'អ្នកដឹកនាំបរិស្ថាន',
-  'Equipped with quicksilver adaptability, multifaceted talents, persuasive speech, and high resilience to change.':
-      'មានភាពបត់បែនរហ័ស ទេពកោសល្យច្រើនបែប ការនិយាយបញ្ចុះបញ្ចូល និងភាពធន់ខ្ពស់ចំពោះការផ្លាស់ប្តូរ។',
+  'Equipped with quicksilver adaptability, multifaceted talents, persuasive speech, and high resilience to change.': 'មានភាពបត់បែនរហ័ស ទេពកោសល្យច្រើនបែប ការនិយាយបញ្ចុះបញ្ចូល និងភាពធន់ខ្ពស់ចំពោះការផ្លាស់ប្តូរ។',
   'Escaping into fantasy or avoidance': 'គេចចូលក្នុងការស្រមើស្រមៃ ឬការជៀសវាង',
-  'Establish at least one shared anchor or financial rule.':
-      'បង្កើតយ៉ាងហោចណាស់យុថ្ការួម ឬច្បាប់ហិរញ្ញវត្ថុមួយ។',
-  'Ethereal, magnetic, sensitive, and deeply perceptive. Others sense an otherworldly luminescence in your energy.':
-      'ស្រស់ស្រាយដូចមិនមែនលោកិយ ទាក់ទាញ រសើប និងយល់ដឹងស៊ីជម្រៅ។ អ្នកដទៃមានអារម្មណ៍ឃើញពន្លឺពិសេសក្នុងថាមពលរបស់អ្នក។',
-  'Every number from 1 to 9 appears in your name, so there are no missing-number lessons.':
-      'លេខគ្រប់ពី ១ ដល់ ៩ មាននៅក្នុងឈ្មោះរបស់អ្នក ដូច្នេះគ្មានមេរៀនលេខដែលខ្វះទេ។',
-  'Everything is in place. Stay alert, because order tends to drift back toward disorder.':
-      'អ្វីៗគ្រប់យ៉ាងនៅនឹងកន្លែង។ ប្រុងស្មារតី ព្រោះសណ្តាប់ធ្នាប់មានទំនោររសាត់ត្រឡប់ទៅរកភាពរញ៉េរញ៉ៃវិញ។',
+  'Establish at least one shared anchor or financial rule.': 'បង្កើតយ៉ាងហោចណាស់យុថ្ការួម ឬច្បាប់ហិរញ្ញវត្ថុមួយ។',
+  'Ethereal, magnetic, sensitive, and deeply perceptive. Others sense an otherworldly luminescence in your energy.': 'ស្រស់ស្រាយដូចមិនមែនលោកិយ ទាក់ទាញ រសើប និងយល់ដឹងស៊ីជម្រៅ។ អ្នកដទៃមានអារម្មណ៍ឃើញពន្លឺពិសេសក្នុងថាមពលរបស់អ្នក។',
+  'Every number from 1 to 9 appears in your name, so there are no missing-number lessons.': 'លេខគ្រប់ពី ១ ដល់ ៩ មាននៅក្នុងឈ្មោះរបស់អ្នក ដូច្នេះគ្មានមេរៀនលេខដែលខ្វះទេ។',
+  'Everything is in place. Stay alert, because order tends to drift back toward disorder.': 'អ្វីៗគ្រប់យ៉ាងនៅនឹងកន្លែង។ ប្រុងស្មារតី ព្រោះសណ្តាប់ធ្នាប់មានទំនោររសាត់ត្រឡប់ទៅរកភាពរញ៉េរញ៉ៃវិញ។',
   'Excellent Fit': 'សមស្របបំផុត',
   'Excellent memory and loyalty': 'ការចងចាំល្អ និងភាពស្មោះស្ម័គ្រ',
-  'Excels in partnership-based businesses, consulting, and service-oriented ventures. Your name carries cooperative energy, making you perfect for mediation firms, HR consultancies, and collaborative enterprises that thrive on empathy and trust.':
-      'ពូកែក្នុងអាជីវកម្មផ្អែកលើភាពជាដៃគូ ការប្រឹក្សា និងសេវាកម្ម។ ឈ្មោះរបស់អ្នកមានថាមពលសហការ ធ្វើឱ្យអ្នកល្អបំផុតសម្រាប់ក្រុមហ៊ុនសម្រុះសម្រួល ការប្រឹក្សាធនធានមនុស្ស និងសហគ្រាសដែលរីកចម្រើនដោយការយល់ចិត្ត និងការទុកចិត្ត។',
+  'Excels in partnership-based businesses, consulting, and service-oriented ventures. Your name carries cooperative energy, making you perfect for mediation firms, HR consultancies, and collaborative enterprises that thrive on empathy and trust.': 'ពូកែក្នុងអាជីវកម្មផ្អែកលើភាពជាដៃគូ ការប្រឹក្សា និងសេវាកម្ម។ ឈ្មោះរបស់អ្នកមានថាមពលសហការ ធ្វើឱ្យអ្នកល្អបំផុតសម្រាប់ក្រុមហ៊ុនសម្រុះសម្រួល ការប្រឹក្សាធនធានមនុស្ស និងសហគ្រាសដែលរីកចម្រើនដោយការយល់ចិត្ត និងការទុកចិត្ត។',
   'Excess in food, drink or spending': 'ការហួសហេតុក្នុងការញ៉ាំ ផឹក ឬចំណាយ',
   'Excitement and passion': 'ភាពរំភើប និងចំណង់ចំណូលចិត្ត',
-  'Exciting and unpredictable. New romance may come quickly; existing couples should bring adventure into the relationship.':
-      'រំភើប និងមិនអាចទាយទុកបាន។ ស្នេហាថ្មីអាចមកដល់យ៉ាងលឿន គូស្នេហ៍ដែលមានស្រាប់គួរនាំភាពថ្មីថ្មោងចូលក្នុងទំនាក់ទំនង។',
-  'Exciting, vibrant spark of initiative and creativity.':
-      'ផ្កាភ្លើងរំភើប និងរស់រវើកនៃគំនិតផ្តួចផ្តើម និងការច្នៃប្រឌិត។',
+  'Exciting and unpredictable. New romance may come quickly; existing couples should bring adventure into the relationship.': 'រំភើប និងមិនអាចទាយទុកបាន។ ស្នេហាថ្មីអាចមកដល់យ៉ាងលឿន គូស្នេហ៍ដែលមានស្រាប់គួរនាំភាពថ្មីថ្មោងចូលក្នុងទំនាក់ទំនង។',
+  'Exciting, vibrant spark of initiative and creativity.': 'ផ្កាភ្លើងរំភើប និងរស់រវើកនៃគំនិតផ្តួចផ្តើម និងការច្នៃប្រឌិត។',
   'Executive Power': 'អំណាចប្រតិបត្តិ',
   'Exhaustion, Constraint, Resilience': 'ការអស់កម្លាំង ការរឹតត្បិត ភាពធន់',
-  'Expect movement here. Stay flexible and avoid forcing decisions.':
-      'រំពឹងការផ្លាស់ប្តូរនៅទីនេះ។ បត់បែន និងជៀសវាងការបង្ខំការសម្រេចចិត្ត។',
-  'Expect the unexpected. Flexibility turns surprises into opportunities.':
-      'រំពឹងអ្វីដែលមិនបានរំពឹង។ ភាពបត់បែនប្រែការភ្ញាក់ផ្អើលទៅជាឱកាស។',
-  'Expects too much from others, leading to moments of discouragement or anger.':
-      'រំពឹងច្រើនពេកពីអ្នកដទៃ ដែលនាំឱ្យមានពេលបាក់ទឹកចិត្ត ឬខឹង។',
-  'Express yourself through work, not arguments. Choose your words with bosses and partners.':
-      'បង្ហាញខ្លួនតាមរយៈការងារ មិនមែនការឈ្លោះប្រកែកទេ។ ជ្រើសរើសពាក្យសម្តីជាមួយថៅកែ និងដៃគូ។',
-  'Expressing feelings and ideas in words, art or movement':
-      'ការបញ្ចេញអារម្មណ៍ និងគំនិតជាពាក្យ សិល្បៈ ឬចលនា',
-  'Expression and joy. Create, share and connect.':
-      'ការបញ្ចេញមតិ និងសេចក្តីរីករាយ។ បង្កើត ចែករំលែក និងភ្ជាប់ទំនាក់ទំនង។',
+  'Expect movement here. Stay flexible and avoid forcing decisions.': 'រំពឹងការផ្លាស់ប្តូរនៅទីនេះ។ បត់បែន និងជៀសវាងការបង្ខំការសម្រេចចិត្ត។',
+  'Expect the unexpected. Flexibility turns surprises into opportunities.': 'រំពឹងអ្វីដែលមិនបានរំពឹង។ ភាពបត់បែនប្រែការភ្ញាក់ផ្អើលទៅជាឱកាស។',
+  'Expects too much from others, leading to moments of discouragement or anger.': 'រំពឹងច្រើនពេកពីអ្នកដទៃ ដែលនាំឱ្យមានពេលបាក់ទឹកចិត្ត ឬខឹង។',
+  'Express yourself through work, not arguments. Choose your words with bosses and partners.': 'បង្ហាញខ្លួនតាមរយៈការងារ មិនមែនការឈ្លោះប្រកែកទេ។ ជ្រើសរើសពាក្យសម្តីជាមួយថៅកែ និងដៃគូ។',
+  'Expressing feelings and ideas in words, art or movement': 'ការបញ្ចេញអារម្មណ៍ និងគំនិតជាពាក្យ សិល្បៈ ឬចលនា',
+  'Expression and joy. Create, share and connect.': 'ការបញ្ចេញមតិ និងសេចក្តីរីករាយ។ បង្កើត ចែករំលែក និងភ្ជាប់ទំនាក់ទំនង។',
   'Extravagance': 'ការខ្ជះខ្ជាយ',
   'Eye for beauty, harmony and style': 'ចេះមើលសម្រស់ ភាពសុខដុម និងរចនាបថ',
   'Fair': 'យុត្តិធម៌',
   'Fair judgment': 'ការវិនិច្ឆ័យយុត្តិធម៌',
   'Faith & Inner Wisdom': 'ជំនឿ និងប្រាជ្ញាខាងក្នុង',
-  'Families travel home and gather at the pagoda for ancestors.':
-      'ក្រុមគ្រួសារធ្វើដំណើរទៅស្រុកកំណើត និងជួបជុំគ្នានៅវត្តដើម្បីដូនតា។',
+  'Families travel home and gather at the pagoda for ancestors.': 'ក្រុមគ្រួសារធ្វើដំណើរទៅស្រុកកំណើត និងជួបជុំគ្នានៅវត្តដើម្បីដូនតា។',
   'Family': 'គ្រួសារ',
   'Family Counselor': 'អ្នកប្រឹក្សាគ្រួសារ',
   'Family time': 'ពេលវេលាគ្រួសារ',
-  'Fascinating blend of action and deep contemplation.':
-      'ការលាយបញ្ចូលគ្នាដ៏គួរឱ្យចាប់អារម្មណ៍នៃសកម្មភាព និងការពិចារណាជ្រាលជ្រៅ។',
+  'Fascinating blend of action and deep contemplation.': 'ការលាយបញ្ចូលគ្នាដ៏គួរឱ្យចាប់អារម្មណ៍នៃសកម្មភាព និងការពិចារណាជ្រាលជ្រៅ។',
   'Fast recovery after setbacks': 'ងើបឡើងវិញបានលឿនបន្ទាប់ពីបរាជ័យ',
   'Favorable': 'ល្អ',
   'Favorable for long-term agreements': 'ល្អសម្រាប់កិច្ចព្រមព្រៀងរយៈពេលវែង',
@@ -1096,116 +792,87 @@ const Map<String, String> kmStrings = {
   'Fear of sudden change': 'ការខ្លាចការផ្លាស់ប្តូរភ្លាមៗ',
   'Fear of the unknown or of travel': 'ការខ្លាចអ្វីដែលមិនស្គាល់ ឬការធ្វើដំណើរ',
   'Feb 19 – Mar 20': '១៩ កុម្ភៈ – ២០ មីនា',
-  'Feeling isolated or that you must do everything alone':
-      'អារម្មណ៍ឯកោ ឬថាត្រូវធ្វើអ្វីៗតែម្នាក់ឯង',
-  'Feeling like a victim when overwhelmed':
-      'មានអារម្មណ៍ដូចជាជនរងគ្រោះ ពេលលើសកម្លាំង',
+  'Feeling isolated or that you must do everything alone': 'អារម្មណ៍ឯកោ ឬថាត្រូវធ្វើអ្វីៗតែម្នាក់ឯង',
+  'Feeling like a victim when overwhelmed': 'មានអារម្មណ៍ដូចជាជនរងគ្រោះ ពេលលើសកម្លាំង',
   'Feeling like an outsider': 'មានអារម្មណ៍ដូចជាមនុស្សក្រៅក្រុម',
-  'Feeling restless with routine or detail work':
-      'ការអន្ទះសាជាមួយទម្លាប់ ឬការងារលម្អិត',
-  'Feeling restricted or under scrutiny.':
-      'មានអារម្មណ៍ថាត្រូវបានរឹតត្បិត ឬត្រូវគេតាមដាន។',
-  'Feeling that you work harder than others for the same result':
-      'អារម្មណ៍ថាអ្នកខិតខំជាងអ្នកដទៃ សម្រាប់លទ្ធផលដូចគ្នា',
-  'Feeling trapped by the needs of others':
-      'អារម្មណ៍ជាប់គាំងដោយតម្រូវការរបស់អ្នកដទៃ',
-  'Feelings run deeper this month. Make time for calm and enough sleep.':
-      'អារម្មណ៍កាន់តែជ្រាលជ្រៅនៅខែនេះ។ ចំណាយពេលសម្រាប់ភាពស្ងប់ស្ងាត់ និងការគេងឱ្យគ្រប់គ្រាន់។',
+  'Feeling restless with routine or detail work': 'ការអន្ទះសាជាមួយទម្លាប់ ឬការងារលម្អិត',
+  'Feeling restricted or under scrutiny.': 'មានអារម្មណ៍ថាត្រូវបានរឹតត្បិត ឬត្រូវគេតាមដាន។',
+  'Feeling that you work harder than others for the same result': 'អារម្មណ៍ថាអ្នកខិតខំជាងអ្នកដទៃ សម្រាប់លទ្ធផលដូចគ្នា',
+  'Feeling trapped by the needs of others': 'អារម្មណ៍ជាប់គាំងដោយតម្រូវការរបស់អ្នកដទៃ',
+  'Feelings run deeper this month. Make time for calm and enough sleep.': 'អារម្មណ៍កាន់តែជ្រាលជ្រៅនៅខែនេះ។ ចំណាយពេលសម្រាប់ភាពស្ងប់ស្ងាត់ និងការគេងឱ្យគ្រប់គ្រាន់។',
   'Fellowship': 'មិត្តភាព',
   'Female': 'ស្រី',
-  'Fiercely loyal to the people you love':
-      'ស្មោះស្ម័គ្របំផុតចំពោះមនុស្សដែលអ្នកស្រលាញ់',
-  'Fifteen days of offerings to ancestors at the pagoda, before dawn.':
-      'ដប់ប្រាំថ្ងៃនៃការធ្វើបុណ្យឧទ្ទិសដល់ដូនតានៅវត្ត មុនពេលភ្លឺ។',
-  'Final boat races and the floating illuminated boats.':
-      'ការប្រណាំងទូកវគ្គផ្តាច់ព្រ័ត្រ និងបណ្តែតប្រទីប។',
-  'Finance, property, and scale—the strongest raw wealth current, and the least forgiving.':
-      'ហិរញ្ញវត្ថុ អចលនទ្រព្យ និងខ្នាតធំ ជាចរន្តទ្រព្យសម្បត្តិខ្លាំងបំផុត និងអភ័យទោសតិចបំផុត។',
+  'Fiercely loyal to the people you love': 'ស្មោះស្ម័គ្របំផុតចំពោះមនុស្សដែលអ្នកស្រលាញ់',
+  'Fifteen days of offerings to ancestors at the pagoda, before dawn.': 'ដប់ប្រាំថ្ងៃនៃការធ្វើបុណ្យឧទ្ទិសដល់ដូនតានៅវត្ត មុនពេលភ្លឺ។',
+  'Final boat races and the floating illuminated boats.': 'ការប្រណាំងទូកវគ្គផ្តាច់ព្រ័ត្រ និងបណ្តែតប្រទីប។',
+  'Finance, property, and scale—the strongest raw wealth current, and the least forgiving.': 'ហិរញ្ញវត្ថុ អចលនទ្រព្យ និងខ្នាតធំ ជាចរន្តទ្រព្យសម្បត្តិខ្លាំងបំផុត និងអភ័យទោសតិចបំផុត។',
   'Financial Strategist': 'អ្នកយុទ្ធសាស្ត្រហិរញ្ញវត្ថុ',
   'Financial mastery': 'ភាពស្ទាត់ជំនាញហិរញ្ញវត្ថុ',
-  'Find shared projects where 9 conceives and 4 executes.':
-      'រកគម្រោងរួមដែល ៩ បង្កើតគំនិត ហើយ ៤ អនុវត្ត។',
-  'Find your birth-year animal in the left column and read across: each weekday carries one of seven omens. Four are good (Happiness, Fortune, Authority, Victory) and three are bad (Danger, Misfortune, Death). Each animal\'s row is the one above shifted by a day, so the pattern repeats every seven years. The Khmer year turns at Khmer New Year in April, not on 1 January.':
-      'រកឆ្នាំកំណើតរបស់អ្នកនៅជួរឈរខាងឆ្វេង ហើយអានតាមជួរដេក៖ ថ្ងៃនីមួយៗក្នុងសប្តាហ៍មានទិនមួយក្នុងចំណោមទិនទាំងប្រាំពីរ។ ទិនល្អមានបួន (សុខ លាភ សិទ្ធិ ជ័យ) និងទិនអាក្រក់មានបី (អន្តរាយ កម្ម មរណៈ)។ ជួររបស់ឆ្នាំនីមួយៗ គឺជួរខាងលើរំកិលមួយថ្ងៃ ដូច្នេះលំនាំនេះវិលជុំរៀងរាល់ប្រាំពីរឆ្នាំ។ ឆ្នាំខ្មែរប្តូរនៅពេលចូលឆ្នាំខ្មែរក្នុងខែមេសា មិនមែនថ្ងៃទី១ មករាទេ។',
-  'Finding optimism and humour in difficult times':
-      'ការរកសុទិដ្ឋិនិយម និងភាពកំប្លែងក្នុងពេលលំបាក',
+  'Find shared projects where 9 conceives and 4 executes.': 'រកគម្រោងរួមដែល ៩ បង្កើតគំនិត ហើយ ៤ អនុវត្ត។',
+  'Find your birth-year animal in the left column and read across: each weekday carries one of seven omens. Four are good (Happiness, Fortune, Authority, Victory) and three are bad (Danger, Misfortune, Death). Each animal\'s row is the one above shifted by a day, so the pattern repeats every seven years. The Khmer year turns at Khmer New Year in April, not on 1 January.': 'រកឆ្នាំកំណើតរបស់អ្នកនៅជួរឈរខាងឆ្វេង ហើយអានតាមជួរដេក៖ ថ្ងៃនីមួយៗក្នុងសប្តាហ៍មានទិនមួយក្នុងចំណោមទិនទាំងប្រាំពីរ។ ទិនល្អមានបួន (សុខ លាភ សិទ្ធិ ជ័យ) និងទិនអាក្រក់មានបី (អន្តរាយ កម្ម មរណៈ)។ ជួររបស់ឆ្នាំនីមួយៗ គឺជួរខាងលើរំកិលមួយថ្ងៃ ដូច្នេះលំនាំនេះវិលជុំរៀងរាល់ប្រាំពីរឆ្នាំ។ ឆ្នាំខ្មែរប្តូរនៅពេលចូលឆ្នាំខ្មែរក្នុងខែមេសា មិនមែនថ្ងៃទី១ មករាទេ។',
+  'Finding optimism and humour in difficult times': 'ការរកសុទិដ្ឋិនិយម និងភាពកំប្លែងក្នុងពេលលំបាក',
   'Fine Artist / Musician': 'វិចិត្រករ / តន្ត្រីករ',
-  'Finish and tidy up tasks rather than starting new ones.':
-      'បញ្ចប់ និងរៀបចំកិច្ចការ ជាជាងចាប់ផ្តើមកិច្ចការថ្មី។',
-  'Finish one task fully before starting the next':
-      'បញ្ចប់ការងារមួយឱ្យចប់សព្វគ្រប់ មុនចាប់ផ្តើមការងារបន្ទាប់',
+  'Finish and tidy up tasks rather than starting new ones.': 'បញ្ចប់ និងរៀបចំកិច្ចការ ជាជាងចាប់ផ្តើមកិច្ចការថ្មី។',
+  'Finish one task fully before starting the next': 'បញ្ចប់ការងារមួយឱ្យចប់សព្វគ្រប់ មុនចាប់ផ្តើមការងារបន្ទាប់',
   'Finish open tasks': 'បញ្ចប់ការងារដែលនៅសល់',
   'Finish unfinished business': 'បញ្ចប់កិច្ចការដែលនៅមិនទាន់ចប់',
-  'Finishing what you start, even when it gets dull':
-      'ការបញ្ចប់អ្វីដែលអ្នកចាប់ផ្តើម ទោះបីវាគួរឱ្យធុញក៏ដោយ',
+  'Finishing what you start, even when it gets dull': 'ការបញ្ចប់អ្វីដែលអ្នកចាប់ផ្តើម ទោះបីវាគួរឱ្យធុញក៏ដោយ',
   'Fire': 'ភ្លើង',
   'Fire / Mars & Neptune': 'ភ្លើង / ភពអង្គារ និងភពណិបទូន',
   'Fire / Sun': 'ភ្លើង / ព្រះអាទិត្យ',
-  'Fire needs something to cling to. Attach yourself to what is right, and your light will shine far.':
-      'ភ្លើងត្រូវការអ្វីមួយដើម្បីតោង។ ភ្ជាប់ខ្លួនទៅនឹងអ្វីដែលត្រឹមត្រូវ ហើយពន្លឺរបស់អ្នកនឹងភ្លឺបានឆ្ងាយ។',
+  'Fire needs something to cling to. Attach yourself to what is right, and your light will shine far.': 'ភ្លើងត្រូវការអ្វីមួយដើម្បីតោង។ ភ្ជាប់ខ្លួនទៅនឹងអ្វីដែលត្រឹមត្រូវ ហើយពន្លឺរបស់អ្នកនឹងភ្លឺបានឆ្ងាយ។',
   'First Asath': 'បឋមាសាឍ',
   'First Quarter': 'ចន្ទកន្លះកើត',
   'Fit With the Owner': 'ភាពសមស្របជាមួយម្ចាស់',
+  'Five lines are changing. Almost everything is in motion, so the outcome hexagram is the main answer.': 'មានបន្ទាត់ប្រាំកំពុងប្រែប្រួល។ ស្ទើរតែអ្វីៗទាំងអស់កំពុងផ្លាស់ទី ដូច្នេះហិចសាក្រាមលទ្ធផលជាចម្លើយចម្បង។',
+  'Five years back and five ahead, so you can see where you have been and plan what comes next.': 'ប្រាំឆ្នាំមុន និងប្រាំឆ្នាំខាងមុខ ដើម្បីឱ្យអ្នកមើលឃើញអ្វីដែលបានកន្លងផុត និងរៀបចំផែនការសម្រាប់អនាគត។',
   'Fix what\'s broken': 'ជួសជុលអ្វីដែលខូច',
   'Fixed': 'ថេរ',
-  'Flourishes in non-profit organizations, global philanthropy, arts, and socially conscious enterprises. Your name carries the vibration of universal compassion, attracting customers and partners who share your vision of making the world a better, more beautiful place.':
-      'រីកចម្រើនក្នុងអង្គការមិនរកប្រាក់ចំណេញ សប្បុរសធម៌សកល សិល្បៈ និងសហគ្រាសដែលយកចិត្តទុកដាក់ដល់សង្គម។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃក្តីមេត្តាសកល ទាក់ទាញអតិថិជន និងដៃគូដែលមានចក្ខុវិស័យដូចអ្នក ក្នុងការធ្វើឱ្យពិភពលោកកាន់តែល្អ និងស្រស់ស្អាត។',
-  'Flourishing harmony of prosperity and home life.':
-      'ភាពចុះសម្រុងរីកចម្រើននៃភាពរុងរឿង និងជីវិតគ្រួសារ។',
+  'Flourishes in non-profit organizations, global philanthropy, arts, and socially conscious enterprises. Your name carries the vibration of universal compassion, attracting customers and partners who share your vision of making the world a better, more beautiful place.': 'រីកចម្រើនក្នុងអង្គការមិនរកប្រាក់ចំណេញ សប្បុរសធម៌សកល សិល្បៈ និងសហគ្រាសដែលយកចិត្តទុកដាក់ដល់សង្គម។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃក្តីមេត្តាសកល ទាក់ទាញអតិថិជន និងដៃគូដែលមានចក្ខុវិស័យដូចអ្នក ក្នុងការធ្វើឱ្យពិភពលោកកាន់តែល្អ និងស្រស់ស្អាត។',
+  'Flourishing harmony of prosperity and home life.': 'ភាពចុះសម្រុងរីកចម្រើននៃភាពរុងរឿង និងជីវិតគ្រួសារ។',
   'Flowing': 'រលូន',
   'Flows easily with': 'ស៊ីសង្វាក់ងាយជាមួយ',
-  'Focus and intensity: these two parts of you work as a team.':
-      'ការផ្តោត និងភាពខ្លាំងក្លា៖ ផ្នែកទាំងពីរនេះនៃខ្លួនអ្នកធ្វើការជាក្រុម។',
+  'Focus and intensity: these two parts of you work as a team.': 'ការផ្តោត និងភាពខ្លាំងក្លា៖ ផ្នែកទាំងពីរនេះនៃខ្លួនអ្នកធ្វើការជាក្រុម។',
   'Focusing mainly on personal concerns': 'ការផ្តោតសំខាន់លើកង្វល់ផ្ទាល់ខ្លួន',
-  'Follow the proper process, take responsibility and aim for recognition.':
-      'ធ្វើតាមនីតិវិធីត្រឹមត្រូវ ទទួលខុសត្រូវ និងតម្រង់ទៅរកការទទួលស្គាល់។',
+  'Follow the proper process, take responsibility and aim for recognition.': 'ធ្វើតាមនីតិវិធីត្រឹមត្រូវ ទទួលខុសត្រូវ និងតម្រង់ទៅរកការទទួលស្គាល់។',
   'Following': 'ការដើរតាម',
-  'Following through on tasks until they are complete':
-      'ការបន្តការងាររហូតដល់បញ្ចប់',
-  'For a {} Day Master, the Nobleman (天乙贵人) arrives on {} days, which favour asking for help, meeting mentors and important introductions.':
-      'សម្រាប់ម្ចាស់ថ្ងៃ {} អ្នកជួយជ្រោមជ្រែង (天乙贵人) មកដល់នៅថ្ងៃ {} ដែលល្អសម្រាប់ការសុំជំនួយ ជួបគ្រូណែនាំ និងការណែនាំខ្លួនសំខាន់ៗ។',
+  'Following through on tasks until they are complete': 'ការបន្តការងាររហូតដល់បញ្ចប់',
+  'For a {} Day Master, the Nobleman (天乙贵人) arrives on {} days, which favour asking for help, meeting mentors and important introductions.': 'សម្រាប់ម្ចាស់ថ្ងៃ {} អ្នកជួយជ្រោមជ្រែង (天乙贵人) មកដល់នៅថ្ងៃ {} ដែលល្អសម្រាប់ការសុំជំនួយ ជួបគ្រូណែនាំ និងការណែនាំខ្លួនសំខាន់ៗ។',
   'For the {} year': 'សម្រាប់ឆ្នាំ{}',
-  'Forces the dismantling of superficial ego and illusion, leading to profound spiritual rebirth, humility, and deeper truth.':
-      'បង្ខំឱ្យរុះរើអត្តា និងការបំភាន់ខាងក្រៅ ដែលនាំទៅរកការកើតជាថ្មីខាងវិញ្ញាណ ការបន្ទាបខ្លួន និងសច្ចភាពជ្រាលជ្រៅ។',
+  'Forces the dismantling of superficial ego and illusion, leading to profound spiritual rebirth, humility, and deeper truth.': 'បង្ខំឱ្យរុះរើអត្តា និងការបំភាន់ខាងក្រៅ ដែលនាំទៅរកការកើតជាថ្មីខាងវិញ្ញាណ ការបន្ទាបខ្លួន និងសច្ចភាពជ្រាលជ្រៅ។',
   'Forcing results before they are ready': 'បង្ខំលទ្ធផលមុនពេលវាដល់ពេល',
   'Forcing worldly results': 'ការបង្ខំលទ្ធផលខាងលោកិយ',
   'Forecast': 'ការព្យាករណ៍',
   'Foreign Correspondent': 'អ្នកយកព័ត៌មាននៅបរទេស',
-  'Forgive, let go of small hurts and show kindness.':
-      'អភ័យទោស លែងលះការឈឺចាប់តូចៗ ហើយបង្ហាញចិត្តល្អ។',
+  'Forgive, let go of small hurts and show kindness.': 'អភ័យទោស លែងលះការឈឺចាប់តូចៗ ហើយបង្ហាញចិត្តល្អ។',
   'Forgiving others and yourself': 'ការអភ័យទោសឱ្យអ្នកដទៃ និងខ្លួនឯង',
   'Foundations & Focus': 'មូលដ្ឋាន និងការផ្តោតអារម្មណ៍',
-  'Founder-led startups, original products, and solo practices where you hold the wheel.':
-      'អាជីវកម្មថ្មីដែលដឹកនាំដោយស្ថាបនិក ផលិតផលដើម និងការងារឯករាជ្យដែលអ្នកកាន់ចង្កូត។',
+  'Founder-led startups, original products, and solo practices where you hold the wheel.': 'អាជីវកម្មថ្មីដែលដឹកនាំដោយស្ថាបនិក ផលិតផលដើម និងការងារឯករាជ្យដែលអ្នកកាន់ចង្កូត។',
   'Four Pillars': 'សសរទាំងបួន',
   'Four Pillars & Element Analysis': 'សសរទាំងបួន និងការវិភាគធាតុ',
   'Four Pillars for anyone': 'សសរទាំងបួនសម្រាប់នរណាម្នាក់',
+  'Four lines are changing. The answer leans toward where things are heading, so read the outcome first.': 'មានបន្ទាត់បួនកំពុងប្រែប្រួល។ ចម្លើយផ្អៀងទៅរកទិសដៅដែលអ្វីៗកំពុងឆ្ពោះទៅ ដូច្នេះត្រូវអានលទ្ធផលមុន។',
   'Free': 'សេរី',
   'Free nomad meets devoted homebody.': 'អ្នកដើរលេងសេរី ជួបអ្នកស្រលាញ់ផ្ទះ។',
-  'Free-spirited artist meets meticulous architect.':
-      'សិល្បករចិត្តសេរី ជួបស្ថាបត្យករល្អិតល្អន់។',
+  'Free-spirited artist meets meticulous architect.': 'សិល្បករចិត្តសេរី ជួបស្ថាបត្យករល្អិតល្អន់។',
   'Freedom': 'សេរីភាព',
   'Freedom & Adaptability': 'សេរីភាព និងភាពបត់បែន',
   'Freedom & Moderation': 'សេរីភាព និងភាពល្មមល្មើយ',
-  'Freedom grows stronger with commitment. Follow through on your big ideas.':
-      'សេរីភាពកាន់តែរឹងមាំ នៅពេលមានការប្តេជ្ញាចិត្ត។ ចូរអនុវត្តគំនិតធំៗរបស់អ្នករហូតដល់ចប់។',
+  'Freedom grows stronger with commitment. Follow through on your big ideas.': 'សេរីភាពកាន់តែរឹងមាំ នៅពេលមានការប្តេជ្ញាចិត្ត។ ចូរអនុវត្តគំនិតធំៗរបស់អ្នករហូតដល់ចប់។',
   'Fresh experiences': 'បទពិសោធន៍ថ្មីៗ',
   'Friend': 'មិត្ត',
   'Friendly, fair and humanitarian': 'រួសរាយ យុត្តិធម៌ និងមានមនុស្សធម៌',
   'Friends': 'មិត្តភក្តិ',
-  'Friendship is the base of your love. You need space and a partner who respects your individuality. Share your feelings, not only your ideas.':
-      'មិត្តភាពជាមូលដ្ឋាននៃក្តីស្រលាញ់របស់អ្នក។ អ្នកត្រូវការលំហផ្ទាល់ខ្លួន និងដៃគូដែលគោរពភាពជាខ្លួនឯងរបស់អ្នក។ ចូរចែករំលែកអារម្មណ៍ មិនមែនត្រឹមតែគំនិតទេ។',
+  'Friendship is the base of your love. You need space and a partner who respects your individuality. Share your feelings, not only your ideas.': 'មិត្តភាពជាមូលដ្ឋាននៃក្តីស្រលាញ់របស់អ្នក។ អ្នកត្រូវការលំហផ្ទាល់ខ្លួន និងដៃគូដែលគោរពភាពជាខ្លួនឯងរបស់អ្នក។ ចូរចែករំលែកអារម្មណ៍ មិនមែនត្រឹមតែគំនិតទេ។',
   'Full Moon': 'ព្រះចន្ទពេញបូណ៌មី',
   'Full Moon in {}': 'ព្រះចន្ទពេញបូណ៌មីនៅរាសី{}',
   'Full birth name (Latin)': 'ឈ្មោះពេញពេលកំណើត (អក្សរឡាតាំង)',
   'Full moon': 'ព្រះចន្ទពេញវង់',
-  'Full moon of Meak, when 1,250 monks gathered before the Buddha. Make merit and keep the precepts.':
-      'ថ្ងៃពេញបូណ៌មីខែមាឃ ដែលព្រះសង្ឃ ១.២៥០ អង្គបានប្រជុំគ្នាចំពោះព្រះពុទ្ធ។ ធ្វើបុណ្យ និងកាន់សីល។',
+  'Full moon of Meak, when 1,250 monks gathered before the Buddha. Make merit and keep the precepts.': 'ថ្ងៃពេញបូណ៌មីខែមាឃ ដែលព្រះសង្ឃ ១.២៥០ អង្គបានប្រជុំគ្នាចំពោះព្រះពុទ្ធ។ ធ្វើបុណ្យ និងកាន់សីល។',
   'Full name': 'ឈ្មោះពេញ',
   'Fullness, Peak, Generosity': 'ភាពពេញលេញ កំពូល ចិត្តទូលាយ',
   'Fun together': 'សប្បាយជាមួយគ្នា',
-  'Fundamental change is due. Prepare well, act at the right moment, and people will follow.':
-      'ការផ្លាស់ប្តូរជាមូលដ្ឋានដល់ពេលហើយ។ រៀបចំឱ្យបានល្អ ធ្វើសកម្មភាពនៅពេលត្រឹមត្រូវ ហើយមនុស្សនឹងដើរតាម។',
+  'Fundamental change is due. Prepare well, act at the right moment, and people will follow.': 'ការផ្លាស់ប្តូរជាមូលដ្ឋានដល់ពេលហើយ។ រៀបចំឱ្យបានល្អ ធ្វើសកម្មភាពនៅពេលត្រឹមត្រូវ ហើយមនុស្សនឹងដើរតាម។',
   'Gathering Together': 'ការជួបជុំគ្នា',
   'Gatherings bring opportunity': 'ការជួបជុំនាំមកនូវឱកាស',
   'Gemini': 'មិថុន',
@@ -1214,11 +881,11 @@ const Map<String, String> kmStrings = {
   'General Star': 'ផ្កាយមេទ័ព',
   'Generous': 'ចិត្តទូលាយ',
   'Generous support': 'ការគាំទ្រដោយចិត្តទូលាយ',
-  'Generous with ideas and encouragement':
-      'ចិត្តទូលាយក្នុងការចែករំលែកគំនិត និងការលើកទឹកចិត្ត',
+  'Generous with ideas and encouragement': 'ចិត្តទូលាយក្នុងការចែករំលែកគំនិត និងការលើកទឹកចិត្ត',
   'Geng': 'កឹង',
   'Gentle': 'ទន់ភ្លន់',
   'Gentle hands open the heaviest doors.': 'ដៃទន់ភ្លន់ បើកទ្វារដែលធ្ងន់បំផុត។',
+  'Gentle influence': 'ឥទ្ធិពលទន់ភ្លន់',
   'Gentle support': 'ការគាំទ្រដោយទន់ភ្លន់',
   'Gentle, adaptable and forgiving': 'ស្លូតបូត បត់បែនបាន និងចេះអភ័យទោស',
   'Gentleness': 'ភាពទន់ភ្លន់',
@@ -1226,164 +893,118 @@ const Map<String, String> kmStrings = {
   'Get Deeper Insight': 'ស្វែងយល់ឱ្យកាន់តែស៊ីជម្រៅ',
   'Get Started': 'ចាប់ផ្តើម',
   'Gift': 'អំណោយទាន',
-  'Gifted with miraculous empathy, artistic grace, healing touch, and selfless wisdom beyond standard human years.':
-      'មានអំណោយទានជាការយល់ចិត្តដ៏អស្ចារ្យ ភាពស្រទន់ខាងសិល្បៈ ដៃព្យាបាល និងប្រាជ្ញាមិនគិតពីខ្លួនឯង លើសពីវ័យធម្មតា។',
-  'Gifted with perceptive emotional antennae, artistic taste, and diplomatic grace that defuses tension effortlessly.':
-      'មានអំណោយទានជាសតិអារម្មណ៍រសើប រសជាតិសិល្បៈ និងភាពស្រទន់បែបការទូត ដែលបន្ធូរភាពតានតឹងដោយងាយ។',
-  'Gifted with supreme executive power, infallible practical intuition, and ability to handle immense responsibility calmly.':
-      'មានអំណាចប្រតិបត្តិខ្ពស់បំផុត វិចារណញ្ញាណជាក់ស្តែងមិនខុស និងសមត្ថភាពទទួលខុសត្រូវដ៏ធំដោយស្ងប់ស្ងាត់។',
-  'Gifted with therapeutic presence, eye for design and symmetry, moral integrity, and exceptional parental warmth.':
-      'មានអំណោយទានជាវត្តមានដែលព្យាបាល ភ្នែកមើលរចនា និងភាពស៊ីមេទ្រី សុចរិតភាពខាងសីលធម៌ និងភាពកក់ក្តៅបែបឪពុកម្តាយពិសេស។',
-  'Give 7 solitude without taking it as personal rejection.':
-      'ផ្តល់ភាពឯកោដល់ ៧ ដោយមិនចាត់ទុកថាជាការបដិសេធផ្ទាល់ខ្លួន។',
+  'Gifted with miraculous empathy, artistic grace, healing touch, and selfless wisdom beyond standard human years.': 'មានអំណោយទានជាការយល់ចិត្តដ៏អស្ចារ្យ ភាពស្រទន់ខាងសិល្បៈ ដៃព្យាបាល និងប្រាជ្ញាមិនគិតពីខ្លួនឯង លើសពីវ័យធម្មតា។',
+  'Gifted with perceptive emotional antennae, artistic taste, and diplomatic grace that defuses tension effortlessly.': 'មានអំណោយទានជាសតិអារម្មណ៍រសើប រសជាតិសិល្បៈ និងភាពស្រទន់បែបការទូត ដែលបន្ធូរភាពតានតឹងដោយងាយ។',
+  'Gifted with supreme executive power, infallible practical intuition, and ability to handle immense responsibility calmly.': 'មានអំណាចប្រតិបត្តិខ្ពស់បំផុត វិចារណញ្ញាណជាក់ស្តែងមិនខុស និងសមត្ថភាពទទួលខុសត្រូវដ៏ធំដោយស្ងប់ស្ងាត់។',
+  'Gifted with therapeutic presence, eye for design and symmetry, moral integrity, and exceptional parental warmth.': 'មានអំណោយទានជាវត្តមានដែលព្យាបាល ភ្នែកមើលរចនា និងភាពស៊ីមេទ្រី សុចរិតភាពខាងសីលធម៌ និងភាពកក់ក្តៅបែបឪពុកម្តាយពិសេស។',
+  'Give 7 solitude without taking it as personal rejection.': 'ផ្តល់ភាពឯកោដល់ ៧ ដោយមិនចាត់ទុកថាជាការបដិសេធផ្ទាល់ខ្លួន។',
   'Give back through kindness and service': 'តបស្នងតាមរយៈចិត្តល្អ និងការបម្រើ',
-  'Give each other that and the friendship lasts.':
-      'ផ្តល់រឿងនោះឱ្យគ្នាទៅវិញទៅមក ហើយមិត្តភាពនឹងស្ថិតស្ថេរ។',
+  'Give each other that and the friendship lasts.': 'ផ្តល់រឿងនោះឱ្យគ្នាទៅវិញទៅមក ហើយមិត្តភាពនឹងស្ថិតស្ថេរ។',
   'Give generously': 'ផ្តល់ដោយចិត្តទូលាយ',
-  'Give yourself and others a little space; have one deep conversation.':
-      'ផ្តល់ចន្លោះបន្តិចដល់ខ្លួនឯង និងអ្នកដទៃ ហើយមានការសន្ទនាជ្រាលជ្រៅមួយ។',
+  'Give yourself and others a little space; have one deep conversation.': 'ផ្តល់ចន្លោះបន្តិចដល់ខ្លួនឯង និងអ្នកដទៃ ហើយមានការសន្ទនាជ្រាលជ្រៅមួយ។',
   'Giving in just to avoid conflict': 'ចុះចាញ់គ្រាន់តែដើម្បីជៀសវាងជម្លោះ',
-  'Giving without expecting something back':
-      'ការផ្តល់ឱ្យដោយមិនរំពឹងអ្វីត្រឡប់មកវិញ',
+  'Giving without expecting something back': 'ការផ្តល់ឱ្យដោយមិនរំពឹងអ្វីត្រឡប់មកវិញ',
   'Global Enterprise Founder': 'ស្ថាបនិកសហគ្រាសសកល',
   'Global Impact': 'ឥទ្ធិពលសកល',
   'Global vision': 'ចក្ខុវិស័យសកល',
-  'Go after promotion, investment or business growth':
-      'ស្វែងរកការដំឡើងតំណែង ការវិនិយោគ ឬការរីកចម្រើនអាជីវកម្ម',
+  'Go after promotion, investment or business growth': 'ស្វែងរកការដំឡើងតំណែង ការវិនិយោគ ឬការរីកចម្រើនអាជីវកម្ម',
   'Goat': 'មមែ',
   'Goat Blade': 'កាំបិតពពែ',
   'Gold': 'មាស',
   'Good Days, Calendar & Zodiac': 'ថ្ងៃល្អ ប្រតិទិន និងឆ្នាំកំណើត',
   'Good afternoon,': 'ទិវាសួស្តី,',
   'Good and bad days by year': 'ថ្ងៃល្អ និងថ្ងៃមិនល្អតាមឆ្នាំ',
-  'Good and bad days come from the traditional table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.':
-      'ថ្ងៃល្អ និងថ្ងៃមិនល្អ គិតតាមតារាងបុរាណនៃឆ្នាំកំណើត និងថ្ងៃក្នុងសប្តាហ៍។ ថ្ងៃខែចន្ទគតិធ្វើតាមច្បាប់ចន្ទគតិបុរាណ។ ថ្ងៃសីលគឺ ៨កើត ១៥កើត ៨រោច និងថ្ងៃចុងក្រោយនៃខែចន្ទគតិនីមួយៗ។',
-  'Good and bad days follow the traditional Khmer table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.':
-      'ថ្ងៃល្អ និងថ្ងៃមិនល្អ គិតតាមតារាងបុរាណខ្មែរ នៃឆ្នាំកំណើត និងថ្ងៃក្នុងសប្តាហ៍។ ថ្ងៃខែចន្ទគតិធ្វើតាមប្រតិទិនចន្ទគតិបុរាណ។ ចូលឆ្នាំខ្មែរបង្ហាញនៅថ្ងៃទី១៤–១៦ មេសា ប៉ុន្តែឆ្នាំខ្លះចាប់ផ្តើមនៅថ្ងៃទី១៣។ រដ្ឋាភិបាលប្រកាសថ្ងៃឈប់សម្រាករៀងរាល់ឆ្នាំ ហើយអាចបន្ថែមថ្ងៃឈប់សងបាន។',
+  'Good and bad days come from the traditional table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.': 'ថ្ងៃល្អ និងថ្ងៃមិនល្អ គិតតាមតារាងបុរាណនៃឆ្នាំកំណើត និងថ្ងៃក្នុងសប្តាហ៍។ ថ្ងៃខែចន្ទគតិធ្វើតាមច្បាប់ចន្ទគតិបុរាណ។ ថ្ងៃសីលគឺ ៨កើត ១៥កើត ៨រោច និងថ្ងៃចុងក្រោយនៃខែចន្ទគតិនីមួយៗ។',
+  'Good and bad days follow the traditional Khmer table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.': 'ថ្ងៃល្អ និងថ្ងៃមិនល្អ គិតតាមតារាងបុរាណខ្មែរ នៃឆ្នាំកំណើត និងថ្ងៃក្នុងសប្តាហ៍។ ថ្ងៃខែចន្ទគតិធ្វើតាមប្រតិទិនចន្ទគតិបុរាណ។ ចូលឆ្នាំខ្មែរបង្ហាញនៅថ្ងៃទី១៤–១៦ មេសា ប៉ុន្តែឆ្នាំខ្លះចាប់ផ្តើមនៅថ្ងៃទី១៣។ រដ្ឋាភិបាលប្រកាសថ្ងៃឈប់សម្រាករៀងរាល់ឆ្នាំ ហើយអាចបន្ថែមថ្ងៃឈប់សងបាន។',
   'Good communication': 'ការប្រាស្រ័យទាក់ទងល្អ',
   'Good day': 'ថ្ងៃល្អ',
   'Good days': 'ថ្ងៃល្អ',
   'Good days this month': 'ថ្ងៃល្អក្នុងខែនេះ',
   'Good directions': 'ទិសល្អ',
-  'Good energy is approaching. Make the most of this rising time, but remember that every season changes.':
-      'ថាមពលល្អកំពុងខិតមកជិត។ ប្រើប្រាស់ពេលវេលាកើនឡើងនេះឱ្យអស់លទ្ធភាព ប៉ុន្តែចងចាំថាគ្រប់រដូវតែងផ្លាស់ប្តូរ។',
+  'Good energy is approaching. Make the most of this rising time, but remember that every season changes.': 'ថាមពលល្អកំពុងខិតមកជិត។ ប្រើប្រាស់ពេលវេលាកើនឡើងនេះឱ្យអស់លទ្ធភាព ប៉ុន្តែចងចាំថាគ្រប់រដូវតែងផ្លាស់ប្តូរ។',
   'Good evening,': 'សាយណ្ហសួស្តី,',
-  'Good for a career change, sales or travel-related work. Income may go up and down, so keep savings ready.':
-      'ល្អសម្រាប់ការប្តូរអាជីព ការលក់ ឬការងារពាក់ព័ន្ធនឹងការធ្វើដំណើរ។ ចំណូលអាចឡើងចុះ ដូច្នេះត្រូវមានប្រាក់សន្សំទុក។',
+  'Good for a career change, sales or travel-related work. Income may go up and down, so keep savings ready.': 'ល្អសម្រាប់ការប្តូរអាជីព ការលក់ ឬការងារពាក់ព័ន្ធនឹងការធ្វើដំណើរ។ ចំណូលអាចឡើងចុះ ដូច្នេះត្រូវមានប្រាក់សន្សំទុក។',
   'Good for budgeting': 'ល្អសម្រាប់ការរៀបថវិកា',
   'Good for career and growth': 'ល្អសម្រាប់អាជីព និងការរីកចម្រើន',
-  'Good for dating, marketing and being seen. Stay clear of love triangles.':
-      'ល្អសម្រាប់ការណាត់ជួប ទីផ្សារ និងការបង្ហាញខ្លួន។ ជៀសឱ្យឆ្ងាយពីស្នេហាត្រីកោណ។',
-  'Good for presentations, marketing and creative work this month.':
-      'ល្អសម្រាប់ការធ្វើបទបង្ហាញ ទីផ្សារ និងការងារច្នៃប្រឌិតនៅខែនេះ។',
-  'Good for sales, networking and change. Read contracts carefully.':
-      'ល្អសម្រាប់ការលក់ ការពង្រីកទំនាក់ទំនង និងការផ្លាស់ប្តូរ។ អានកិច្ចសន្យាដោយប្រុងប្រយ័ត្ន។',
+  'Good for dating, marketing and being seen. Stay clear of love triangles.': 'ល្អសម្រាប់ការណាត់ជួប ទីផ្សារ និងការបង្ហាញខ្លួន។ ជៀសឱ្យឆ្ងាយពីស្នេហាត្រីកោណ។',
+  'Good for presentations, marketing and creative work this month.': 'ល្អសម្រាប់ការធ្វើបទបង្ហាញ ទីផ្សារ និងការងារច្នៃប្រឌិតនៅខែនេះ។',
+  'Good for sales, networking and change. Read contracts carefully.': 'ល្អសម្រាប់ការលក់ ការពង្រីកទំនាក់ទំនង និងការផ្លាស់ប្តូរ។ អានកិច្ចសន្យាដោយប្រុងប្រយ័ត្ន។',
   'Good for wealth and status': 'ល្អសម្រាប់ទ្រព្យសម្បត្តិ និងឋានៈ',
-  'Good health overall. Watch indulgence in food and late nights, and let creativity relieve stress.':
-      'សុខភាពល្អជាទូទៅ។ ប្រយ័ត្នការញ៉ាំហួសហេតុ និងការគេងយប់ជ្រៅ ហើយទុកឱ្យការច្នៃប្រឌិតបំបាត់ភាពតានតឹង។',
+  'Good health overall. Watch indulgence in food and late nights, and let creativity relieve stress.': 'សុខភាពល្អជាទូទៅ។ ប្រយ័ត្នការញ៉ាំហួសហេតុ និងការគេងយប់ជ្រៅ ហើយទុកឱ្យការច្នៃប្រឌិតបំបាត់ភាពតានតឹង។',
   'Good morning,': 'អរុណសួស្តី,',
   'Good with technology and new ideas': 'ពូកែបច្ចេកវិទ្យា និងគំនិតថ្មីៗ',
   'Gossip and careless words': 'ការនិយាយដើម និងពាក្យសម្តីមិនប្រុងប្រយ័ត្ន',
-  'Governs emotional sensitivity, empathy, spiritual intuition, artistic appreciation, and heart wisdom.':
-      'គ្រប់គ្រងភាពរសើបផ្លូវអារម្មណ៍ ការយល់ចិត្ត វិចារណញ្ញាណខាងវិញ្ញាណ ការកោតសរសើរសិល្បៈ និងប្រាជ្ញានៃបេះដូង។',
-  'Governs intellectual memory, logical thinking, imagination, and analytical capabilities.':
-      'គ្រប់គ្រងការចងចាំ ការគិតតក្កវិជ្ជា ការស្រមើស្រមៃ និងសមត្ថភាពវិភាគ។',
-  'Governs practical manifestation, physical stamina, patience, verbal articulation, and material execution.':
-      'គ្រប់គ្រងការសម្រេចជាក់ស្តែង កម្លាំងកាយ ការអត់ធ្មត់ ការនិយាយស្តី និងការអនុវត្តផ្នែកសម្ភារៈ។',
-  'Governs the energy of your entire {}':
-      'គ្រប់គ្រងថាមពលនៃឆ្នាំ {} ទាំងមូលរបស់អ្នក',
+  'Governs emotional sensitivity, empathy, spiritual intuition, artistic appreciation, and heart wisdom.': 'គ្រប់គ្រងភាពរសើបផ្លូវអារម្មណ៍ ការយល់ចិត្ត វិចារណញ្ញាណខាងវិញ្ញាណ ការកោតសរសើរសិល្បៈ និងប្រាជ្ញានៃបេះដូង។',
+  'Governs intellectual memory, logical thinking, imagination, and analytical capabilities.': 'គ្រប់គ្រងការចងចាំ ការគិតតក្កវិជ្ជា ការស្រមើស្រមៃ និងសមត្ថភាពវិភាគ។',
+  'Governs practical manifestation, physical stamina, patience, verbal articulation, and material execution.': 'គ្រប់គ្រងការសម្រេចជាក់ស្តែង កម្លាំងកាយ ការអត់ធ្មត់ ការនិយាយស្តី និងការអនុវត្តផ្នែកសម្ភារៈ។',
+  'Governs the energy of your entire {}': 'គ្រប់គ្រងថាមពលនៃឆ្នាំ {} ទាំងមូលរបស់អ្នក',
   'Grace': 'ភាពស្រស់ស្អាត',
-  'Gracious, fair and harmonious. You seek balance, beauty and meaningful partnership.':
-      'សុភាព យុត្តិធម៌ និងចុះសម្រុង។ អ្នកស្វែងរកតុល្យភាព សម្រស់ និងភាពជាដៃគូដែលមានអត្ថន័យ។',
-  'Gradual Progress, Patience, Steadiness':
-      'ការរីកចម្រើនបន្តិចម្តងៗ ការអត់ធ្មត់ ភាពនឹងនរ',
+  'Gracious, fair and harmonious. You seek balance, beauty and meaningful partnership.': 'សុភាព យុត្តិធម៌ និងចុះសម្រុង។ អ្នកស្វែងរកតុល្យភាព សម្រស់ និងភាពជាដៃគូដែលមានអត្ថន័យ។',
+  'Gradual Progress, Patience, Steadiness': 'ការរីកចម្រើនបន្តិចម្តងៗ ការអត់ធ្មត់ ភាពនឹងនរ',
   'Great Exceeding': 'ការលើសកម្រិតដ៏ធំ',
   'Great Possession': 'ទ្រព្យសម្បត្តិធំ',
   'Great Power': 'អំណាចដ៏ធំ',
   'Great Taming': 'ការទប់ដ៏ធំ',
-  'Great abundance is yours. Hold it with humility and use it to bring out the good in others.':
-      'ភាពបរិបូរណ៍ដ៏ធំជារបស់អ្នក។ កាន់វាដោយការបន្ទាបខ្លួន ហើយប្រើវាដើម្បីទាញយកភាពល្អពីអ្នកដទៃ។',
-  'Great potential when combined for philanthropy and legacy.':
-      'សក្តានុពលធំពេលរួមគ្នាសម្រាប់សប្បុរសធម៌ និងកេរ្តិ៍ដំណែល។',
-  'Great when combined properly: inner insight guiding material power.':
-      'ល្អណាស់ពេលរួមគ្នាត្រឹមត្រូវ៖ ការយល់ដឹងខាងក្នុងដឹកនាំអំណាចសម្ភារៈ។',
+  'Great abundance is yours. Hold it with humility and use it to bring out the good in others.': 'ភាពបរិបូរណ៍ដ៏ធំជារបស់អ្នក។ កាន់វាដោយការបន្ទាបខ្លួន ហើយប្រើវាដើម្បីទាញយកភាពល្អពីអ្នកដទៃ។',
+  'Great potential when combined for philanthropy and legacy.': 'សក្តានុពលធំពេលរួមគ្នាសម្រាប់សប្បុរសធម៌ និងកេរ្តិ៍ដំណែល។',
+  'Great when combined properly: inner insight guiding material power.': 'ល្អណាស់ពេលរួមគ្នាត្រឹមត្រូវ៖ ការយល់ដឹងខាងក្នុងដឹកនាំអំណាចសម្ភារៈ។',
   'Greed or ruthlessness': 'ការលោភលន់ ឬភាពគ្មានមេត្តា',
   'Green': 'បៃតង',
   'Green, teal': 'បៃតង, បៃតងខៀវ',
-  'Ground ideas into tangible everyday reality.':
-      'ប្រែគំនិតទៅជាការពិតជាក់ស្តែងប្រចាំថ្ងៃ។',
+  'Ground ideas into tangible everyday reality.': 'ប្រែគំនិតទៅជាការពិតជាក់ស្តែងប្រចាំថ្ងៃ។',
   'Grounded': 'មានឫសគល់',
-  'Grounded, hands-on, realistic, and skilled with tangible matter.':
-      'មានឫសគល់ ចូលចិត្តធ្វើផ្ទាល់ ជាក់ស្តែង និងមានជំនាញលើរឿងរូបី។',
+  'Grounded, hands-on, realistic, and skilled with tangible matter.': 'មានឫសគល់ ចូលចិត្តធ្វើផ្ទាល់ ជាក់ស្តែង និងមានជំនាញលើរឿងរូបី។',
   'Growing': 'កំពុងលូតលាស់',
   'Growth & Fortune': 'ការរីកចម្រើន និងសំណាង',
   'Growth Pairing': 'គូដែលរីកចម្រើនជាមួយគ្នា',
   'Growth through': 'រីកចម្រើនតាមរយៈ',
   'Growth, Opportunity, Care': 'ការរីកចម្រើន ឱកាស ការយកចិត្តទុកដាក់',
-  'Growth, kindness and vision. Wood people are idealistic planners who keep reaching upward.':
-      'ការរីកចម្រើន សប្បុរសធម៌ និងចក្ខុវិស័យ។ មនុស្សធាតុឈើជាអ្នករៀបផែនការដែលមានឧត្តមគតិ និងតែងតែឈោងឡើងលើ។',
-  'Guard against over-sensitivity or bottling up unexpressed resentment.':
-      'ប្រយ័ត្នភាពរសើបពេក ឬការលាក់ទុកការអន់ចិត្តដែលមិនបានបញ្ចេញ។',
+  'Growth, kindness and vision. Wood people are idealistic planners who keep reaching upward.': 'ការរីកចម្រើន សប្បុរសធម៌ និងចក្ខុវិស័យ។ មនុស្សធាតុឈើជាអ្នករៀបផែនការដែលមានឧត្តមគតិ និងតែងតែឈោងឡើងលើ។',
+  'Guard against over-sensitivity or bottling up unexpressed resentment.': 'ប្រយ័ត្នភាពរសើបពេក ឬការលាក់ទុកការអន់ចិត្តដែលមិនបានបញ្ចេញ។',
   'Gui': 'គុយ',
   'Guidance': 'ការណែនាំ',
   'HOUR': 'ម៉ោង',
   'Handle With Care': 'ប្រើដោយប្រុងប្រយ័ត្ន',
-  'Handle money matters, negotiate and make big decisions.':
-      'ដោះស្រាយរឿងលុយកាក់ ចរចា ហើយធ្វើការសម្រេចចិត្តធំៗ។',
+  'Handle money matters, negotiate and make big decisions.': 'ដោះស្រាយរឿងលុយកាក់ ចរចា ហើយធ្វើការសម្រេចចិត្តធំៗ។',
   'Happy': 'សប្បាយ',
-  'Hard times call for a low profile. Keep your inner light burning while being outwardly cautious.':
-      'ពេលលំបាកទាមទារការរស់នៅស្ងៀមស្ងាត់។ រក្សាពន្លឺខាងក្នុងឱ្យឆេះ ខណៈប្រុងប្រយ័ត្ននៅខាងក្រៅ។',
-  'Hard work is noticed. Build systems, save money and invest for the long term rather than gambling.':
-      'ការខិតខំត្រូវបានគេកត់សម្គាល់។ កសាងប្រព័ន្ធ សន្សំលុយ ហើយវិនិយោគរយៈពេលវែង ជាជាងការភ្នាល់។',
-  'Hard work pays. Salary, savings and practical results grow steadily.':
-      'ការខិតខំទទួលបានផល។ ប្រាក់ខែ ការសន្សំ និងលទ្ធផលជាក់ស្តែងកើនឡើងជាលំដាប់។',
+  'Hard times call for a low profile. Keep your inner light burning while being outwardly cautious.': 'ពេលលំបាកទាមទារការរស់នៅស្ងៀមស្ងាត់។ រក្សាពន្លឺខាងក្នុងឱ្យឆេះ ខណៈប្រុងប្រយ័ត្ននៅខាងក្រៅ។',
+  'Hard work is noticed. Build systems, save money and invest for the long term rather than gambling.': 'ការខិតខំត្រូវបានគេកត់សម្គាល់។ កសាងប្រព័ន្ធ សន្សំលុយ ហើយវិនិយោគរយៈពេលវែង ជាជាងការភ្នាល់។',
+  'Hard work pays. Salary, savings and practical results grow steadily.': 'ការខិតខំទទួលបានផល។ ប្រាក់ខែ ការសន្សំ និងលទ្ធផលជាក់ស្តែងកើនឡើងជាលំដាប់។',
   'Harmonious': 'ចុះសម្រុង',
-  'Harmonious fusion of creativity and warm nurturing.':
-      'ការរួមបញ្ចូលគ្នាដោយចុះសម្រុងនៃការច្នៃប្រឌិត និងការថែរក្សាដោយកក់ក្តៅ។',
-  'Harmonious relationship with shared interests.':
-      'ទំនាក់ទំនងចុះសម្រុង ដែលមានចំណាប់អារម្មណ៍រួម។',
+  'Harmonious fusion of creativity and warm nurturing.': 'ការរួមបញ្ចូលគ្នាដោយចុះសម្រុងនៃការច្នៃប្រឌិត និងការថែរក្សាដោយកក់ក្តៅ។',
+  'Harmonious relationship with shared interests.': 'ទំនាក់ទំនងចុះសម្រុង ដែលមានចំណាប់អារម្មណ៍រួម។',
   'Harmony': 'ភាពចុះសម្រុង',
   'Harmony at home lifts everything': 'ភាពចុះសម្រុងនៅផ្ទះលើកស្ទួយអ្វីៗទាំងអស់',
   'Harmony with your {}': 'ចុះសម្រុងជាមួយ{}របស់អ្នក',
   'Harmony, Flow, Prosperity': 'ភាពចុះសម្រុង លំហូរ ភាពរុងរឿង',
-  'Harvest time. The effort of past years can bring recognition, authority and financial reward. Think big and step into your power.':
-      'ពេលប្រមូលផល។ ការខិតខំកាលពីឆ្នាំមុនៗ អាចនាំមកនូវការទទួលស្គាល់ អំណាច និងផលហិរញ្ញវត្ថុ។ គិតធំ ហើយប្រើប្រាស់អំណាចរបស់អ្នក។',
+  'Harvest time. The effort of past years can bring recognition, authority and financial reward. Think big and step into your power.': 'ពេលប្រមូលផល។ ការខិតខំកាលពីឆ្នាំមុនៗ អាចនាំមកនូវការទទួលស្គាល់ អំណាច និងផលហិរញ្ញវត្ថុ។ គិតធំ ហើយប្រើប្រាស់អំណាចរបស់អ្នក។',
   'Hawaii': 'ហាវ៉ៃ',
-  'Health, analysis, editing, accounting, research, craft and service work suit your precision. You are the person who makes systems work.':
-      'សុខាភិបាល ការវិភាគ ការកែសម្រួល គណនេយ្យ ការស្រាវជ្រាវ សិប្បកម្ម និងការងារសេវាកម្ម សមនឹងភាពល្អិតល្អន់របស់អ្នក។ អ្នកជាមនុស្សដែលធ្វើឱ្យប្រព័ន្ធដំណើរការបាន។',
+  'Health, analysis, editing, accounting, research, craft and service work suit your precision. You are the person who makes systems work.': 'សុខាភិបាល ការវិភាគ ការកែសម្រួល គណនេយ្យ ការស្រាវជ្រាវ សិប្បកម្ម និងការងារសេវាកម្ម សមនឹងភាពល្អិតល្អន់របស់អ្នក។ អ្នកជាមនុស្សដែលធ្វើឱ្យប្រព័ន្ធដំណើរការបាន។',
   'Healthy challenge to ideas': 'ការជំទាស់គំនិតដែលមានសុខភាពល្អ',
-  'Healthy limits give life shape. Set clear boundaries, but do not make them so strict they become bitter.':
-      'ដែនកំណត់ល្អផ្តល់រូបរាងដល់ជីវិត។ កំណត់ព្រំដែនឱ្យច្បាស់ ប៉ុន្តែកុំឱ្យតឹងរ៉ឹងពេក រហូតក្លាយជាល្វីងជូរចត់។',
+  'Healthy limits give life shape. Set clear boundaries, but do not make them so strict they become bitter.': 'ដែនកំណត់ល្អផ្តល់រូបរាងដល់ជីវិត។ កំណត់ព្រំដែនឱ្យច្បាស់ ប៉ុន្តែកុំឱ្យតឹងរ៉ឹងពេក រហូតក្លាយជាល្វីងជូរចត់។',
   'Heaven': 'មេឃ',
-  'Heaven and earth are in communion. This is a time of flourishing; share your good fortune and keep it balanced.':
-      'មេឃ និងដីរួមគ្នា។ នេះជាពេលនៃការរីកចម្រើន ចែករំលែកសំណាងល្អរបស់អ្នក និងរក្សាតុល្យភាព។',
+  'Heaven and earth are in communion. This is a time of flourishing; share your good fortune and keep it balanced.': 'មេឃ និងដីរួមគ្នា។ នេះជាពេលនៃការរីកចម្រើន ចែករំលែកសំណាងល្អរបស់អ្នក និងរក្សាតុល្យភាព។',
   'Help & Support': 'ជំនួយ និងការគាំទ្រ',
-  'Help colleagues and handle responsibilities with care.':
-      'ជួយសហការី ហើយដោះស្រាយការទទួលខុសត្រូវដោយយកចិត្តទុកដាក់។',
+  'Help colleagues and handle responsibilities with care.': 'ជួយសហការី ហើយដោះស្រាយការទទួលខុសត្រូវដោយយកចិត្តទុកដាក់។',
   'Help someone': 'ជួយនរណាម្នាក់',
-  'Help your community and those who need you':
-      'ជួយសហគមន៍ និងអ្នកដែលត្រូវការអ្នក',
+  'Help your community and those who need you': 'ជួយសហគមន៍ និងអ្នកដែលត្រូវការអ្នក',
   'Helpful': 'ចូលចិត្តជួយ',
-  'Helpful, influential people appear and problems find solutions.':
-      'មនុស្សដែលជួយ និងមានឥទ្ធិពលលេចមក ហើយបញ្ហារកឃើញដំណោះស្រាយ។',
+  'Helpful, influential people appear and problems find solutions.': 'មនុស្សដែលជួយ និងមានឥទ្ធិពលលេចមក ហើយបញ្ហារកឃើញដំណោះស្រាយ។',
   'Helps you': 'ជួយអ្នក',
   'Hesitation and self-doubt': 'ការស្ទាក់ស្ទើរ និងការសង្ស័យខ្លួនឯង',
   'Hesitation wastes today\'s energy': 'ការស្ទាក់ស្ទើរខ្ជះខ្ជាយថាមពលថ្ងៃនេះ',
+  'Hidden Influence': 'ឥទ្ធិពលលាក់កំបាំង',
   'Hidden in {}: {}.': 'លាក់ក្នុង {}៖ {}។',
   'Hiding emotions behind duty': 'លាក់អារម្មណ៍នៅពីក្រោយភារកិច្ច',
-  'Hiding your needs to keep the peace':
-      'ការលាក់តម្រូវការរបស់ខ្លួនដើម្បីរក្សាសន្តិភាព',
+  'Hiding your needs to keep the peace': 'ការលាក់តម្រូវការរបស់ខ្លួនដើម្បីរក្សាសន្តិភាព',
   'High Intuition': 'វិចារណញ្ញាណខ្ពស់',
-  'High inner persistence, emotional courage, and strong resolve.':
-      'ការតស៊ូខាងក្នុងខ្ពស់ ភាពក្លាហានផ្លូវចិត្ត និងការប្តេជ្ញាចិត្តមុតមាំ។',
+  'High inner persistence, emotional courage, and strong resolve.': 'ការតស៊ូខាងក្នុងខ្ពស់ ភាពក្លាហានផ្លូវចិត្ត និងការប្តេជ្ញាចិត្តមុតមាំ។',
   'High integrity': 'សុចរិតភាពខ្ពស់',
   'High trust': 'ការទុកចិត្តខ្ពស់',
   'High vibrational intuition': 'វិចារណញ្ញាណកម្រិតខ្ពស់',
-  'Highlighted letters are vowels (Soul Urge). The others are consonants (Personality). All letters together make the Destiny number.':
-      'អក្សរដែលបានគូសបញ្ជាក់ជាស្រៈ (បំណងព្រលឹង)។ អក្សរផ្សេងទៀតជាព្យញ្ជនៈ (បុគ្គលិកលក្ខណៈ)។ អក្សរទាំងអស់រួមគ្នាបង្កើតលេខវាសនា។',
+  'Highlighted letters are vowels (Soul Urge). The others are consonants (Personality). All letters together make the Destiny number.': 'អក្សរដែលបានគូសបញ្ជាក់ជាស្រៈ (បំណងព្រលឹង)។ អក្សរផ្សេងទៀតជាព្យញ្ជនៈ (បុគ្គលិកលក្ខណៈ)។ អក្សរទាំងអស់រួមគ្នាបង្កើតលេខវាសនា។',
   'History': 'ប្រវត្តិ',
-  'Hold your power and gather your strength. Learning from the past prepares you for a great undertaking.':
-      'រក្សាអំណាចរបស់អ្នក និងប្រមូលកម្លាំង។ ការរៀនពីអតីតកាលរៀបចំអ្នកសម្រាប់កិច្ចការដ៏ធំ។',
+  'Hold your power and gather your strength. Learning from the past prepares you for a great undertaking.': 'រក្សាអំណាចរបស់អ្នក និងប្រមូលកម្លាំង។ ការរៀនពីអតីតកាលរៀបចំអ្នកសម្រាប់កិច្ចការដ៏ធំ។',
   'Hold your question in mind': 'រក្សាសំណួររបស់អ្នកក្នុងចិត្ត',
   'Holding Together': 'ការរួបរួមគ្នា',
   'Holding grudges': 'ចងគំនុំ',
@@ -1392,14 +1013,11 @@ const Map<String, String> kmStrings = {
   'Holding on to what is already over': 'ការកាន់ជាប់នូវអ្វីដែលបានចប់ហើយ',
   'Home': 'ទំព័រដើម',
   'Home & Harmony': 'ផ្ទះ និងភាពចុះសម្រុង',
-  'Home and care. Give time to family and responsibilities.':
-      'ផ្ទះ និងការថែទាំ។ ផ្តល់ពេលដល់គ្រួសារ និងការទទួលខុសត្រូវ។',
+  'Home and care. Give time to family and responsibilities.': 'ផ្ទះ និងការថែទាំ។ ផ្តល់ពេលដល់គ្រួសារ និងការទទួលខុសត្រូវ។',
   'Home, Roles, Loyalty': 'ផ្ទះ តួនាទី ភាពស្មោះត្រង់',
-  'Home, family and responsibility take centre stage. This is a year of love, service and making things right with the people who matter most.':
-      'ផ្ទះ គ្រួសារ និងការទទួលខុសត្រូវ គឺជាចំណុចកណ្តាល។ នេះជាឆ្នាំនៃក្តីស្រលាញ់ ការបម្រើ និងការកែតម្រូវទំនាក់ទំនងជាមួយមនុស្សដែលសំខាន់បំផុត។',
+  'Home, family and responsibility take centre stage. This is a year of love, service and making things right with the people who matter most.': 'ផ្ទះ គ្រួសារ និងការទទួលខុសត្រូវ គឺជាចំណុចកណ្តាល។ នេះជាឆ្នាំនៃក្តីស្រលាញ់ ការបម្រើ និងការកែតម្រូវទំនាក់ទំនងជាមួយមនុស្សដែលសំខាន់បំផុត។',
   'Honest': 'ស្មោះត្រង់',
-  'Honest and direct, so people know where they stand':
-      'ស្មោះត្រង់ និងនិយាយត្រង់ៗ ធ្វើឱ្យអ្នកដទៃដឹងច្បាស់ថាអ្នកគិតយ៉ាងណា',
+  'Honest and direct, so people know where they stand': 'ស្មោះត្រង់ និងនិយាយត្រង់ៗ ធ្វើឱ្យអ្នកដទៃដឹងច្បាស់ថាអ្នកគិតយ៉ាងណា',
   'Honest conversations': 'ការសន្ទនាដោយស្មោះត្រង់',
   'Honest, funny and open-minded': 'ស្មោះត្រង់ កំប្លែង និងមានចិត្តទូលាយ',
   'Honest, stimulating debates': 'ការជជែកវែកញែកដោយស្មោះត្រង់ និងរំភើប',
@@ -1410,74 +1028,48 @@ const Map<String, String> kmStrings = {
   'Hour': 'ម៉ោង',
   'Hour pillar from the {} hour.': 'សសរម៉ោងពីម៉ោង {}។',
   'Hour pillar from your birth time {}.': 'សសរម៉ោងពីម៉ោងកំណើតរបស់អ្នក {}។',
-  'Houses are counted from your Sun sign ({} = 1st house).':
-      'ផ្ទះត្រូវបានរាប់ចាប់ពីរាសីព្រះអាទិត្យរបស់អ្នក ({} = ផ្ទះទី១)។',
+  'Houses are counted from your Sun sign ({} = 1st house).': 'ផ្ទះត្រូវបានរាប់ចាប់ពីរាសីព្រះអាទិត្យរបស់អ្នក ({} = ផ្ទះទី១)។',
   'How Nimit works': 'របៀបដែលនិមិត្តដំណើរការ',
   'How You Work Together': 'របៀបដែលអ្នកដំណើរការជាមួយគ្នា',
   'How do I meet the world?': 'តើខ្ញុំបង្ហាញខ្លួនចំពោះពិភពលោកយ៉ាងដូចម្តេច?',
   'How do I take action?': 'តើខ្ញុំធ្វើសកម្មភាពយ៉ាងដូចម្តេច?',
-  'How do I think and communicate?':
-      'តើខ្ញុំគិត និងប្រាស្រ័យទាក់ទងយ៉ាងដូចម្តេច?',
+  'How do I think and communicate?': 'តើខ្ញុំគិត និងប្រាស្រ័យទាក់ទងយ៉ាងដូចម្តេច?',
   'How it shows up': 'របៀបដែលវាលេចឡើង',
   'How others see you at first': 'របៀបដែលអ្នកដទៃមើលឃើញអ្នកដំបូង',
-  'How you meet new people and situations':
-      'របៀបដែលអ្នកជួបមនុស្ស និងស្ថានការណ៍ថ្មីៗ',
-  'How you naturally respond to new situations and challenges.':
-      'របៀបដែលអ្នកឆ្លើយតបដោយធម្មជាតិចំពោះស្ថានការណ៍ និងបញ្ហាប្រឈមថ្មីៗ។',
+  'How you meet new people and situations': 'របៀបដែលអ្នកជួបមនុស្ស និងស្ថានការណ៍ថ្មីៗ',
+  'How you naturally respond to new situations and challenges.': 'របៀបដែលអ្នកឆ្លើយតបដោយធម្មជាតិចំពោះស្ថានការណ៍ និងបញ្ហាប្រឈមថ្មីៗ។',
   'Humanitarian': 'មនុស្សធម៌',
   'Humility and letting go of ego': 'ការបន្ទាបខ្លួន និងការដោះលែងអត្តា',
-  'Humility, Balance, Quiet Strength':
-      'ការបន្ទាបខ្លួន តុល្យភាព កម្លាំងស្ងប់ស្ងាត់',
+  'Humility, Balance, Quiet Strength': 'ការបន្ទាបខ្លួន តុល្យភាព កម្លាំងស្ងប់ស្ងាត់',
   'Humour and energy': 'ភាពកំប្លែង និងថាមពល',
   'Hurting Officer': 'មន្ត្រីបំផ្លាញ',
   'I Ching': 'អ៊ីជីង',
   'I Ching Reading': 'ការទស្សន៍ទាយអ៊ីជីង',
   'I Ching history cleared': 'បានលុបប្រវត្តិ I Ching',
-  'I Ching readings use the traditional three-coin method. Changing lines point to a second hexagram that shows where things are heading.':
-      'ការទស្សន៍ទាយអ៊ីជីងប្រើវិធីបោះកាក់បីបែបបុរាណ។ បន្ទាត់ដែលប្រែប្រួលចង្អុលទៅហិចសាក្រាមទីពីរ ដែលបង្ហាញពីទិសដៅទៅមុខ។',
+  'I Ching readings use the traditional three-coin method. Changing lines point to a second hexagram that shows where things are heading.': 'ការទស្សន៍ទាយអ៊ីជីងប្រើវិធីបោះកាក់បីបែបបុរាណ។ បន្ទាត់ដែលប្រែប្រួលចង្អុលទៅហិចសាក្រាមទីពីរ ដែលបង្ហាញពីទិសដៅទៅមុខ។',
   'I Ching · {}. {}{}': 'អ៊ីជីង · {}. {}{}',
-  'I am free, and I choose balance.':
-      'ខ្ញុំមានសេរីភាព ហើយខ្ញុំជ្រើសរើសតុល្យភាព។',
-  'I am strong, and I welcome the support of others.':
-      'ខ្ញុំខ្លាំង ហើយខ្ញុំស្វាគមន៍ការគាំទ្រពីអ្នកដទៃ។',
-  'I am worthy of abundance and I use my power wisely.':
-      'ខ្ញុំសក្តិសមនឹងភាពបរិបូរណ៍ ហើយខ្ញុំប្រើអំណាចរបស់ខ្ញុំដោយឈ្លាសវៃ។',
-  'I begin with courage and trust the path I choose.':
-      'ខ្ញុំចាប់ផ្តើមដោយភាពក្លាហាន ហើយទុកចិត្តលើផ្លូវដែលខ្ញុំជ្រើសរើស។',
-  'I express my true self with joy.':
-      'ខ្ញុំបង្ហាញខ្លួនពិតរបស់ខ្ញុំដោយសេចក្តីរីករាយ។',
-  'I give love freely and accept my responsibilities with grace.':
-      'ខ្ញុំផ្តល់ក្តីស្រលាញ់ដោយសេរី និងទទួលយកការទទួលខុសត្រូវដោយសុភាព។',
-  'I give love freely and receive it with an open heart.':
-      'ខ្ញុំផ្តល់ក្តីស្រលាញ់ដោយសេរី ហើយទទួលវាដោយចិត្តទូលាយ។',
-  'I move gently. Together we achieve more.':
-      'ខ្ញុំដើរទៅមុខដោយទន់ភ្លន់។ រួមគ្នាយើងសម្រេចបានច្រើនជាង។',
-  'I release the past and open my heart to all.':
-      'ខ្ញុំដោះលែងអតីតកាល ហើយបើកចិត្តចំពោះមនុស្សទាំងអស់។',
-  'I release the past with gratitude and make room for the new.':
-      'ខ្ញុំលែងលះអតីតកាលដោយការដឹងគុណ ហើយបើកចន្លោះសម្រាប់អ្វីដែលថ្មី។',
-  'I trust divine timing and grow through patience.':
-      'ខ្ញុំទុកចិត្តលើពេលវេលាដ៏ត្រឹមត្រូវ ហើយលូតលាស់តាមរយៈការអត់ធ្មត់។',
-  'I trust myself. I am able to lead my own life.':
-      'ខ្ញុំទុកចិត្តខ្លួនឯង។ ខ្ញុំអាចដឹកនាំជីវិតរបស់ខ្ញុំបាន។',
-  'I welcome abundance and use my power wisely.':
-      'ខ្ញុំស្វាគមន៍ភាពសម្បូរបែប ហើយប្រើអំណាចរបស់ខ្ញុំដោយប្រាជ្ញា។',
-  'I welcome change and grow with every new experience.':
-      'ខ្ញុំស្វាគមន៍ការផ្លាស់ប្តូរ ហើយលូតលាស់ជាមួយបទពិសោធន៍ថ្មីនីមួយៗ។',
-  'I welcome change. Every new door brings growth.':
-      'ខ្ញុំស្វាគមន៍ការផ្លាស់ប្តូរ។ រាល់ទ្វារថ្មីនាំមកនូវការរីកចម្រើន។',
-  'Ideal balance of heart and worldly success.':
-      'តុល្យភាពល្អឥតខ្ចោះរវាងបេះដូង និងជោគជ័យក្នុងលោក។',
-  'Ideal for a new job, promotion or venture. Take the lead and pitch your ideas; spending to start something is worthwhile if it is planned.':
-      'ល្អសម្រាប់ការងារថ្មី ការដំឡើងតំណែង ឬអាជីវកម្មថ្មី។ ចូរដឹកនាំ និងបង្ហាញគំនិតរបស់អ្នក ការចំណាយដើម្បីចាប់ផ្តើមអ្វីមួយ គឺសមស្របប្រសិនបើមានផែនការ។',
-  'Ideal for travel, e-commerce, tech startups, and fast-pivoting ventures. Your name vibrates with dynamic change and versatility, attracting customers who seek innovation, excitement, and fresh experiences. Great for businesses that disrupt the status quo.':
-      'ល្អបំផុតសម្រាប់ការធ្វើដំណើរ ពាណិជ្ជកម្មអេឡិចត្រូនិក ការចាប់ផ្តើមអាជីវកម្មបច្ចេកវិទ្យា និងអាជីវកម្មដែលផ្លាស់ប្តូរទិសបានរហ័ស។ ឈ្មោះរបស់អ្នករំញ័រដោយការផ្លាស់ប្តូរ និងភាពចម្រុះ ទាក់ទាញអតិថិជនដែលស្វែងរកការច្នៃប្រឌិត ភាពរំភើប និងបទពិសោធន៍ថ្មី។ ល្អសម្រាប់អាជីវកម្មដែលផ្លាស់ប្តូរទម្លាប់ចាស់។',
+  'I am free, and I choose balance.': 'ខ្ញុំមានសេរីភាព ហើយខ្ញុំជ្រើសរើសតុល្យភាព។',
+  'I am strong, and I welcome the support of others.': 'ខ្ញុំខ្លាំង ហើយខ្ញុំស្វាគមន៍ការគាំទ្រពីអ្នកដទៃ។',
+  'I am worthy of abundance and I use my power wisely.': 'ខ្ញុំសក្តិសមនឹងភាពបរិបូរណ៍ ហើយខ្ញុំប្រើអំណាចរបស់ខ្ញុំដោយឈ្លាសវៃ។',
+  'I begin with courage and trust the path I choose.': 'ខ្ញុំចាប់ផ្តើមដោយភាពក្លាហាន ហើយទុកចិត្តលើផ្លូវដែលខ្ញុំជ្រើសរើស។',
+  'I express my true self with joy.': 'ខ្ញុំបង្ហាញខ្លួនពិតរបស់ខ្ញុំដោយសេចក្តីរីករាយ។',
+  'I give love freely and accept my responsibilities with grace.': 'ខ្ញុំផ្តល់ក្តីស្រលាញ់ដោយសេរី និងទទួលយកការទទួលខុសត្រូវដោយសុភាព។',
+  'I give love freely and receive it with an open heart.': 'ខ្ញុំផ្តល់ក្តីស្រលាញ់ដោយសេរី ហើយទទួលវាដោយចិត្តទូលាយ។',
+  'I move gently. Together we achieve more.': 'ខ្ញុំដើរទៅមុខដោយទន់ភ្លន់។ រួមគ្នាយើងសម្រេចបានច្រើនជាង។',
+  'I release the past and open my heart to all.': 'ខ្ញុំដោះលែងអតីតកាល ហើយបើកចិត្តចំពោះមនុស្សទាំងអស់។',
+  'I release the past with gratitude and make room for the new.': 'ខ្ញុំលែងលះអតីតកាលដោយការដឹងគុណ ហើយបើកចន្លោះសម្រាប់អ្វីដែលថ្មី។',
+  'I trust divine timing and grow through patience.': 'ខ្ញុំទុកចិត្តលើពេលវេលាដ៏ត្រឹមត្រូវ ហើយលូតលាស់តាមរយៈការអត់ធ្មត់។',
+  'I trust myself. I am able to lead my own life.': 'ខ្ញុំទុកចិត្តខ្លួនឯង។ ខ្ញុំអាចដឹកនាំជីវិតរបស់ខ្ញុំបាន។',
+  'I welcome abundance and use my power wisely.': 'ខ្ញុំស្វាគមន៍ភាពសម្បូរបែប ហើយប្រើអំណាចរបស់ខ្ញុំដោយប្រាជ្ញា។',
+  'I welcome change and grow with every new experience.': 'ខ្ញុំស្វាគមន៍ការផ្លាស់ប្តូរ ហើយលូតលាស់ជាមួយបទពិសោធន៍ថ្មីនីមួយៗ។',
+  'I welcome change. Every new door brings growth.': 'ខ្ញុំស្វាគមន៍ការផ្លាស់ប្តូរ។ រាល់ទ្វារថ្មីនាំមកនូវការរីកចម្រើន។',
+  'Ideal balance of heart and worldly success.': 'តុល្យភាពល្អឥតខ្ចោះរវាងបេះដូង និងជោគជ័យក្នុងលោក។',
+  'Ideal for a new job, promotion or venture. Take the lead and pitch your ideas; spending to start something is worthwhile if it is planned.': 'ល្អសម្រាប់ការងារថ្មី ការដំឡើងតំណែង ឬអាជីវកម្មថ្មី។ ចូរដឹកនាំ និងបង្ហាញគំនិតរបស់អ្នក ការចំណាយដើម្បីចាប់ផ្តើមអ្វីមួយ គឺសមស្របប្រសិនបើមានផែនការ។',
+  'Ideal for travel, e-commerce, tech startups, and fast-pivoting ventures. Your name vibrates with dynamic change and versatility, attracting customers who seek innovation, excitement, and fresh experiences. Great for businesses that disrupt the status quo.': 'ល្អបំផុតសម្រាប់ការធ្វើដំណើរ ពាណិជ្ជកម្មអេឡិចត្រូនិក ការចាប់ផ្តើមអាជីវកម្មបច្ចេកវិទ្យា និងអាជីវកម្មដែលផ្លាស់ប្តូរទិសបានរហ័ស។ ឈ្មោះរបស់អ្នករំញ័រដោយការផ្លាស់ប្តូរ និងភាពចម្រុះ ទាក់ទាញអតិថិជនដែលស្វែងរកការច្នៃប្រឌិត ភាពរំភើប និងបទពិសោធន៍ថ្មី។ ល្អសម្រាប់អាជីវកម្មដែលផ្លាស់ប្តូរទម្លាប់ចាស់។',
   'Idealism': 'ឧត្តមគតិនិយម',
   'Ideas and charm with people': 'គំនិត និងមន្តស្នេហ៍ជាមួយមនុស្ស',
-  'Ideas flow, and so do food, comfort and good humour. Talent is noticed naturally.':
-      'គំនិតហូរមក ដូចគ្នានឹងអាហារ ផាសុកភាព និងភាពរីករាយ។ ទេពកោសល្យត្រូវបានគេកត់សម្គាល់ដោយធម្មជាតិ។',
-  'Ideas flow, conversations go well and learning is easy.':
-      'គំនិតហូរហៀរ ការសន្ទនាប្រព្រឹត្តទៅដោយរលូន ហើយការរៀនសូត្រងាយស្រួល។',
+  'Ideas flow, and so do food, comfort and good humour. Talent is noticed naturally.': 'គំនិតហូរមក ដូចគ្នានឹងអាហារ ផាសុកភាព និងភាពរីករាយ។ ទេពកោសល្យត្រូវបានគេកត់សម្គាល់ដោយធម្មជាតិ។',
+  'Ideas flow, conversations go well and learning is easy.': 'គំនិតហូរហៀរ ការសន្ទនាប្រព្រឹត្តទៅដោយរលូន ហើយការរៀនសូត្រងាយស្រួល។',
   'Ignoring relationships for work': 'ការមិនខ្វល់ពីទំនាក់ទំនងដោយសារការងារ',
   'Imaginative': 'មានការស្រមើស្រមៃ',
   'Impatience': 'ការមិនអត់ធ្មត់',
@@ -1488,22 +1080,16 @@ const Map<String, String> kmStrings = {
   'Improve or beautify your home': 'កែលម្អ ឬតុបតែងផ្ទះរបស់អ្នក',
   'Impulse spending': 'ការចំណាយតាមអារម្មណ៍',
   'Impulsive choices': 'ការជ្រើសរើសដោយឆាប់រហ័សពេក',
-  'Impulsive spending, gambling and people who take more than they give.':
-      'ការចំណាយតាមចិត្ត ល្បែងស៊ីសង និងមនុស្សដែលយកច្រើនជាងផ្តល់។',
+  'Impulsive spending, gambling and people who take more than they give.': 'ការចំណាយតាមចិត្ត ល្បែងស៊ីសង និងមនុស្សដែលយកច្រើនជាងផ្តល់។',
   'Impulsiveness': 'ការធ្វើតាមអារម្មណ៍',
   'In business': 'ក្នុងអាជីវកម្ម',
-  'In each conversation, ask one more question before giving your view':
-      'ក្នុងការសន្ទនានីមួយៗ សួរសំណួរមួយទៀតមុនពេលផ្តល់មតិ',
-  'In stillness I find my truth.':
-      'ក្នុងភាពស្ងប់ស្ងាត់ ខ្ញុំរកឃើញសច្ចភាពរបស់ខ្ញុំ។',
-  'In stillness, I find my wisdom.':
-      'ក្នុងភាពស្ងប់ស្ងាត់ ខ្ញុំរកឃើញប្រាជ្ញារបស់ខ្ញុំ។',
-  'In stillness, the answer finds you.':
-      'ក្នុងភាពស្ងប់ស្ងាត់ ចម្លើយនឹងរកឃើញអ្នក។',
+  'In each conversation, ask one more question before giving your view': 'ក្នុងការសន្ទនានីមួយៗ សួរសំណួរមួយទៀតមុនពេលផ្តល់មតិ',
+  'In stillness I find my truth.': 'ក្នុងភាពស្ងប់ស្ងាត់ ខ្ញុំរកឃើញសច្ចភាពរបស់ខ្ញុំ។',
+  'In stillness, I find my wisdom.': 'ក្នុងភាពស្ងប់ស្ងាត់ ខ្ញុំរកឃើញប្រាជ្ញារបស់ខ្ញុំ។',
+  'In stillness, the answer finds you.': 'ក្នុងភាពស្ងប់ស្ងាត់ ចម្លើយនឹងរកឃើញអ្នក។',
   'In the sky now': 'នៅលើមេឃឥឡូវនេះ',
   'In {}': 'ក្នុងខែ{}',
-  'Include others in a decision you would normally make alone':
-      'រួមបញ្ចូលអ្នកដទៃក្នុងការសម្រេចចិត្ត ដែលអ្នកធម្មតាធ្វើតែម្នាក់ឯង',
+  'Include others in a decision you would normally make alone': 'រួមបញ្ចូលអ្នកដទៃក្នុងការសម្រេចចិត្ត ដែលអ្នកធម្មតាធ្វើតែម្នាក់ឯង',
   'Increase': 'ការកើនឡើង',
   'Indecision when choices are hard': 'មិនហ៊ានសម្រេចចិត្ត ពេលជម្រើសពិបាក',
   'Independence': 'ឯករាជ្យភាព',
@@ -1518,28 +1104,22 @@ const Map<String, String> kmStrings = {
   'Indirect Wealth': 'ទ្រព្យប្រយោល',
   'Infectious optimism': 'សុទិដ្ឋិនិយមដែលឆ្លងដល់អ្នកដទៃ',
   'Influence': 'ឥទ្ធិពល',
-  'Inject deliberate play, travel, and lightness into the routine.':
-      'បញ្ចូលការលេងកម្សាន្ត ការធ្វើដំណើរ និងភាពស្រាលៗទៅក្នុងទម្លាប់។',
+  'Inject deliberate play, travel, and lightness into the routine.': 'បញ្ចូលការលេងកម្សាន្ត ការធ្វើដំណើរ និងភាពស្រាលៗទៅក្នុងទម្លាប់។',
+  'Inner Centre': 'ចំណុចកណ្តាលខាងក្នុង',
   'Inner Truth': 'សច្ចភាពខាងក្នុង',
-  'Inner conflict, frustration or repeated obstacles.':
-      'ជម្លោះក្នុងចិត្ត ការខកចិត្ត ឬឧបសគ្គដដែលៗ។',
+  'Inner conflict, frustration or repeated obstacles.': 'ជម្លោះក្នុងចិត្ត ការខកចិត្ត ឬឧបសគ្គដដែលៗ។',
   'Inner desires & cravings': 'បំណងប្រាថ្នាខាងក្នុង',
   'Innocence': 'ភាពបរិសុទ្ធ',
-  'Insight, spirituality and unconventional skills. Good for research and inner work.':
-      'ការយល់ដឹង វិញ្ញាណ និងជំនាញប្លែកៗ។ ល្អសម្រាប់ការស្រាវជ្រាវ និងការងារខាងក្នុងចិត្ត។',
+  'Insight, spirituality and unconventional skills. Good for research and inner work.': 'ការយល់ដឹង វិញ្ញាណ និងជំនាញប្លែកៗ។ ល្អសម្រាប់ការស្រាវជ្រាវ និងការងារខាងក្នុងចិត្ត។',
   'Inspiration': 'ការបំផុសគំនិត',
   'Inspiration flows freely': 'ការបំផុសគំនិតហូរដោយសេរី',
   'Inspiration, Joy, Momentum': 'ការបំផុសគំនិត សេចក្តីរីករាយ សន្ទុះ',
-  'Inspires everyone around them with kindness and generosity.':
-      'បំផុសគំនិតមនុស្សគ្រប់គ្នាជុំវិញខ្លួនដោយសេចក្តីសប្បុរស និងចិត្តទូលាយ។',
+  'Inspires everyone around them with kindness and generosity.': 'បំផុសគំនិតមនុស្សគ្រប់គ្នាជុំវិញខ្លួនដោយសេចក្តីសប្បុរស និងចិត្តទូលាយ។',
   'Inspiring leadership': 'ការដឹកនាំដែលបំផុសគំនិត',
   'Integrity': 'សុចរិតភាព',
-  'Intellectual adventures and spiritual freedom.':
-      'ការផ្សងព្រេងខាងបញ្ញា និងសេរីភាពខាងវិញ្ញាណ។',
-  'Intense, forceful energy: great drive, but sharp edges.':
-      'ថាមពលខ្លាំងក្លា៖ ឆន្ទៈធំ ប៉ុន្តែមានគែមមុត។',
-  'Intense, perceptive and devoted. You go deep and transform whatever you touch.':
-      'ខ្លាំងក្លា យល់ដឹងស៊ីជម្រៅ និងលះបង់។ អ្នកចូលជ្រៅ ហើយផ្លាស់ប្តូរអ្វីៗដែលអ្នកប៉ះ។',
+  'Intellectual adventures and spiritual freedom.': 'ការផ្សងព្រេងខាងបញ្ញា និងសេរីភាពខាងវិញ្ញាណ។',
+  'Intense, forceful energy: great drive, but sharp edges.': 'ថាមពលខ្លាំងក្លា៖ ឆន្ទៈធំ ប៉ុន្តែមានគែមមុត។',
+  'Intense, perceptive and devoted. You go deep and transform whatever you touch.': 'ខ្លាំងក្លា យល់ដឹងស៊ីជម្រៅ និងលះបង់។ អ្នកចូលជ្រៅ ហើយផ្លាស់ប្តូរអ្វីៗដែលអ្នកប៉ះ។',
   'Interior Architect': 'ស្ថាបត្យករផ្ទៃក្នុង',
   'International Humanitarian': 'អ្នកមនុស្សធម៌អន្តរជាតិ',
   'International Labour Day': 'ទិវាពលកម្មអន្តរជាតិ',
@@ -1551,8 +1131,7 @@ const Map<String, String> kmStrings = {
   'Intuition & Communication': 'វិចារណញ្ញាណ និងការប្រាស្រ័យទាក់ទង',
   'Intuition meets mystical intellect.': 'វិចារណញ្ញាណជួបបញ្ញាអាថ៌កំបាំង។',
   'Intuitive': 'មានវិចារណញ្ញាណ',
-  'Intuitive understanding, gentle care, and romantic sweetness.':
-      'ការយល់ដឹងដោយវិចារណញ្ញាណ ការថែទាំទន់ភ្លន់ និងភាពផ្អែមល្ហែមនៃស្នេហា។',
+  'Intuitive understanding, gentle care, and romantic sweetness.': 'ការយល់ដឹងដោយវិចារណញ្ញាណ ការថែទាំទន់ភ្លន់ និងភាពផ្អែមល្ហែមនៃស្នេហា។',
   'Inventive': 'ចេះបង្កើតថ្មី',
   'Inventive Artist': 'សិល្បករច្នៃប្រឌិត',
   'Inventive thinking': 'ការគិតច្នៃប្រឌិត',
@@ -1561,18 +1140,14 @@ const Map<String, String> kmStrings = {
   'Investment Banker / CFO': 'ធនាគារិកវិនិយោគ / នាយកហិរញ្ញវត្ថុ',
   'Irresistible charm': 'មន្តស្នេហ៍មិនអាចទប់ទល់បាន',
   'Isolating yourself': 'ការដាក់ខ្លួនឯងឱ្យនៅឯកោ',
-  'Isolation and pushing people away':
-      'ការដាក់ខ្លួនឱ្យនៅឯកោ និងការរុញច្រានមនុស្សចេញ',
-  'Isolation, suspicion and plans that never start.':
-      'ភាពឯកោ ការសង្ស័យ និងផែនការដែលមិនដែលចាប់ផ្តើម។',
-  'It can be hard to separate them or see them objectively.':
-      'អាចពិបាកក្នុងការបំបែកវា ឬមើលវាដោយមិនលំអៀង។',
-  'It is easy to overlook because it never forces you to act.':
-      'វាងាយនឹងមើលរំលង ព្រោះវាមិនដែលបង្ខំឱ្យអ្នកធ្វើសកម្មភាព។',
-  'It is rooted (得地) in the {pillar} branch {branch}, which holds its own element.':
-      'វាមានឫស (得地) នៅក្នុងសាខា{pillar} {branch} ដែលមានធាតុផ្ទាល់ខ្លួនរបស់វា។',
-  'It is your solar season: the Sun is travelling through your own sign. A time to renew your intentions.':
-      'នេះជារដូវព្រះអាទិត្យរបស់អ្នក៖ ព្រះអាទិត្យកំពុងធ្វើដំណើរកាត់រាសីរបស់អ្នកផ្ទាល់។ ជាពេលវេលាដើម្បីកំណត់គោលបំណងឡើងវិញ។',
+  'Isolation and pushing people away': 'ការដាក់ខ្លួនឱ្យនៅឯកោ និងការរុញច្រានមនុស្សចេញ',
+  'Isolation, suspicion and plans that never start.': 'ភាពឯកោ ការសង្ស័យ និងផែនការដែលមិនដែលចាប់ផ្តើម។',
+  'It can be hard to separate them or see them objectively.': 'អាចពិបាកក្នុងការបំបែកវា ឬមើលវាដោយមិនលំអៀង។',
+  'It is easy to overlook because it never forces you to act.': 'វាងាយនឹងមើលរំលង ព្រោះវាមិនដែលបង្ខំឱ្យអ្នកធ្វើសកម្មភាព។',
+  'It is rooted (得地) in the {pillar} branch {branch}, which holds its own element.': 'វាមានឫស (得地) នៅក្នុងសាខា{pillar} {branch} ដែលមានធាតុផ្ទាល់ខ្លួនរបស់វា។',
+  'It is your solar season: the Sun is travelling through your own sign. A time to renew your intentions.': 'នេះជារដូវព្រះអាទិត្យរបស់អ្នក៖ ព្រះអាទិត្យកំពុងធ្វើដំណើរកាត់រាសីរបស់អ្នកផ្ទាល់។ ជាពេលវេលាដើម្បីកំណត់គោលបំណងឡើងវិញ។',
+  'Its partner line answers it, so you will find support here.': 'បន្ទាត់គូរបស់វាឆ្លើយតបនឹងវា ដូច្នេះអ្នកនឹងទទួលបានការគាំទ្រនៅត្រង់នេះ។',
+  'Its partner line does not answer it, so rely on your own steadiness here.': 'បន្ទាត់គូរបស់វាមិនឆ្លើយតបនឹងវាទេ ដូច្នេះត្រូវពឹងលើភាពនឹងនររបស់ខ្លួនឯងនៅត្រង់នេះ។',
   'Jade / Black Tourmaline': 'ត្បូងយក្ស / ត្បូងទួម៉ាលីនខ្មៅ',
   'Jan 20 – Feb 18': '២០ មករា – ១៨ កុម្ភៈ',
   'Japan, Korea': 'ជប៉ុន, កូរ៉េ',
@@ -1580,8 +1155,7 @@ const Map<String, String> kmStrings = {
   'Jesth': 'ជេស្ឋ',
   'Ji': 'ជី',
   'Jia': 'ជៀ',
-  'Join with others openly and for the common good. Shared vision carries you across great waters.':
-      'រួមគ្នាជាមួយអ្នកដទៃដោយបើកចំហ និងដើម្បីប្រយោជន៍រួម។ ចក្ខុវិស័យរួមនាំអ្នកឆ្លងកាត់ទឹកធំ។',
+  'Join with others openly and for the common good. Shared vision carries you across great waters.': 'រួមគ្នាជាមួយអ្នកដទៃដោយបើកចំហ និងដើម្បីប្រយោជន៍រួម។ ចក្ខុវិស័យរួមនាំអ្នកឆ្លងកាត់ទឹកធំ។',
   'Journal': 'កំណត់ហេតុ',
   'Joy': 'សេចក្តីរីករាយ',
   'Joy & Expression': 'សេចក្តីរីករាយ និងការបញ្ចេញ',
@@ -1593,67 +1167,44 @@ const Map<String, String> kmStrings = {
   'Jun 21 – Jul 22': '២១ មិថុនា – ២២ កក្កដា',
   'Jupiter': 'ភពព្រហស្បតិ៍',
   'Jupiter in {}': 'ភពព្រហស្បតិ៍ក្នុងរាសី {}',
-  'Jupiter shows where you grow, find luck and meaning. It is your inner teacher and the source of your optimism.':
-      'ភពព្រហស្បតិ៍បង្ហាញពីកន្លែងដែលអ្នករីកចម្រើន រកឃើញសំណាង និងអត្ថន័យ។ វាជាគ្រូខាងក្នុងរបស់អ្នក និងជាប្រភពនៃសុទិដ្ឋិនិយម។',
+  'Jupiter shows where you grow, find luck and meaning. It is your inner teacher and the source of your optimism.': 'ភពព្រហស្បតិ៍បង្ហាញពីកន្លែងដែលអ្នករីកចម្រើន រកឃើញសំណាង និងអត្ថន័យ។ វាជាគ្រូខាងក្នុងរបស់អ្នក និងជាប្រភពនៃសុទិដ្ឋិនិយម។',
+  'Jupiter spends about a year in each sign and shows where life opens up for you. Five years back and five ahead, so you can plan what comes next.': 'ភពព្រហស្បតិ៍ស្ថិតនៅក្នុងរាសីនីមួយៗប្រហែលមួយឆ្នាំ ហើយបង្ហាញពីផ្នែកនៃជីវិតដែលបើកចំហសម្រាប់អ្នក។ ប្រាំឆ្នាំមុន និងប្រាំឆ្នាំខាងមុខ ដើម្បីឱ្យអ្នករៀបចំផែនការសម្រាប់អនាគត។',
   'Kabul': 'កាប៊ុល',
   'Kadeuk': 'កត្តិក',
   'Kan Ben begins': 'កាន់បិណ្ឌចាប់ផ្តើម',
   'Karachi, Tashkent': 'ការ៉ាជី, តាស្កិន',
   'Karma': 'កម្ម',
   'Karmic Debt': 'បំណុលកម្ម',
-  'Karmic Debt 13 (reducing to 4) suggests that in past lives the soul avoided effort or let others carry the load. Now success only comes through steady, honest hard work.':
-      'បំណុលកម្ម ១៣ (កាត់បន្ថយជា ៤) បង្ហាញថាក្នុងជាតិមុន ព្រលឹងបានគេចពីការខិតខំ ឬឱ្យអ្នកដទៃលីបន្ទុក។ ឥឡូវជោគជ័យមកតែតាមរយៈការខិតខំជាប់លាប់ និងស្មោះត្រង់ប៉ុណ្ណោះ។',
-  'Karmic Debt 13/4: Discipline & Perseverance':
-      'បំណុលកម្ម ១៣/៤៖ វិន័យ និងការតស៊ូ',
-  'Karmic Debt 14 (reducing to 5) suggests that freedom was misused in a past life. The lesson now is moderation, self-control and staying steady through change.':
-      'បំណុលកម្ម ១៤ (កាត់បន្ថយជា ៥) បង្ហាញថាសេរីភាពត្រូវបានប្រើខុសក្នុងជាតិមុន។ មេរៀនឥឡូវគឺភាពល្មមល្មើយ ការគ្រប់គ្រងខ្លួនឯង និងការនៅនឹងនរឆ្លងកាត់ការផ្លាស់ប្តូរ។',
-  'Karmic Debt 14/5: Freedom & Moderation':
-      'បំណុលកម្ម ១៤/៥៖ សេរីភាព និងភាពល្មមល្មើយ',
-  'Karmic Debt 16 (reducing to 7) suggests pride or misused love in a past life. This life may bring the fall of false structures so that something truer and more spiritual can rise.':
-      'បំណុលកម្ម ១៦ (កាត់បន្ថយជា ៧) បង្ហាញពីមោទនភាព ឬការប្រើក្តីស្រលាញ់ខុសក្នុងជាតិមុន។ ជីវិតនេះអាចនាំមកនូវការដួលរលំនៃរចនាសម្ព័ន្ធមិនពិត ដើម្បីឱ្យអ្វីដែលពិត និងមានវិញ្ញាណជាងអាចកើតឡើង។',
-  'Karmic Debt 16/7: Spiritual Awakening & Ego Release':
-      'បំណុលកម្ម ១៦/៧៖ ការភ្ញាក់រលឹកខាងវិញ្ញាណ និងការដោះលែងអត្តា',
-  'Karmic Debt 19 (reducing to 1) suggests power was used selfishly in a past life. The lesson now is to stand on your own while learning to ask for and accept help.':
-      'បំណុលកម្ម ១៩ (កាត់បន្ថយជា ១) បង្ហាញថាអំណាចត្រូវបានប្រើដោយអាត្មានិយមក្នុងជាតិមុន។ មេរៀនឥឡូវគឺឈរដោយខ្លួនឯង ខណៈរៀនសុំ និងទទួលជំនួយ។',
-  'Karmic Debt 19/1: Independence & Compassion':
-      'បំណុលកម្ម ១៩/១៖ ឯករាជ្យភាព និងក្តីមេត្តា',
+  'Karmic Debt 13 (reducing to 4) suggests that in past lives the soul avoided effort or let others carry the load. Now success only comes through steady, honest hard work.': 'បំណុលកម្ម ១៣ (កាត់បន្ថយជា ៤) បង្ហាញថាក្នុងជាតិមុន ព្រលឹងបានគេចពីការខិតខំ ឬឱ្យអ្នកដទៃលីបន្ទុក។ ឥឡូវជោគជ័យមកតែតាមរយៈការខិតខំជាប់លាប់ និងស្មោះត្រង់ប៉ុណ្ណោះ។',
+  'Karmic Debt 13/4: Discipline & Perseverance': 'បំណុលកម្ម ១៣/៤៖ វិន័យ និងការតស៊ូ',
+  'Karmic Debt 14 (reducing to 5) suggests that freedom was misused in a past life. The lesson now is moderation, self-control and staying steady through change.': 'បំណុលកម្ម ១៤ (កាត់បន្ថយជា ៥) បង្ហាញថាសេរីភាពត្រូវបានប្រើខុសក្នុងជាតិមុន។ មេរៀនឥឡូវគឺភាពល្មមល្មើយ ការគ្រប់គ្រងខ្លួនឯង និងការនៅនឹងនរឆ្លងកាត់ការផ្លាស់ប្តូរ។',
+  'Karmic Debt 14/5: Freedom & Moderation': 'បំណុលកម្ម ១៤/៥៖ សេរីភាព និងភាពល្មមល្មើយ',
+  'Karmic Debt 16 (reducing to 7) suggests pride or misused love in a past life. This life may bring the fall of false structures so that something truer and more spiritual can rise.': 'បំណុលកម្ម ១៦ (កាត់បន្ថយជា ៧) បង្ហាញពីមោទនភាព ឬការប្រើក្តីស្រលាញ់ខុសក្នុងជាតិមុន។ ជីវិតនេះអាចនាំមកនូវការដួលរលំនៃរចនាសម្ព័ន្ធមិនពិត ដើម្បីឱ្យអ្វីដែលពិត និងមានវិញ្ញាណជាងអាចកើតឡើង។',
+  'Karmic Debt 16/7: Spiritual Awakening & Ego Release': 'បំណុលកម្ម ១៦/៧៖ ការភ្ញាក់រលឹកខាងវិញ្ញាណ និងការដោះលែងអត្តា',
+  'Karmic Debt 19 (reducing to 1) suggests power was used selfishly in a past life. The lesson now is to stand on your own while learning to ask for and accept help.': 'បំណុលកម្ម ១៩ (កាត់បន្ថយជា ១) បង្ហាញថាអំណាចត្រូវបានប្រើដោយអាត្មានិយមក្នុងជាតិមុន។ មេរៀនឥឡូវគឺឈរដោយខ្លួនឯង ខណៈរៀនសុំ និងទទួលជំនួយ។',
+  'Karmic Debt 19/1: Independence & Compassion': 'បំណុលកម្ម ១៩/១៖ ឯករាជ្យភាព និងក្តីមេត្តា',
   'Karmic Debt Numbers': 'លេខបំណុលកម្ម',
   'Karmic Debt {}': 'បំណុលកម្ម {}',
   'Karmic Debts': 'បំណុលកម្ម',
   'Karmic Lesson': 'មេរៀនកម្ម',
   'Karmic Lessons': 'មេរៀនកម្ម',
   'Karmic Lessons (Missing Numbers)': 'មេរៀនកម្ម (លេខដែលខ្វះ)',
-  'Karmic debts (13, 14, 16, 19) highlight past-life imbalances that require conscious mastery in this incarnation.':
-      'បំណុលកម្ម (១៣ ១៤ ១៦ ១៩) បង្ហាញពីអតុល្យភាពពីជាតិមុន ដែលត្រូវការការយកឈ្នះដោយដឹងខ្លួនក្នុងជាតិនេះ។',
-  'Keep a daily reflection or gratitude journal':
-      'កត់ត្រាការពិចារណា ឬការដឹងគុណរៀងរាល់ថ្ងៃ',
-  'Keep a low profile and avoid big gambles.':
-      'រស់នៅដោយស្ងៀមស្ងាត់ និងជៀសវាងការប្រថុយធំៗ។',
-  'Keep a low profile, avoid big gambles and wear red for protection.':
-      'រស់នៅដោយស្ងៀមស្ងាត់ ជៀសវាងការប្រថុយធំៗ និងស្លៀកពណ៌ក្រហមដើម្បីការពារ។',
-  'Keep a regular routine and give your body proper rest.':
-      'រក្សាទម្លាប់ទៀងទាត់ ហើយឱ្យរាងកាយសម្រាកបានត្រឹមត្រូវ។',
-  'Keep a simple daily schedule and review it each evening':
-      'រក្សាកាលវិភាគប្រចាំថ្ងៃសាមញ្ញ ហើយពិនិត្យវារៀងរាល់ល្ងាច',
-  'Keep both in mind and home stays a calm place.':
-      'ចងចាំទាំងពីរ ហើយផ្ទះនឹងនៅតែជាកន្លែងស្ងប់ស្ងាត់។',
-  'Keep ego checks and resolve disagreements behind closed doors.':
-      'ត្រួតពិនិត្យអត្តា និងដោះស្រាយការមិនយល់ស្របនៅពីក្រោយទ្វារបិទ។',
-  'Keep every promise you make for one month':
-      'រក្សាគ្រប់ការសន្យាដែលអ្នកធ្វើ រយៈពេលមួយខែ',
-  'Keep financial and logistical realities in check.':
-      'តាមដានការពិតផ្នែកហិរញ្ញវត្ថុ និងការរៀបចំឱ្យបានល្អ។',
-  'Keep mutual appreciation high; don’t let 8 become overly critical.':
-      'រក្សាការកោតសរសើរគ្នាឱ្យខ្ពស់ កុំឱ្យ ៨ រិះគន់ហួសហេតុ។',
-  'Keep practical domestic details from slipping.':
-      'កុំឱ្យរឿងតូចតាចក្នុងផ្ទះត្រូវបានបំភ្លេច។',
-  'Keep the day calm and drink plenty of water.':
-      'រក្សាថ្ងៃឱ្យស្ងប់ ហើយផឹកទឹកឱ្យបានច្រើន។',
+  'Karmic debts (13, 14, 16, 19) highlight past-life imbalances that require conscious mastery in this incarnation.': 'បំណុលកម្ម (១៣ ១៤ ១៦ ១៩) បង្ហាញពីអតុល្យភាពពីជាតិមុន ដែលត្រូវការការយកឈ្នះដោយដឹងខ្លួនក្នុងជាតិនេះ។',
+  'Keep a daily reflection or gratitude journal': 'កត់ត្រាការពិចារណា ឬការដឹងគុណរៀងរាល់ថ្ងៃ',
+  'Keep a low profile and avoid big gambles.': 'រស់នៅដោយស្ងៀមស្ងាត់ និងជៀសវាងការប្រថុយធំៗ។',
+  'Keep a low profile, avoid big gambles and wear red for protection.': 'រស់នៅដោយស្ងៀមស្ងាត់ ជៀសវាងការប្រថុយធំៗ និងស្លៀកពណ៌ក្រហមដើម្បីការពារ។',
+  'Keep a regular routine and give your body proper rest.': 'រក្សាទម្លាប់ទៀងទាត់ ហើយឱ្យរាងកាយសម្រាកបានត្រឹមត្រូវ។',
+  'Keep a simple daily schedule and review it each evening': 'រក្សាកាលវិភាគប្រចាំថ្ងៃសាមញ្ញ ហើយពិនិត្យវារៀងរាល់ល្ងាច',
+  'Keep both in mind and home stays a calm place.': 'ចងចាំទាំងពីរ ហើយផ្ទះនឹងនៅតែជាកន្លែងស្ងប់ស្ងាត់។',
+  'Keep ego checks and resolve disagreements behind closed doors.': 'ត្រួតពិនិត្យអត្តា និងដោះស្រាយការមិនយល់ស្របនៅពីក្រោយទ្វារបិទ។',
+  'Keep every promise you make for one month': 'រក្សាគ្រប់ការសន្យាដែលអ្នកធ្វើ រយៈពេលមួយខែ',
+  'Keep financial and logistical realities in check.': 'តាមដានការពិតផ្នែកហិរញ្ញវត្ថុ និងការរៀបចំឱ្យបានល្អ។',
+  'Keep mutual appreciation high; don’t let 8 become overly critical.': 'រក្សាការកោតសរសើរគ្នាឱ្យខ្ពស់ កុំឱ្យ ៨ រិះគន់ហួសហេតុ។',
+  'Keep practical domestic details from slipping.': 'កុំឱ្យរឿងតូចតាចក្នុងផ្ទះត្រូវបានបំភ្លេច។',
+  'Keep the day calm and drink plenty of water.': 'រក្សាថ្ងៃឱ្យស្ងប់ ហើយផឹកទឹកឱ្យបានច្រើន។',
   'Keeping Still': 'ការនៅស្ងៀម',
-  'Keeping commitments to family and loved ones':
-      'ការរក្សាការប្តេជ្ញាចិត្តចំពោះគ្រួសារ និងមនុស្សជាទីស្រលាញ់',
-  'Keeping focus instead of scattering energy':
-      'ការរក្សាការផ្តោតអារម្មណ៍ ជាជាងបែកខ្ចាត់ខ្ចាយថាមពល',
+  'Keeping commitments to family and loved ones': 'ការរក្សាការប្តេជ្ញាចិត្តចំពោះគ្រួសារ និងមនុស្សជាទីស្រលាញ់',
+  'Keeping focus instead of scattering energy': 'ការរក្សាការផ្តោតអារម្មណ៍ ជាជាងបែកខ្ចាត់ខ្ចាយថាមពល',
   'Keeping the peace': 'ការរក្សាសន្តិភាព',
   'Key Planetary Influences': 'ឥទ្ធិពលសំខាន់ៗនៃភព',
   'Key Traits': 'លក្ខណៈសំខាន់ៗ',
@@ -1667,70 +1218,48 @@ const Map<String, String> kmStrings = {
   'Khmer age': 'អាយុខ្មែរ',
   'Kind words go far': 'ពាក្យសម្តីល្អទៅបានឆ្ងាយ',
   'Kindness returns to you': 'សេចក្តីសប្បុរសត្រឡប់មករកអ្នកវិញ',
-  'King Father Commemoration Day':
-      'ទិវាប្រារព្ធពិធីគោរពព្រះវិញ្ញាណក្ខន្ធ ព្រះបរមរតនកោដ្ឋ',
-  'King Norodom Sihamoni\'s Birthday':
-      'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណាព្រះបាទ នរោត្តម សីហមុនី',
+  'King Father Commemoration Day': 'ទិវាប្រារព្ធពិធីគោរពព្រះវិញ្ញាណក្ខន្ធ ព្រះបរមរតនកោដ្ឋ',
+  'King Norodom Sihamoni\'s Birthday': 'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណាព្រះបាទ នរោត្តម សីហមុនី',
   'King\'s Coronation Day': 'ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិ',
   'LIFE PATH': 'ផ្លូវជីវិត',
   'Labradorite / Selenite': 'ត្បូងឡាប្រាដូរីត / ត្បូងសេលេនីត',
   'Lake': 'បឹង',
   'Language': 'ភាសា',
   'Last Quarter': 'ចន្ទកន្លះរោច',
-  'Last day of the Pchum Ben holiday.':
-      'ថ្ងៃចុងក្រោយនៃថ្ងៃឈប់សម្រាកបុណ្យភ្ជុំបិណ្ឌ។',
-  'Last year you planted seeds; this year they grow quietly beneath the surface. Progress is slower and comes through patience, cooperation and attention to detail.':
-      'ឆ្នាំមុនអ្នកបានសាបព្រោះគ្រាប់ពូជ ឆ្នាំនេះវាលូតលាស់ដោយស្ងៀមស្ងាត់នៅក្រោមដី។ វឌ្ឍនភាពយឺតជាង ហើយកើតចេញពីការអត់ធ្មត់ កិច្ចសហការ និងការយកចិត្តទុកដាក់លើព័ត៌មានលម្អិត។',
-  'Lasting success comes from staying constant in your direction while adapting to the times.':
-      'ជោគជ័យយូរអង្វែងមកពីការរក្សាទិសដៅឱ្យថេរ ខណៈសម្របខ្លួនតាមពេលវេលា។',
+  'Last day of the Pchum Ben holiday.': 'ថ្ងៃចុងក្រោយនៃថ្ងៃឈប់សម្រាកបុណ្យភ្ជុំបិណ្ឌ។',
+  'Last year you planted seeds; this year they grow quietly beneath the surface. Progress is slower and comes through patience, cooperation and attention to detail.': 'ឆ្នាំមុនអ្នកបានសាបព្រោះគ្រាប់ពូជ ឆ្នាំនេះវាលូតលាស់ដោយស្ងៀមស្ងាត់នៅក្រោមដី។ វឌ្ឍនភាពយឺតជាង ហើយកើតចេញពីការអត់ធ្មត់ កិច្ចសហការ និងការយកចិត្តទុកដាក់លើព័ត៌មានលម្អិត។',
+  'Lasting success comes from staying constant in your direction while adapting to the times.': 'ជោគជ័យយូរអង្វែងមកពីការរក្សាទិសដៅឱ្យថេរ ខណៈសម្របខ្លួនតាមពេលវេលា។',
   'Late summer': 'ចុងរដូវក្តៅ',
   'Latin letters only': 'អក្សរឡាតាំងតែប៉ុណ្ណោះ',
   'Launch date': 'ថ្ងៃបើកដំណើរការ',
   'Launch date number': 'លេខថ្ងៃបើកដំណើរការ',
-  'Launch the project, business or study you have been putting off':
-      'ចាប់ផ្តើមគម្រោង អាជីវកម្ម ឬការសិក្សាដែលអ្នកបានពន្យារពេល',
-  'Law, design, fashion, art, counselling, diplomacy, HR and any role that brings people together suit you. Ugly or hostile workplaces drain you.':
-      'ច្បាប់ ការរចនា ម៉ូដ សិល្បៈ ការប្រឹក្សា ការទូត ធនធានមនុស្ស និងតួនាទីណាដែលភ្ជាប់មនុស្សឱ្យជួបគ្នា សមនឹងអ្នក។ កន្លែងធ្វើការដែលគ្មានសោភ័ណភាព ឬមានភាពប្រទូសរ៉ាយ ធ្វើឱ្យអ្នកអស់កម្លាំង។',
+  'Launch the project, business or study you have been putting off': 'ចាប់ផ្តើមគម្រោង អាជីវកម្ម ឬការសិក្សាដែលអ្នកបានពន្យារពេល',
+  'Law, design, fashion, art, counselling, diplomacy, HR and any role that brings people together suit you. Ugly or hostile workplaces drain you.': 'ច្បាប់ ការរចនា ម៉ូដ សិល្បៈ ការប្រឹក្សា ការទូត ធនធានមនុស្ស និងតួនាទីណាដែលភ្ជាប់មនុស្សឱ្យជួបគ្នា សមនឹងអ្នក។ កន្លែងធ្វើការដែលគ្មានសោភ័ណភាព ឬមានភាពប្រទូសរ៉ាយ ធ្វើឱ្យអ្នកអស់កម្លាំង។',
   'Lawyer': 'មេធាវី',
   'Leadership': 'ភាពជាអ្នកដឹកនាំ',
-  'Leadership and authority: people look to you to lead.':
-      'ភាពជាអ្នកដឹកនាំ និងអំណាច៖ មនុស្សរំពឹងឱ្យអ្នកដឹកនាំ។',
+  'Leadership and authority: people look to you to lead.': 'ភាពជាអ្នកដឹកនាំ និងអំណាច៖ មនុស្សរំពឹងឱ្យអ្នកដឹកនាំ។',
   'Leadership is recognised': 'ភាពជាអ្នកដឹកនាំត្រូវបានទទួលស្គាល់',
-  'Leading with kindness instead of control':
-      'ការដឹកនាំដោយសប្បុរស ជាជាងការគ្រប់គ្រង',
-  'Lean into {}: {} Colours: {}; direction: {}.':
-      'ពឹងលើធាតុ{}៖ {} ពណ៌៖ {}; ទិស៖ {}។',
-  'Leaning on others to choose or take the lead':
-      'ការពឹងលើអ្នកដទៃឱ្យជ្រើសរើស ឬដឹកនាំ',
-  'Learn about a culture or cause different from your own':
-      'ស្វែងយល់ពីវប្បធម៌ ឬបុព្វហេតុខុសពីរបស់អ្នក',
-  'Learn practical skills and finish what you started':
-      'រៀនជំនាញជាក់ស្តែង ហើយបញ្ចប់អ្វីដែលអ្នកបានចាប់ផ្តើម',
-  'Learn to appreciate each other’s differing communication rhythms.':
-      'រៀនឱ្យតម្លៃចង្វាក់ប្រាស្រ័យទាក់ទងខុសគ្នារបស់គ្នា។',
+  'Leading with kindness instead of control': 'ការដឹកនាំដោយសប្បុរស ជាជាងការគ្រប់គ្រង',
+  'Lean into {}: {} Colours: {}; direction: {}.': 'ពឹងលើធាតុ{}៖ {} ពណ៌៖ {}; ទិស៖ {}។',
+  'Leaning on others to choose or take the lead': 'ការពឹងលើអ្នកដទៃឱ្យជ្រើសរើស ឬដឹកនាំ',
+  'Learn about a culture or cause different from your own': 'ស្វែងយល់ពីវប្បធម៌ ឬបុព្វហេតុខុសពីរបស់អ្នក',
+  'Learn practical skills and finish what you started': 'រៀនជំនាញជាក់ស្តែង ហើយបញ្ចប់អ្វីដែលអ្នកបានចាប់ផ្តើម',
+  'Learn to appreciate each other’s differing communication rhythms.': 'រៀនឱ្យតម្លៃចង្វាក់ប្រាស្រ័យទាក់ទងខុសគ្នារបស់គ្នា។',
   'Learning from each other': 'រៀនពីគ្នាទៅវិញទៅមក',
   'Learning, Humility, Guidance': 'ការរៀនសូត្រ ការបន្ទាបខ្លួន ការណែនាំ',
   'Leo': 'សីហា',
-  'Less can be more. Simplify, cut excess and give sincerely; what decreases now builds future gain.':
-      'តិចអាចជាច្រើន។ ធ្វើឱ្យសាមញ្ញ កាត់បន្ថយអ្វីដែលលើស និងផ្តល់ដោយស្មោះ អ្វីដែលថយចុះឥឡូវ កសាងផលចំណេញនាពេលអនាគត។',
-  'Lessons around debt, business or control':
-      'មេរៀនទាក់ទងនឹងបំណុល អាជីវកម្ម ឬការគ្រប់គ្រង',
+  'Less can be more. Simplify, cut excess and give sincerely; what decreases now builds future gain.': 'តិចអាចជាច្រើន។ ធ្វើឱ្យសាមញ្ញ កាត់បន្ថយអ្វីដែលលើស និងផ្តល់ដោយស្មោះ អ្វីដែលថយចុះឥឡូវ កសាងផលចំណេញនាពេលអនាគត។',
+  'Lessons around debt, business or control': 'មេរៀនទាក់ទងនឹងបំណុល អាជីវកម្ម ឬការគ្រប់គ្រង',
   'Lessons in patience': 'មេរៀនអំពីការអត់ធ្មត់',
-  'Let go of old hurts. Compassion and forgiveness heal relationships this month.':
-      'លែងលះរបួសចាស់ៗ។ ក្តីមេត្តា និងការអភ័យទោសព្យាបាលទំនាក់ទំនងនៅខែនេះ។',
-  'Let your emotions flow and rest well; release brings relief.':
-      'ទុកឱ្យអារម្មណ៍ហូរ ហើយសម្រាកឱ្យបានល្អ ការលែងលះនាំមកនូវភាពធូរស្រាល។',
-  'Let your light be seen; it gives others permission to shine.':
-      'ឱ្យពន្លឺរបស់អ្នកត្រូវបានគេមើលឃើញ វាអនុញ្ញាតឱ្យអ្នកដទៃភ្លឺដែរ។',
+  'Let go of old hurts. Compassion and forgiveness heal relationships this month.': 'លែងលះរបួសចាស់ៗ។ ក្តីមេត្តា និងការអភ័យទោសព្យាបាលទំនាក់ទំនងនៅខែនេះ។',
+  'Let your emotions flow and rest well; release brings relief.': 'ទុកឱ្យអារម្មណ៍ហូរ ហើយសម្រាកឱ្យបានល្អ ការលែងលះនាំមកនូវភាពធូរស្រាល។',
+  'Let your light be seen; it gives others permission to shine.': 'ឱ្យពន្លឺរបស់អ្នកត្រូវបានគេមើលឃើញ វាអនុញ្ញាតឱ្យអ្នកដទៃភ្លឺដែរ។',
   'Letter Values': 'តម្លៃអក្សរ',
   'Letters that carry {}: {}': 'អក្សរដែលមានតម្លៃ {}៖ {}',
-  'Letting go is a form of power. Forgiveness frees you more than anyone else.':
-      'ការលែងប្រកាន់ គឺជាទម្រង់មួយនៃអំណាច។ ការអភ័យទោសរំដោះអ្នក ច្រើនជាងរំដោះអ្នកណាផ្សេង។',
-  'Letting go is how the river reaches the sea.':
-      'ការដោះលែង គឺជារបៀបដែលទន្លេហូរទៅដល់សមុទ្រ។',
+  'Letting go is a form of power. Forgiveness frees you more than anyone else.': 'ការលែងប្រកាន់ គឺជាទម្រង់មួយនៃអំណាច។ ការអភ័យទោសរំដោះអ្នក ច្រើនជាងរំដោះអ្នកណាផ្សេង។',
+  'Letting go is how the river reaches the sea.': 'ការដោះលែង គឺជារបៀបដែលទន្លេហូរទៅដល់សមុទ្រ។',
   'Letting go of the past gracefully': 'ការដោះលែងអតីតកាលដោយសុភាព',
-  'Letting go of what no longer serves you':
-      'ការដោះលែងអ្វីដែលលែងមានប្រយោជន៍សម្រាប់អ្នក',
+  'Letting go of what no longer serves you': 'ការដោះលែងអ្វីដែលលែងមានប្រយោជន៍សម្រាប់អ្នក',
   'Letting work crowd out loved ones': 'ទុកឱ្យការងារបិទបាំងមនុស្សជាទីស្រលាញ់',
   'Libra': 'តុលា',
   'Life Archetype: {}': 'គំរូជីវិត៖ {}',
@@ -1738,40 +1267,31 @@ const Map<String, String> kmStrings = {
   'Life Path ({}) + Destiny ({}) = {}': 'ផ្លូវជីវិត ({}) + វាសនា ({}) = {}',
   'Life Path Number': 'លេខផ្លូវជីវិត',
   'Life Path {}': 'ផ្លូវជីវិត {}',
-  'Life graph: highs, lows & zero years':
-      'ក្រាហ្វជីវិត៖ ពេលឡើង ពេលចុះ និងឆ្នាំសូន្យ',
-  'Life repeatedly asking you to rebuild from the ground up':
-      'ជីវិតទាមទារឱ្យអ្នកកសាងឡើងវិញពីដំបូងម្តងហើយម្តងទៀត',
+  'Life graph: highs, lows & zero years': 'ក្រាហ្វជីវិត៖ ពេលឡើង ពេលចុះ និងឆ្នាំសូន្យ',
+  'Life repeatedly asking you to rebuild from the ground up': 'ជីវិតទាមទារឱ្យអ្នកកសាងឡើងវិញពីដំបូងម្តងហើយម្តងទៀត',
   'Lifelong potential': 'សក្តានុពលពេញមួយជីវិត',
-  'Like a tree on a mountain, growth is slow but sure. Proceed step by step; there are no shortcuts.':
-      'ដូចដើមឈើលើភ្នំ ការលូតលាស់យឺត តែប្រាកដ។ ដើរមួយជំហានម្តងៗ គ្មានផ្លូវកាត់ទេ។',
-  'Like the sun rising, you advance easily. Let your good qualities shine and progress will follow.':
-      'ដូចព្រះអាទិត្យរះ អ្នកឈានទៅមុខដោយងាយ។ ឱ្យគុណសម្បត្តិល្អរបស់អ្នកភ្លឺ ហើយការរីកចម្រើននឹងតាមមក។',
-  'Like the wind, gentle and persistent influence reaches everywhere. Have a clear goal and keep at it.':
-      'ដូចខ្យល់ ឥទ្ធិពលទន់ភ្លន់ និងជាប់លាប់ទៅដល់គ្រប់ទីកន្លែង។ មានគោលដៅច្បាស់លាស់ ហើយបន្តធ្វើ។',
+  'Like a tree on a mountain, growth is slow but sure. Proceed step by step; there are no shortcuts.': 'ដូចដើមឈើលើភ្នំ ការលូតលាស់យឺត តែប្រាកដ។ ដើរមួយជំហានម្តងៗ គ្មានផ្លូវកាត់ទេ។',
+  'Like the sun rising, you advance easily. Let your good qualities shine and progress will follow.': 'ដូចព្រះអាទិត្យរះ អ្នកឈានទៅមុខដោយងាយ។ ឱ្យគុណសម្បត្តិល្អរបស់អ្នកភ្លឺ ហើយការរីកចម្រើននឹងតាមមក។',
+  'Like the wind, gentle and persistent influence reaches everywhere. Have a clear goal and keep at it.': 'ដូចខ្យល់ ឥទ្ធិពលទន់ភ្លន់ និងជាប់លាប់ទៅដល់គ្រប់ទីកន្លែង។ មានគោលដៅច្បាស់លាស់ ហើយបន្តធ្វើ។',
   'Limitation': 'ការកំណត់',
-  'Line{} {} {} changing (counted from the bottom). These are the parts of the situation that are in motion. Pay special attention to them.':
-      'បន្ទាត់{} {} {}កំពុងប្រែប្រួល (រាប់ពីក្រោម)។ ទាំងនេះជាផ្នែកនៃស្ថានការណ៍ដែលកំពុងផ្លាស់ប្តូរ។ សូមយកចិត្តទុកដាក់ជាពិសេស។',
-  'Listen closely and show appreciation to the people you love.':
-      'ស្តាប់ដោយយកចិត្តទុកដាក់ ហើយបង្ហាញការដឹងគុណដល់មនុស្សជាទីស្រលាញ់។',
-  'Listen more and use tact in difficult conversations':
-      'ស្តាប់ឱ្យបានច្រើន ហើយប្រើភាពប៉ិនប្រសប់ក្នុងការសន្ទនាលំបាក',
+  'Line {}': 'បន្ទាត់ទី {}',
+  'Line {} · {}': 'បន្ទាត់ទី {} · {}',
+  'Line{} {} {} changing (counted from the bottom). These are the parts of the situation that are in motion. Pay special attention to them.': 'បន្ទាត់{} {} {}កំពុងប្រែប្រួល (រាប់ពីក្រោម)។ ទាំងនេះជាផ្នែកនៃស្ថានការណ៍ដែលកំពុងផ្លាស់ប្តូរ។ សូមយកចិត្តទុកដាក់ជាពិសេស។',
+  'Listen closely and show appreciation to the people you love.': 'ស្តាប់ដោយយកចិត្តទុកដាក់ ហើយបង្ហាញការដឹងគុណដល់មនុស្សជាទីស្រលាញ់។',
+  'Listen more and use tact in difficult conversations': 'ស្តាប់ឱ្យបានច្រើន ហើយប្រើភាពប៉ិនប្រសប់ក្នុងការសន្ទនាលំបាក',
   'Listening fully before responding': 'ការស្តាប់ឱ្យចប់មុនពេលឆ្លើយតប',
   'Living in impractical ideals': 'ការរស់នៅក្នុងឧត្តមគតិមិនជាក់ស្តែង',
   'Log Out': 'ចាកចេញ',
   'Log out?': 'ចាកចេញ?',
   'London, Lisbon, Accra': 'ឡុងដ៍, លីសបោន, អាក្រា',
-  'Look for the middle path; both sides have something to teach.':
-      'ស្វែងរកផ្លូវកណ្តាល ភាគីទាំងសងខាងសុទ្ធតែមានអ្វីបង្រៀនអ្នក។',
+  'Look for the middle path; both sides have something to teach.': 'ស្វែងរកផ្លូវកណ្តាល ភាគីទាំងសងខាងសុទ្ធតែមានអ្វីបង្រៀនអ្នក។',
   'Los Angeles, Vancouver': 'ឡូសអេនជឺឡេស, វ៉ានគូវើ',
   'Love': 'ក្តីស្រលាញ់',
   'Love & Relationships': 'ស្នេហា និងទំនាក់ទំនង',
   'Love Compatibility': 'ភាពត្រូវគ្នាក្នុងស្នេហា',
-  'Love of learning, travel and truth':
-      'ស្រលាញ់ការរៀនសូត្រ ការធ្វើដំណើរ និងការពិត',
+  'Love of learning, travel and truth': 'ស្រលាញ់ការរៀនសូត្រ ការធ្វើដំណើរ និងការពិត',
   'Love, Family & Relationships': 'ស្នេហា គ្រួសារ និងទំនាក់ទំនង',
-  'Love, family and responsibility are highlighted. Care for your people.':
-      'ស្នេហា គ្រួសារ និងការទទួលខុសត្រូវត្រូវបានលើកឡើង។ ថែរក្សាមនុស្សជាទីស្រលាញ់របស់អ្នក។',
+  'Love, family and responsibility are highlighted. Care for your people.': 'ស្នេហា គ្រួសារ និងការទទួលខុសត្រូវត្រូវបានលើកឡើង។ ថែរក្សាមនុស្សជាទីស្រលាញ់របស់អ្នក។',
   'Low energy': 'ថាមពលទាប',
   'Lower · inner world': 'ខាងក្រោម · ពិភពខាងក្នុង',
   'Loyal': 'ស្មោះត្រង់',
@@ -1780,147 +1300,103 @@ const Map<String, String> kmStrings = {
   'Luck': 'សំណាង',
   'Luck Cycles': 'វដ្តសំណាង',
   'Luck Pillar': 'សសរសំណាង',
-  'Luck pillars run forward or backward depending on gender and the year stem.':
-      'សសរសំណាងដើរទៅមុខ ឬថយក្រោយ អាស្រ័យលើភេទ និងដើមឆ្នាំ។',
+  'Luck pillars run forward or backward depending on gender and the year stem.': 'សសរសំណាងដើរទៅមុខ ឬថយក្រោយ អាស្រ័យលើភេទ និងដើមឆ្នាំ។',
   'Lucky Colour': 'ពណ៌សំណាង',
   'Lucky Number': 'លេខសំណាង',
   'Lucky colour: {}': 'ពណ៌សំណាង៖ {}',
   'Lucky colours': 'ពណ៌សំណាង',
-  'Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.':
-      'ថ្ងៃខែចន្ទគតិធ្វើតាមប្រតិទិនចន្ទគតិ (ឆន្ទគតិ) បុរាណ។ បុណ្យចូលឆ្នាំខ្មែរបង្ហាញនៅថ្ងៃទី១៤–១៦ មេសា ប៉ុន្តែឆ្នាំខ្លះចាប់ផ្តើមនៅថ្ងៃទី១៣។ រាជរដ្ឋាភិបាលប្រកាសថ្ងៃឈប់សម្រាកជារៀងរាល់ឆ្នាំ ហើយអាចបន្ថែមថ្ងៃឈប់សម្រាកសងបាន។',
-  'Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.':
-      'ថ្ងៃខែចន្ទគតិធ្វើតាមច្បាប់ចន្ទគតិបុរាណ។ ថ្ងៃសីលគឺ ៨កើត ១៥កើត ៨រោច និងថ្ងៃចុងក្រោយនៃខែចន្ទគតិនីមួយៗ។',
+  'Lunar dates follow the traditional Chhankitek calendar. Khmer New Year is shown on 14–16 April; in some years it starts on the 13th. The government confirms holidays each year and may add substitute days off.': 'ថ្ងៃខែចន្ទគតិធ្វើតាមប្រតិទិនចន្ទគតិ (ឆន្ទគតិ) បុរាណ។ បុណ្យចូលឆ្នាំខ្មែរបង្ហាញនៅថ្ងៃទី១៤–១៦ មេសា ប៉ុន្តែឆ្នាំខ្លះចាប់ផ្តើមនៅថ្ងៃទី១៣។ រាជរដ្ឋាភិបាលប្រកាសថ្ងៃឈប់សម្រាកជារៀងរាល់ឆ្នាំ ហើយអាចបន្ថែមថ្ងៃឈប់សម្រាកសងបាន។',
+  'Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.': 'ថ្ងៃខែចន្ទគតិធ្វើតាមច្បាប់ចន្ទគតិបុរាណ។ ថ្ងៃសីលគឺ ៨កើត ១៥កើត ៨រោច និងថ្ងៃចុងក្រោយនៃខែចន្ទគតិនីមួយៗ។',
   'MONTH': 'ខែ',
-  'Magnanimous, aristocratic, warm, and inspiring. People feel elevated and seen in your compassionate presence.':
-      'ចិត្តធំទូលាយ ថ្លៃថ្នូរ កក់ក្តៅ និងបំផុសគំនិត។ មនុស្សមានអារម្មណ៍ថាត្រូវបានលើកតម្កើង និងមើលឃើញ ពេលនៅជាមួយវត្តមានប្រកបដោយក្តីមេត្តារបស់អ្នក។',
+  'Magnanimous, aristocratic, warm, and inspiring. People feel elevated and seen in your compassionate presence.': 'ចិត្តធំទូលាយ ថ្លៃថ្នូរ កក់ក្តៅ និងបំផុសគំនិត។ មនុស្សមានអារម្មណ៍ថាត្រូវបានលើកតម្កើង និងមើលឃើញ ពេលនៅជាមួយវត្តមានប្រកបដោយក្តីមេត្តារបស់អ្នក។',
   'Magnetic communication': 'ការប្រាស្រ័យទាក់ទងដែលទាក់ទាញ',
-  'Magnetic synergy of adventure, freedom, and bold courage.':
-      'ការរួមគ្នាទាក់ទាញនៃការផ្សងព្រេង សេរីភាព និងភាពក្លាហាន។',
+  'Magnetic synergy of adventure, freedom, and bold courage.': 'ការរួមគ្នាទាក់ទាញនៃការផ្សងព្រេង សេរីភាព និងភាពក្លាហាន។',
+  'Main line': 'បន្ទាត់សំខាន់',
   'Major financial decisions': 'ការសម្រេចចិត្តហិរញ្ញវត្ថុធំៗ',
-  'Make a monthly budget and savings goal and keep to it':
-      'ធ្វើថវិកាប្រចាំខែ និងគោលដៅសន្សំ ហើយគោរពតាមវា',
+  'Make a monthly budget and savings goal and keep to it': 'ធ្វើថវិកាប្រចាំខែ និងគោលដៅសន្សំ ហើយគោរពតាមវា',
   'Make bold, well-planned decisions': 'សម្រេចចិត្តដោយក្លាហាន និងមានផែនការល្អ',
-  'Make decisions on your own and trust your judgement':
-      'សម្រេចចិត្តដោយខ្លួនឯង ហើយទុកចិត្តលើការវិនិច្ឆ័យរបស់អ្នក',
-  'Make one small decision each day entirely on your own':
-      'ធ្វើការសម្រេចចិត្តតូចមួយរៀងរាល់ថ្ងៃដោយខ្លួនឯងទាំងស្រុង',
-  'Make the changes you have been considering':
-      'ធ្វើការផ្លាស់ប្តូរដែលអ្នកបានគិតទុក',
-  'Make the first move; a sincere message goes a long way today.':
-      'ផ្តួចផ្តើមមុន សារដ៏ស្មោះត្រង់មួយមានតម្លៃខ្លាំងណាស់នៅថ្ងៃនេះ។',
-  'Make time for that, and the romance stays alive.':
-      'ចំណាយពេលលើរឿងនោះ ហើយស្នេហានឹងនៅតែរស់រវើក។',
-  'Make your living space beautiful and peaceful':
-      'ធ្វើឱ្យកន្លែងរស់នៅរបស់អ្នកស្រស់ស្អាត និងស្ងប់ស្ងាត់',
-  'Making decisions without waiting for permission or approval':
-      'ការសម្រេចចិត្តដោយមិនរង់ចាំការអនុញ្ញាត ឬការយល់ព្រម',
+  'Make decisions on your own and trust your judgement': 'សម្រេចចិត្តដោយខ្លួនឯង ហើយទុកចិត្តលើការវិនិច្ឆ័យរបស់អ្នក',
+  'Make one small decision each day entirely on your own': 'ធ្វើការសម្រេចចិត្តតូចមួយរៀងរាល់ថ្ងៃដោយខ្លួនឯងទាំងស្រុង',
+  'Make the changes you have been considering': 'ធ្វើការផ្លាស់ប្តូរដែលអ្នកបានគិតទុក',
+  'Make the first move; a sincere message goes a long way today.': 'ផ្តួចផ្តើមមុន សារដ៏ស្មោះត្រង់មួយមានតម្លៃខ្លាំងណាស់នៅថ្ងៃនេះ។',
+  'Make time for that, and the romance stays alive.': 'ចំណាយពេលលើរឿងនោះ ហើយស្នេហានឹងនៅតែរស់រវើក។',
+  'Make your living space beautiful and peaceful': 'ធ្វើឱ្យកន្លែងរស់នៅរបស់អ្នកស្រស់ស្អាត និងស្ងប់ស្ងាត់',
+  'Making decisions without waiting for permission or approval': 'ការសម្រេចចិត្តដោយមិនរង់ចាំការអនុញ្ញាត ឬការយល់ព្រម',
   'Male': 'ប្រុស',
-  'Manage money wisely and plan for abundance':
-      'គ្រប់គ្រងលុយកាក់ដោយឈ្លាសវៃ ហើយរៀបចំផែនការសម្រាប់ភាពសម្បូរបែប',
-  'Manage stress and keep balance between work and rest this month.':
-      'គ្រប់គ្រងភាពតានតឹង ហើយរក្សាតុល្យភាពរវាងការងារ និងការសម្រាកនៅខែនេះ។',
-  'Management, business, government, finance, engineering and any field with a ladder to climb suits you. You become more successful with age.':
-      'ការគ្រប់គ្រង អាជីវកម្ម រដ្ឋាភិបាល ហិរញ្ញវត្ថុ វិស្វកម្ម និងវិស័យណាដែលមានជណ្តើរឋានៈឱ្យឡើង សមនឹងអ្នក។ អ្នកកាន់តែជោគជ័យ នៅពេលវ័យកាន់តែចាស់។',
-  'Managing money, saving and investing wisely':
-      'ការគ្រប់គ្រងលុយ ការសន្សំ និងការវិនិយោគដោយឈ្លាសវៃ',
+  'Manage money wisely and plan for abundance': 'គ្រប់គ្រងលុយកាក់ដោយឈ្លាសវៃ ហើយរៀបចំផែនការសម្រាប់ភាពសម្បូរបែប',
+  'Manage stress and keep balance between work and rest this month.': 'គ្រប់គ្រងភាពតានតឹង ហើយរក្សាតុល្យភាពរវាងការងារ និងការសម្រាកនៅខែនេះ។',
+  'Management, business, government, finance, engineering and any field with a ladder to climb suits you. You become more successful with age.': 'ការគ្រប់គ្រង អាជីវកម្ម រដ្ឋាភិបាល ហិរញ្ញវត្ថុ វិស្វកម្ម និងវិស័យណាដែលមានជណ្តើរឋានៈឱ្យឡើង សមនឹងអ្នក។ អ្នកកាន់តែជោគជ័យ នៅពេលវ័យកាន់តែចាស់។',
+  'Managing money, saving and investing wisely': 'ការគ្រប់គ្រងលុយ ការសន្សំ និងការវិនិយោគដោយឈ្លាសវៃ',
   'Mar 21 – Apr 19': '២១ មីនា – ១៩ មេសា',
   'Market and promote': 'ធ្វើទីផ្សារ និងផ្សព្វផ្សាយ',
   'Marketing Visionary': 'អ្នកមានចក្ខុវិស័យទីផ្សារ',
-  'Marks the 1993 constitution and the restoration of the monarchy.':
-      'រំលឹករដ្ឋធម្មនុញ្ញឆ្នាំ១៩៩៣ និងការស្តាររាជានិយមឡើងវិញ។',
-  'Marks the end of civil war in 1998.':
-      'រំលឹកការបញ្ចប់សង្គ្រាមស៊ីវិលក្នុងឆ្នាំ១៩៩៨។',
-  'Marks the end of the Khmer Rouge regime on 7 January 1979.':
-      'រំលឹកការបញ្ចប់របបខ្មែរក្រហម នៅថ្ងៃទី៧ ខែមករា ឆ្នាំ១៩៧៩។',
+  'Marks the 1993 constitution and the restoration of the monarchy.': 'រំលឹករដ្ឋធម្មនុញ្ញឆ្នាំ១៩៩៣ និងការស្តាររាជានិយមឡើងវិញ។',
+  'Marks the end of civil war in 1998.': 'រំលឹកការបញ្ចប់សង្គ្រាមស៊ីវិលក្នុងឆ្នាំ១៩៩៨។',
+  'Marks the end of the Khmer Rouge regime on 7 January 1979.': 'រំលឹកការបញ្ចប់របបខ្មែរក្រហម នៅថ្ងៃទី៧ ខែមករា ឆ្នាំ១៩៧៩។',
   'Mars': 'ភពអង្គារ',
-  'Mars is your drive: how you go after what you want, assert yourself, handle anger and use your physical energy.':
-      'ភពអង្គារជាកម្លាំងជំរុញរបស់អ្នក៖ របៀបដែលអ្នកដេញតាមអ្វីដែលចង់បាន អះអាងខ្លួនឯង គ្រប់គ្រងកំហឹង និងប្រើថាមពលរាងកាយ។',
+  'Mars is your drive: how you go after what you want, assert yourself, handle anger and use your physical energy.': 'ភពអង្គារជាកម្លាំងជំរុញរបស់អ្នក៖ របៀបដែលអ្នកដេញតាមអ្វីដែលចង់បាន អះអាងខ្លួនឯង គ្រប់គ្រងកំហឹង និងប្រើថាមពលរាងកាយ។',
   'Martyr syndrome': 'ការលះបង់ខ្លួនហួសហេតុ',
   'Martyrdom': 'ការលះបង់ខ្លួនហួសហេតុ',
   'Master Artist': 'មេសិល្បករ',
   'Master Builder': 'មេអ្នកកសាង',
   'Master Holistic Healer': 'មេអ្នកព្យាបាលរួម',
-  'Master of Material meets Master of Detachment.':
-      'ម្ចាស់នៃសម្ភារៈ ជួបម្ចាស់នៃការមិនជាប់ជំពាក់។',
+  'Master of Material meets Master of Detachment.': 'ម្ចាស់នៃសម្ភារៈ ជួបម្ចាស់នៃការមិនជាប់ជំពាក់។',
   'Mastery': 'ភាពស្ទាត់ជំនាញ',
   'Materialism': 'សម្ភារៈនិយម',
   'Maturity': 'ភាពចាស់ទុំ',
   'Maturity Number': 'លេខភាពចាស់ទុំ',
   'May 21 – Jun 20': '២១ ឧសភា – ២០ មិថុនា',
   'May bring unexpected costs': 'អាចនាំមកនូវការចំណាយមិនរំពឹងទុក',
-  'May drift in abstract ideas without grounding them in practical reality.':
-      'អាចវង្វេងក្នុងគំនិតអរូបី ដោយមិនភ្ជាប់វាទៅនឹងការពិតជាក់ស្តែង។',
+  'May drift in abstract ideas without grounding them in practical reality.': 'អាចវង្វេងក្នុងគំនិតអរូបី ដោយមិនភ្ជាប់វាទៅនឹងការពិតជាក់ស្តែង។',
   'Meak': 'មាឃ',
   'Meak Bochea': 'មាឃបូជា',
   'Meaningful conversations': 'ការសន្ទនាដែលមានអត្ថន័យ',
   'Meanings': 'អត្ថន័យ',
   'Measuring worth by achievement': 'វាស់តម្លៃខ្លួនឯងតាមសមិទ្ធផល',
   'Meditate': 'ធ្វើសមាធិ',
-  'Meditate or sit quietly for ten minutes daily':
-      'ធ្វើសមាធិ ឬអង្គុយស្ងៀម ១០នាទីរៀងរាល់ថ្ងៃ',
-  'Meditate, study philosophy or the arts. Make time for quiet.':
-      'ធ្វើសមាធិ សិក្សាទស្សនវិជ្ជា ឬសិល្បៈ។ ចំណាយពេលសម្រាប់ភាពស្ងប់ស្ងាត់។',
+  'Meditate or sit quietly for ten minutes daily': 'ធ្វើសមាធិ ឬអង្គុយស្ងៀម ១០នាទីរៀងរាល់ថ្ងៃ',
+  'Meditate, study philosophy or the arts. Make time for quiet.': 'ធ្វើសមាធិ សិក្សាទស្សនវិជ្ជា ឬសិល្បៈ។ ចំណាយពេលសម្រាប់ភាពស្ងប់ស្ងាត់។',
   'Meet friends and network': 'ជួបមិត្តភក្តិ និងពង្រីកបណ្តាញទំនាក់ទំនង',
   'Megaproject Architect': 'ស្ថាបត្យករគម្រោងយក្ស',
-  'Mentors, qualifications and help arrive. Calm, protected energy.':
-      'គ្រូណែនាំ សញ្ញាបត្រ និងជំនួយមកដល់។ ថាមពលស្ងប់ និងមានការការពារ។',
+  'Mentors, qualifications and help arrive. Calm, protected energy.': 'គ្រូណែនាំ សញ្ញាបត្រ និងជំនួយមកដល់។ ថាមពលស្ងប់ និងមានការការពារ។',
   'Mercury': 'ភពពុធ',
-  'Mercury rules your mind: how you think, learn, speak, write and make decisions.':
-      'ភពពុធគ្រប់គ្រងគំនិតរបស់អ្នក៖ របៀបដែលអ្នកគិត រៀន និយាយ សរសេរ និងសម្រេចចិត្ត។',
+  'Mercury rules your mind: how you think, learn, speak, write and make decisions.': 'ភពពុធគ្រប់គ្រងគំនិតរបស់អ្នក៖ របៀបដែលអ្នកគិត រៀន និយាយ សរសេរ និងសម្រេចចិត្ត។',
   'Messages spread quickly': 'សារផ្សព្វផ្សាយបានលឿន',
   'Metal': 'លោហៈ',
   'Migasir': 'មិគសិរ',
   'Military Officer': 'នាយទាហាន',
   'Mind Plane': 'ប្លង់គំនិត',
   'Miraculous compassion': 'ក្តីមេត្តាដ៏អស្ចារ្យ',
-  'Missing 1: Needs to cultivate self-confidence, initiative, and assertiveness. Practice making independent decisions without waiting for validation.':
-      'ខ្វះ ១៖ ត្រូវបណ្តុះទំនុកចិត្តលើខ្លួនឯង គំនិតផ្តួចផ្តើម និងភាពម៉ឺងម៉ាត់។ អនុវត្តការសម្រេចចិត្តដោយឯករាជ្យ ដោយមិនរង់ចាំការទទួលស្គាល់។',
-  'Missing 2: Needs to develop patience, diplomatic tact, and listening skills. Learn to collaborate gracefully and trust your emotional intuition.':
-      'ខ្វះ ២៖ ត្រូវអភិវឌ្ឍការអត់ធ្មត់ ភាពប៉ិនប្រសប់បែបការទូត និងជំនាញស្តាប់។ រៀនសហការដោយសុភាព និងទុកចិត្តវិចារណញ្ញាណផ្លូវអារម្មណ៍។',
-  'Missing 3: Needs to unblock joyful self-expression and creativity. Overcome fear of speaking up, share your talents, and embrace healthy optimism.':
-      'ខ្វះ ៣៖ ត្រូវដោះការរាំងស្ទះការបញ្ចេញខ្លួនដោយរីករាយ និងការច្នៃប្រឌិត។ យកឈ្នះការខ្លាចនិយាយ ចែករំលែកទេពកោសល្យ និងទទួលយកសុទិដ្ឋិនិយមល្អ។',
-  'Missing 4: Needs to build discipline, punctuality, and organization. Practice consistency and respect for step-by-step methodology.':
-      'ខ្វះ ៤៖ ត្រូវកសាងវិន័យ ការគោរពពេលវេលា និងការរៀបចំ។ អនុវត្តភាពជាប់លាប់ និងការគោរពវិធីសាស្ត្រមួយជំហានម្តងៗ។',
-  'Missing 5: Needs to welcome healthy change, overcome rigidity, and embrace adaptability. Step out of your comfort zone into adventure.':
-      'ខ្វះ ៥៖ ត្រូវស្វាគមន៍ការផ្លាស់ប្តូរល្អ យកឈ្នះភាពរឹងរូស និងទទួលយកភាពបត់បែន។ ចេញពីតំបន់សុខស្រួលរបស់អ្នក ទៅរកការផ្សងព្រេង។',
-  'Missing 6: Needs to embrace compassionate responsibility and balance family service without running away from domestic duties.':
-      'ខ្វះ ៦៖ ត្រូវទទួលយកការទទួលខុសត្រូវប្រកបដោយក្តីមេត្តា និងរក្សាតុល្យភាពក្នុងការបម្រើគ្រួសារ ដោយមិនគេចពីកាតព្វកិច្ចក្នុងផ្ទះ។',
-  'Missing 7: Needs to deepen faith, cultivate solitude, and explore spiritual/intellectual understanding rather than staying on the surface.':
-      'ខ្វះ ៧៖ ត្រូវពង្រឹងជំនឿ បណ្តុះភាពឯកោ និងស្វែងយល់ផ្នែកវិញ្ញាណ/បញ្ញា ជាជាងនៅត្រឹមផ្ទៃខាងក្រៅ។',
-  'Missing 8: Needs to master practical business sense, financial stewardship, and healthy relationship with power and material abundance.':
-      'ខ្វះ ៨៖ ត្រូវស្ទាត់ជំនាញការយល់ដឹងអាជីវកម្មជាក់ស្តែង ការគ្រប់គ្រងហិរញ្ញវត្ថុ និងទំនាក់ទំនងល្អជាមួយអំណាច និងភាពបរិបូរណ៍សម្ភារៈ។',
-  'Missing 9: Needs to expand empathy to universal humanitarian love, practice forgiveness, and release narrow self-centered attitudes.':
-      'ខ្វះ ៩៖ ត្រូវពង្រីកការយល់ចិត្តទៅជាក្តីស្រលាញ់មនុស្សធម៌សកល អនុវត្តការអភ័យទោស និងដោះលែងអាកប្បកិរិយាគិតតែពីខ្លួនឯង។',
+  'Missing 1: Needs to cultivate self-confidence, initiative, and assertiveness. Practice making independent decisions without waiting for validation.': 'ខ្វះ ១៖ ត្រូវបណ្តុះទំនុកចិត្តលើខ្លួនឯង គំនិតផ្តួចផ្តើម និងភាពម៉ឺងម៉ាត់។ អនុវត្តការសម្រេចចិត្តដោយឯករាជ្យ ដោយមិនរង់ចាំការទទួលស្គាល់។',
+  'Missing 2: Needs to develop patience, diplomatic tact, and listening skills. Learn to collaborate gracefully and trust your emotional intuition.': 'ខ្វះ ២៖ ត្រូវអភិវឌ្ឍការអត់ធ្មត់ ភាពប៉ិនប្រសប់បែបការទូត និងជំនាញស្តាប់។ រៀនសហការដោយសុភាព និងទុកចិត្តវិចារណញ្ញាណផ្លូវអារម្មណ៍។',
+  'Missing 3: Needs to unblock joyful self-expression and creativity. Overcome fear of speaking up, share your talents, and embrace healthy optimism.': 'ខ្វះ ៣៖ ត្រូវដោះការរាំងស្ទះការបញ្ចេញខ្លួនដោយរីករាយ និងការច្នៃប្រឌិត។ យកឈ្នះការខ្លាចនិយាយ ចែករំលែកទេពកោសល្យ និងទទួលយកសុទិដ្ឋិនិយមល្អ។',
+  'Missing 4: Needs to build discipline, punctuality, and organization. Practice consistency and respect for step-by-step methodology.': 'ខ្វះ ៤៖ ត្រូវកសាងវិន័យ ការគោរពពេលវេលា និងការរៀបចំ។ អនុវត្តភាពជាប់លាប់ និងការគោរពវិធីសាស្ត្រមួយជំហានម្តងៗ។',
+  'Missing 5: Needs to welcome healthy change, overcome rigidity, and embrace adaptability. Step out of your comfort zone into adventure.': 'ខ្វះ ៥៖ ត្រូវស្វាគមន៍ការផ្លាស់ប្តូរល្អ យកឈ្នះភាពរឹងរូស និងទទួលយកភាពបត់បែន។ ចេញពីតំបន់សុខស្រួលរបស់អ្នក ទៅរកការផ្សងព្រេង។',
+  'Missing 6: Needs to embrace compassionate responsibility and balance family service without running away from domestic duties.': 'ខ្វះ ៦៖ ត្រូវទទួលយកការទទួលខុសត្រូវប្រកបដោយក្តីមេត្តា និងរក្សាតុល្យភាពក្នុងការបម្រើគ្រួសារ ដោយមិនគេចពីកាតព្វកិច្ចក្នុងផ្ទះ។',
+  'Missing 7: Needs to deepen faith, cultivate solitude, and explore spiritual/intellectual understanding rather than staying on the surface.': 'ខ្វះ ៧៖ ត្រូវពង្រឹងជំនឿ បណ្តុះភាពឯកោ និងស្វែងយល់ផ្នែកវិញ្ញាណ/បញ្ញា ជាជាងនៅត្រឹមផ្ទៃខាងក្រៅ។',
+  'Missing 8: Needs to master practical business sense, financial stewardship, and healthy relationship with power and material abundance.': 'ខ្វះ ៨៖ ត្រូវស្ទាត់ជំនាញការយល់ដឹងអាជីវកម្មជាក់ស្តែង ការគ្រប់គ្រងហិរញ្ញវត្ថុ និងទំនាក់ទំនងល្អជាមួយអំណាច និងភាពបរិបូរណ៍សម្ភារៈ។',
+  'Missing 9: Needs to expand empathy to universal humanitarian love, practice forgiveness, and release narrow self-centered attitudes.': 'ខ្វះ ៩៖ ត្រូវពង្រីកការយល់ចិត្តទៅជាក្តីស្រលាញ់មនុស្សធម៌សកល អនុវត្តការអភ័យទោស និងដោះលែងអាកប្បកិរិយាគិតតែពីខ្លួនឯង។',
   'Missing Elements': 'ធាតុដែលខ្វះ',
   'Missing Number {}': 'លេខដែលខ្វះ {}',
   'Missing Numbers (Karmic Lessons)': 'លេខដែលខ្វះ (មេរៀនកម្ម)',
-  'Missing from your name: qualities you are here to learn. Tap a number to learn more.':
-      'ខ្វះពីឈ្មោះរបស់អ្នក៖ គុណសម្បត្តិដែលអ្នកមកដើម្បីរៀន។ ចុចលើលេខ ដើម្បីដឹងបន្ថែម។',
-  'Missing the emotional undercurrent in a room':
-      'ការមិនចាប់អារម្មណ៍នៃបរិយាកាសក្នុងបន្ទប់',
-  'Missing {}: Cultivate this energy through conscious daily practice.':
-      'ខ្វះ {}៖ បណ្តុះថាមពលនេះតាមរយៈការអនុវត្តប្រចាំថ្ងៃដោយដឹងខ្លួន។',
+  'Missing from your name: qualities you are here to learn. Tap a number to learn more.': 'ខ្វះពីឈ្មោះរបស់អ្នក៖ គុណសម្បត្តិដែលអ្នកមកដើម្បីរៀន។ ចុចលើលេខ ដើម្បីដឹងបន្ថែម។',
+  'Missing the emotional undercurrent in a room': 'ការមិនចាប់អារម្មណ៍នៃបរិយាកាសក្នុងបន្ទប់',
+  'Missing {}: Cultivate this energy through conscious daily practice.': 'ខ្វះ {}៖ បណ្តុះថាមពលនេះតាមរយៈការអនុវត្តប្រចាំថ្ងៃដោយដឹងខ្លួន។',
   'Missing: {}.': 'ខ្វះ៖ {}។',
-  'Mission-driven, non-profit, and arts ventures whose story matters as much as the margin.':
-      'អាជីវកម្មផ្អែកលើបេសកកម្ម មិនរកប្រាក់ចំណេញ និងសិល្បៈ ដែលរឿងរ៉ាវសំខាន់ដូចប្រាក់ចំណេញ។',
-  'Misunderstandings, nervous worry and scattered focus.':
-      'ការយល់ច្រឡំ ការបារម្ភភ័យខ្វល់ និងការផ្តោតអារម្មណ៍រាយប៉ាយ។',
+  'Mission-driven, non-profit, and arts ventures whose story matters as much as the margin.': 'អាជីវកម្មផ្អែកលើបេសកកម្ម មិនរកប្រាក់ចំណេញ និងសិល្បៈ ដែលរឿងរ៉ាវសំខាន់ដូចប្រាក់ចំណេញ។',
+  'Misunderstandings, nervous worry and scattered focus.': 'ការយល់ច្រឡំ ការបារម្ភភ័យខ្វល់ និងការផ្តោតអារម្មណ៍រាយប៉ាយ។',
   'Mixed': 'ចម្រុះ',
   'Modest': 'សុភាពរាបសា',
   'Modest, helpful and dependable': 'សុភាពរាបសា ចូលចិត្តជួយ និងគួរឱ្យទុកចិត្ត',
   'Modesty': 'ភាពសុភាពរាបសា',
-  'Modesty brings success. Level out excess, give where it is lacking, and let your actions speak.':
-      'ភាពសុភាពរាបសានាំមកនូវជោគជ័យ។ កាត់បន្ថយអ្វីដែលលើស ផ្តល់ឱ្យកន្លែងដែលខ្វះ ហើយឱ្យសកម្មភាពរបស់អ្នកនិយាយជំនួស។',
+  'Modesty brings success. Level out excess, give where it is lacking, and let your actions speak.': 'ភាពសុភាពរាបសានាំមកនូវជោគជ័យ។ កាត់បន្ថយអ្វីដែលលើស ផ្តល់ឱ្យកន្លែងដែលខ្វះ ហើយឱ្យសកម្មភាពរបស់អ្នកនិយាយជំនួស។',
   'Moldavite / Rose Quartz': 'ត្បូងម៉ុលដាវីត / ត្បូងរ៉ូសក្វាត',
-  'Moments that shake your faith and ask you to look deeper':
-      'ពេលវេលាដែលធ្វើឱ្យជំនឿរង្គោះរង្គើ និងទាមទារឱ្យអ្នកមើលឱ្យជ្រៅ',
+  'Moments that shake your faith and ask you to look deeper': 'ពេលវេលាដែលធ្វើឱ្យជំនឿរង្គោះរង្គើ និងទាមទារឱ្យអ្នកមើលឱ្យជ្រៅ',
   'Momentum is on your side': 'សន្ទុះនៅខាងអ្នក',
   'Money slipping through your fingers': 'លុយហូរចេញពីដៃ',
   'Monkey': 'វក',
-  'Monks may travel again. Kathin robe offerings run until the full moon of Kadeuk.':
-      'ព្រះសង្ឃអាចនិមន្តទៅណាមកណាបានវិញ។ បុណ្យកឋិនទានប្រព្រឹត្តទៅរហូតដល់ថ្ងៃពេញបូណ៌មីខែកត្តិក។',
-  'Monks stay in their pagodas for three months. A good time to offer candles and robes and to start a good habit.':
-      'ព្រះសង្ឃគង់នៅវត្តរយៈពេលបីខែ។ ជាពេលល្អសម្រាប់វេរប្រគេនទៀន និងស្បង់ចីវរ និងចាប់ផ្តើមទម្លាប់ល្អ។',
+  'Monks may travel again. Kathin robe offerings run until the full moon of Kadeuk.': 'ព្រះសង្ឃអាចនិមន្តទៅណាមកណាបានវិញ។ បុណ្យកឋិនទានប្រព្រឹត្តទៅរហូតដល់ថ្ងៃពេញបូណ៌មីខែកត្តិក។',
+  'Monks stay in their pagodas for three months. A good time to offer candles and robes and to start a good habit.': 'ព្រះសង្ឃគង់នៅវត្តរយៈពេលបីខែ។ ជាពេលល្អសម្រាប់វេរប្រគេនទៀន និងស្បង់ចីវរ និងចាប់ផ្តើមទម្លាប់ល្អ។',
   'Month': 'ខែ',
   'Month Pillar': 'សសរខែ',
   'Month {} + Day {} = {}': 'ខែ {} + ថ្ងៃ {} = {}',
@@ -1929,8 +1405,7 @@ const Map<String, String> kmStrings = {
   'Mood': 'អារម្មណ៍',
   'Mood swings': 'ការប្រែប្រួលអារម្មណ៍',
   'Moodiness that follows the Moon': 'អារម្មណ៍ប្រែប្រួលតាមព្រះចន្ទ',
-  'Moods swing, old habits return and you feel unsettled.':
-      'អារម្មណ៍ឡើងចុះ ទម្លាប់ចាស់ៗត្រឡប់មកវិញ ហើយអ្នកមានអារម្មណ៍មិនស្ងប់។',
+  'Moods swing, old habits return and you feel unsettled.': 'អារម្មណ៍ឡើងចុះ ទម្លាប់ចាស់ៗត្រឡប់មកវិញ ហើយអ្នកមានអារម្មណ៍មិនស្ងប់។',
   'Moon': 'ព្រះចន្ទ',
   'Moon in {}': 'ព្រះចន្ទក្នុងរាសី {}',
   'Moon in {} · {} · your {} house': 'ព្រះចន្ទនៅរាសី{} · {} · ផ្ទះ{}របស់អ្នក',
@@ -1940,34 +1415,27 @@ const Map<String, String> kmStrings = {
   'Moscow, Istanbul, Riyadh': 'មូស្គូ, អ៊ីស្តង់ប៊ុល, រីយ៉ាដ',
   'Motivation and generosity': 'ការលើកទឹកចិត្ត និងចិត្តទូលាយ',
   'Mountain': 'ភ្នំ',
-  'Move your body, but avoid excess and haste.':
-      'ធ្វើចលនារាងកាយ ប៉ុន្តែជៀសវាងការហួសហេតុ និងការប្រញាប់ប្រញាល់។',
-  'Movement, travel and change: a new home, job or country.':
-      'ចលនា ការធ្វើដំណើរ និងការផ្លាស់ប្តូរ៖ ផ្ទះថ្មី ការងារថ្មី ឬប្រទេសថ្មី។',
+  'Move your body, but avoid excess and haste.': 'ធ្វើចលនារាងកាយ ប៉ុន្តែជៀសវាងការហួសហេតុ និងការប្រញាប់ប្រញាល់។',
+  'Movement': 'ចលនា',
+  'Movement, travel and change: a new home, job or country.': 'ចលនា ការធ្វើដំណើរ និងការផ្លាស់ប្តូរ៖ ផ្ទះថ្មី ការងារថ្មី ឬប្រទេសថ្មី។',
   'Mutable': 'ប្រែប្រួល',
-  'Mutual admiration of strength, prestige, and competence.':
-      'ការកោតសរសើរគ្នាចំពោះកម្លាំង កិត្យានុភាព និងសមត្ថភាព។',
-  'Mutual attraction is at work. Stay open and humble and let influence move freely both ways.':
-      'ការទាក់ទាញគ្នាទៅវិញទៅមកកំពុងដំណើរការ។ បើកចិត្ត និងបន្ទាបខ្លួន ហើយឱ្យឥទ្ធិពលហូរដោយសេរីទាំងសងខាង។',
+  'Mutual admiration of strength, prestige, and competence.': 'ការកោតសរសើរគ្នាចំពោះកម្លាំង កិត្យានុភាព និងសមត្ថភាព។',
+  'Mutual attraction is at work. Stay open and humble and let influence move freely both ways.': 'ការទាក់ទាញគ្នាទៅវិញទៅមកកំពុងដំណើរការ។ បើកចិត្ត និងបន្ទាបខ្លួន ហើយឱ្យឥទ្ធិពលហូរដោយសេរីទាំងសងខាង។',
   'Mutual care and protection': 'ការថែទាំ និងការពារគ្នាទៅវិញទៅមក',
   'Mutual curiosity': 'ការចង់ដឹងចង់ឃើញពីគ្នា',
   'Mutual respect': 'ការគោរពគ្នាទៅវិញទៅមក',
   'My Profile': 'ប្រវត្តិរូបរបស់ខ្ញុំ',
   'My Readings': 'ការទស្សន៍ទាយរបស់ខ្ញុំ',
-  'My voice matters. I express myself with joy.':
-      'សំឡេងរបស់ខ្ញុំសំខាន់។ ខ្ញុំបញ្ចេញខ្លួនដោយរីករាយ។',
+  'My voice matters. I express myself with joy.': 'សំឡេងរបស់ខ្ញុំសំខាន់។ ខ្ញុំបញ្ចេញខ្លួនដោយរីករាយ។',
   'Myanmar': 'មីយ៉ាន់ម៉ា',
   'Mystic meets Mogul.': 'អ្នកអាថ៌កំបាំងជួបសេដ្ឋី។',
   'Name Numerology': 'លេខវិទ្យានៃឈ្មោះ',
   'Name number & fit with the owner': 'លេខឈ្មោះ និងភាពសមស្របជាមួយម្ចាស់',
-  'Name number, launch date & fit with the owner':
-      'លេខឈ្មោះ ថ្ងៃបើកដំណើរការ និងភាពសមស្របជាមួយម្ចាស់',
+  'Name number, launch date & fit with the owner': 'លេខឈ្មោះ ថ្ងៃបើកដំណើរការ និងភាពសមស្របជាមួយម្ចាស់',
   'Napoleon': 'ណាប៉ូឡេអុង',
-  'Natural diplomat who sees both sides':
-      'អ្នកការទូតពីកំណើត ដែលមើលឃើញទាំងសងខាង',
+  'Natural diplomat who sees both sides': 'អ្នកការទូតពីកំណើត ដែលមើលឃើញទាំងសងខាង',
   'Natural emotional understanding': 'ការយល់ចិត្តគ្នាដោយធម្មជាតិ',
-  'Natural talent, ease and luck in this area of life.':
-      'ទេពកោសល្យពីកំណើត ភាពងាយស្រួល និងសំណាងក្នុងផ្នែកនេះនៃជីវិត។',
+  'Natural talent, ease and luck in this area of life.': 'ទេពកោសល្យពីកំណើត ភាពងាយស្រួល និងសំណាងក្នុងផ្នែកនេះនៃជីវិត។',
   'Needing praise and attention': 'ត្រូវការការសរសើរ និងការយកចិត្តទុកដាក់',
   'Neglecting your own needs': 'ការមិនខ្វល់ពីតម្រូវការរបស់ខ្លួនឯង',
   'Neglecting your responsibilities': 'ការមិនអើពើនឹងការទទួលខុសត្រូវ',
@@ -1983,54 +1451,42 @@ const Map<String, String> kmStrings = {
   'New Profile': 'ប្រវត្តិរូបថ្មី',
   'New York, Toronto': 'ញូវយ៉ក, តូរ៉ុនតូ',
   'New Zealand, Fiji': 'នូវែលហ្សេឡង់, ហ្វីជី',
-  'New beginnings are messy. Do not rush ahead; gather helpers, put things in order, and keep going.':
-      'ការចាប់ផ្តើមថ្មីតែងរញ៉េរញ៉ៃ។ កុំប្រញាប់ទៅមុខ ប្រមូលអ្នកជួយ រៀបចំអ្វីៗឱ្យមានរបៀប ហើយបន្តទៅមុខ។',
+  'New beginnings are messy. Do not rush ahead; gather helpers, put things in order, and keep going.': 'ការចាប់ផ្តើមថ្មីតែងរញ៉េរញ៉ៃ។ កុំប្រញាប់ទៅមុខ ប្រមូលអ្នកជួយ រៀបចំអ្វីៗឱ្យមានរបៀប ហើយបន្តទៅមុខ។',
   'New experiences through each other': 'បទពិសោធន៍ថ្មីៗតាមរយៈគ្នា',
   'New journal entry': 'កំណត់ហេតុថ្មី',
   'New moon': 'ព្រះចន្ទងងឹត',
-  'New starts. Begin something and take the lead.':
-      'ការចាប់ផ្តើមថ្មី។ ចាប់ផ្តើមអ្វីមួយ ហើយដឹកនាំ។',
+  'New starts. Begin something and take the lead.': 'ការចាប់ផ្តើមថ្មី។ ចាប់ផ្តើមអ្វីមួយ ហើយដឹកនាំ។',
   'Next holiday: {}, {} ({})': 'ថ្ងៃឈប់សម្រាកបន្ទាប់៖ {}, {} ({})',
   'Next month': 'ខែបន្ទាប់',
   'Next sacred day: {}, {}': 'ថ្ងៃសីលបន្ទាប់៖ {}, {}',
   'Next year: {}': 'ឆ្នាំក្រោយ៖ {}',
-  'No 13, 14, 16 or 19 in the Destiny, Soul Urge or Personality totals. Add a birth date to check the birth day and Life Path too.':
-      'គ្មានលេខ ១៣ ១៤ ១៦ ឬ ១៩ ក្នុងផលបូកវាសនា បំណងព្រលឹង ឬបុគ្គលិកលក្ខណៈទេ។ បញ្ចូលថ្ងៃកំណើត ដើម្បីពិនិត្យថ្ងៃកំណើត និងផ្លូវជីវិតផងដែរ។',
-  'No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.':
-      'គ្មានលេខ ១៣ ១៤ ១៦ ឬ ១៩ ក្នុងថ្ងៃកំណើត ផ្លូវជីវិត វាសនា បំណងព្រលឹង ឬបុគ្គលិកលក្ខណៈទេ។',
+  'No 13, 14, 16 or 19 in the Destiny, Soul Urge or Personality totals. Add a birth date to check the birth day and Life Path too.': 'គ្មានលេខ ១៣ ១៤ ១៦ ឬ ១៩ ក្នុងផលបូកវាសនា បំណងព្រលឹង ឬបុគ្គលិកលក្ខណៈទេ។ បញ្ចូលថ្ងៃកំណើត ដើម្បីពិនិត្យថ្ងៃកំណើត និងផ្លូវជីវិតផងដែរ។',
+  'No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.': 'គ្មានលេខ ១៣ ១៤ ១៦ ឬ ១៩ ក្នុងថ្ងៃកំណើត ផ្លូវជីវិត វាសនា បំណងព្រលឹង ឬបុគ្គលិកលក្ខណៈទេ។',
   'No Major Karmic Debts Detected': 'មិនរកឃើញបំណុលកម្មធំៗទេ',
   'No Nobleman on this day.': 'ថ្ងៃនេះគ្មានអ្នកជួយជ្រោមជ្រែងទេ។',
   'No Nobleman on this day. ': 'ថ្ងៃនេះគ្មានអ្នកជួយជ្រោមជ្រែងទេ។ ',
   'No consonants in name': 'គ្មានព្យញ្ជនៈក្នុងឈ្មោះ',
-  'No good days for your animal this month.':
-      'ខែនេះគ្មានថ្ងៃល្អសម្រាប់សត្វរបស់អ្នកទេ។',
+  'No good days for your animal this month.': 'ខែនេះគ្មានថ្ងៃល្អសម្រាប់សត្វរបស់អ្នកទេ។',
   'No history yet': 'មិនទាន់មានប្រវត្តិទេ',
-  'No lines are changing. The situation is stable, and the reading speaks directly to the present.':
-      'គ្មានបន្ទាត់ណាប្រែប្រួលទេ។ ស្ថានការណ៍មានស្ថិរភាព ហើយការទស្សន៍ទាយនិយាយដោយផ្ទាល់អំពីបច្ចុប្បន្ន។',
+  'No lines are changing, so the answer lies in the hexagram\'s main message.': 'គ្មានបន្ទាត់ណាប្រែប្រួលទេ ដូច្នេះចម្លើយស្ថិតនៅក្នុងសារចម្បងនៃហិចសាក្រាម។',
+  'No lines are changing. The situation is stable, and the reading speaks directly to the present.': 'គ្មានបន្ទាត់ណាប្រែប្រួលទេ។ ស្ថានការណ៍មានស្ថិរភាព ហើយការទស្សន៍ទាយនិយាយដោយផ្ទាល់អំពីបច្ចុប្បន្ន។',
   'No readings yet': 'មិនទាន់មានការទស្សន៍ទាយទេ',
-  'No special stars are triggered. The period follows its elements and Ten Gods.':
-      'គ្មានផ្កាយពិសេសណាត្រូវបានធ្វើឱ្យសកម្មទេ។ រយៈពេលនេះដើរតាមធាតុ និងទេពទាំងដប់របស់វា។',
+  'No special stars are triggered. The period follows its elements and Ten Gods.': 'គ្មានផ្កាយពិសេសណាត្រូវបានធ្វើឱ្យសកម្មទេ។ រយៈពេលនេះដើរតាមធាតុ និងទេពទាំងដប់របស់វា។',
   'No valid letters found': 'រកមិនឃើញអក្សរត្រឹមត្រូវ',
   'No vowels in name': 'គ្មានស្រៈក្នុងឈ្មោះ',
   'Nobleman': 'អ្នកជួយជ្រោមជ្រែង',
   'Nobleman Days': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង',
   'Nobleman day': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង',
-  'Nobleman day: a good day to ask for help and meet mentors.':
-      'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ ជាថ្ងៃល្អដើម្បីសុំជំនួយ និងជួបអ្នកណែនាំ។',
-  'Nobleman day: helpful people are close.':
-      'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ មនុស្សដែលជួយអ្នកនៅជិត។',
-  'Nobleman day: helpful people are close. ':
-      'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ មនុស្សដែលជួយអ្នកនៅជិតខ្លួន។ ',
-  'None of your saved profiles has your Nobleman sign yet. Add family and friends to find yours.':
-      'មិនទាន់មានប្រវត្តិរូបណាមួយមានសញ្ញាអ្នកជួយជ្រោមជ្រែងរបស់អ្នកនៅឡើយទេ។ បន្ថែមគ្រួសារ និងមិត្តភក្តិ ដើម្បីស្វែងរកអ្នកជួយជ្រោមជ្រែងរបស់អ្នក។',
+  'Nobleman day: a good day to ask for help and meet mentors.': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ ជាថ្ងៃល្អដើម្បីសុំជំនួយ និងជួបអ្នកណែនាំ។',
+  'Nobleman day: helpful people are close.': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ មនុស្សដែលជួយអ្នកនៅជិត។',
+  'Nobleman day: helpful people are close. ': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង៖ មនុស្សដែលជួយអ្នកនៅជិតខ្លួន។ ',
+  'None of your saved profiles has your Nobleman sign yet. Add family and friends to find yours.': 'មិនទាន់មានប្រវត្តិរូបណាមួយមានសញ្ញាអ្នកជួយជ្រោមជ្រែងរបស់អ្នកនៅឡើយទេ។ បន្ថែមគ្រួសារ និងមិត្តភក្តិ ដើម្បីស្វែងរកអ្នកជួយជ្រោមជ្រែងរបស់អ្នក។',
   'Noppasak': 'នព្វស័ក',
   'North': 'ខាងជើង',
   'Not enough letters': 'អក្សរមិនគ្រប់គ្រាន់',
-  'Not enough letters in the name to work this out':
-      'ឈ្មោះមានអក្សរមិនគ្រប់គ្រាន់ ដើម្បីគណនាលេខនេះ',
+  'Not enough letters in the name to work this out': 'ឈ្មោះមានអក្សរមិនគ្រប់គ្រាន់ ដើម្បីគណនាលេខនេះ',
   'Nothing saved yet': 'មិនទាន់មានអ្វីរក្សាទុកទេ',
-  'Nourish yourself with good food and a tidy space.':
-      'ចិញ្ចឹមខ្លួនដោយអាហារល្អ និងកន្លែងស្អាតរៀបរយ។',
+  'Nourish yourself with good food and a tidy space.': 'ចិញ្ចឹមខ្លួនដោយអាហារល្អ និងកន្លែងស្អាតរៀបរយ។',
   'Nourished by': 'បំប៉នដោយ',
   'Nourishment': 'ការចិញ្ចឹមបីបាច់',
   'Nov 22 – Dec 21': '២២ វិច្ឆិកា – ២១ ធ្នូ',
@@ -2038,93 +1494,69 @@ const Map<String, String> kmStrings = {
   'Now: {}–{} · {}': 'ឥឡូវ៖ {}–{} · {}',
   'Number {}': 'លេខ {}',
   'Numbers & Life Path': 'លេខ និងផ្លូវជីវិត',
-  'Numbers 1 through 9 absent from your birth name represent virtues your soul did not prioritize in the past and is invited to master now.':
-      'លេខពី ១ ដល់ ៩ ដែលមិនមានក្នុងឈ្មោះកំណើតរបស់អ្នក តំណាងឱ្យគុណធម៌ដែលព្រលឹងរបស់អ្នកមិនបានផ្តល់អាទិភាពពីមុន ហើយឥឡូវត្រូវបានអញ្ជើញឱ្យរៀនឱ្យស្ទាត់។',
-  'Numbers 1–9 ranked by how well they support your Life Path, Destiny, and Soul Urge. Steer a trading name, domain, registration number, or launch date toward the top of this list.':
-      'លេខ ១–៩ តម្រៀបតាមកម្រិតដែលវាគាំទ្រផ្លូវជីវិត វាសនា និងបំណងព្រលឹងរបស់អ្នក។ ជ្រើសឈ្មោះពាណិជ្ជកម្ម ដូមែន លេខចុះបញ្ជី ឬថ្ងៃបើកដំណើរការ ឱ្យនៅជិតកំពូលនៃបញ្ជីនេះ។',
+  'Numbers 1 through 9 absent from your birth name represent virtues your soul did not prioritize in the past and is invited to master now.': 'លេខពី ១ ដល់ ៩ ដែលមិនមានក្នុងឈ្មោះកំណើតរបស់អ្នក តំណាងឱ្យគុណធម៌ដែលព្រលឹងរបស់អ្នកមិនបានផ្តល់អាទិភាពពីមុន ហើយឥឡូវត្រូវបានអញ្ជើញឱ្យរៀនឱ្យស្ទាត់។',
+  'Numbers 1–9 ranked by how well they support your Life Path, Destiny, and Soul Urge. Steer a trading name, domain, registration number, or launch date toward the top of this list.': 'លេខ ១–៩ តម្រៀបតាមកម្រិតដែលវាគាំទ្រផ្លូវជីវិត វាសនា និងបំណងព្រលឹងរបស់អ្នក។ ជ្រើសឈ្មោះពាណិជ្ជកម្ម ដូមែន លេខចុះបញ្ជី ឬថ្ងៃបើកដំណើរការ ឱ្យនៅជិតកំពូលនៃបញ្ជីនេះ។',
   'Numerology': 'លេខវិទ្យា',
   'Numerology Reading': 'ការទស្សន៍ទាយលេខវិទ្យា',
-  'Numerology life patterns unfold in recurring 9-year cycles from initiation (1) to completion (9).':
-      'លំនាំជីវិតក្នុងលេខវិទ្យាលាតត្រដាងជាវដ្ត ៩ឆ្នាំដដែលៗ ចាប់ពីការចាប់ផ្តើម (១) ដល់ការបញ្ចប់ (៩)។',
+  'Numerology life patterns unfold in recurring 9-year cycles from initiation (1) to completion (9).': 'លំនាំជីវិតក្នុងលេខវិទ្យាលាតត្រដាងជាវដ្ត ៩ឆ្នាំដដែលៗ ចាប់ពីការចាប់ផ្តើម (១) ដល់ការបញ្ចប់ (៩)។',
   'Nurturance': 'ការថែរក្សា',
   'Nurturing': 'ចិញ្ចឹមបីបាច់',
-  'Nurturing heart meets solitary seeker.':
-      'បេះដូងចេះថែរក្សា ជួបអ្នកស្វែងរកតែម្នាក់ឯង។',
+  'Nurturing heart meets solitary seeker.': 'បេះដូងចេះថែរក្សា ជួបអ្នកស្វែងរកតែម្នាក់ឯង។',
   'OK': 'យល់ព្រម',
   'Observation, Perspective, Example': 'ការសង្កេត ទស្សនៈ គំរូ',
   'Obstacle, Reflection, Help': 'ឧបសគ្គ ការពិចារណា ជំនួយ',
-  'Obstacles that require you to start over':
-      'ឧបសគ្គដែលទាមទារឱ្យអ្នកចាប់ផ្តើមម្តងទៀត',
+  'Obstacles that require you to start over': 'ឧបសគ្គដែលទាមទារឱ្យអ្នកចាប់ផ្តើមម្តងទៀត',
   'Obstruction': 'ការរាំងស្ទះ',
   'Oct 23 – Nov 21': '២៣ តុលា – ២១ វិច្ឆិកា',
   'Offer help where it is needed': 'ផ្តល់ជំនួយនៅកន្លែងដែលត្រូវការ',
   'Office or unit number': 'លេខការិយាល័យ ឬលេខបន្ទប់',
-  'One of the most loving and domestic pairings in numerology.':
-      'គូមួយដែលពោរពេញដោយក្តីស្រលាញ់ និងស្រលាញ់គ្រួសារបំផុតក្នុងលេខវិទ្យា។',
-  'One of the most prosperous and joyful combinations.':
-      'ការរួមគ្នាមួយដែលរុងរឿង និងរីករាយបំផុត។',
-  'One of the strongest years for career and money. Negotiate, invest and expand, while keeping your dealings honest.':
-      'ជាឆ្នាំមួយក្នុងចំណោមឆ្នាំខ្លាំងបំផុតសម្រាប់អាជីព និងលុយកាក់។ ចរចា វិនិយោគ និងពង្រីក ដោយរក្សាភាពស្មោះត្រង់ក្នុងកិច្ចការ។',
-  'Open questions work best: “What should I understand about…?” rather than yes or no.':
-      'សំណួរបើកចំហល្អជាងគេ៖ “តើខ្ញុំគួរយល់អ្វីខ្លះអំពី…?” ជាជាងសំណួរ បាទ ឬទេ។',
-  'Opens the rice-planting season. The royal oxen\'s choice of food foretells the harvest.':
-      'បើករដូវដាំស្រូវ។ ការជ្រើសរើសចំណីរបស់គោឧសភរាជទស្សន៍ទាយពីទិន្នផល។',
+  'Old yang · changing to yin': 'យ៉ាងចាស់ · កំពុងប្រែទៅជាយីន',
+  'Old yin · changing to yang': 'យីនចាស់ · កំពុងប្រែទៅជាយ៉ាង',
+  'One line is changing. It is the heart of the answer, so read it first.': 'មានបន្ទាត់មួយកំពុងប្រែប្រួល។ វាជាស្នូលនៃចម្លើយ ដូច្នេះត្រូវអានវាមុនគេ។',
+  'One of the most loving and domestic pairings in numerology.': 'គូមួយដែលពោរពេញដោយក្តីស្រលាញ់ និងស្រលាញ់គ្រួសារបំផុតក្នុងលេខវិទ្យា។',
+  'One of the most prosperous and joyful combinations.': 'ការរួមគ្នាមួយដែលរុងរឿង និងរីករាយបំផុត។',
+  'One of the strongest years for career and money. Negotiate, invest and expand, while keeping your dealings honest.': 'ជាឆ្នាំមួយក្នុងចំណោមឆ្នាំខ្លាំងបំផុតសម្រាប់អាជីព និងលុយកាក់។ ចរចា វិនិយោគ និងពង្រីក ដោយរក្សាភាពស្មោះត្រង់ក្នុងកិច្ចការ។',
+  'Open questions work best: “What should I understand about…?” rather than yes or no.': 'សំណួរបើកចំហល្អជាងគេ៖ “តើខ្ញុំគួរយល់អ្វីខ្លះអំពី…?” ជាជាងសំណួរ បាទ ឬទេ។',
+  'Opens the rice-planting season. The royal oxen\'s choice of food foretells the harvest.': 'បើករដូវដាំស្រូវ។ ការជ្រើសរើសចំណីរបស់គោឧសភរាជទស្សន៍ទាយពីទិន្នផល។',
   'Operations Executive': 'នាយកប្រតិបត្តិការ',
-  'Opportunities appear, faith is strong and generosity flows.':
-      'ឱកាសលេចឡើង ជំនឿរឹងមាំ ហើយចិត្តសប្បុរសហូរហៀរ។',
-  'Opportunities from trade, side income and networking. Social and generous energy.':
-      'ឱកាសពីពាណិជ្ជកម្ម ចំណូលបន្ថែម និងបណ្តាញទំនាក់ទំនង។ ថាមពលរួសរាយ និងចិត្តទូលាយ។',
-  'Opposites pull apart. Small matters can still succeed; look for common ground amid differences.':
-      'ភាពផ្ទុយគ្នាទាញឱ្យឃ្លាតឆ្ងាយ។ រឿងតូចៗនៅតែអាចជោគជ័យ ស្វែងរកចំណុចរួមក្នុងចំណោមភាពខុសគ្នា។',
+  'Opportunities appear, faith is strong and generosity flows.': 'ឱកាសលេចឡើង ជំនឿរឹងមាំ ហើយចិត្តសប្បុរសហូរហៀរ។',
+  'Opportunities from trade, side income and networking. Social and generous energy.': 'ឱកាសពីពាណិជ្ជកម្ម ចំណូលបន្ថែម និងបណ្តាញទំនាក់ទំនង។ ថាមពលរួសរាយ និងចិត្តទូលាយ។',
+  'Opposites pull apart. Small matters can still succeed; look for common ground amid differences.': 'ភាពផ្ទុយគ្នាទាញឱ្យឃ្លាតឆ្ងាយ។ រឿងតូចៗនៅតែអាចជោគជ័យ ស្វែងរកចំណុចរួមក្នុងចំណោមភាពខុសគ្នា។',
   'Opposition': 'ការប្រឆាំង',
-  'Opposition is present. Seek a fair middle way; pushing a quarrel to the end brings misfortune.':
-      'មានការប្រឆាំង។ ស្វែងរកផ្លូវកណ្តាលដោយយុត្តិធម៌ ការរុញការឈ្លោះរហូតដល់ទីបញ្ចប់នាំមកនូវសំណាងអាក្រក់។',
+  'Opposition is present. Seek a fair middle way; pushing a quarrel to the end brings misfortune.': 'មានការប្រឆាំង។ ស្វែងរកផ្លូវកណ្តាលដោយយុត្តិធម៌ ការរុញការឈ្លោះរហូតដល់ទីបញ្ចប់នាំមកនូវសំណាងអាក្រក់។',
   'Oppression': 'ការគាបសង្កត់',
   'Optimism': 'សុទិដ្ឋិនិយម',
   'Optimism that inspires others': 'សុទិដ្ឋិនិយមដែលបំផុសគំនិតអ្នកដទៃ',
   'Optimistic': 'សុទិដ្ឋិនិយម',
   'Optional': 'ស្រេចចិត្ត',
   'Order brings peace of mind': 'សណ្តាប់ធ្នាប់នាំមកនូវសន្តិភាពក្នុងចិត្ត',
-  'Orderly, analytical mindset, and strategic execution ability.':
-      'គំនិតមានរបៀប ចេះវិភាគ និងសមត្ថភាពអនុវត្តជាយុទ្ធសាស្ត្រ។',
+  'Orderly, analytical mindset, and strategic execution ability.': 'គំនិតមានរបៀប ចេះវិភាគ និងសមត្ថភាពអនុវត្តជាយុទ្ធសាស្ត្រ។',
   'Organise and plan': 'រៀបចំ និងរៀបផែនការ',
-  'Organise your finances, home and schedule':
-      'រៀបចំហិរញ្ញវត្ថុ ផ្ទះ និងកាលវិភាគរបស់អ្នក',
-  'Organise, plan and work through your to-do list.':
-      'រៀបចំ ធ្វើផែនការ ហើយបំពេញបញ្ជីកិច្ចការរបស់អ្នក។',
+  'Organise your finances, home and schedule': 'រៀបចំហិរញ្ញវត្ថុ ផ្ទះ និងកាលវិភាគរបស់អ្នក',
+  'Organise, plan and work through your to-do list.': 'រៀបចំ ធ្វើផែនការ ហើយបំពេញបញ្ជីកិច្ចការរបស់អ្នក។',
   'Organizational mastery': 'ការស្ទាត់ជំនាញរៀបចំ',
   'Original thinker ahead of your time': 'អ្នកគិតប្លែកថ្មី ដែលនាំមុខសម័យកាល',
-  'Original, humane and forward-thinking. You see the future and care about the collective.':
-      'មានគំនិតថ្មី មនុស្សធម៌ និងគិតទៅមុខ។ អ្នកមើលឃើញអនាគត និងយកចិត្តទុកដាក់ចំពោះសហគមន៍។',
+  'Original, humane and forward-thinking. You see the future and care about the collective.': 'មានគំនិតថ្មី មនុស្សធម៌ និងគិតទៅមុខ។ អ្នកមើលឃើញអនាគត និងយកចិត្តទុកដាក់ចំពោះសហគមន៍។',
   'Originality': 'ភាពដើម',
   'Other numbers': 'លេខផ្សេងទៀត',
-  'Others perceive you as charismatic, self-assured, decisive, and commanding—someone who naturally commands respect and steps forward in a crisis.':
-      'អ្នកដទៃមើលឃើញអ្នកថាមានមន្តស្នេហ៍ ជឿជាក់លើខ្លួនឯង ម៉ឺងម៉ាត់ និងមានអំណាច ជាមនុស្សដែលទទួលបានការគោរពដោយធម្មជាតិ និងឈានមុខនៅពេលមានវិបត្តិ។',
+  'Others perceive you as charismatic, self-assured, decisive, and commanding—someone who naturally commands respect and steps forward in a crisis.': 'អ្នកដទៃមើលឃើញអ្នកថាមានមន្តស្នេហ៍ ជឿជាក់លើខ្លួនឯង ម៉ឺងម៉ាត់ និងមានអំណាច ជាមនុស្សដែលទទួលបានការគោរពដោយធម្មជាតិ និងឈានមុខនៅពេលមានវិបត្តិ។',
   'Others resisting your control': 'អ្នកដទៃប្រឆាំងនឹងការគ្រប់គ្រងរបស់អ្នក',
-  'Outdoor movement keeps you happy. Watch your hips and thighs, and do not overindulge just because life is good.':
-      'ការធ្វើចលនានៅខាងក្រៅ ធ្វើឱ្យអ្នកសប្បាយចិត្ត។ ថែរក្សាត្រគាក និងភ្លៅ ហើយកុំភ្លើតភ្លើនហួសហេតុ គ្រាន់តែព្រោះជីវិតកំពុងល្អ។',
-  'Outer arrows nourish · inner lines restrain':
-      'ព្រួញខាងក្រៅបំប៉ន · បន្ទាត់ខាងក្នុងទប់ស្កាត់',
+  'Outdoor movement keeps you happy. Watch your hips and thighs, and do not overindulge just because life is good.': 'ការធ្វើចលនានៅខាងក្រៅ ធ្វើឱ្យអ្នកសប្បាយចិត្ត។ ថែរក្សាត្រគាក និងភ្លៅ ហើយកុំភ្លើតភ្លើនហួសហេតុ គ្រាន់តែព្រោះជីវិតកំពុងល្អ។',
+  'Outer arrows nourish · inner lines restrain': 'ព្រួញខាងក្រៅបំប៉ន · បន្ទាត់ខាងក្នុងទប់ស្កាត់',
   'Outer aura & first impressions': 'រស្មីខាងក្រៅ និងចំណាប់អារម្មណ៍ដំបូង',
   'Output': 'លទ្ធផល',
-  'Outstanding match for raising a happy family and creative endeavors.':
-      'គូដ៏ល្អសម្រាប់ការចិញ្ចឹមគ្រួសារសប្បាយរីករាយ និងការងារច្នៃប្រឌិត។',
-  'Outstanding synergy in family, business, and life partnerships.':
-      'ការរួមគ្នាដ៏ល្អឥតខ្ចោះក្នុងគ្រួសារ អាជីវកម្ម និងភាពជាដៃគូជីវិត។',
+  'Outstanding match for raising a happy family and creative endeavors.': 'គូដ៏ល្អសម្រាប់ការចិញ្ចឹមគ្រួសារសប្បាយរីករាយ និងការងារច្នៃប្រឌិត។',
+  'Outstanding synergy in family, business, and life partnerships.': 'ការរួមគ្នាដ៏ល្អឥតខ្ចោះក្នុងគ្រួសារ អាជីវកម្ម និងភាពជាដៃគូជីវិត។',
   'Over-giving': 'ការផ្តល់ឱ្យលើសកម្រិត',
-  'Over-indulging in food, money or comfort':
-      'ភ្លើតភ្លើនហួសហេតុនឹងអាហារ លុយកាក់ ឬភាពសុខស្រួល',
+  'Over-indulging in food, money or comfort': 'ភ្លើតភ្លើនហួសហេតុនឹងអាហារ លុយកាក់ ឬភាពសុខស្រួល',
   'Over-promising': 'សន្យាហួសពីអ្វីដែលអាចធ្វើបាន',
   'Over-sensitivity': 'ភាពរសើបពេក',
   'Over-sensory overload': 'ការទទួលអារម្មណ៍លើសកម្រិត',
   'Overall affinity': 'ភាពស៊ីគ្នាសរុប',
-  'Overall the Day Master is strong and benefits from elements that drain or channel it.':
-      'សរុបមក ម្ចាស់ថ្ងៃខ្លាំង ហើយទទួលផលល្អពីធាតុដែលបញ្ចេញ ឬដឹកនាំថាមពលរបស់វា។',
-  'Overall the Day Master is weak and benefits from elements that feed and support it.':
-      'សរុបមក ម្ចាស់ថ្ងៃខ្សោយ ហើយទទួលផលល្អពីធាតុដែលបំប៉ន និងគាំទ្រវា។',
+  'Overall the Day Master is strong and benefits from elements that drain or channel it.': 'សរុបមក ម្ចាស់ថ្ងៃខ្លាំង ហើយទទួលផលល្អពីធាតុដែលបញ្ចេញ ឬដឹកនាំថាមពលរបស់វា។',
+  'Overall the Day Master is weak and benefits from elements that feed and support it.': 'សរុបមក ម្ចាស់ថ្ងៃខ្សោយ ហើយទទួលផលល្អពីធាតុដែលបំប៉ន និងគាំទ្រវា។',
   'Overanalysing everything': 'ការវិភាគអ្វីៗច្រើនពេក',
-  'Overconfidence, excess or promising more than you can give.':
-      'ការជឿជាក់លើខ្លួនឯងហួសហេតុ ភាពលើសលប់ ឬការសន្យាច្រើនជាងអ្វីដែលអាចផ្តល់បាន។',
+  'Overconfidence, excess or promising more than you can give.': 'ការជឿជាក់លើខ្លួនឯងហួសហេតុ ភាពលើសលប់ ឬការសន្យាច្រើនជាងអ្វីដែលអាចផ្តល់បាន។',
   'Overindulgence': 'ការលើសលប់',
   'Overly critical eye': 'ការរិះគន់ហួសហេតុ',
   'Overspending on fun': 'ការចំណាយលើការកម្សាន្តហួសហេតុ',
@@ -2149,61 +1581,43 @@ const Map<String, String> kmStrings = {
   'Paris, Berlin, Lagos': 'ប៉ារីស, ប៊ែរឡាំង, ឡាហ្គោស',
   'Partnership': 'ភាពជាដៃគូ',
   'Partnership & Patience': 'ភាពជាដៃគូ និងការអត់ធ្មត់',
-  'Partnership is central to your life. You bring romance and fairness; you need a partner who also gives back. Speak up about what you want.':
-      'ភាពជាដៃគូជាចំណុចកណ្តាលនៃជីវិតអ្នក។ អ្នកនាំមកនូវមនោសញ្ចេតនា និងភាពយុត្តិធម៌ ហើយត្រូវការដៃគូដែលចេះផ្តល់ត្រឡប់មកវិញដែរ។ ចូរហ៊ាននិយាយពីអ្វីដែលអ្នកចង់បាន។',
+  'Partnership is central to your life. You bring romance and fairness; you need a partner who also gives back. Speak up about what you want.': 'ភាពជាដៃគូជាចំណុចកណ្តាលនៃជីវិតអ្នក។ អ្នកនាំមកនូវមនោសញ្ចេតនា និងភាពយុត្តិធម៌ ហើយត្រូវការដៃគូដែលចេះផ្តល់ត្រឡប់មកវិញដែរ។ ចូរហ៊ាននិយាយពីអ្វីដែលអ្នកចង់បាន។',
   'Partnerships flourish': 'ភាពជាដៃគូរីកចម្រើន',
-  'Partnerships that test your tact and diplomacy':
-      'ភាពជាដៃគូដែលសាកល្បងភាពប៉ិនប្រសប់ និងការទូតរបស់អ្នក',
-  'Partnerships with shared goals thrive. Balance ambition with time and attention for the people you love.':
-      'ភាពជាដៃគូដែលមានគោលដៅរួមរីកចម្រើន។ ធ្វើឱ្យមានតុល្យភាពរវាងមហិច្ឆតា និងពេលវេលាសម្រាប់មនុស្សជាទីស្រលាញ់។',
-  'Partnerships, agencies, and service firms that run on trust, mediation, and repeat clients.':
-      'ភាពជាដៃគូ ទីភ្នាក់ងារ និងក្រុមហ៊ុនសេវាកម្ម ដែលដំណើរការដោយការទុកចិត្ត ការសម្រុះសម្រួល និងអតិថិជនដដែល។',
-  'Passion, warmth and expression. Fire people inspire others and bring energy to any room.':
-      'ចំណង់ចំណូលចិត្ត ភាពកក់ក្តៅ និងការបញ្ចេញ។ មនុស្សធាតុភ្លើងបំផុសគំនិតអ្នកដទៃ និងនាំថាមពលទៅគ្រប់កន្លែង។',
+  'Partnerships that test your tact and diplomacy': 'ភាពជាដៃគូដែលសាកល្បងភាពប៉ិនប្រសប់ និងការទូតរបស់អ្នក',
+  'Partnerships with shared goals thrive. Balance ambition with time and attention for the people you love.': 'ភាពជាដៃគូដែលមានគោលដៅរួមរីកចម្រើន។ ធ្វើឱ្យមានតុល្យភាពរវាងមហិច្ឆតា និងពេលវេលាសម្រាប់មនុស្សជាទីស្រលាញ់។',
+  'Partnerships, agencies, and service firms that run on trust, mediation, and repeat clients.': 'ភាពជាដៃគូ ទីភ្នាក់ងារ និងក្រុមហ៊ុនសេវាកម្ម ដែលដំណើរការដោយការទុកចិត្ត ការសម្រុះសម្រួល និងអតិថិជនដដែល។',
+  'Passion, warmth and expression. Fire people inspire others and bring energy to any room.': 'ចំណង់ចំណូលចិត្ត ភាពកក់ក្តៅ និងការបញ្ចេញ។ មនុស្សធាតុភ្លើងបំផុសគំនិតអ្នកដទៃ និងនាំថាមពលទៅគ្រប់កន្លែង។',
   'Passionate': 'មានចំណង់ចំណូលចិត្ត',
   'Past': 'កន្លងមក',
   'Patience & Cooperation': 'ការអត់ធ្មត់ និងកិច្ចសហការ',
   'Patience & loyalty': 'ការអត់ធ្មត់ និងភាពស្មោះត្រង់',
-  'Patience and partnership. Cooperate and listen.':
-      'ការអត់ធ្មត់ និងភាពជាដៃគូ។ សហការ និងស្តាប់។',
-  'Patience is needed: value 4’s stability and 1’s pioneering vision.':
-      'ត្រូវការការអត់ធ្មត់៖ ឱ្យតម្លៃស្ថិរភាពរបស់ ៤ និងចក្ខុវិស័យត្រួសត្រាយរបស់ ១។',
-  'Patience to build lasting wealth and skill':
-      'មានការអត់ធ្មត់ក្នុងការកសាងទ្រព្យសម្បត្តិ និងជំនាញដែលស្ថិតស្ថេរ',
+  'Patience and partnership. Cooperate and listen.': 'ការអត់ធ្មត់ និងភាពជាដៃគូ។ សហការ និងស្តាប់។',
+  'Patience is needed: value 4’s stability and 1’s pioneering vision.': 'ត្រូវការការអត់ធ្មត់៖ ឱ្យតម្លៃស្ថិរភាពរបស់ ៤ និងចក្ខុវិស័យត្រួសត្រាយរបស់ ១។',
+  'Patience to build lasting wealth and skill': 'មានការអត់ធ្មត់ក្នុងការកសាងទ្រព្យសម្បត្តិ និងជំនាញដែលស្ថិតស្ថេរ',
   'Patience, Nourishment, Timing': 'ការអត់ធ្មត់ ការចិញ្ចឹម ពេលវេលា',
   'Patient': 'អត់ធ្មត់',
   'Patient care': 'ការថែទាំដោយអត់ធ្មត់',
-  'Patient strategist with long-term vision':
-      'អ្នកគិតយុទ្ធសាស្ត្រដែលអត់ធ្មត់ និងមានចក្ខុវិស័យវែងឆ្ងាយ',
-  'Pause one day before any big impulsive decision':
-      'ផ្អាកមួយថ្ងៃ មុនការសម្រេចចិត្តធំៗតាមអារម្មណ៍',
-  'Pay attention to details and feelings':
-      'យកចិត្តទុកដាក់លើព័ត៌មានលម្អិត និងអារម្មណ៍',
-  'Pay attention to what you feed your body, mind and others. Be careful with words and moderate with food.':
-      'យកចិត្តទុកដាក់ចំពោះអ្វីដែលអ្នកចិញ្ចឹមរាងកាយ ចិត្ត និងអ្នកដទៃ។ ប្រុងប្រយ័ត្នពាក្យសម្តី និងល្មមល្មើយក្នុងការហូប។',
-  'Paying attention to small details and feelings':
-      'ការយកចិត្តទុកដាក់លើព័ត៌មានលម្អិតតូចៗ និងអារម្មណ៍',
+  'Patient strategist with long-term vision': 'អ្នកគិតយុទ្ធសាស្ត្រដែលអត់ធ្មត់ និងមានចក្ខុវិស័យវែងឆ្ងាយ',
+  'Pause one day before any big impulsive decision': 'ផ្អាកមួយថ្ងៃ មុនការសម្រេចចិត្តធំៗតាមអារម្មណ៍',
+  'Pay attention to details and feelings': 'យកចិត្តទុកដាក់លើព័ត៌មានលម្អិត និងអារម្មណ៍',
+  'Pay attention to what you feed your body, mind and others. Be careful with words and moderate with food.': 'យកចិត្តទុកដាក់ចំពោះអ្វីដែលអ្នកចិញ្ចឹមរាងកាយ ចិត្ត និងអ្នកដទៃ។ ប្រុងប្រយ័ត្នពាក្យសម្តី និងល្មមល្មើយក្នុងការហូប។',
+  'Paying attention to small details and feelings': 'ការយកចិត្តទុកដាក់លើព័ត៌មានលម្អិតតូចៗ និងអារម្មណ៍',
   'Pchum Ben': 'បុណ្យភ្ជុំបិណ្ឌ',
   'Pchum Ben holiday': 'ថ្ងៃឈប់សម្រាកបុណ្យភ្ជុំបិណ្ឌ',
   'Peace': 'សន្តិភាព',
   'Peace Day': 'ទិវាសន្តិភាព',
-  'Peace that costs your truth is not peace. Your opinion matters too.':
-      'សន្តិភាពដែលត្រូវលះបង់ការពិតរបស់អ្នក មិនមែនជាសន្តិភាពពិតទេ។ មតិរបស់អ្នកក៏សំខាន់ដែរ។',
+  'Peace that costs your truth is not peace. Your opinion matters too.': 'សន្តិភាពដែលត្រូវលះបង់ការពិតរបស់អ្នក មិនមែនជាសន្តិភាពពិតទេ។ មតិរបស់អ្នកក៏សំខាន់ដែរ។',
   'Peach Blossom': 'ផ្កាប៉ែស',
   'Peak': 'កំពូល',
   'Peak: {}–{} (level {}).': 'កំពូល៖ {}–{} (កម្រិត {})។',
-  'People are gathering. A shared purpose and good leadership turn a crowd into a community.':
-      'មនុស្សកំពុងជួបជុំគ្នា។ គោលបំណងរួម និងការដឹកនាំល្អ ប្រែហ្វូងមនុស្សទៅជាសហគមន៍។',
+  'People are gathering. A shared purpose and good leadership turn a crowd into a community.': 'មនុស្សកំពុងជួបជុំគ្នា។ គោលបំណងរួម និងការដឹកនាំល្អ ប្រែហ្វូងមនុស្សទៅជាសហគមន៍។',
   'People who are your Nobleman': 'អ្នកជួយជ្រោមជ្រែងរបស់អ្នក',
   'People-pleasing': 'ចង់ផ្គាប់ចិត្តអ្នកដទៃ',
-  'People-pleasing, overspending or feeling unloved.':
-      'ការចង់ផ្គាប់ចិត្តអ្នកដទៃ ការចាយលុយហួសហេតុ ឬអារម្មណ៍ថាគ្មានអ្នកស្រលាញ់។',
+  'People-pleasing, overspending or feeling unloved.': 'ការចង់ផ្គាប់ចិត្តអ្នកដទៃ ការចាយលុយហួសហេតុ ឬអារម្មណ៍ថាគ្មានអ្នកស្រលាញ់។',
   'Perceptive': 'យល់ដឹងស៊ីជម្រៅ',
-  'Perfect for hospitality, healthcare, interior design, education, and wellness enterprises. Your name radiates nurturing warmth and responsibility, drawing loyal clientele who value personal care, beautiful spaces, and heartfelt community service.':
-      'ល្អឥតខ្ចោះសម្រាប់បដិសណ្ឋារកិច្ច សុខាភិបាល ការរចនាផ្ទៃក្នុង ការអប់រំ និងសហគ្រាសសុខុមាលភាព។ ឈ្មោះរបស់អ្នកបញ្ចេញភាពកក់ក្តៅ និងការទទួលខុសត្រូវ ទាក់ទាញអតិថិជនស្មោះត្រង់ដែលឱ្យតម្លៃលើការថែទាំផ្ទាល់ខ្លួន កន្លែងស្រស់ស្អាត និងសេវាសហគមន៍ពីបេះដូង។',
+  'Perfect for hospitality, healthcare, interior design, education, and wellness enterprises. Your name radiates nurturing warmth and responsibility, drawing loyal clientele who value personal care, beautiful spaces, and heartfelt community service.': 'ល្អឥតខ្ចោះសម្រាប់បដិសណ្ឋារកិច្ច សុខាភិបាល ការរចនាផ្ទៃក្នុង ការអប់រំ និងសហគ្រាសសុខុមាលភាព។ ឈ្មោះរបស់អ្នកបញ្ចេញភាពកក់ក្តៅ និងការទទួលខុសត្រូវ ទាក់ទាញអតិថិជនស្មោះត្រង់ដែលឱ្យតម្លៃលើការថែទាំផ្ទាល់ខ្លួន កន្លែងស្រស់ស្អាត និងសេវាសហគមន៍ពីបេះដូង។',
   'Perfectionism and self-criticism': 'ចង់បានភាពល្អឥតខ្ចោះ និងរិះគន់ខ្លួនឯង',
-  'Perfectionism and trying to control others':
-      'ការចង់បានភាពល្អឥតខ្ចោះ និងការព្យាយាមគ្រប់គ្រងអ្នកដទៃ',
+  'Perfectionism and trying to control others': 'ការចង់បានភាពល្អឥតខ្ចោះ និងការព្យាយាមគ្រប់គ្រងអ្នកដទៃ',
   'Period by Period': 'តាមរយៈពេលនីមួយៗ',
   'Personal Day': 'ថ្ងៃផ្ទាល់ខ្លួន',
   'Personal Day {}': 'ថ្ងៃផ្ទាល់ខ្លួន {}',
@@ -2217,76 +1631,54 @@ const Map<String, String> kmStrings = {
   'Phatrabot': 'ភទ្របទ',
   'Philanthropist': 'សប្បុរសជន',
   'Philosopher': 'ទស្សនវិទូ',
-  'Philosophers walking the spiritual path together.':
-      'ទស្សនវិទូដែលដើរលើផ្លូវវិញ្ញាណជាមួយគ្នា។',
+  'Philosophers walking the spiritual path together.': 'ទស្សនវិទូដែលដើរលើផ្លូវវិញ្ញាណជាមួយគ្នា។',
   'Physical Plane': 'ប្លង់រូបកាយ',
-  'Pick a birth date to count age the Khmer way: the birth year counts as 1, and a year is added at every Khmer New Year.':
-      'ជ្រើសថ្ងៃកំណើត ដើម្បីរាប់អាយុតាមបែបខ្មែរ៖ ឆ្នាំកំណើតរាប់ជា ១ ហើយបន្ថែមមួយឆ្នាំរៀងរាល់ចូលឆ្នាំខ្មែរ។',
-  'Pick a birth date to see the Four Pillars. Add the birth hour for the Hour pillar.':
-      'ជ្រើសថ្ងៃកំណើត ដើម្បីមើលសសរទាំងបួន។ បញ្ចូលម៉ោងកំណើត សម្រាប់សសរម៉ោង។',
-  'Pick a birth date to see the life graph: which 12-year periods rise, fall, or touch 0.':
-      'ជ្រើសថ្ងៃកំណើត ដើម្បីមើលក្រាហ្វជីវិត៖ រយៈពេល ១២ឆ្នាំណាដែលឡើង ចុះ ឬដល់ ០។',
+  'Pick a birth date to count age the Khmer way: the birth year counts as 1, and a year is added at every Khmer New Year.': 'ជ្រើសថ្ងៃកំណើត ដើម្បីរាប់អាយុតាមបែបខ្មែរ៖ ឆ្នាំកំណើតរាប់ជា ១ ហើយបន្ថែមមួយឆ្នាំរៀងរាល់ចូលឆ្នាំខ្មែរ។',
+  'Pick a birth date to see the Four Pillars. Add the birth hour for the Hour pillar.': 'ជ្រើសថ្ងៃកំណើត ដើម្បីមើលសសរទាំងបួន។ បញ្ចូលម៉ោងកំណើត សម្រាប់សសរម៉ោង។',
+  'Pick a birth date to see the life graph: which 12-year periods rise, fall, or touch 0.': 'ជ្រើសថ្ងៃកំណើត ដើម្បីមើលក្រាហ្វជីវិត៖ រយៈពេល ១២ឆ្នាំណាដែលឡើង ចុះ ឬដល់ ០។',
   'Pig': 'កុរ',
   'Pillars': 'សសរ',
   'Pilot / Explorer': 'អ្នកបើកយន្តហោះ / អ្នករុករក',
   'Pink': 'ផ្កាឈូក',
-  'Pioneer meets Universal Visionary.':
-      'អ្នកត្រួសត្រាយជួបអ្នកមានចក្ខុវិស័យសកល។',
+  'Pioneer meets Universal Visionary.': 'អ្នកត្រួសត្រាយជួបអ្នកមានចក្ខុវិស័យសកល។',
   'Pioneering': 'ត្រួសត្រាយ',
   'Pioneering Engineer': 'វិស្វករត្រួសត្រាយ',
   'Pioneering Social Saint': 'អ្នកត្រួសត្រាយសង្គមដ៏បរិសុទ្ធ',
   'Pisak': 'ពិសាខ',
   'Pisces': 'មីន',
   'Pitch an idea': 'បង្ហាញគំនិត',
-  'Pitch ideas, apply for opportunities and begin new projects.':
-      'បង្ហាញគំនិត ដាក់ពាក្យសម្រាប់ឱកាស ហើយចាប់ផ្តើមគម្រោងថ្មី។',
-  'Plan, organise and clear your backlog':
-      'រៀបចំផែនការ រៀបចំ និងបញ្ចប់ការងារដែលនៅសល់',
-  'Planet positions are calculated for your birth time in your birth time zone. Without a birth time, noon is used, so your Moon sign may be off near a sign boundary. The rising sign is not shown.':
-      'ទីតាំងភពត្រូវបានគណនាតាមម៉ោងកំណើតក្នុងល្វែងម៉ោងកំណើតរបស់អ្នក។ ប្រសិនបើគ្មានម៉ោងកំណើត យើងប្រើម៉ោងថ្ងៃត្រង់ ដូច្នេះរាសីព្រះចន្ទអាចខុសបន្តិច ពេលនៅជិតព្រំដែនរាសី។ មិនបង្ហាញរាសីលគ្នាទេ។',
+  'Pitch ideas, apply for opportunities and begin new projects.': 'បង្ហាញគំនិត ដាក់ពាក្យសម្រាប់ឱកាស ហើយចាប់ផ្តើមគម្រោងថ្មី។',
+  'Plan, organise and clear your backlog': 'រៀបចំផែនការ រៀបចំ និងបញ្ចប់ការងារដែលនៅសល់',
+  'Planet positions are calculated for your birth time in your birth time zone. Without a birth time, noon is used, so your Moon sign may be off near a sign boundary. The rising sign is not shown.': 'ទីតាំងភពត្រូវបានគណនាតាមម៉ោងកំណើតក្នុងល្វែងម៉ោងកំណើតរបស់អ្នក។ ប្រសិនបើគ្មានម៉ោងកំណើត យើងប្រើម៉ោងថ្ងៃត្រង់ ដូច្នេះរាសីព្រះចន្ទអាចខុសបន្តិច ពេលនៅជិតព្រំដែនរាសី។ មិនបង្ហាញរាសីលគ្នាទេ។',
   'Planned launch date': 'ថ្ងៃគ្រោងបើកដំណើរការ',
-  'Plans or relationships collapsing unexpectedly':
-      'ផែនការ ឬទំនាក់ទំនងដួលរលំដោយមិនរំពឹងទុក',
+  'Plans or relationships collapsing unexpectedly': 'ផែនការ ឬទំនាក់ទំនងដួលរលំដោយមិនរំពឹងទុក',
   'Playful affection': 'ក្តីស្រលាញ់ប្រកបដោយភាពរីករាយ',
-  'Playful and romantic. Laughter and shared fun bring you closer this month.':
-      'លេងសើច និងរ៉ូមែនទិក។ សំណើច និងការកម្សាន្តរួមគ្នាធ្វើឱ្យអ្នកកាន់តែស្និទ្ធស្នាលនៅខែនេះ។',
+  'Playful and romantic. Laughter and shared fun bring you closer this month.': 'លេងសើច និងរ៉ូមែនទិក។ សំណើច និងការកម្សាន្តរួមគ្នាធ្វើឱ្យអ្នកកាន់តែស្និទ្ធស្នាលនៅខែនេះ។',
   'Pluto & Mars': 'ភពភ្លុយតូ និងភពអង្គារ',
-  'Polish the details of what you started last year':
-      'កែលម្អព័ត៌មានលម្អិតនៃអ្វីដែលអ្នកបានចាប់ផ្តើមកាលពីឆ្នាំមុន',
-  'Positions are calculated for noon ({}) on your birth date. Add your birth time in your profile for a more exact Moon.':
-      'ទីតាំងភពត្រូវបានគណនាសម្រាប់ម៉ោងថ្ងៃត្រង់ ({}) នៃថ្ងៃកំណើតរបស់អ្នក។ បញ្ចូលម៉ោងកំណើតក្នុងប្រវត្តិរូប ដើម្បីបានទីតាំងព្រះចន្ទកាន់តែច្បាស់។',
-  'Positions are calculated for {} ({}) on your birth date.':
-      'ទីតាំងភពត្រូវបានគណនាសម្រាប់ម៉ោង {} ({}) នៃថ្ងៃកំណើតរបស់អ្នក។',
-  'Possesses superior commercial acumen, executive judgment, physical stamina, and understanding of karmic balance.':
-      'មានការយល់ដឹងពាណិជ្ជកម្មខ្ពស់ ការវិនិច្ឆ័យបែបអ្នកដឹកនាំ កម្លាំងកាយ និងការយល់ដឹងពីតុល្យភាពនៃកម្ម។',
+  'Polish the details of what you started last year': 'កែលម្អព័ត៌មានលម្អិតនៃអ្វីដែលអ្នកបានចាប់ផ្តើមកាលពីឆ្នាំមុន',
+  'Positions are calculated for noon ({}) on your birth date. Add your birth time in your profile for a more exact Moon.': 'ទីតាំងភពត្រូវបានគណនាសម្រាប់ម៉ោងថ្ងៃត្រង់ ({}) នៃថ្ងៃកំណើតរបស់អ្នក។ បញ្ចូលម៉ោងកំណើតក្នុងប្រវត្តិរូប ដើម្បីបានទីតាំងព្រះចន្ទកាន់តែច្បាស់។',
+  'Positions are calculated for {} ({}) on your birth date.': 'ទីតាំងភពត្រូវបានគណនាសម្រាប់ម៉ោង {} ({}) នៃថ្ងៃកំណើតរបស់អ្នក។',
+  'Possesses superior commercial acumen, executive judgment, physical stamina, and understanding of karmic balance.': 'មានការយល់ដឹងពាណិជ្ជកម្មខ្ពស់ ការវិនិច្ឆ័យបែបអ្នកដឹកនាំ កម្លាំងកាយ និងការយល់ដឹងពីតុល្យភាពនៃកម្ម។',
   'Possessiveness in relationships': 'ចង់កាន់កាប់ដៃគូខ្លាំងពេកក្នុងទំនាក់ទំនង',
   'Power': 'អំណាច',
   'Power & Abundance': 'អំណាច និងភាពបរិបូរណ៍',
   'Power & Material Mastery': 'អំណាច និងភាពស្ទាត់ជំនាញខាងសម្ភារៈ',
-  'Power and money. Push ambitions and handle finances.':
-      'អំណាច និងលុយ។ ជំរុញមហិច្ឆតា និងគ្រប់គ្រងហិរញ្ញវត្ថុ។',
-  'Power couple built for monumental achievements.':
-      'គូដ៏មានអំណាច ដែលកើតមកសម្រាប់សមិទ្ធផលធំៗ។',
+  'Power and money. Push ambitions and handle finances.': 'អំណាច និងលុយ។ ជំរុញមហិច្ឆតា និងគ្រប់គ្រងហិរញ្ញវត្ថុ។',
+  'Power couple built for monumental achievements.': 'គូដ៏មានអំណាច ដែលកើតមកសម្រាប់សមិទ្ធផលធំៗ។',
   'Power struggles': 'ការដណ្តើមអំណាច',
   'Powerhouse union of titans.': 'ការរួមគ្នានៃមហាអំណាច។',
   'Practical Vision': 'ចក្ខុវិស័យជាក់ស្តែង',
-  'Practical builder meets thorough researcher.':
-      'អ្នកកសាងជាក់ស្តែង ជួបអ្នកស្រាវជ្រាវល្អិតល្អន់។',
+  'Practical builder meets thorough researcher.': 'អ្នកកសាងជាក់ស្តែង ជួបអ្នកស្រាវជ្រាវល្អិតល្អន់។',
   'Practical problem-solver': 'អ្នកដោះស្រាយបញ្ហាបែបជាក់ស្តែង',
   'Practicality': 'ភាពជាក់ស្តែង',
-  'Practice active listening and celebrate each other’s victories.':
-      'អនុវត្តការស្តាប់យកចិត្តទុកដាក់ និងអបអរជ័យជម្នះរបស់គ្នាទៅវិញទៅមក។',
-  'Practise a grounding habit daily, such as walking or breathing':
-      'អនុវត្តទម្លាប់ធ្វើឱ្យស្ងប់ចិត្តរៀងរាល់ថ្ងៃ ដូចជាការដើរ ឬការដកដង្ហើម',
+  'Practice active listening and celebrate each other’s victories.': 'អនុវត្តការស្តាប់យកចិត្តទុកដាក់ និងអបអរជ័យជម្នះរបស់គ្នាទៅវិញទៅមក។',
+  'Practise a grounding habit daily, such as walking or breathing': 'អនុវត្តទម្លាប់ធ្វើឱ្យស្ងប់ចិត្តរៀងរាល់ថ្ងៃ ដូចជាការដើរ ឬការដកដង្ហើម',
   'Practise meditation or prayer': 'អនុវត្តសមាធិ ឬការបួងសួង',
-  'Pragmatic realist meets universal idealist.':
-      'អ្នកប្រាកដនិយមជាក់ស្តែង ជួបអ្នកឧត្តមគតិនិយមសកល។',
+  'Pragmatic realist meets universal idealist.': 'អ្នកប្រាកដនិយមជាក់ស្តែង ជួបអ្នកឧត្តមគតិនិយមសកល។',
   'Pragmatism': 'ភាពជាក់ស្តែង',
   'Precise': 'ច្បាស់លាស់',
-  'Pressure can build up. Manage stress, keep exercising and do not trade your health for wealth.':
-      'សម្ពាធអាចកើនឡើង។ គ្រប់គ្រងភាពតានតឹង បន្តហាត់ប្រាណ ហើយកុំលះបង់សុខភាពដើម្បីទ្រព្យសម្បត្តិ។',
-  'Pressure forges strength. Leadership, courage and fast promotion are possible.':
-      'សម្ពាធបង្កើតកម្លាំង។ ភាពជាអ្នកដឹកនាំ ភាពក្លាហាន និងការដំឡើងតំណែងរហ័ស គឺអាចទៅរួច។',
+  'Pressure can build up. Manage stress, keep exercising and do not trade your health for wealth.': 'សម្ពាធអាចកើនឡើង។ គ្រប់គ្រងភាពតានតឹង បន្តហាត់ប្រាណ ហើយកុំលះបង់សុខភាពដើម្បីទ្រព្យសម្បត្តិ។',
+  'Pressure forges strength. Leadership, courage and fast promotion are possible.': 'សម្ពាធបង្កើតកម្លាំង។ ភាពជាអ្នកដឹកនាំ ភាពក្លាហាន និងការដំឡើងតំណែងរហ័ស គឺអាចទៅរួច។',
   'Pressure, Crisis, Bold Action': 'សម្ពាធ វិបត្តិ សកម្មភាពក្លាហាន',
   'Previous month': 'ខែមុន',
   'Pride can cost you': 'មោទនភាពអាចធ្វើឱ្យអ្នកខាត',
@@ -2296,17 +1688,12 @@ const Map<String, String> kmStrings = {
   'Profile options': 'ជម្រើសប្រវត្តិរូប',
   'Profiles': 'ប្រវត្តិរូប',
   'Profiles saved on this device': 'ប្រវត្តិរូបដែលបានរក្សាទុកនៅលើឧបករណ៍នេះ',
-  'Profound artistic and philosophical resonance.':
-      'ការឆ្លុះបញ្ចាំងគ្នាជ្រាលជ្រៅខាងសិល្បៈ និងទស្សនវិជ្ជា។',
+  'Profound artistic and philosophical resonance.': 'ការឆ្លុះបញ្ចាំងគ្នាជ្រាលជ្រៅខាងសិល្បៈ និងទស្សនវិជ្ជា។',
   'Progress': 'ការរីកចម្រើន',
-  'Progress, Growth, Positive Change':
-      'ការរីកចម្រើន ការលូតលាស់ ការផ្លាស់ប្តូរវិជ្ជមាន',
-  'Progressive champions of human freedom.':
-      'អ្នកការពារសេរីភាពមនុស្សដែលគិតទៅមុខ។',
-  'Prone to lack of organization or difficulty following through with long-term plans.':
-      'ងាយខ្វះការរៀបចំ ឬពិបាកអនុវត្តផែនការរយៈពេលវែងដល់ទីបញ្ចប់។',
-  'Prone to mental fatigue, forgetfulness, or creative burnout.':
-      'ងាយអស់កម្លាំងផ្លូវចិត្ត ភ្លេចភ្លាំង ឬអស់កម្លាំងច្នៃប្រឌិត។',
+  'Progress, Growth, Positive Change': 'ការរីកចម្រើន ការលូតលាស់ ការផ្លាស់ប្តូរវិជ្ជមាន',
+  'Progressive champions of human freedom.': 'អ្នកការពារសេរីភាពមនុស្សដែលគិតទៅមុខ។',
+  'Prone to lack of organization or difficulty following through with long-term plans.': 'ងាយខ្វះការរៀបចំ ឬពិបាកអនុវត្តផែនការរយៈពេលវែងដល់ទីបញ្ចប់។',
+  'Prone to mental fatigue, forgetfulness, or creative burnout.': 'ងាយអស់កម្លាំងផ្លូវចិត្ត ភ្លេចភ្លាំង ឬអស់កម្លាំងច្នៃប្រឌិត។',
   'Prosperity Star': 'ផ្កាយរុងរឿង',
   'Prosperous': 'រុងរឿង',
   'Protect your own energy': 'ការពារថាមពលផ្ទាល់ខ្លួនរបស់អ្នក',
@@ -2319,153 +1706,108 @@ const Map<String, String> kmStrings = {
   'Public Relations Specialist': 'អ្នកជំនាញទំនាក់ទំនងសាធារណៈ',
   'Public Speaker': 'វាគ្មិន',
   'Public holiday': 'ថ្ងៃឈប់សម្រាកសាធារណៈ',
-  'Pull towards excess in food, drink, spending or thrills':
-      'ទំនោរទៅរកការលើសលប់ក្នុងអាហារ ភេសជ្ជៈ ការចំណាយ ឬភាពរំភើប',
-  'Pulling back is wise now. Retreat with dignity, conserve your strength and keep your distance from pettiness.':
-      'ការដកថយគឺឈ្លាសវៃនៅពេលនេះ។ ដកថយដោយថ្លៃថ្នូរ សន្សំកម្លាំង និងនៅឱ្យឆ្ងាយពីរឿងតូចតាច។',
-  'Pure creative force is with you. Act with persistence and integrity, and what you begin now can grow into something lasting.':
-      'កម្លាំងបង្កើតដ៏បរិសុទ្ធនៅជាមួយអ្នក។ ធ្វើសកម្មភាពដោយតស៊ូ និងសុចរិតភាព ហើយអ្វីដែលអ្នកចាប់ផ្តើមឥឡូវ អាចរីកចម្រើនទៅជាអ្វីដែលស្ថិតស្ថេរ។',
-  'Pursue business openings and new clients, but keep a savings plan.':
-      'ស្វែងរកឱកាសអាជីវកម្ម និងអតិថិជនថ្មី ប៉ុន្តែរក្សាផែនការសន្សំ។',
+  'Pull towards excess in food, drink, spending or thrills': 'ទំនោរទៅរកការលើសលប់ក្នុងអាហារ ភេសជ្ជៈ ការចំណាយ ឬភាពរំភើប',
+  'Pulling back is wise now. Retreat with dignity, conserve your strength and keep your distance from pettiness.': 'ការដកថយគឺឈ្លាសវៃនៅពេលនេះ។ ដកថយដោយថ្លៃថ្នូរ សន្សំកម្លាំង និងនៅឱ្យឆ្ងាយពីរឿងតូចតាច។',
+  'Pure creative force is with you. Act with persistence and integrity, and what you begin now can grow into something lasting.': 'កម្លាំងបង្កើតដ៏បរិសុទ្ធនៅជាមួយអ្នក។ ធ្វើសកម្មភាពដោយតស៊ូ និងសុចរិតភាព ហើយអ្វីដែលអ្នកចាប់ផ្តើមឥឡូវ អាចរីកចម្រើនទៅជាអ្វីដែលស្ថិតស្ថេរ។',
+  'Pursue business openings and new clients, but keep a savings plan.': 'ស្វែងរកឱកាសអាជីវកម្ម និងអតិថិជនថ្មី ប៉ុន្តែរក្សាផែនការសន្សំ។',
   'Pushing Upward': 'ការរុញឡើងលើ',
-  'Pythagorean numerology from your full birth name and birth date: Life Path, Destiny, Soul Urge, Personality and your personal cycles.':
-      'លេខវិទ្យាពីតាហ្គ័រពីឈ្មោះពេញពេលកំណើត និងថ្ងៃកំណើតរបស់អ្នក៖ ផ្លូវជីវិត វាសនា បំណងព្រលឹង បុគ្គលិកលក្ខណៈ និងវដ្តផ្ទាល់ខ្លួនរបស់អ្នក។',
-  'Queen Mother\'s Birthday':
-      'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី',
+  'Pythagorean numerology from your full birth name and birth date: Life Path, Destiny, Soul Urge, Personality and your personal cycles.': 'លេខវិទ្យាពីតាហ្គ័រពីឈ្មោះពេញពេលកំណើត និងថ្ងៃកំណើតរបស់អ្នក៖ ផ្លូវជីវិត វាសនា បំណងព្រលឹង បុគ្គលិកលក្ខណៈ និងវដ្តផ្ទាល់ខ្លួនរបស់អ្នក។',
+  'Queen Mother\'s Birthday': 'ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី',
   'Quick mind that learns anything fast': 'គំនិតរហ័ស រៀនអ្វីក៏ឆាប់ចេះ',
-  'Quieter and more reflective. You need space and honest, deep conversation; patient partners are a gift.':
-      'ស្ងប់ស្ងាត់ និងពិចារណាច្រើនជាង។ អ្នកត្រូវការចន្លោះផ្ទាល់ខ្លួន និងការសន្ទនាស្មោះត្រង់ជ្រាលជ្រៅ ដៃគូដែលអត់ធ្មត់គឺជាអំណោយ។',
+  'Quieter and more reflective. You need space and honest, deep conversation; patient partners are a gift.': 'ស្ងប់ស្ងាត់ និងពិចារណាច្រើនជាង។ អ្នកត្រូវការចន្លោះផ្ទាល់ខ្លួន និងការសន្ទនាស្មោះត្រង់ជ្រាលជ្រៅ ដៃគូដែលអត់ធ្មត់គឺជាអំណោយ។',
   'REMAINING NUMBERS': 'លេខដែលនៅសល់',
   'Rabbit': 'ថោះ',
-  'Radiates serene, healing warmth and unconditional acceptance. Your aura offers immediate solace to distressed souls.':
-      'បញ្ចេញភាពកក់ក្តៅស្ងប់ស្ងាត់ដែលព្យាបាល និងការទទួលយកគ្មានលក្ខខណ្ឌ។ រស្មីរបស់អ្នកផ្តល់ការលួងលោមភ្លាមៗដល់ព្រលឹងដែលពិបាកចិត្ត។',
+  'Radiates serene, healing warmth and unconditional acceptance. Your aura offers immediate solace to distressed souls.': 'បញ្ចេញភាពកក់ក្តៅស្ងប់ស្ងាត់ដែលព្យាបាល និងការទទួលយកគ្មានលក្ខខណ្ឌ។ រស្មីរបស់អ្នកផ្តល់ការលួងលោមភ្លាមៗដល់ព្រលឹងដែលពិបាកចិត្ត។',
   'Rat': 'ជូត',
-  'Read one serious book on a subject that fascinates you':
-      'អានសៀវភៅធ្ងន់ធ្ងរមួយលើប្រធានបទដែលអ្នកចាប់អារម្មណ៍',
+  'Read one serious book on a subject that fascinates you': 'អានសៀវភៅធ្ងន់ធ្ងរមួយលើប្រធានបទដែលអ្នកចាប់អារម្មណ៍',
   'Read, learn or research': 'អាន រៀន ឬស្រាវជ្រាវ',
   'Reading history cleared': 'បានសម្អាតប្រវត្តិការទស្សន៍ទាយ',
   'Readings': 'ទស្សន៍ទាយ',
-  'Readings you open will appear here.':
-      'ការទស្សន៍ទាយដែលអ្នកបើកនឹងបង្ហាញនៅទីនេះ។',
+  'Readings you open will appear here.': 'ការទស្សន៍ទាយដែលអ្នកបើកនឹងបង្ហាញនៅទីនេះ។',
   'Real Estate Mogul': 'សេដ្ឋីអចលនទ្រព្យ',
   'Rebelling just to be different': 'បះបោរគ្រាន់តែចង់ខុសពីគេ',
-  'Rebuilding after loss with wisdom':
-      'ការកសាងឡើងវិញក្រោយការបាត់បង់ដោយប្រាជ្ញា',
+  'Rebuilding after loss with wisdom': 'ការកសាងឡើងវិញក្រោយការបាត់បង់ដោយប្រាជ្ញា',
   'Reconnect with someone': 'ភ្ជាប់ទំនាក់ទំនងឡើងវិញជាមួយនរណាម្នាក់',
   'Red': 'ក្រហម',
   'Red, orange, purple': 'ក្រហម, ទឹកក្រូច, ស្វាយ',
   'Reflect': 'ឆ្លុះបញ្ចាំង',
   'Reflect in Journal': 'សរសេរក្នុងកំណត់ហេតុ',
   'Reflection & Insight': 'ការឆ្លុះបញ្ចាំង និងការយល់ដឹង',
-  'Reflection saved to your Journal':
-      'ការឆ្លុះបញ្ចាំងត្រូវបានរក្សាទុកក្នុងកំណត់ហេតុ',
-  'Reflection. Study, rest and look inward.':
-      'ការឆ្លុះបញ្ចាំង។ សិក្សា សម្រាក និងមើលទៅខាងក្នុង។',
+  'Reflection saved to your Journal': 'ការឆ្លុះបញ្ចាំងត្រូវបានរក្សាទុកក្នុងកំណត់ហេតុ',
+  'Reflection. Study, rest and look inward.': 'ការឆ្លុះបញ្ចាំង។ សិក្សា សម្រាក និងមើលទៅខាងក្នុង។',
   'Registration number': 'លេខចុះបញ្ជី',
-  'Relationships are tested. Some deepen through compassion; others may end. Let go with grace.':
-      'ទំនាក់ទំនងត្រូវបានសាកល្បង។ ខ្លះកាន់តែជ្រាលជ្រៅតាមរយៈក្តីមេត្តា ខ្លះទៀតអាចបញ្ចប់។ លែងលះដោយភាពថ្លៃថ្នូរ។',
-  'Relationships feel sweet, finances flow and you feel attractive.':
-      'ទំនាក់ទំនងផ្អែមល្ហែម ហិរញ្ញវត្ថុហូរចូល ហើយអ្នកមានអារម្មណ៍ថាខ្លួនមានទាក់ទាញ។',
+  'Relationships are tested. Some deepen through compassion; others may end. Let go with grace.': 'ទំនាក់ទំនងត្រូវបានសាកល្បង។ ខ្លះកាន់តែជ្រាលជ្រៅតាមរយៈក្តីមេត្តា ខ្លះទៀតអាចបញ្ចប់។ លែងលះដោយភាពថ្លៃថ្នូរ។',
+  'Relationships feel sweet, finances flow and you feel attractive.': 'ទំនាក់ទំនងផ្អែមល្ហែម ហិរញ្ញវត្ថុហូរចូល ហើយអ្នកមានអារម្មណ៍ថាខ្លួនមានទាក់ទាញ។',
   'Relationships of Your Element': 'ទំនាក់ទំនងនៃធាតុរបស់អ្នក',
-  'Relationships that ask you to show up consistently':
-      'ទំនាក់ទំនងដែលទាមទារឱ្យអ្នកនៅជាប់លាប់',
-  'Release intense emotions through exercise, therapy or creative work. Detox habits and good sleep restore you.':
-      'បញ្ចេញអារម្មណ៍ខ្លាំងៗតាមរយៈការហាត់ប្រាណ ការព្យាបាលផ្លូវចិត្ត ឬការងារច្នៃប្រឌិត។ ទម្លាប់បន្សាបជាតិពុល និងការគេងល្អ ជួយស្តារកម្លាំងអ្នកឡើងវិញ។',
+  'Relationships that ask you to show up consistently': 'ទំនាក់ទំនងដែលទាមទារឱ្យអ្នកនៅជាប់លាប់',
+  'Release intense emotions through exercise, therapy or creative work. Detox habits and good sleep restore you.': 'បញ្ចេញអារម្មណ៍ខ្លាំងៗតាមរយៈការហាត់ប្រាណ ការព្យាបាលផ្លូវចិត្ត ឬការងារច្នៃប្រឌិត។ ទម្លាប់បន្សាបជាតិពុល និងការគេងល្អ ជួយស្តារកម្លាំងអ្នកឡើងវិញ។',
   'Release makes room': 'ការដោះលែងបង្កើតកន្លែងទំនេរ',
-  'Release tension through rest, stretching or a good cry.':
-      'បំបាត់ភាពតានតឹងតាមរយៈការសម្រាក ការលាតសន្ធឹង ឬការយំឱ្យធូរចិត្ត។',
+  'Release tension through rest, stretching or a good cry.': 'បំបាត់ភាពតានតឹងតាមរយៈការសម្រាក ការលាតសន្ធឹង ឬការយំឱ្យធូរចិត្ត។',
   'Release, Relief, Forgiveness': 'ការដោះលែង ការធូរស្រាល ការអភ័យទោស',
   'Reliability': 'ភាពជឿទុកចិត្តបាន',
-  'Reliable and loyal; you keep your word':
-      'គួរឱ្យទុកចិត្ត និងស្មោះស្ម័គ្រ អ្នករក្សាពាក្យសន្យា',
+  'Reliable and loyal; you keep your word': 'គួរឱ្យទុកចិត្ត និងស្មោះស្ម័គ្រ អ្នករក្សាពាក្យសន្យា',
   'Reliable follow-through': 'ការអនុវត្តដល់ទីបញ្ចប់ដែលអាចទុកចិត្តបាន',
   'Reluctance to seek help': 'ការស្ទាក់ស្ទើរក្នុងការសុំជំនួយ',
-  'Relying on others too much, or slow to act.':
-      'ពឹងផ្អែកលើអ្នកដទៃច្រើនពេក ឬយឺតក្នុងការធ្វើសកម្មភាព។',
-  'Remember to step away from work to enjoy intimacy and play.':
-      'ចងចាំចាកចេញពីការងារ ដើម្បីរីករាយនឹងភាពស្និទ្ធស្នាល និងការលេងកម្សាន្ត។',
-  'Remembers King Father Norodom Sihanouk.':
-      'រំលឹកដល់ព្រះករុណាព្រះបាទ នរោត្តម សីហនុ ព្រះបរមរតនកោដ្ឋ។',
+  'Relying on others too much, or slow to act.': 'ពឹងផ្អែកលើអ្នកដទៃច្រើនពេក ឬយឺតក្នុងការធ្វើសកម្មភាព។',
+  'Remember to step away from work to enjoy intimacy and play.': 'ចងចាំចាកចេញពីការងារ ដើម្បីរីករាយនឹងភាពស្និទ្ធស្នាល និងការលេងកម្សាន្ត។',
+  'Remembers King Father Norodom Sihanouk.': 'រំលឹកដល់ព្រះករុណាព្រះបាទ នរោត្តម សីហនុ ព្រះបរមរតនកោដ្ឋ។',
   'Remove from saved': 'ដកចេញពីការរក្សាទុក',
   'Removed from saved': 'បានដកចេញពីការរក្សាទុក',
   'Ren': 'រ៉េន',
   'Renewal, Turning Point, Recovery': 'ការកែលម្អឡើងវិញ ចំណុចបត់ ការស្តារឡើងវិញ',
   'Repair, Renewal, Responsibility': 'ការជួសជុល ការកែលម្អ ការទទួលខុសត្រូវ',
   'Repairs hold well': 'ការជួសជុលនៅបានយូរ',
-  'Requires conscious compromises on stability versus spontaneous freedom.':
-      'ត្រូវការការសម្របសម្រួលដោយដឹងខ្លួន រវាងស្ថិរភាព និងសេរីភាពភ្លាមៗ។',
-  'Requires hard proof for everything, prone to cynicism or mistrust.':
-      'ត្រូវការភស្តុតាងច្បាស់សម្រាប់គ្រប់យ៉ាង ងាយមានទស្សនៈអវិជ្ជមាន ឬមិនទុកចិត្ត។',
-  'Requires learning healthy boundaries, emotional moderation, and avoiding reckless sensory escapism or erratic changes.':
-      'តម្រូវឱ្យរៀនកំណត់ព្រំដែនល្អ ភាពល្មមល្មើយផ្លូវអារម្មណ៍ និងជៀសវាងការគេចខ្លួនតាមរយៈការសប្បាយហួសហេតុ ឬការផ្លាស់ប្តូរមិនទៀងទាត់។',
-  'Research, analyse and think things through before acting.':
-      'ស្រាវជ្រាវ វិភាគ ហើយគិតឱ្យបានល្អិតល្អន់មុននឹងធ្វើ។',
-  'Research, niche expertise, and premium consulting sold on depth rather than volume.':
-      'ការស្រាវជ្រាវ ជំនាញឯកទេស និងការប្រឹក្សាកម្រិតខ្ពស់ ដែលលក់ដោយភាពជ្រាលជ្រៅ ជាជាងបរិមាណ។',
-  'Research, psychology, medicine, investigation, finance and crisis work suit your depth. You excel where others fear to look.':
-      'ការស្រាវជ្រាវ ចិត្តវិទ្យា វេជ្ជសាស្ត្រ ការស៊ើបអង្កេត ហិរញ្ញវត្ថុ និងការងារដោះស្រាយវិបត្តិ សមនឹងភាពស៊ីជម្រៅរបស់អ្នក។ អ្នកពូកែនៅកន្លែងដែលអ្នកដទៃខ្លាចមើល។',
+  'Requires conscious compromises on stability versus spontaneous freedom.': 'ត្រូវការការសម្របសម្រួលដោយដឹងខ្លួន រវាងស្ថិរភាព និងសេរីភាពភ្លាមៗ។',
+  'Requires hard proof for everything, prone to cynicism or mistrust.': 'ត្រូវការភស្តុតាងច្បាស់សម្រាប់គ្រប់យ៉ាង ងាយមានទស្សនៈអវិជ្ជមាន ឬមិនទុកចិត្ត។',
+  'Requires learning healthy boundaries, emotional moderation, and avoiding reckless sensory escapism or erratic changes.': 'តម្រូវឱ្យរៀនកំណត់ព្រំដែនល្អ ភាពល្មមល្មើយផ្លូវអារម្មណ៍ និងជៀសវាងការគេចខ្លួនតាមរយៈការសប្បាយហួសហេតុ ឬការផ្លាស់ប្តូរមិនទៀងទាត់។',
+  'Research, analyse and think things through before acting.': 'ស្រាវជ្រាវ វិភាគ ហើយគិតឱ្យបានល្អិតល្អន់មុននឹងធ្វើ។',
+  'Research, niche expertise, and premium consulting sold on depth rather than volume.': 'ការស្រាវជ្រាវ ជំនាញឯកទេស និងការប្រឹក្សាកម្រិតខ្ពស់ ដែលលក់ដោយភាពជ្រាលជ្រៅ ជាជាងបរិមាណ។',
+  'Research, psychology, medicine, investigation, finance and crisis work suit your depth. You excel where others fear to look.': 'ការស្រាវជ្រាវ ចិត្តវិទ្យា វេជ្ជសាស្ត្រ ការស៊ើបអង្កេត ហិរញ្ញវត្ថុ និងការងារដោះស្រាយវិបត្តិ សមនឹងភាពស៊ីជម្រៅរបស់អ្នក។ អ្នកពូកែនៅកន្លែងដែលអ្នកដទៃខ្លាចមើល។',
   'Resilience under high pressure': 'ភាពធន់ក្រោមសម្ពាធខ្ពស់',
   'Resilient': 'ធន់',
   'Resilient ties': 'ចំណងរឹងមាំ',
-  'Resisting change even when it is needed':
-      'ទប់ទល់នឹងការផ្លាស់ប្តូរ ទោះបីជាវាចាំបាច់ក៏ដោយ',
+  'Resisting change even when it is needed': 'ទប់ទល់នឹងការផ្លាស់ប្តូរ ទោះបីជាវាចាំបាច់ក៏ដោយ',
   'Resolution, Truth, Determination': 'ដំណោះស្រាយ សច្ចភាព ការប្តេជ្ញាចិត្ត',
-  'Resonates with visionary, consciousness-raising ventures—coaching practices, wellness brands, spiritual publishing, and inspirational media. Your name carries an illuminating frequency that attracts people seeking meaning, so lead with your message rather than hard-sell tactics.':
-      'ស៊ីគ្នាជាមួយអាជីវកម្មដែលមានចក្ខុវិស័យ និងលើកកម្ពស់ស្មារតី ដូចជាការបង្វឹក ម៉ាកសុខុមាលភាព ការបោះពុម្ពខាងវិញ្ញាណ និងប្រព័ន្ធផ្សព្វផ្សាយបំផុសគំនិត។ ឈ្មោះរបស់អ្នកមានរំញ័របំភ្លឺ ដែលទាក់ទាញមនុស្សស្វែងរកអត្ថន័យ ដូច្នេះចូរដឹកនាំដោយសាររបស់អ្នក ជាជាងវិធីលក់បង្ខំ។',
+  'Resonates with visionary, consciousness-raising ventures—coaching practices, wellness brands, spiritual publishing, and inspirational media. Your name carries an illuminating frequency that attracts people seeking meaning, so lead with your message rather than hard-sell tactics.': 'ស៊ីគ្នាជាមួយអាជីវកម្មដែលមានចក្ខុវិស័យ និងលើកកម្ពស់ស្មារតី ដូចជាការបង្វឹក ម៉ាកសុខុមាលភាព ការបោះពុម្ពខាងវិញ្ញាណ និងប្រព័ន្ធផ្សព្វផ្សាយបំផុសគំនិត។ ឈ្មោះរបស់អ្នកមានរំញ័របំភ្លឺ ដែលទាក់ទាញមនុស្សស្វែងរកអត្ថន័យ ដូច្នេះចូរដឹកនាំដោយសាររបស់អ្នក ជាជាងវិធីលក់បង្ខំ។',
   'Resource': 'ធនធាន',
   'Resourcefulness': 'ភាពប៉ិនប្រសប់រកដំណោះស្រាយ',
-  'Resources feel drained. Keep your spirit and trust yourself even when words are not believed.':
-      'ធនធានហាក់ដូចជាអស់។ រក្សាស្មារតី និងទុកចិត្តខ្លួនឯង ទោះបីពាក្យសម្តីមិនត្រូវបានគេជឿក៏ដោយ។',
-  'Respect each other’s need for solitary focus and different speeds.':
-      'គោរពតម្រូវការផ្តោតអារម្មណ៍តែម្នាក់ឯង និងល្បឿនខុសគ្នារបស់គ្នា។',
+  'Resources feel drained. Keep your spirit and trust yourself even when words are not believed.': 'ធនធានហាក់ដូចជាអស់។ រក្សាស្មារតី និងទុកចិត្តខ្លួនឯង ទោះបីពាក្យសម្តីមិនត្រូវបានគេជឿក៏ដោយ។',
+  'Respect each other’s need for solitary focus and different speeds.': 'គោរពតម្រូវការផ្តោតអារម្មណ៍តែម្នាក់ឯង និងល្បឿនខុសគ្នារបស់គ្នា។',
   'Respect for each other\'s space': 'ការគោរពលំហផ្ទាល់ខ្លួនរបស់គ្នា',
-  'Responsibilities increase. Service and teamwork bring rewards.':
-      'ការទទួលខុសត្រូវកើនឡើង។ ការបម្រើ និងការងារជាក្រុមនាំមកនូវផលល្អ។',
+  'Responsibilities increase. Service and teamwork bring rewards.': 'ការទទួលខុសត្រូវកើនឡើង។ ការបម្រើ និងការងារជាក្រុមនាំមកនូវផលល្អ។',
   'Responsibility': 'ការទទួលខុសត្រូវ',
   'Responsibility & Love': 'ការទទួលខុសត្រូវ និងក្តីស្រលាញ់',
   'Responsible': 'ទទួលខុសត្រូវ',
-  'Responsible; people trust you with a lot':
-      'ទទួលខុសត្រូវ អ្នកដទៃទុកចិត្តប្រគល់កិច្ចការជាច្រើនឱ្យអ្នក',
-  'Rest and recharge. Meditation and sleep are your best medicine.':
-      'សម្រាក និងបញ្ចូលថាមពល។ សមាធិ និងការគេងគឺជាឱសថល្អបំផុតរបស់អ្នក។',
-  'Rest is medicine this year. Restore your energy with sleep, quiet and spiritual practice.':
-      'ការសម្រាកគឺជាឱសថនៅឆ្នាំនេះ។ ស្តារថាមពលរបស់អ្នកឡើងវិញដោយការគេង ភាពស្ងប់ស្ងាត់ និងការអនុវត្តផ្លូវចិត្ត។',
+  'Responsible; people trust you with a lot': 'ទទួលខុសត្រូវ អ្នកដទៃទុកចិត្តប្រគល់កិច្ចការជាច្រើនឱ្យអ្នក',
+  'Rest and recharge. Meditation and sleep are your best medicine.': 'សម្រាក និងបញ្ចូលថាមពល។ សមាធិ និងការគេងគឺជាឱសថល្អបំផុតរបស់អ្នក។',
+  'Rest is medicine this year. Restore your energy with sleep, quiet and spiritual practice.': 'ការសម្រាកគឺជាឱសថនៅឆ្នាំនេះ។ ស្តារថាមពលរបស់អ្នកឡើងវិញដោយការគេង ភាពស្ងប់ស្ងាត់ និងការអនុវត្តផ្លូវចិត្ត។',
   'Resting': 'កំពុងសម្រាក',
   'Restless, impulsive decisions': 'ការសម្រេចចិត្តដោយអន្ទះសារ និងឆាប់រហ័សពេក',
   'Restlessness': 'ភាពមិនចេះនៅស្ងៀម',
   'Restlessness and difficulty focusing': 'មិនស្ងប់ និងពិបាកផ្តោតអារម្មណ៍',
   'Restlessness and fear of being tied down': 'មិនស្ងប់ និងខ្លាចត្រូវគេចងជាប់',
-  'Restlessness can wear on the nerves. Keep active, stay grounded and avoid overindulgence.':
-      'ភាពមិនស្ងប់អាចធ្វើឱ្យប្រសាទនឿយហត់។ រក្សាសកម្មភាព រក្សាភាពនឹងនរ ហើយជៀសវាងការហួសហេតុ។',
-  'Restlessness that makes commitment hard':
-      'ភាពអន្ទះសាដែលធ្វើឱ្យការប្តេជ្ញាចិត្តពិបាក',
+  'Restlessness can wear on the nerves. Keep active, stay grounded and avoid overindulgence.': 'ភាពមិនស្ងប់អាចធ្វើឱ្យប្រសាទនឿយហត់។ រក្សាសកម្មភាព រក្សាភាពនឹងនរ ហើយជៀសវាងការហួសហេតុ។',
+  'Restlessness that makes commitment hard': 'ភាពអន្ទះសាដែលធ្វើឱ្យការប្តេជ្ញាចិត្តពិបាក',
   'Restores your spirit': 'ស្តារស្មារតីរបស់អ្នកឡើងវិញ',
   'Restraint, Accumulation, Strength': 'ការទប់ខ្លួន ការប្រមូលផ្តុំ កម្លាំង',
-  'Restraint, Gentle Influence, Detail':
-      'ការទប់ខ្លួន ឥទ្ធិពលទន់ភ្លន់ ព័ត៌មានលម្អិត',
+  'Restraint, Gentle Influence, Detail': 'ការទប់ខ្លួន ឥទ្ធិពលទន់ភ្លន់ ព័ត៌មានលម្អិត',
   'Retreat': 'ការដកថយ',
-  'Retreating into your shell when upset':
-      'ដកខ្លួនចូលក្នុងសំបក នៅពេលមិនសប្បាយចិត្ត',
+  'Retreating into your shell when upset': 'ដកខ្លួនចូលក្នុងសំបក នៅពេលមិនសប្បាយចិត្ត',
   'Retrograde: {}': 'ដើរថយក្រោយ៖ {}',
   'Return': 'ការវិលត្រឡប់',
   'Review your budget and paperwork': 'ពិនិត្យថវិកា និងឯកសាររបស់អ្នក',
   'Review your finances': 'ពិនិត្យហិរញ្ញវត្ថុរបស់អ្នក',
   'Revolution': 'បដិវត្តន៍',
   'Rewarding with effort': 'ទទួលផលល្អពេលខិតខំ',
-  'Rich imagination and artistic gifts':
-      'ការស្រមើស្រមៃដ៏សម្បូរបែប និងទេពកោសល្យសិល្បៈ',
-  'Rich, captivating conversations that never grow boring.':
-      'ការសន្ទនាសម្បូរបែប ទាក់ទាញ ដែលមិនចេះធុញ។',
-  'Rigid barriers are dissolving. Let go of selfishness and reunite around something greater.':
-      'របាំងរឹងកំពុងរលាយ។ ដោះលែងអាត្មានិយម ហើយរួបរួមគ្នាវិញជុំវិញអ្វីដែលធំជាង។',
+  'Rich imagination and artistic gifts': 'ការស្រមើស្រមៃដ៏សម្បូរបែប និងទេពកោសល្យសិល្បៈ',
+  'Rich, captivating conversations that never grow boring.': 'ការសន្ទនាសម្បូរបែប ទាក់ទាញ ដែលមិនចេះធុញ។',
+  'Rigid barriers are dissolving. Let go of selfishness and reunite around something greater.': 'របាំងរឹងកំពុងរលាយ។ ដោះលែងអាត្មានិយម ហើយរួបរួមគ្នាវិញជុំវិញអ្វីដែលធំជាង។',
   'Rigidity': 'ភាពរឹងរូស',
-  'Rigidity and resisting needed change':
-      'ភាពរឹងរូស និងការទប់ទល់នឹងការផ្លាស់ប្តូរដែលចាំបាច់',
+  'Rigidity and resisting needed change': 'ភាពរឹងរូស និងការទប់ទល់នឹងការផ្លាស់ប្តូរដែលចាំបាច់',
   'Rising': 'លគ្ន',
   'Risky shortcuts': 'ផ្លូវកាត់ដែលប្រថុយ',
   'Rob Wealth': 'ចោរទ្រព្យ',
-  'Rock-solid foundation of security and devotion.':
-      'មូលដ្ឋានរឹងមាំនៃសុវត្ថិភាព និងការលះបង់។',
+  'Rock-solid foundation of security and devotion.': 'មូលដ្ឋានរឹងមាំនៃសុវត្ថិភាព និងការលះបង់។',
   'Roles, Propriety, Long View': 'តួនាទី សុជីវធម៌ ទស្សនៈវែងឆ្ងាយ',
   'Romantic': 'ស្នេហា',
   'Room to grow together': 'ឱកាសរីកចម្រើនជាមួយគ្នា',
@@ -2474,41 +1816,34 @@ const Map<String, String> kmStrings = {
   'Royal Ploughing Ceremony': 'ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល',
   'Ruby / Garnet': 'ត្បូងទទឹម / ហ្គាណេត',
   'Ruled by {}': 'គ្រប់គ្រងដោយ{}',
-  'Run a reading for anyone: family, friends, a business.':
-      'ធ្វើការទស្សន៍ទាយសម្រាប់នរណាក៏បាន៖ គ្រួសារ មិត្តភក្តិ ឬអាជីវកម្ម។',
+  'Ruling Place': 'ទីតាំងគ្រប់គ្រង',
+  'Run a reading for anyone: family, friends, a business.': 'ធ្វើការទស្សន៍ទាយសម្រាប់នរណាក៏បាន៖ គ្រួសារ មិត្តភក្តិ ឬអាជីវកម្ម។',
   'Rushing decisions': 'ការប្រញាប់សម្រេចចិត្ត',
   'SOUL URGE': 'បំណងព្រលឹង',
   'Sacred Days & Holidays': 'ថ្ងៃសីល និងថ្ងៃបុណ្យ',
   'Sacred day': 'ថ្ងៃសីល',
   'Sacred day · {}': 'ថ្ងៃសីល · {}',
-  'Sacred temple of quiet wisdom and intellectual intimacy.':
-      'ប្រាសាទដ៏ពិសិដ្ឋនៃប្រាជ្ញាស្ងប់ស្ងាត់ និងភាពស្និទ្ធស្នាលខាងបញ្ញា។',
+  'Sacred temple of quiet wisdom and intellectual intimacy.': 'ប្រាសាទដ៏ពិសិដ្ឋនៃប្រាជ្ញាស្ងប់ស្ងាត់ និងភាពស្និទ្ធស្នាលខាងបញ្ញា។',
   'Sadness or loneliness taking over': 'ភាពសោកសៅ ឬភាពឯកោគ្របដណ្តប់',
   'Sagittarius': 'ធ្នូ',
-  'Salute the moon at midnight and eat ak ambok, pounded flattened rice.':
-      'សំពះព្រះខែនៅពាក់កណ្តាលអធ្រាត្រ និងញ៉ាំអំបុក។',
+  'Salute the moon at midnight and eat ak ambok, pounded flattened rice.': 'សំពះព្រះខែនៅពាក់កណ្តាលអធ្រាត្រ និងញ៉ាំអំបុក។',
   'Samrithisak': 'សំរឹទ្ធិស័ក',
   'Santiago, Caracas': 'សាន់ទីអាហ្គោ, ការ៉ាកាស',
   'Sapphire / Obsidian': 'ត្បូងកណ្តៀង / ត្បូងអូប៊ីស៊ីដៀន',
   'Saptasak': 'សប្តស័ក',
   'Saturn': 'ភពសៅរ៍',
-  'Saturn shows where life asks for discipline and patience. Its lessons are hard, but they build lasting strength and mastery.':
-      'ភពសៅរ៍បង្ហាញពីកន្លែងដែលជីវិតទាមទារវិន័យ និងការអត់ធ្មត់។ មេរៀនរបស់វាលំបាក ប៉ុន្តែកសាងកម្លាំង និងភាពស្ទាត់ជំនាញដែលស្ថិតស្ថេរ។',
+  'Saturn shows where life asks for discipline and patience. Its lessons are hard, but they build lasting strength and mastery.': 'ភពសៅរ៍បង្ហាញពីកន្លែងដែលជីវិតទាមទារវិន័យ និងការអត់ធ្មត់។ មេរៀនរបស់វាលំបាក ប៉ុន្តែកសាងកម្លាំង និងភាពស្ទាត់ជំនាញដែលស្ថិតស្ថេរ។',
   'Save': 'រក្សាទុក',
   'Save changes': 'រក្សាទុកការកែប្រែ',
   'Save reading': 'រក្សាទុកការទស្សន៍ទាយ',
   'Saved': 'បានរក្សាទុក',
-  'Saved profiles whose chart holds your Nobleman sign:':
-      'ប្រវត្តិរូបដែលមានសញ្ញាអ្នកជួយជ្រោមជ្រែងរបស់អ្នកក្នុងតារាងរបស់ពួកគេ៖',
+  'Saved profiles whose chart holds your Nobleman sign:': 'ប្រវត្តិរូបដែលមានសញ្ញាអ្នកជួយជ្រោមជ្រែងរបស់អ្នកក្នុងតារាងរបស់ពួកគេ៖',
   'Saved readings are kept': 'ការទស្សន៍ទាយដែលបានរក្សាទុក នៅតែមាន',
   'Saved to your readings': 'បានរក្សាទុកក្នុងការទស្សន៍ទាយរបស់អ្នក',
   'Saving…': 'កំពុងរក្សាទុក…',
-  'Say yes to an invitation you would normally decline':
-      'យល់ព្រមការអញ្ជើញដែលអ្នកធម្មតាបដិសេធ',
-  'Say yes to the chances this link brings; they reward initiative.':
-      'ចូរទទួលយកឱកាសដែលទំនាក់ទំនងនេះនាំមក វាផ្តល់រង្វាន់ដល់អ្នកដែលហ៊ានផ្តួចផ្តើម។',
-  'Say yes to travel and relocation. Expect a busier, more mobile pace.':
-      'យល់ព្រមលើការធ្វើដំណើរ និងការផ្លាស់ទីលំនៅ។ រំពឹងល្បឿនរវល់ និងចល័តជាងមុន។',
+  'Say yes to an invitation you would normally decline': 'យល់ព្រមការអញ្ជើញដែលអ្នកធម្មតាបដិសេធ',
+  'Say yes to the chances this link brings; they reward initiative.': 'ចូរទទួលយកឱកាសដែលទំនាក់ទំនងនេះនាំមក វាផ្តល់រង្វាន់ដល់អ្នកដែលហ៊ានផ្តួចផ្តើម។',
+  'Say yes to travel and relocation. Expect a busier, more mobile pace.': 'យល់ព្រមលើការធ្វើដំណើរ និងការផ្លាស់ទីលំនៅ។ រំពឹងល្បឿនរវល់ និងចល័តជាងមុន។',
   'Saying what people want to hear': 'និយាយតែអ្វីដែលអ្នកដទៃចង់ឮ',
   'Scattered focus': 'ការផ្តោតអារម្មណ៍រាយប៉ាយ',
   'Scattering your energy across too many things': 'បែងចែកថាមពលទៅលើរឿងច្រើនពេក',
@@ -2520,10 +1855,8 @@ const Map<String, String> kmStrings = {
   'Secrecy that keeps people out': 'ការលាក់លៀម ដែលធ្វើឱ្យអ្នកដទៃមិនអាចចូលជិត',
   'Secretiveness': 'ការលាក់លៀម',
   'Security and direction': 'សុវត្ថិភាព និងទិសដៅ',
-  'Seeing the world through other people\'s eyes':
-      'ការមើលពិភពលោកតាមរយៈភ្នែករបស់អ្នកដទៃ',
-  'Seeing yourself as worthy of abundance':
-      'ការមើលឃើញខ្លួនឯងថាសក្តិសមនឹងភាពបរិបូរណ៍',
+  'Seeing the world through other people\'s eyes': 'ការមើលពិភពលោកតាមរយៈភ្នែករបស់អ្នកដទៃ',
+  'Seeing yourself as worthy of abundance': 'ការមើលឃើញខ្លួនឯងថាសក្តិសមនឹងភាពបរិបូរណ៍',
   'Select date': 'ជ្រើសរើសកាលបរិច្ឆេទ',
   'Self-Expression': 'ការបញ្ចេញខ្លួនឯង',
   'Self-Expression & Joy': 'ការបញ្ចេញខ្លួន និងសេចក្តីរីករាយ',
@@ -2533,87 +1866,63 @@ const Map<String, String> kmStrings = {
   'Self-neglect': 'ការមិនខ្វល់ពីខ្លួនឯង',
   'Selfless Devotion': 'ការលះបង់ដោយមិនគិតពីខ្លួនឯង',
   'Selfless wisdom': 'ប្រាជ្ញាមិនគិតពីខ្លួនឯង',
-  'Sensitive peace-seeker meets restless thrill-seeker.':
-      'អ្នកស្វែងរកសន្តិភាពដែលរសើប ជួបអ្នកស្វែងរកភាពរំភើបដែលមិនចេះនៅស្ងៀម។',
+  'Sensitive peace-seeker meets restless thrill-seeker.': 'អ្នកស្វែងរកសន្តិភាពដែលរសើប ជួបអ្នកស្វែងរកភាពរំភើបដែលមិនចេះនៅស្ងៀម។',
   'Sensual': 'រសើបនឹងញាណ',
   'Sep 23 – Oct 22': '២៣ កញ្ញា – ២២ តុលា',
   'Service and loyalty': 'ការបម្រើ និងភាពស្មោះត្រង់',
-  'Service, teaching, care and design work thrive. Money comes steadily through responsibility; budget for home and family costs.':
-      'ការងារសេវាកម្ម ការបង្រៀន ការថែទាំ និងការរចនារីកចម្រើន។ លុយកាក់ចូលមកជាប្រចាំតាមរយៈការទទួលខុសត្រូវ ត្រូវរៀបចំថវិកាសម្រាប់ចំណាយផ្ទះ និងគ្រួសារ។',
-  'Set clear goals for the next nine years':
-      'កំណត់គោលដៅច្បាស់លាស់សម្រាប់ប្រាំបួនឆ្នាំខាងមុខ',
-  'Set clear personal limits and keep them':
-      'កំណត់ដែនកំណត់ផ្ទាល់ខ្លួនឱ្យច្បាស់ ហើយរក្សាវា',
-  'Set one long-term goal and break it into weekly steps':
-      'កំណត់គោលដៅរយៈពេលវែងមួយ ហើយបំបែកវាជាជំហានប្រចាំសប្តាហ៍',
+  'Service, teaching, care and design work thrive. Money comes steadily through responsibility; budget for home and family costs.': 'ការងារសេវាកម្ម ការបង្រៀន ការថែទាំ និងការរចនារីកចម្រើន។ លុយកាក់ចូលមកជាប្រចាំតាមរយៈការទទួលខុសត្រូវ ត្រូវរៀបចំថវិកាសម្រាប់ចំណាយផ្ទះ និងគ្រួសារ។',
+  'Set clear goals for the next nine years': 'កំណត់គោលដៅច្បាស់លាស់សម្រាប់ប្រាំបួនឆ្នាំខាងមុខ',
+  'Set clear personal limits and keep them': 'កំណត់ដែនកំណត់ផ្ទាល់ខ្លួនឱ្យច្បាស់ ហើយរក្សាវា',
+  'Set one long-term goal and break it into weekly steps': 'កំណត់គោលដៅរយៈពេលវែងមួយ ហើយបំបែកវាជាជំហានប្រចាំសប្តាហ៍',
   'Settings': 'ការកំណត់',
   'Seven Killings': 'ប្រាំពីរឃាត',
   'Sextile': 'សិចស្ទីល',
   'Shaped by': 'គ្រប់គ្រងដោយ',
   'Share': 'ចែករំលែក',
-  'Share a laugh and say what you feel with warmth.':
-      'សើចជាមួយគ្នា ហើយនិយាយពីអារម្មណ៍របស់អ្នកដោយភាពកក់ក្តៅ។',
-  'Share your goals with your partner and make time for each other this month.':
-      'ចែករំលែកគោលដៅជាមួយដៃគូ ហើយចំណាយពេលឱ្យគ្នាទៅវិញទៅមកនៅខែនេះ។',
+  'Share a laugh and say what you feel with warmth.': 'សើចជាមួយគ្នា ហើយនិយាយពីអារម្មណ៍របស់អ្នកដោយភាពកក់ក្តៅ។',
+  'Share your goals with your partner and make time for each other this month.': 'ចែករំលែកគោលដៅជាមួយដៃគូ ហើយចំណាយពេលឱ្យគ្នាទៅវិញទៅមកនៅខែនេះ។',
   'Share your ideas, writing or art': 'ចែករំលែកគំនិត ការសរសេរ ឬសិល្បៈរបស់អ្នក',
   'Share your work': 'ចែករំលែកស្នាដៃរបស់អ្នក',
-  'Shared desire for security, comfortable home, and loyalty.':
-      'បំណងរួមចំពោះសុវត្ថិភាព ផ្ទះស្រួល និងភាពស្មោះត្រង់។',
-  'Shared reverence for family, home, devotion, and compassion.':
-      'ការគោរពរួមគ្នាចំពោះគ្រួសារ ផ្ទះ ការលះបង់ និងក្តីមេត្តា។',
+  'Shared desire for security, comfortable home, and loyalty.': 'បំណងរួមចំពោះសុវត្ថិភាព ផ្ទះស្រួល និងភាពស្មោះត្រង់។',
+  'Shared reverence for family, home, devotion, and compassion.': 'ការគោរពរួមគ្នាចំពោះគ្រួសារ ផ្ទះ ការលះបង់ និងក្តីមេត្តា។',
   'Shared sense of humour': 'ចំណង់កំប្លែងដូចគ្នា',
   'Shared traditions': 'ប្រពៃណីរួមគ្នា',
   'Shared values': 'តម្លៃរួមគ្នា',
   'Shared values and dreams': 'តម្លៃ និងក្តីស្រមៃរួមគ្នា',
-  'Sharing credit and working as part of a team':
-      'ការចែករំលែកកិត្តិយស និងធ្វើការជាក្រុម',
-  'Sharp eye for detail and quality':
-      'ភ្នែកមុតស្រួចចំពោះព័ត៌មានលម្អិត និងគុណភាព',
-  'Sharp intellect, vivid imagination, and superior memory capacity.':
-      'បញ្ញាមុតស្រួច ការស្រមើស្រមៃរស់រវើក និងសមត្ថភាពចងចាំល្អ។',
-  'Sharp, original and persuasive. A strong time for innovation and standing out.':
-      'មុតស្រួច មានគំនិតថ្មី និងចេះបញ្ចុះបញ្ចូល។ ជាពេលល្អសម្រាប់ការច្នៃប្រឌិតថ្មី និងការលេចធ្លោ។',
+  'Sharing credit and working as part of a team': 'ការចែករំលែកកិត្តិយស និងធ្វើការជាក្រុម',
+  'Sharp eye for detail and quality': 'ភ្នែកមុតស្រួចចំពោះព័ត៌មានលម្អិត និងគុណភាព',
+  'Sharp intellect, vivid imagination, and superior memory capacity.': 'បញ្ញាមុតស្រួច ការស្រមើស្រមៃរស់រវើក និងសមត្ថភាពចងចាំល្អ។',
+  'Sharp, original and persuasive. A strong time for innovation and standing out.': 'មុតស្រួច មានគំនិតថ្មី និងចេះបញ្ចុះបញ្ចូល។ ជាពេលល្អសម្រាប់ការច្នៃប្រឌិតថ្មី និងការលេចធ្លោ។',
   'Shock, Awakening, Composure': 'ការភ្ញាក់ផ្អើល ការភ្ញាក់រលឹក ភាពស្ងប់ស្ងាត់',
-  'Shortcuts that weaken what you are building':
-      'ផ្លូវកាត់ដែលធ្វើឱ្យអ្វីដែលអ្នកកំពុងកសាងចុះខ្សោយ',
-  'Show love through practical help and keeping your word.':
-      'បង្ហាញក្តីស្រលាញ់តាមរយៈជំនួយជាក់ស្តែង និងការរក្សាពាក្យសន្យា។',
-  'Show love through reliability and practical help this month.':
-      'បង្ហាញក្តីស្រលាញ់តាមរយៈភាពអាចទុកចិត្តបាន និងជំនួយជាក់ស្តែងនៅខែនេះ។',
+  'Shortcuts that weaken what you are building': 'ផ្លូវកាត់ដែលធ្វើឱ្យអ្វីដែលអ្នកកំពុងកសាងចុះខ្សោយ',
+  'Show love through practical help and keeping your word.': 'បង្ហាញក្តីស្រលាញ់តាមរយៈជំនួយជាក់ស្តែង និងការរក្សាពាក្យសន្យា។',
+  'Show love through reliability and practical help this month.': 'បង្ហាញក្តីស្រលាញ់តាមរយៈភាពអាចទុកចិត្តបាន និងជំនួយជាក់ស្តែងនៅខែនេះ។',
   'Shyness or holding back in groups': 'ភាពខ្មាស់អៀន ឬការទប់ខ្លួនក្នុងក្រុម',
   'Sign important documents': 'ចុះហត្ថលេខាលើឯកសារសំខាន់ៗ',
   'Silver': 'ប្រាក់',
   'Similar work ethic': 'ក្រមសីលធម៌ការងារស្រដៀងគ្នា',
   'Simplicity, Sacrifice, Sincerity': 'ភាពសាមញ្ញ ការលះបង់ ភាពស្មោះត្រង់',
-  'Sincerity reaches even the hardest hearts. Understand others from the inside, without prejudice.':
-      'ភាពស្មោះត្រង់ទៅដល់សូម្បីតែបេះដូងរឹងបំផុត។ យល់ពីអ្នកដទៃពីខាងក្នុង ដោយគ្មានការរើសអើង។',
+  'Sincerity reaches even the hardest hearts. Understand others from the inside, without prejudice.': 'ភាពស្មោះត្រង់ទៅដល់សូម្បីតែបេះដូងរឹងបំផុត។ យល់ពីអ្នកដទៃពីខាងក្នុង ដោយគ្មានការរើសអើង។',
   'Sincerity, Spontaneity, Truth': 'ភាពស្មោះត្រង់ ភាពធម្មជាតិ សច្ចភាព',
   'Sincerity, Trust, Understanding': 'ភាពស្មោះត្រង់ ការទុកចិត្ត ការយល់ដឹង',
-  'Situations that force you to rely on someone':
-      'ស្ថានការណ៍ដែលបង្ខំឱ្យអ្នកពឹងលើនរណាម្នាក់',
-  'Situations that suddenly force you to act alone':
-      'ស្ថានការណ៍ដែលបង្ខំអ្នកឱ្យធ្វើតែម្នាក់ឯងភ្លាមៗ',
+  'Situations that force you to rely on someone': 'ស្ថានការណ៍ដែលបង្ខំឱ្យអ្នកពឹងលើនរណាម្នាក់',
+  'Situations that suddenly force you to act alone': 'ស្ថានការណ៍ដែលបង្ខំអ្នកឱ្យធ្វើតែម្នាក់ឯងភ្លាមៗ',
   'Sky event': 'ព្រឹត្តិការណ៍លើមេឃ',
   'Sky for {}': 'មេឃសម្រាប់ {}',
   'Small Exceeding': 'ការលើសកម្រិតតិចតួច',
   'Small Taming': 'ការទប់តិចតួច',
   'Small number: the Personal Day': 'លេខតូច៖ ថ្ងៃផ្ទាល់ខ្លួន',
-  'Small steps today create big changes tomorrow.':
-      'ជំហានតូចៗថ្ងៃនេះ បង្កើតការផ្លាស់ប្តូរធំនៅថ្ងៃស្អែក។',
-  'Small things succeed now; big ventures do not. Be careful, modest and attentive to detail.':
-      'រឿងតូចៗជោគជ័យនៅពេលនេះ គម្រោងធំៗមិនជោគជ័យទេ។ ប្រុងប្រយ័ត្ន សុភាពរាបសា និងយកចិត្តទុកដាក់លើព័ត៌មានលម្អិត។',
+  'Small steps today create big changes tomorrow.': 'ជំហានតូចៗថ្ងៃនេះ បង្កើតការផ្លាស់ប្តូរធំនៅថ្ងៃស្អែក។',
+  'Small things succeed now; big ventures do not. Be careful, modest and attentive to detail.': 'រឿងតូចៗជោគជ័យនៅពេលនេះ គម្រោងធំៗមិនជោគជ័យទេ។ ប្រុងប្រយ័ត្ន សុភាពរាបសា និងយកចិត្តទុកដាក់លើព័ត៌មានលម្អិត។',
   'Snake': 'ម្សាញ់',
   'Social': 'រួសរាយ',
   'Social Reformer': 'អ្នកកែទម្រង់សង្គម',
-  'Social and flirtatious. Romance can bloom from friendship, and laughter keeps relationships light.':
-      'សង្គម និងចែចង់។ ស្នេហាអាចរីកដុះដាលចេញពីមិត្តភាព ហើយសំណើចធ្វើឱ្យទំនាក់ទំនងស្រាលស្រួល។',
+  'Social and flirtatious. Romance can bloom from friendship, and laughter keeps relationships light.': 'សង្គម និងចែចង់។ ស្នេហាអាចរីកដុះដាលចេញពីមិត្តភាព ហើយសំណើចធ្វើឱ្យទំនាក់ទំនងស្រាលស្រួល។',
   'Socialise': 'ចូលរួមសង្គម',
-  'Socialising and letting others see the real you':
-      'ការចូលរួមសង្គម និងឱ្យអ្នកដទៃឃើញខ្លួនពិតរបស់អ្នក',
+  'Socialising and letting others see the real you': 'ការចូលរួមសង្គម និងឱ្យអ្នកដទៃឃើញខ្លួនពិតរបស់អ្នក',
   'Software Architect': 'ស្ថាបត្យករកម្មវិធី',
   'Solitude': 'ភាពឯកោ',
-  'Something has been neglected. Look at its causes, then put in steady effort to restore it.':
-      'មានអ្វីមួយត្រូវបានគេបោះបង់ចោល។ មើលមូលហេតុរបស់វា បន្ទាប់មកខិតខំជាប់លាប់ដើម្បីស្តារវាឡើងវិញ។',
+  'Something has been neglected. Look at its causes, then put in steady effort to restore it.': 'មានអ្វីមួយត្រូវបានគេបោះបង់ចោល។ មើលមូលហេតុរបស់វា បន្ទាប់មកខិតខំជាប់លាប់ដើម្បីស្តារវាឡើងវិញ។',
   'Soul Plane': 'ប្លង់ព្រលឹង',
   'Soul Urge': 'បំណងព្រលឹង',
   'Soul Urge / Heart’s Desire': 'បំណងព្រលឹង / ប្រាថ្នានៃបេះដូង',
@@ -2621,26 +1930,17 @@ const Map<String, String> kmStrings = {
   'Soul journey & life destiny': 'ដំណើរព្រលឹង និងវាសនាជីវិត',
   'Source, Nourishment, Depth': 'ប្រភព ការចិញ្ចឹម ភាពជ្រាលជ្រៅ',
   'South': 'ខាងត្បូង',
-  'Speak first in a meeting or conversation once a week':
-      'និយាយមុនគេក្នុងកិច្ចប្រជុំ ឬការសន្ទនា ម្តងក្នុងមួយសប្តាហ៍',
+  'Speak first in a meeting or conversation once a week': 'និយាយមុនគេក្នុងកិច្ចប្រជុំ ឬការសន្ទនា ម្តងក្នុងមួយសប្តាហ៍',
   'Speak up for what you want': 'និយាយចេញនូវអ្វីដែលអ្នកចង់បាន',
-  'Special innate gifts from the day of your birth.':
-      'អំណោយពិសេសពីកំណើត ពីថ្ងៃដែលអ្នកកើត។',
-  'Specialise, research and refine rather than expand. Avoid risky investments and big financial moves.':
-      'ផ្តោតលើជំនាញ ស្រាវជ្រាវ និងកែលម្អ ជាជាងពង្រីក។ ជៀសវាងការវិនិយោគប្រថុយប្រថាន និងការសម្រេចចិត្តហិរញ្ញវត្ថុធំៗ។',
-  'Spend quality time with family and loved ones':
-      'ចំណាយពេលដ៏មានតម្លៃជាមួយគ្រួសារ និងមនុស្សជាទីស្រលាញ់',
-  'Spend quiet time alone or in nature':
-      'ចំណាយពេលស្ងប់ស្ងាត់ម្នាក់ឯង ឬក្នុងធម្មជាតិ',
-  'Spend time alone in nature, meditation or prayer':
-      'ចំណាយពេលម្នាក់ឯងក្នុងធម្មជាតិ សមាធិ ឬការបួងសួង',
+  'Special innate gifts from the day of your birth.': 'អំណោយពិសេសពីកំណើត ពីថ្ងៃដែលអ្នកកើត។',
+  'Specialise, research and refine rather than expand. Avoid risky investments and big financial moves.': 'ផ្តោតលើជំនាញ ស្រាវជ្រាវ និងកែលម្អ ជាជាងពង្រីក។ ជៀសវាងការវិនិយោគប្រថុយប្រថាន និងការសម្រេចចិត្តហិរញ្ញវត្ថុធំៗ។',
+  'Spend quality time with family and loved ones': 'ចំណាយពេលដ៏មានតម្លៃជាមួយគ្រួសារ និងមនុស្សជាទីស្រលាញ់',
+  'Spend quiet time alone or in nature': 'ចំណាយពេលស្ងប់ស្ងាត់ម្នាក់ឯង ឬក្នុងធម្មជាតិ',
+  'Spend time alone in nature, meditation or prayer': 'ចំណាយពេលម្នាក់ឯងក្នុងធម្មជាតិ សមាធិ ឬការបួងសួង',
   'Spend time in nature': 'ចំណាយពេលក្នុងធម្មជាតិ',
-  'Spend time in nature without your phone':
-      'ចំណាយពេលក្នុងធម្មជាតិដោយគ្មានទូរស័ព្ទ',
-  'Spend time with family and fix things at home':
-      'ចំណាយពេលជាមួយគ្រួសារ ហើយជួសជុលរបស់របរនៅផ្ទះ',
-  'Spend time with family and offer care where it is needed.':
-      'ចំណាយពេលជាមួយគ្រួសារ ហើយផ្តល់ការយកចិត្តទុកដាក់នៅកន្លែងដែលត្រូវការ។',
+  'Spend time in nature without your phone': 'ចំណាយពេលក្នុងធម្មជាតិដោយគ្មានទូរស័ព្ទ',
+  'Spend time with family and fix things at home': 'ចំណាយពេលជាមួយគ្រួសារ ហើយជួសជុលរបស់របរនៅផ្ទះ',
+  'Spend time with family and offer care where it is needed.': 'ចំណាយពេលជាមួយគ្រួសារ ហើយផ្តល់ការយកចិត្តទុកដាក់នៅកន្លែងដែលត្រូវការ។',
   'Spending time alone in reflection': 'ការចំណាយពេលតែម្នាក់ឯងដើម្បីពិចារណា',
   'Spiritual': 'ខាងវិញ្ញាណ',
   'Spiritual Guidance': 'ការណែនាំខាងវិញ្ញាណ',
@@ -2652,8 +1952,7 @@ const Map<String, String> kmStrings = {
   'Spiritual forgiveness': 'ការអភ័យទោសខាងវិញ្ញាណ',
   'Spiritual healing presence': 'វត្តមានព្យាបាលខាងវិញ្ញាណ',
   'Spiritual intuition': 'វិចារណញ្ញាណខាងវិញ្ញាណ',
-  'Spiritual, artistic and solitary interests deepen.':
-      'ចំណាប់អារម្មណ៍ខាងវិញ្ញាណ សិល្បៈ និងភាពឯកោកាន់តែជ្រៅ។',
+  'Spiritual, artistic and solitary interests deepen.': 'ចំណាប់អារម្មណ៍ខាងវិញ្ញាណ សិល្បៈ និងភាពឯកោកាន់តែជ្រៅ។',
   'Splitting Apart': 'ការបែកបាក់',
   'Spontaneous adventures': 'ការផ្សងព្រេងភ្លាមៗ',
   'Spreading yourself too thin': 'បែងចែកខ្លួនទៅធ្វើរឿងច្រើនពេក',
@@ -2661,118 +1960,82 @@ const Map<String, String> kmStrings = {
   'Square': 'មុំកែង',
   'Srap': 'ស្រាពណ៍',
   'Stability and planning': 'ស្ថិរភាព និងផែនការ',
-  'Stability, trust and care. Earth people are dependable centres others gather around.':
-      'ស្ថិរភាព ការទុកចិត្ត និងការយកចិត្តទុកដាក់។ មនុស្សធាតុដីជាចំណុចកណ្តាលដែលអាចពឹងពាក់បាន ដែលអ្នកដទៃប្រមូលផ្តុំជុំវិញ។',
+  'Stability, trust and care. Earth people are dependable centres others gather around.': 'ស្ថិរភាព ការទុកចិត្ត និងការយកចិត្តទុកដាក់។ មនុស្សធាតុដីជាចំណុចកណ្តាលដែលអាចពឹងពាក់បាន ដែលអ្នកដទៃប្រមូលផ្តុំជុំវិញ។',
   'Stagnation, Withdrawal, Integrity': 'ភាពនៅស្ងៀម ការដកខ្លួន សុចរិតភាព',
-  'Standing up for yourself calmly and without guilt':
-      'ការការពារខ្លួនឯងដោយស្ងប់ និងគ្មានអារម្មណ៍ខុស',
+  'Standing up for yourself calmly and without guilt': 'ការការពារខ្លួនឯងដោយស្ងប់ និងគ្មានអារម្មណ៍ខុស',
   'Standstill': 'ការជាប់គាំង',
   'Stars': 'ផ្កាយ',
   'Start a new project': 'ចាប់ផ្តើមគម្រោងថ្មី',
-  'Start a personal project that belongs only to you':
-      'ចាប់ផ្តើមគម្រោងផ្ទាល់ខ្លួនដែលជារបស់អ្នកតែម្នាក់',
+  'Start a personal project that belongs only to you': 'ចាប់ផ្តើមគម្រោងផ្ទាល់ខ្លួនដែលជារបស់អ្នកតែម្នាក់',
   'Start one important task or habit': 'ចាប់ផ្តើមកិច្ចការ ឬទម្លាប់សំខាន់មួយ',
-  'Start the hardest task first and make decisions with confidence.':
-      'ចាប់ផ្តើមកិច្ចការដែលពិបាកបំផុតមុន ហើយសម្រេចចិត្តដោយទំនុកចិត្ត។',
+  'Start the hardest task first and make decisions with confidence.': 'ចាប់ផ្តើមកិច្ចការដែលពិបាកបំផុតមុន ហើយសម្រេចចិត្តដោយទំនុកចិត្ត។',
   'Starting big new ventures too early': 'ចាប់ផ្តើមគម្រោងធំៗថ្មីលឿនពេក',
   'Starting big ventures': 'ការចាប់ផ្តើមគម្រោងធំៗ',
   'Starting major new projects': 'ការចាប់ផ្តើមគម្រោងធំៗថ្មី',
-  'Starting many projects but finishing few':
-      'ចាប់ផ្តើមគម្រោងច្រើន ប៉ុន្តែបញ្ចប់បានតិច',
-  'Starting things yourself instead of waiting for others':
-      'ការចាប់ផ្តើមអ្វីៗដោយខ្លួនឯង ជាជាងរង់ចាំអ្នកដទៃ',
+  'Starting many projects but finishing few': 'ចាប់ផ្តើមគម្រោងច្រើន ប៉ុន្តែបញ្ចប់បានតិច',
+  'Starting things yourself instead of waiting for others': 'ការចាប់ផ្តើមអ្វីៗដោយខ្លួនឯង ជាជាងរង់ចាំអ្នកដទៃ',
   'Statesperson': 'រដ្ឋបុរស',
-  'Status, promotion and respect. A good time for structure, rules and commitment.':
-      'ឋានៈ ការដំឡើងតំណែង និងការគោរព។ ជាពេលល្អសម្រាប់រចនាសម្ព័ន្ធ ច្បាប់ និងការប្តេជ្ញាចិត្ត។',
-  'Stay active, but avoid excess and get enough rest this month.':
-      'រក្សាសកម្មភាព ប៉ុន្តែជៀសវាងការហួសហេតុ ហើយសម្រាកឱ្យបានគ្រប់គ្រាន់នៅខែនេះ។',
-  'Stay anchored in daily reality while dreaming big dreams.':
-      'រក្សាជើងនៅលើការពិតប្រចាំថ្ងៃ ខណៈពេលស្រមៃធំ។',
-  'Stay flexible and open to surprises':
-      'រក្សាភាពបត់បែន ហើយបើកចិត្តទទួលការភ្ញាក់ផ្អើល',
-  'Stay flexible; plans may change, so adapt quickly.':
-      'រក្សាភាពបត់បែន ផែនការអាចផ្លាស់ប្តូរ ដូច្នេះសម្របខ្លួនឱ្យរហ័ស។',
-  'Stay grounded in personal boundaries and daily routines.':
-      'រក្សាព្រំដែនផ្ទាល់ខ្លួន និងទម្លាប់ប្រចាំថ្ងៃ។',
-  'Stay grounded in practical finances and everyday logistics.':
-      'រក្សាការយកចិត្តទុកដាក់លើហិរញ្ញវត្ថុជាក់ស្តែង និងការរៀបចំប្រចាំថ្ងៃ។',
-  'Staying committed while life keeps changing':
-      'ការរក្សាការប្តេជ្ញាចិត្ត ខណៈជីវិតផ្លាស់ប្តូរជានិច្ច',
-  'Staying too long in situations that feel stuck':
-      'ការនៅយូរពេកក្នុងស្ថានការណ៍ដែលជាប់គាំង',
-  'Steadfast, affectionate, and family-centered bliss.':
-      'សុភមង្គលខ្ជាប់ខ្ជួន ពោរពេញដោយក្តីស្រលាញ់ និងផ្តោតលើគ្រួសារ។',
+  'Status, promotion and respect. A good time for structure, rules and commitment.': 'ឋានៈ ការដំឡើងតំណែង និងការគោរព។ ជាពេលល្អសម្រាប់រចនាសម្ព័ន្ធ ច្បាប់ និងការប្តេជ្ញាចិត្ត។',
+  'Stay active, but avoid excess and get enough rest this month.': 'រក្សាសកម្មភាព ប៉ុន្តែជៀសវាងការហួសហេតុ ហើយសម្រាកឱ្យបានគ្រប់គ្រាន់នៅខែនេះ។',
+  'Stay anchored in daily reality while dreaming big dreams.': 'រក្សាជើងនៅលើការពិតប្រចាំថ្ងៃ ខណៈពេលស្រមៃធំ។',
+  'Stay flexible and open to surprises': 'រក្សាភាពបត់បែន ហើយបើកចិត្តទទួលការភ្ញាក់ផ្អើល',
+  'Stay flexible; plans may change, so adapt quickly.': 'រក្សាភាពបត់បែន ផែនការអាចផ្លាស់ប្តូរ ដូច្នេះសម្របខ្លួនឱ្យរហ័ស។',
+  'Stay grounded in personal boundaries and daily routines.': 'រក្សាព្រំដែនផ្ទាល់ខ្លួន និងទម្លាប់ប្រចាំថ្ងៃ។',
+  'Stay grounded in practical finances and everyday logistics.': 'រក្សាការយកចិត្តទុកដាក់លើហិរញ្ញវត្ថុជាក់ស្តែង និងការរៀបចំប្រចាំថ្ងៃ។',
+  'Staying committed while life keeps changing': 'ការរក្សាការប្តេជ្ញាចិត្ត ខណៈជីវិតផ្លាស់ប្តូរជានិច្ច',
+  'Staying too long in situations that feel stuck': 'ការនៅយូរពេកក្នុងស្ថានការណ៍ដែលជាប់គាំង',
+  'Steadfast, affectionate, and family-centered bliss.': 'សុភមង្គលខ្ជាប់ខ្ជួន ពោរពេញដោយក្តីស្រលាញ់ និងផ្តោតលើគ្រួសារ។',
   'Steady': 'ខ្ជាប់ខ្ជួន',
   'Steady affection': 'ក្តីស្រលាញ់ខ្ជាប់ខ្ជួន',
-  'Steady and practical. Show love through loyalty and dependable support; good for planning a shared future.':
-      'មានស្ថិរភាព និងជាក់ស្តែង។ បង្ហាញក្តីស្រលាញ់តាមរយៈភាពស្មោះត្រង់ និងការគាំទ្រដែលអាចទុកចិត្តបាន ល្អសម្រាប់រៀបចំផែនការអនាគតរួមគ្នា។',
+  'Steady and practical. Show love through loyalty and dependable support; good for planning a shared future.': 'មានស្ថិរភាព និងជាក់ស្តែង។ បង្ហាញក្តីស្រលាញ់តាមរយៈភាពស្មោះត្រង់ និងការគាំទ្រដែលអាចទុកចិត្តបាន ល្អសម្រាប់រៀបចំផែនការអនាគតរួមគ្នា។',
   'Steady commitment': 'ការប្តេជ្ញាចិត្តយ៉ាងខ្ជាប់ខ្ជួន',
   'Steady day': 'ថ្ងៃស្ងប់ស្ងាត់',
-  'Steady effort brings results. Focus on systems and deadlines.':
-      'ការខិតខំជាប្រចាំនាំមកនូវលទ្ធផល។ ផ្តោតលើប្រព័ន្ធ និងកាលកំណត់។',
-  'Steady income and resources flow to you.':
-      'ចំណូលទៀងទាត់ និងធនធានហូរមករកអ្នក។',
-  'Steady, sensual and loyal. You build things that last and value comfort, beauty and security.':
-      'ខ្ជាប់ខ្ជួន ចូលចិត្តភាពរីករាយនៃញាណ និងស្មោះត្រង់។ អ្នកកសាងអ្វីៗដែលស្ថិតស្ថេរ និងឱ្យតម្លៃលើផាសុកភាព សម្រស់ និងសុវត្ថិភាព។',
+  'Steady effort brings results. Focus on systems and deadlines.': 'ការខិតខំជាប្រចាំនាំមកនូវលទ្ធផល។ ផ្តោតលើប្រព័ន្ធ និងកាលកំណត់។',
+  'Steady income and resources flow to you.': 'ចំណូលទៀងទាត់ និងធនធានហូរមករកអ្នក។',
+  'Steady, sensual and loyal. You build things that last and value comfort, beauty and security.': 'ខ្ជាប់ខ្ជួន ចូលចិត្តភាពរីករាយនៃញាណ និងស្មោះត្រង់។ អ្នកកសាងអ្វីៗដែលស្ថិតស្ថេរ និងឱ្យតម្លៃលើផាសុកភាព សម្រស់ និងសុវត្ថិភាព។',
   'Stem': 'ដើម',
   'Stem {}': 'ដើម {}',
   'Stem {} and branch {}': 'ដើម {} និងមែក {}',
-  'Step back and observe. A wide view reveals what matters, and your sincerity quietly influences others.':
-      'ថយក្រោយ ហើយសង្កេត។ ទស្សនៈទូលំទូលាយបង្ហាញពីអ្វីដែលសំខាន់ ហើយភាពស្មោះត្រង់របស់អ្នកមានឥទ្ធិពលលើអ្នកដទៃដោយស្ងៀមស្ងាត់។',
-  'Step by step, I build a life that lasts.':
-      'មួយជំហានម្តងៗ ខ្ញុំកសាងជីវិតដែលស្ថិតស្ថេរ។',
-  'Step by step, I build something that lasts.':
-      'មួយជំហានម្តងៗ ខ្ញុំកសាងអ្វីមួយដែលស្ថិតស្ថេរ។',
+  'Step back and observe. A wide view reveals what matters, and your sincerity quietly influences others.': 'ថយក្រោយ ហើយសង្កេត។ ទស្សនៈទូលំទូលាយបង្ហាញពីអ្វីដែលសំខាន់ ហើយភាពស្មោះត្រង់របស់អ្នកមានឥទ្ធិពលលើអ្នកដទៃដោយស្ងៀមស្ងាត់។',
+  'Step by step, I build a life that lasts.': 'មួយជំហានម្តងៗ ខ្ញុំកសាងជីវិតដែលស្ថិតស្ថេរ។',
+  'Step by step, I build something that lasts.': 'មួយជំហានម្តងៗ ខ្ញុំកសាងអ្វីមួយដែលស្ថិតស្ថេរ។',
   'Step up to lead a team or project.': 'ឈានមុខដឹកនាំក្រុម ឬគម្រោង។',
-  'Stick to routine meals and stretch your body.':
-      'ញ៉ាំអាហារតាមម៉ោង ហើយលាតសន្ធឹងរាងកាយ។',
+  'Stick to routine meals and stretch your body.': 'ញ៉ាំអាហារតាមម៉ោង ហើយលាតសន្ធឹងរាងកាយ។',
+  'Stillness': 'ភាពស្ងប់នឹង',
   'Stillness, Meditation, Boundaries': 'ភាពស្ងៀមស្ងាត់ សមាធិ ព្រំដែន',
   'Strength': 'កម្លាំង',
   'Strength and provision': 'កម្លាំង និងការផ្គត់ផ្គង់',
-  'Strength begins at home. Clear roles, kind words and consistent actions keep the household in harmony.':
-      'កម្លាំងចាប់ផ្តើមពីផ្ទះ។ តួនាទីច្បាស់លាស់ ពាក្យសម្តីល្អ និងសកម្មភាពជាប់លាប់ រក្សាគ្រួសារឱ្យចុះសម្រុង។',
+  'Strength begins at home. Clear roles, kind words and consistent actions keep the household in harmony.': 'កម្លាំងចាប់ផ្តើមពីផ្ទះ។ តួនាទីច្បាស់លាស់ ពាក្យសម្តីល្អ និងសកម្មភាពជាប់លាប់ រក្សាគ្រួសារឱ្យចុះសម្រុង។',
   'Strength, Initiative, Leadership': 'កម្លាំង គំនិតផ្តួចផ្តើម ភាពជាអ្នកដឹកនាំ',
   'Strength, Momentum, Restraint': 'កម្លាំង សន្ទុះ ការទប់ខ្លួន',
   'Strengths': 'ចំណុចខ្លាំង',
-  'Stress, conflict, accidents and powerful opponents.':
-      'ភាពតានតឹង ជម្លោះ គ្រោះថ្នាក់ និងគូប្រជែងខ្លាំង។',
+  'Stress, conflict, accidents and powerful opponents.': 'ភាពតានតឹង ជម្លោះ គ្រោះថ្នាក់ និងគូប្រជែងខ្លាំង។',
   'Strong': 'ខ្លាំង',
   'Strong attraction of opposites': 'ការទាក់ទាញខ្លាំងនៃភាពផ្ទុយគ្នា',
   'Strong intuition about people': 'មានវិចារណញ្ញាណខ្លាំងអំពីមនុស្ស',
   'Strong intuition and spiritual sense': 'វិចារណញ្ញាណខ្លាំង និងញាណខាងវិញ្ញាណ',
   'Strong roots grow quiet strength.': 'ឫសរឹងមាំ បណ្តុះកម្លាំងស្ងប់ស្ងាត់។',
-  'Strong sense of beauty, taste and comfort':
-      'មានរសនិយមខ្ពស់លើសម្រស់ រសជាតិ និងភាពសុខស្រួល',
+  'Strong sense of beauty, taste and comfort': 'មានរសនិយមខ្ពស់លើសម្រស់ រសជាតិ និងភាពសុខស្រួល',
   'Strong sense of fairness and justice': 'ប្រកាន់ខ្ជាប់ភាពយុត្តិធម៌យ៉ាងខ្លាំង',
-  'Strong, driven, and ambitious connection.':
-      'ទំនាក់ទំនងខ្លាំង មានឆន្ទៈ និងមហិច្ឆតា។',
-  'Structures are crumbling. Do not resist; stay grounded, protect what is essential, and wait.':
-      'រចនាសម្ព័ន្ធកំពុងរលំ។ កុំតទល់ នៅឱ្យនឹងនរ ការពារអ្វីដែលសំខាន់ ហើយរង់ចាំ។',
-  'Struggles with inertia, indecision, or putting off crucial life steps.':
-      'ពិបាកនឹងភាពនៅស្ងៀម ការមិនសម្រេចចិត្ត ឬការពន្យារជំហានសំខាន់ៗក្នុងជីវិត។',
+  'Strong yang has reached its peak and is turning to yin. Ease off here: soften, listen and let go of force.': 'យ៉ាងដ៏ខ្លាំងបានឡើងដល់កំពូល ហើយកំពុងប្រែទៅជាយីន។ ត្រូវបន្ធូរនៅត្រង់នេះ៖ ទន់ភ្លន់ ស្តាប់ និងឈប់ប្រើកម្លាំង។',
+  'Strong, driven, and ambitious connection.': 'ទំនាក់ទំនងខ្លាំង មានឆន្ទៈ និងមហិច្ឆតា។',
+  'Structures are crumbling. Do not resist; stay grounded, protect what is essential, and wait.': 'រចនាសម្ព័ន្ធកំពុងរលំ។ កុំតទល់ នៅឱ្យនឹងនរ ការពារអ្វីដែលសំខាន់ ហើយរង់ចាំ។',
+  'Struggles with inertia, indecision, or putting off crucial life steps.': 'ពិបាកនឹងភាពនៅស្ងៀម ការមិនសម្រេចចិត្ត ឬការពន្យារជំហានសំខាន់ៗក្នុងជីវិត។',
   'Stubborn about your opinions': 'រឹងរូសលើមតិរបស់ខ្លួន',
   'Stubbornness': 'ភាពរឹងក្បាល',
   'Stubbornness once your mind is made up': 'រឹងរូស នៅពេលបានសម្រេចចិត្តរួច',
   'Study or research': 'សិក្សា ឬស្រាវជ្រាវ',
-  'Study something deep or unusual, but turn insight into action.':
-      'សិក្សាអ្វីដែលជ្រាលជ្រៅ ឬប្លែក ប៉ុន្តែប្រែការយល់ដឹងទៅជាសកម្មភាព។',
-  'Study, get certified and accept help from elders and mentors.':
-      'សិក្សា យកវិញ្ញាបនបត្រ និងទទួលជំនួយពីចាស់ទុំ និងគ្រូណែនាំ។',
+  'Study something deep or unusual, but turn insight into action.': 'សិក្សាអ្វីដែលជ្រាលជ្រៅ ឬប្លែក ប៉ុន្តែប្រែការយល់ដឹងទៅជាសកម្មភាព។',
+  'Study, get certified and accept help from elders and mentors.': 'សិក្សា យកវិញ្ញាបនបត្រ និងទទួលជំនួយពីចាស់ទុំ និងគ្រូណែនាំ។',
   'Study, research or deepen a skill': 'សិក្សា ស្រាវជ្រាវ ឬពង្រឹងជំនាញ',
-  'Studying a subject deeply instead of skimming':
-      'ការសិក្សាប្រធានបទមួយឱ្យស៊ីជម្រៅ ជាជាងមើលរំលង',
+  'Studying a subject deeply instead of skimming': 'ការសិក្សាប្រធានបទមួយឱ្យស៊ីជម្រៅ ជាជាងមើលរំលង',
   'Subtle intuition': 'វិចារណញ្ញាណល្អិតល្អន់',
-  'Success comes through receptivity, not force. Follow good guidance, nurture what is already growing, and let things ripen.':
-      'ជោគជ័យមកតាមរយៈការទទួលយក មិនមែនកម្លាំងទេ។ ធ្វើតាមការណែនាំល្អ ថែរក្សាអ្វីដែលកំពុងលូតលាស់ ហើយឱ្យអ្វីៗទុំដោយខ្លួនឯង។',
-  'Sudden changes and unexpected losses':
-      'ការផ្លាស់ប្តូរភ្លាមៗ និងការបាត់បង់មិនរំពឹងទុក',
-  'Sudden changes that push you out of your comfort zone':
-      'ការផ្លាស់ប្តូរភ្លាមៗដែលរុញអ្នកចេញពីតំបន់សុខស្រួល',
-  'Sudden upheavals that change everything':
-      'ការប្រែប្រួលភ្លាមៗដែលផ្លាស់ប្តូរអ្វីៗទាំងអស់',
+  'Success comes through receptivity, not force. Follow good guidance, nurture what is already growing, and let things ripen.': 'ជោគជ័យមកតាមរយៈការទទួលយក មិនមែនកម្លាំងទេ។ ធ្វើតាមការណែនាំល្អ ថែរក្សាអ្វីដែលកំពុងលូតលាស់ ហើយឱ្យអ្វីៗទុំដោយខ្លួនឯង។',
+  'Sudden changes and unexpected losses': 'ការផ្លាស់ប្តូរភ្លាមៗ និងការបាត់បង់មិនរំពឹងទុក',
+  'Sudden changes that push you out of your comfort zone': 'ការផ្លាស់ប្តូរភ្លាមៗដែលរុញអ្នកចេញពីតំបន់សុខស្រួល',
+  'Sudden upheavals that change everything': 'ការប្រែប្រួលភ្លាមៗដែលផ្លាស់ប្តូរអ្វីៗទាំងអស់',
   'Suggestions': 'ការណែនាំ',
-  'Suited for research firms, technology labs, data analytics, and specialized consulting. Your name carries the vibration of deep expertise and intellectual rigor, attracting clients who need precision, thoroughness, and cutting-edge technical insight.':
-      'សមស្របសម្រាប់ក្រុមហ៊ុនស្រាវជ្រាវ មន្ទីរពិសោធន៍បច្ចេកវិទ្យា ការវិភាគទិន្នន័យ និងការប្រឹក្សាឯកទេស។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃជំនាញជ្រាលជ្រៅ និងភាពម៉ត់ចត់ខាងបញ្ញា ទាក់ទាញអតិថិជនដែលត្រូវការភាពច្បាស់លាស់ ភាពល្អិតល្អន់ និងការយល់ដឹងបច្ចេកទេសទំនើប។',
+  'Suited for research firms, technology labs, data analytics, and specialized consulting. Your name carries the vibration of deep expertise and intellectual rigor, attracting clients who need precision, thoroughness, and cutting-edge technical insight.': 'សមស្របសម្រាប់ក្រុមហ៊ុនស្រាវជ្រាវ មន្ទីរពិសោធន៍បច្ចេកវិទ្យា ការវិភាគទិន្នន័យ និងការប្រឹក្សាឯកទេស។ ឈ្មោះរបស់អ្នកមានរំញ័រនៃជំនាញជ្រាលជ្រៅ និងភាពម៉ត់ចត់ខាងបញ្ញា ទាក់ទាញអតិថិជនដែលត្រូវការភាពច្បាស់លាស់ ភាពល្អិតល្អន់ និងការយល់ដឹងបច្ចេកទេសទំនើប។',
   'Summer': 'រដូវក្តៅ',
   'Sun': 'ព្រះអាទិត្យ',
   'Sun in {}': 'ព្រះអាទិត្យក្នុងរាសី {}',
@@ -2782,282 +2045,198 @@ const Map<String, String> kmStrings = {
   'Supportive home life': 'ជីវិតគ្រួសារដែលគាំទ្រគ្នា',
   'Suppression of vulnerability': 'ការលាក់បាំងភាពទន់ខ្សោយ',
   'Supreme artistic touch': 'ទេពកោសល្យសិល្បៈខ្ពស់បំផុត',
-  'Supreme union of love, empathy, and universal goodwill.':
-      'ការរួមគ្នាឧត្តមនៃក្តីស្រលាញ់ ការយល់ចិត្ត និងចិត្តល្អសកល។',
+  'Supreme union of love, empathy, and universal goodwill.': 'ការរួមគ្នាឧត្តមនៃក្តីស្រលាញ់ ការយល់ចិត្ត និងចិត្តល្អសកល។',
   'Swift adaptability': 'ភាពបត់បែនរហ័ស',
-  'Swinging between extremes or projecting onto others.':
-      'ងាកទៅមករវាងភាពជ្រុលទាំងពីរ ឬទម្លាក់អារម្មណ៍របស់ខ្លួនទៅលើអ្នកដទៃ។',
+  'Swinging between extremes or projecting onto others.': 'ងាកទៅមករវាងភាពជ្រុលទាំងពីរ ឬទម្លាក់អារម្មណ៍របស់ខ្លួនទៅលើអ្នកដទៃ។',
   'Sydney, Melbourne, Guam': 'ស៊ីដនី, មែលប៊ន, ហ្គាំ',
   'Systematic Order': 'សណ្តាប់ធ្នាប់ជាប្រព័ន្ធ',
   'Systems and follow-through': 'ប្រព័ន្ធ និងការអនុវត្តដល់ទីបញ្ចប់',
-  'Systems-heavy trades—construction, logistics, accounting—built on process and reliability.':
-      'មុខរបរដែលពឹងលើប្រព័ន្ធ ដូចជាសំណង់ ភស្តុភារ គណនេយ្យ ដែលកសាងលើដំណើរការ និងភាពជឿទុកចិត្តបាន។',
+  'Systems-heavy trades—construction, logistics, accounting—built on process and reliability.': 'មុខរបរដែលពឹងលើប្រព័ន្ធ ដូចជាសំណង់ ភស្តុភារ គណនេយ្យ ដែលកសាងលើដំណើរការ និងភាពជឿទុកចិត្តបាន។',
   'São Paulo, Buenos Aires': 'សៅប៉ូឡូ, ប៊ុយណូស៊ែរ',
-  'Take a course, sit an exam or write. Learning sticks now.':
-      'ចូលរៀនវគ្គសិក្សា ប្រឡង ឬសរសេរ។ ការរៀនសូត្រចាំបានល្អនៅពេលនេះ។',
-  'Take charge and make confident decisions':
-      'ទទួលបន្ទុកដឹកនាំ ហើយសម្រេចចិត្តដោយទំនុកចិត្ត',
-  'Take on a challenge with discipline. Look after your health and avoid confrontation.':
-      'ទទួលយកបញ្ហាប្រឈមដោយវិន័យ។ ថែរក្សាសុខភាព និងជៀសវាងការប្រឈមមុខ។',
-  'Take on a leadership role in a small project':
-      'ទទួលតួនាទីដឹកនាំក្នុងគម្រោងតូចមួយ',
-  'Take quiet time alone; rest and meditate.':
-      'ចំណាយពេលស្ងប់ស្ងាត់ម្នាក់ឯង សម្រាក និងធ្វើសមាធិ។',
-  'Take the initiative: plan a date, reach out or start an honest conversation.':
-      'ផ្តួចផ្តើមមុន៖ រៀបចំការណាត់ជួប ទាក់ទងទៅ ឬចាប់ផ្តើមការសន្ទនាដោយស្មោះត្រង់។',
-  'Take time to cultivate romance and express feelings outwardly.':
-      'ចំណាយពេលបណ្តុះមនោសញ្ចេតនា និងបញ្ចេញអារម្មណ៍ឱ្យឃើញ។',
-  'Taking charge and making firm decisions':
-      'ការទទួលបន្ទុក និងធ្វើការសម្រេចចិត្តម៉ឺងម៉ាត់',
+  'Take a course, sit an exam or write. Learning sticks now.': 'ចូលរៀនវគ្គសិក្សា ប្រឡង ឬសរសេរ។ ការរៀនសូត្រចាំបានល្អនៅពេលនេះ។',
+  'Take charge and make confident decisions': 'ទទួលបន្ទុកដឹកនាំ ហើយសម្រេចចិត្តដោយទំនុកចិត្ត',
+  'Take on a challenge with discipline. Look after your health and avoid confrontation.': 'ទទួលយកបញ្ហាប្រឈមដោយវិន័យ។ ថែរក្សាសុខភាព និងជៀសវាងការប្រឈមមុខ។',
+  'Take on a leadership role in a small project': 'ទទួលតួនាទីដឹកនាំក្នុងគម្រោងតូចមួយ',
+  'Take quiet time alone; rest and meditate.': 'ចំណាយពេលស្ងប់ស្ងាត់ម្នាក់ឯង សម្រាក និងធ្វើសមាធិ។',
+  'Take the initiative: plan a date, reach out or start an honest conversation.': 'ផ្តួចផ្តើមមុន៖ រៀបចំការណាត់ជួប ទាក់ទងទៅ ឬចាប់ផ្តើមការសន្ទនាដោយស្មោះត្រង់។',
+  'Take time to cultivate romance and express feelings outwardly.': 'ចំណាយពេលបណ្តុះមនោសញ្ចេតនា និងបញ្ចេញអារម្មណ៍ឱ្យឃើញ។',
+  'Taking charge and making firm decisions': 'ការទទួលបន្ទុក និងធ្វើការសម្រេចចិត្តម៉ឺងម៉ាត់',
   'Taking criticism personally': 'យកការរិះគន់មកគិតជារឿងផ្ទាល់ខ្លួន',
   'Taking criticism too personally': 'យកការរិះគន់មកគិតច្រើនពេក',
   'Taking on everyone else\'s problems': 'ទទួលយកបញ្ហារបស់អ្នកដទៃទាំងអស់',
   'Taking on too much for others': 'ទទួលយកការងារច្រើនពេកសម្រាប់អ្នកដទៃ',
   'Talents & life purpose': 'ទេពកោសល្យ និងគោលបំណងជីវិត',
-  'Tap a person to see their readings':
-      'ចុចលើមនុស្សម្នាក់ ដើម្បីមើលការទស្សន៍ទាយរបស់គាត់',
-  'Tap a year to use it across the screen.':
-      'ចុចលើឆ្នាំមួយ ដើម្បីប្រើវាពេញអេក្រង់។',
-  'Tap any number to read its full meaning.':
-      'ចុចលើលេខណាមួយ ដើម្បីអានអត្ថន័យពេញលេញ។',
+  'Tap a person to see their readings': 'ចុចលើមនុស្សម្នាក់ ដើម្បីមើលការទស្សន៍ទាយរបស់គាត់',
+  'Tap a year to use it across the screen.': 'ចុចលើឆ្នាំមួយ ដើម្បីប្រើវាពេញអេក្រង់។',
+  'Tap any number to read its full meaning.': 'ចុចលើលេខណាមួយ ដើម្បីអានអត្ថន័យពេញលេញ។',
   'Tap for details →': 'ចុចដើម្បីមើលលម្អិត →',
-  'Tap the bookmark on any reading to keep it here.':
-      'ចុចសញ្ញាចំណាំលើការទស្សន៍ទាយណាមួយ ដើម្បីរក្សាទុកវានៅទីនេះ។',
+  'Tap the bookmark on any reading to keep it here.': 'ចុចសញ្ញាចំណាំលើការទស្សន៍ទាយណាមួយ ដើម្បីរក្សាទុកវានៅទីនេះ។',
   'Tap to learn more →': 'ចុចដើម្បីដឹងបន្ថែម →',
   'Taurus': 'ឧសភ',
   'Teacher / Educator': 'គ្រូបង្រៀន / អ្នកអប់រំ',
   'Teaches compromise': 'បង្រៀនការសម្របសម្រួល',
-  'Teaches mutual interdependence and humility; learning to accept support from others rather than demanding solitary control.':
-      'បង្រៀនពីការពឹងពាក់គ្នាទៅវិញទៅមក និងការបន្ទាបខ្លួន រៀនទទួលការគាំទ្រពីអ្នកដទៃ ជាជាងទាមទារការគ្រប់គ្រងតែម្នាក់ឯង។',
-  'Teaching, travel, publishing, law, philosophy, sport and international work suit you. You need meaning, not just money.':
-      'ការបង្រៀន ការធ្វើដំណើរ ការបោះពុម្ពផ្សាយ ច្បាប់ ទស្សនវិជ្ជា កីឡា និងការងារអន្តរជាតិ សមនឹងអ្នក។ អ្នកត្រូវការអត្ថន័យ មិនមែនត្រឹមតែលុយទេ។',
-  'Team up with equals, but keep your finances and agreements clear.':
-      'សហការជាមួយអ្នកស្មើគ្នា ប៉ុន្តែរក្សាហិរញ្ញវត្ថុ និងកិច្ចព្រមព្រៀងឱ្យច្បាស់លាស់។',
-  'Teamwork and diplomacy bring results. Support roles and collaborations pay off; keep money steady and avoid big risks.':
-      'ការងារជាក្រុម និងការទូតនាំមកនូវលទ្ធផល។ តួនាទីគាំទ្រ និងកិច្ចសហការផ្តល់ផលល្អ រក្សាលុយកាក់ឱ្យមានស្ថិរភាព ហើយជៀសវាងហានិភ័យធំៗ។',
-  'Teamwork and negotiation go well. Be patient with slow progress.':
-      'ការងារជាក្រុម និងការចរចាដំណើរការល្អ។ អត់ធ្មត់ជាមួយវឌ្ឍនភាពយឺត។',
+  'Teaches mutual interdependence and humility; learning to accept support from others rather than demanding solitary control.': 'បង្រៀនពីការពឹងពាក់គ្នាទៅវិញទៅមក និងការបន្ទាបខ្លួន រៀនទទួលការគាំទ្រពីអ្នកដទៃ ជាជាងទាមទារការគ្រប់គ្រងតែម្នាក់ឯង។',
+  'Teaching, travel, publishing, law, philosophy, sport and international work suit you. You need meaning, not just money.': 'ការបង្រៀន ការធ្វើដំណើរ ការបោះពុម្ពផ្សាយ ច្បាប់ ទស្សនវិជ្ជា កីឡា និងការងារអន្តរជាតិ សមនឹងអ្នក។ អ្នកត្រូវការអត្ថន័យ មិនមែនត្រឹមតែលុយទេ។',
+  'Team up with equals, but keep your finances and agreements clear.': 'សហការជាមួយអ្នកស្មើគ្នា ប៉ុន្តែរក្សាហិរញ្ញវត្ថុ និងកិច្ចព្រមព្រៀងឱ្យច្បាស់លាស់។',
+  'Teamwork and diplomacy bring results. Support roles and collaborations pay off; keep money steady and avoid big risks.': 'ការងារជាក្រុម និងការទូតនាំមកនូវលទ្ធផល។ តួនាទីគាំទ្រ និងកិច្ចសហការផ្តល់ផលល្អ រក្សាលុយកាក់ឱ្យមានស្ថិរភាព ហើយជៀសវាងហានិភ័យធំៗ។',
+  'Teamwork and negotiation go well. Be patient with slow progress.': 'ការងារជាក្រុម និងការចរចាដំណើរការល្អ។ អត់ធ្មត់ជាមួយវឌ្ឍនភាពយឺត។',
   'Technical precision': 'ភាពច្បាស់លាស់ខាងបច្ចេកទេស',
-  'Technology, science, social causes, innovation, community work and anything future-focused suit you. You do best with freedom to experiment.':
-      'បច្ចេកវិទ្យា វិទ្យាសាស្ត្រ បុព្វហេតុសង្គម នវានុវត្តន៍ ការងារសហគមន៍ និងអ្វីៗដែលផ្តោតលើអនាគត សមនឹងអ្នក។ អ្នកធ្វើការបានល្អបំផុត នៅពេលមានសេរីភាពក្នុងការសាកល្បង។',
-  'Tell someone how you really feel once a week':
-      'ប្រាប់នរណាម្នាក់ពីអារម្មណ៍ពិតរបស់អ្នក ម្តងក្នុងមួយសប្តាហ៍',
+  'Technology, science, social causes, innovation, community work and anything future-focused suit you. You do best with freedom to experiment.': 'បច្ចេកវិទ្យា វិទ្យាសាស្ត្រ បុព្វហេតុសង្គម នវានុវត្តន៍ ការងារសហគមន៍ និងអ្វីៗដែលផ្តោតលើអនាគត សមនឹងអ្នក។ អ្នកធ្វើការបានល្អបំផុត នៅពេលមានសេរីភាពក្នុងការសាកល្បង។',
+  'Tell someone how you really feel once a week': 'ប្រាប់នរណាម្នាក់ពីអារម្មណ៍ពិតរបស់អ្នក ម្តងក្នុងមួយសប្តាហ៍',
   'Tell us about you': 'ប្រាប់យើងអំពីខ្លួនអ្នក',
   'Tempers misread easily today': 'អារម្មណ៍ងាយយល់ច្រឡំនៅថ្ងៃនេះ',
-  'Temptation to give up just before success':
-      'ការល្បួងឱ្យបោះបង់ មុនពេលជោគជ័យបន្តិច',
+  'Temptation to give up just before success': 'ការល្បួងឱ្យបោះបង់ មុនពេលជោគជ័យបន្តិច',
   'Ten Gods': 'ទេពទាំងដប់',
   'Ten-Year Luck Pillars': 'សសរសំណាងដប់ឆ្នាំ',
-  'Tendency to micromanage loved ones':
-      'ទំនោរគ្រប់គ្រងមនុស្សជាទីស្រលាញ់លម្អិតពេក',
+  'Tendency to micromanage loved ones': 'ទំនោរគ្រប់គ្រងមនុស្សជាទីស្រលាញ់លម្អិតពេក',
   'Tender': 'ទន់ភ្លន់',
   'Tender attentiveness': 'ការយកចិត្តទុកដាក់យ៉ាងទន់ភ្លន់',
-  'Tends to overthink, doubt oneself, or hesitate before jumping into action.':
-      'ទំនងគិតច្រើនពេក សង្ស័យខ្លួនឯង ឬស្ទាក់ស្ទើរមុនពេលធ្វើសកម្មភាព។',
-  'Tension is releasing. Forgive, clear up what remains quickly, and return to normal life.':
-      'ភាពតានតឹងកំពុងរលាយ។ អភ័យទោស សម្អាតអ្វីដែលនៅសល់ឱ្យលឿន ហើយត្រឡប់ទៅជីវិតធម្មតាវិញ។',
+  'Tends to overthink, doubt oneself, or hesitate before jumping into action.': 'ទំនងគិតច្រើនពេក សង្ស័យខ្លួនឯង ឬស្ទាក់ស្ទើរមុនពេលធ្វើសកម្មភាព។',
+  'Tension is releasing. Forgive, clear up what remains quickly, and return to normal life.': 'ភាពតានតឹងកំពុងរលាយ។ អភ័យទោស សម្អាតអ្វីដែលនៅសល់ឱ្យលឿន ហើយត្រឡប់ទៅជីវិតធម្មតាវិញ។',
   'Testing day': 'ថ្ងៃសាកល្បង',
   'Thank someone who supported you': 'អរគុណនរណាម្នាក់ដែលបានគាំទ្រអ្នក',
   'The 3 Planes of Expression': 'ប្លង់ទាំង ៣ នៃការបញ្ចេញ',
   'The 9-Year Epicycle Path': 'ផ្លូវវដ្ត ៩ឆ្នាំ',
   'The Abysmal Water': 'ទឹកជ្រៅ',
+  'The Answer': 'ចម្លើយ',
   'The Architect': 'ស្ថាបត្យករ',
   'The Army': 'កងទ័ព',
   'The Arousing Thunder': 'ផ្គរលាន់ដែលដាស់',
-  'The Buddha\'s birth, enlightenment and passing. The holiest day of the year: visit the pagoda and light candles in the evening.':
-      'ថ្ងៃប្រសូត ត្រាស់ដឹង និងបរិនិព្វានរបស់ព្រះពុទ្ធ។ ថ្ងៃបរិសុទ្ធបំផុតនៃឆ្នាំ៖ ទៅវត្ត និងដើរទៀននៅពេលល្ងាច។',
-  'The Buddha\'s first sermon. Eve of the rains retreat.':
-      'ធម្មទេសនាដំបូងរបស់ព្រះពុទ្ធ។ ថ្ងៃមុនចូលវស្សា។',
+  'The Buddha\'s birth, enlightenment and passing. The holiest day of the year: visit the pagoda and light candles in the evening.': 'ថ្ងៃប្រសូត ត្រាស់ដឹង និងបរិនិព្វានរបស់ព្រះពុទ្ធ។ ថ្ងៃបរិសុទ្ធបំផុតនៃឆ្នាំ៖ ទៅវត្ត និងដើរទៀននៅពេលល្ងាច។',
+  'The Buddha\'s first sermon. Eve of the rains retreat.': 'ធម្មទេសនាដំបូងរបស់ព្រះពុទ្ធ។ ថ្ងៃមុនចូលវស្សា។',
   'The Cauldron': 'ឆ្នាំងធំ',
   'The Clinging Fire': 'ភ្លើងដែលតោងជាប់',
   'The Cosmic Caregiver': 'អ្នកថែទាំនៃចក្រវាឡ',
   'The Cosmic Healer': 'អ្នកព្យាបាលនៃចក្រវាឡ',
   'The Cosmic Messenger': 'អ្នកនាំសារនៃចក្រវាឡ',
   'The Creative': 'អ្នកបង្កើត',
-  'The Creative Communicator & Expressive Catalyst':
-      'អ្នកប្រាស្រ័យទាក់ទងច្នៃប្រឌិត និងអ្នកជំរុញការបញ្ចេញ',
-  'The Diplomat & Intuitive Peacemaker':
-      'អ្នកការទូត និងអ្នកកសាងសន្តិភាពដោយវិចារណញ្ញាណ',
+  'The Creative Communicator & Expressive Catalyst': 'អ្នកប្រាស្រ័យទាក់ទងច្នៃប្រឌិត និងអ្នកជំរុញការបញ្ចេញ',
+  'The Diplomat & Intuitive Peacemaker': 'អ្នកការទូត និងអ្នកកសាងសន្តិភាពដោយវិចារណញ្ញាណ',
   'The Dynamic Free Spirit & Adventurer': 'ព្រលឹងសេរីសកម្ម និងអ្នកផ្សងព្រេង',
   'The Enlightened Philanthropist': 'សប្បុរសជនដែលភ្លឺស្វាង',
-  'The Executive Powerhouse & Manifestor of Abundance':
-      'អ្នកដឹកនាំខ្លាំងពូកែ និងអ្នកបង្កើតភាពបរិបូរណ៍',
-  'The Extroverted Spark meets the Mystical Hermit.':
-      'ផ្កាភ្លើងចូលចិត្តសង្គម ជួបឥសីអាថ៌កំបាំង។',
+  'The Executive Powerhouse & Manifestor of Abundance': 'អ្នកដឹកនាំខ្លាំងពូកែ និងអ្នកបង្កើតភាពបរិបូរណ៍',
+  'The Extroverted Spark meets the Mystical Hermit.': 'ផ្កាភ្លើងចូលចិត្តសង្គម ជួបឥសីអាថ៌កំបាំង។',
   'The Family': 'គ្រួសារ',
   'The Five Elements Cycle': 'វដ្តធាតុទាំងប្រាំ',
   'The Gentle Wind': 'ខ្យល់ទន់ភ្លន់',
   'The Harmonizer': 'អ្នកបង្កើតភាពចុះសម្រុង',
   'The Joyful Creator': 'អ្នកបង្កើតដ៏រីករាយ',
   'The Joyous Lake': 'បឹងដ៏រីករាយ',
-  'The Khmer year starts at Khmer New Year (taken as 14 April). Buddhist Era changes at Visak Bochea, around May.':
-      'ឆ្នាំខ្មែរចាប់ផ្តើមនៅចូលឆ្នាំខ្មែរ (គិតថ្ងៃទី១៤ មេសា)។ ពុទ្ធសករាជប្តូរនៅថ្ងៃពិសាខបូជា ប្រហែលខែឧសភា។',
+  'The Khmer year starts at Khmer New Year (taken as 14 April). Buddhist Era changes at Visak Bochea, around May.': 'ឆ្នាំខ្មែរចាប់ផ្តើមនៅចូលឆ្នាំខ្មែរ (គិតថ្ងៃទី១៤ មេសា)។ ពុទ្ធសករាជប្តូរនៅថ្ងៃពិសាខបូជា ប្រហែលខែឧសភា។',
   'The Marrying Maiden': 'កូនក្រមុំរៀបការ',
-  'The Master Builder & Manifestor of Dreams (22/4)':
-      'មេអ្នកកសាង និងអ្នកប្រែក្តីស្រមៃជាការពិត (២២/៤)',
+  'The Master Builder & Manifestor of Dreams (22/4)': 'មេអ្នកកសាង និងអ្នកប្រែក្តីស្រមៃជាការពិត (២២/៤)',
   'The Master Builder & Pillar of Stability': 'អ្នកកសាងដ៏ពូកែ និងសសរនៃស្ថិរភាព',
-  'The Master Intuitive & Spiritual Illuminator (11/2)':
-      'មេនៃវិចារណញ្ញាណ និងអ្នកបំភ្លឺខាងវិញ្ញាណ (១១/២)',
-  'The Master Number 22 is widely regarded as the most powerful creative vibration in numerology. You possess the spiritual vision of the 11 combined with the grounded structural genius of the 4, capable of manifesting monumental projects for humanity.':
-      'លេខមេ ២២ ត្រូវបានគេចាត់ទុកថាជារំញ័រច្នៃប្រឌិតខ្លាំងបំផុតក្នុងលេខវិទ្យា។ អ្នកមានចក្ខុវិស័យខាងវិញ្ញាណរបស់លេខ ១១ រួមជាមួយទេពកោសល្យកសាងរឹងមាំរបស់លេខ ៤ អាចបង្កើតគម្រោងធំៗសម្រាប់មនុស្សជាតិ។',
-  'The Master Teacher & Avatar of Compassion (33/6)':
-      'មេគ្រូ និងតំណាងនៃក្តីមេត្តា (៣៣/៦)',
+  'The Master Intuitive & Spiritual Illuminator (11/2)': 'មេនៃវិចារណញ្ញាណ និងអ្នកបំភ្លឺខាងវិញ្ញាណ (១១/២)',
+  'The Master Number 22 is widely regarded as the most powerful creative vibration in numerology. You possess the spiritual vision of the 11 combined with the grounded structural genius of the 4, capable of manifesting monumental projects for humanity.': 'លេខមេ ២២ ត្រូវបានគេចាត់ទុកថាជារំញ័រច្នៃប្រឌិតខ្លាំងបំផុតក្នុងលេខវិទ្យា។ អ្នកមានចក្ខុវិស័យខាងវិញ្ញាណរបស់លេខ ១១ រួមជាមួយទេពកោសល្យកសាងរឹងមាំរបស់លេខ ៤ អាចបង្កើតគម្រោងធំៗសម្រាប់មនុស្សជាតិ។',
+  'The Master Teacher & Avatar of Compassion (33/6)': 'មេគ្រូ និងតំណាងនៃក្តីមេត្តា (៣៣/៦)',
   'The Mind Plane (Row: 3 - 6 - 9)': 'ប្លង់គំនិត (ជួរ៖ ៣ - ៦ - ៩)',
-  'The Moon flows with your Sun sign. Feelings and plans line up, so act on what matters.':
-      'ព្រះចន្ទស៊ីសង្វាក់ជាមួយរាសីព្រះអាទិត្យរបស់អ្នក។ អារម្មណ៍ និងផែនការស្របគ្នា ដូច្នេះចូរធ្វើអ្វីដែលសំខាន់។',
-  'The Moon is in {}, your {} house of {}.':
-      'ព្រះចន្ទស្ថិតនៅរាសី{} ដែលជាផ្ទះ{}របស់អ្នក ផ្ទះនៃ{}។',
-  'The Moon pulls against your Sun sign. Expect friction; slow down and avoid forcing decisions.':
-      'ព្រះចន្ទទាញផ្ទុយនឹងរាសីព្រះអាទិត្យរបស់អ្នក។ អាចមានការប៉ះទង្គិច ចូរបន្ថយល្បឿន ហើយកុំបង្ខំការសម្រេចចិត្ត។',
-  'The Mystic Scholar & Spiritual Seeker':
-      'បណ្ឌិតអាថ៌កំបាំង និងអ្នកស្វែងរកវិញ្ញាណ',
+  'The Moon flows with your Sun sign. Feelings and plans line up, so act on what matters.': 'ព្រះចន្ទស៊ីសង្វាក់ជាមួយរាសីព្រះអាទិត្យរបស់អ្នក។ អារម្មណ៍ និងផែនការស្របគ្នា ដូច្នេះចូរធ្វើអ្វីដែលសំខាន់។',
+  'The Moon is in {}, your {} house of {}.': 'ព្រះចន្ទស្ថិតនៅរាសី{} ដែលជាផ្ទះ{}របស់អ្នក ផ្ទះនៃ{}។',
+  'The Moon pulls against your Sun sign. Expect friction; slow down and avoid forcing decisions.': 'ព្រះចន្ទទាញផ្ទុយនឹងរាសីព្រះអាទិត្យរបស់អ្នក។ អាចមានការប៉ះទង្គិច ចូរបន្ថយល្បឿន ហើយកុំបង្ខំការសម្រេចចិត្ត។',
+  'The Mystic Scholar & Spiritual Seeker': 'បណ្ឌិតអាថ៌កំបាំង និងអ្នកស្វែងរកវិញ្ញាណ',
   'The Nurturing Guardian & Healer': 'អ្នកការពារដែលចេះថែរក្សា និងអ្នកព្យាបាល',
   'The Physical Plane (Row: 1 - 4 - 7)': 'ប្លង់រូបកាយ (ជួរ៖ ១ - ៤ - ៧)',
   'The Pioneer & Independent Leader': 'អ្នកត្រួសត្រាយ និងអ្នកដឹកនាំឯករាជ្យ',
-  'The Pythagorean Grid plots every digit from your date of birth into 3 cosmic planes to reveal your innate strengths and life challenges.':
-      'ក្រឡាពីតាហ្គ័រ ដាក់ខ្ទង់នីមួយៗពីថ្ងៃខែឆ្នាំកំណើតរបស់អ្នកទៅក្នុងប្លង់ចក្រវាឡទាំង ៣ ដើម្បីបង្ហាញចំណុចខ្លាំងពីកំណើត និងបញ្ហាប្រឈមក្នុងជីវិត។',
+  'The Pythagorean Grid plots every digit from your date of birth into 3 cosmic planes to reveal your innate strengths and life challenges.': 'ក្រឡាពីតាហ្គ័រ ដាក់ខ្ទង់នីមួយៗពីថ្ងៃខែឆ្នាំកំណើតរបស់អ្នកទៅក្នុងប្លង់ចក្រវាឡទាំង ៣ ដើម្បីបង្ហាញចំណុចខ្លាំងពីកំណើត និងបញ្ហាប្រឈមក្នុងជីវិត។',
   'The Receptive': 'អ្នកទទួល',
   'The Soul Plane (Row: 2 - 5 - 8)': 'ប្លង់ព្រលឹង (ជួរ៖ ២ - ៥ - ៨)',
   'The Sovereign Leader': 'អ្នកដឹកនាំអធិបតេយ្យ',
   'The Trailblazer': 'អ្នកបើកផ្លូវ',
   'The Two Trigrams': 'ត្រីក្រាមទាំងពីរ',
-  'The Universal Humanitarian & Compassionate Sage':
-      'អ្នកមនុស្សធម៌សកល និងអ្នកប្រាជ្ញប្រកបដោយមេត្តា',
+  'The Universal Humanitarian & Compassionate Sage': 'អ្នកមនុស្សធម៌សកល និងអ្នកប្រាជ្ញប្រកបដោយមេត្តា',
   'The Visionary Explorer': 'អ្នករុករកដែលមានចក្ខុវិស័យ',
   'The Wanderer': 'អ្នកដើរលង់',
   'The Well': 'អណ្តូង',
   'The Wise Philosopher': 'ទស្សនវិទូដ៏ឈ្លាសវៃ',
   'The World Architect': 'ស្ថាបត្យករពិភពលោក',
-  'The cauldron transforms raw ingredients into nourishment. Refine your talents and offer them to others.':
-      'ឆ្នាំងធំប្រែគ្រឿងផ្សំឆៅទៅជាអាហារ។ កែលម្អទេពកោសល្យរបស់អ្នក ហើយផ្តល់វាដល់អ្នកដទៃ។',
-  'The day of ancestors. Offer food to monks and bay ben rice balls for the spirits of the departed.':
-      'ថ្ងៃនៃដូនតា។ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ និងបោះបាយបិណ្ឌឧទ្ទិសដល់វិញ្ញាណក្ខន្ធអ្នកដែលបានចែកឋានទៅ។',
-  'The day tone compares the Moon\'s sign at noon with your Sun sign. Positions are approximate, so a phase or sign change may fall a day either side.':
-      'ថ្ងៃល្អ ឬមិនល្អ គិតដោយប្រៀបធៀបរាសីព្រះចន្ទពេលថ្ងៃត្រង់ ជាមួយរាសីព្រះអាទិត្យរបស់អ្នក។ ទីតាំងភពជាការប៉ាន់ស្មាន ដូច្នេះដំណាក់កាលព្រះចន្ទ ឬការប្តូររាសីអាចខុសមួយថ្ងៃ។',
-  'The end of your nine-year cycle. Complete, release and forgive so you can enter the new cycle lightly. Endings this year make room for what comes next.':
-      'ចុងបញ្ចប់នៃវដ្តប្រាំបួនឆ្នាំរបស់អ្នក។ បញ្ចប់ លែងលះ និងអភ័យទោស ដើម្បីចូលវដ្តថ្មីដោយស្រាលខ្លួន។ ការបញ្ចប់នៅឆ្នាំនេះ បើកផ្លូវសម្រាប់អ្វីដែលនឹងមកដល់។',
+  'The cauldron transforms raw ingredients into nourishment. Refine your talents and offer them to others.': 'ឆ្នាំងធំប្រែគ្រឿងផ្សំឆៅទៅជាអាហារ។ កែលម្អទេពកោសល្យរបស់អ្នក ហើយផ្តល់វាដល់អ្នកដទៃ។',
+  'The day of ancestors. Offer food to monks and bay ben rice balls for the spirits of the departed.': 'ថ្ងៃនៃដូនតា។ វេរប្រគេនចង្ហាន់ព្រះសង្ឃ និងបោះបាយបិណ្ឌឧទ្ទិសដល់វិញ្ញាណក្ខន្ធអ្នកដែលបានចែកឋានទៅ។',
+  'The day tone compares the Moon\'s sign at noon with your Sun sign. Positions are approximate, so a phase or sign change may fall a day either side.': 'ថ្ងៃល្អ ឬមិនល្អ គិតដោយប្រៀបធៀបរាសីព្រះចន្ទពេលថ្ងៃត្រង់ ជាមួយរាសីព្រះអាទិត្យរបស់អ្នក។ ទីតាំងភពជាការប៉ាន់ស្មាន ដូច្នេះដំណាក់កាលព្រះចន្ទ ឬការប្តូររាសីអាចខុសមួយថ្ងៃ។',
+  'The edge between inner and outer. A time of risk and choices, so avoid overreaching.': 'គែមរវាងខាងក្នុង និងខាងក្រៅ។ ជាពេលនៃហានិភ័យ និងការជ្រើសរើស ដូច្នេះកុំធ្វើហួសកម្លាំង។',
+  'The end of the matter. Do not push further; know when to stop or step back.': 'ចុងបញ្ចប់នៃរឿង។ កុំរុញទៅមុខទៀត ត្រូវដឹងថាពេលណាគួរឈប់ ឬដកថយ។',
+  'The end of your nine-year cycle. Complete, release and forgive so you can enter the new cycle lightly. Endings this year make room for what comes next.': 'ចុងបញ្ចប់នៃវដ្តប្រាំបួនឆ្នាំរបស់អ្នក។ បញ្ចប់ លែងលះ និងអភ័យទោស ដើម្បីចូលវដ្តថ្មីដោយស្រាលខ្លួន។ ការបញ្ចប់នៅឆ្នាំនេះ បើកផ្លូវសម្រាប់អ្វីដែលនឹងមកដល់។',
   'The first day of the Gregorian year.': 'ថ្ងៃដំបូងនៃឆ្នាំសុរិយគតិ។',
-  'The load is too heavy for the beam. Act decisively but gently, and do not be afraid to stand alone.':
-      'បន្ទុកធ្ងន់ពេកសម្រាប់ធ្នឹម។ ធ្វើសកម្មភាពម៉ឺងម៉ាត់ តែទន់ភ្លន់ ហើយកុំខ្លាចឈរតែម្នាក់ឯង។',
-  'The midpoint of your cycle brings change, movement and freedom. Expect the unexpected, and be ready to adapt and explore new paths.':
-      'ចំណុចកណ្តាលនៃវដ្តរបស់អ្នកនាំមកនូវការផ្លាស់ប្តូរ ចលនា និងសេរីភាព។ រំពឹងទុកនូវរឿងមិននឹកស្មានដល់ ហើយត្រៀមខ្លួនសម្របខ្លួន និងស្វែងរកផ្លូវថ្មី។',
-  'The new year angel (Tevoda) arrives. Clean the house, prepare an offering table and visit the pagoda.':
-      'ទេវតាឆ្នាំថ្មីយាងមកដល់។ សម្អាតផ្ទះ រៀបចំតុរៀបរណ្តាប់ និងទៅវត្ត។',
-  'The planets are 120° apart in the same element, flowing together naturally.':
-      'ភពទាំងពីរនៅឃ្លាតពីគ្នា ១២០° ក្នុងធាតុតែមួយ ហើយស៊ីសង្វាក់គ្នាដោយធម្មជាតិ។',
-  'The planets are 60° apart, a friendly link that opens doors when you make an effort.':
-      'ភពទាំងពីរនៅឃ្លាតពីគ្នា ៦០° ជាទំនាក់ទំនងរាក់ទាក់ ដែលបើកទ្វារឱកាស នៅពេលអ្នកខិតខំ។',
-  'The planets are 90° apart and pull in different directions, creating tension that pushes you to grow.':
-      'ភពទាំងពីរនៅឃ្លាតពីគ្នា ៩០° ហើយទាញទៅទិសខុសគ្នា បង្កើតភាពតានតឹងដែលជំរុញឱ្យអ្នករីកចម្រើន។',
-  'The planets face each other across the zodiac, asking you to balance two sides of your life.':
-      'ភពទាំងពីរប្រឈមមុខគ្នាឆ្លងកាត់រង្វង់រាសីចក្រ ដោយទាមទារឱ្យអ្នកធ្វើតុល្យភាពផ្នែកពីរនៃជីវិត។',
+  'The first stirrings. The matter is just starting, and small, careful steps count the most.': 'សញ្ញាដំបូង។ រឿងនេះទើបតែចាប់ផ្តើម ហើយជំហានតូចៗដោយប្រុងប្រយ័ត្ន មានសារៈសំខាន់បំផុត។',
+  'The inner lines of your hexagram form a second one. It shows the quieter force at work beneath the surface.': 'បន្ទាត់ខាងក្នុងនៃហិចសាក្រាមរបស់អ្នក បង្កើតបានជាហិចសាក្រាមទីពីរ។ វាបង្ហាញពីកម្លាំងស្ងាត់ៗ ដែលកំពុងដំណើរការនៅពីក្រោមផ្ទៃ។',
+  'The line is out of its proper place, so this part of the situation feels strained until it shifts.': 'បន្ទាត់នេះមិននៅកន្លែងត្រឹមត្រូវរបស់វាទេ ដូច្នេះផ្នែកនេះនៃស្ថានការណ៍មានភាពតានតឹង រហូតដល់វាផ្លាស់ប្តូរ។',
+  'The line sits in its proper place, so this change comes naturally.': 'បន្ទាត់នេះស្ថិតនៅកន្លែងត្រឹមត្រូវរបស់វា ដូច្នេះការផ្លាស់ប្តូរនេះកើតឡើងដោយធម្មជាតិ។',
+  'The load is too heavy for the beam. Act decisively but gently, and do not be afraid to stand alone.': 'បន្ទុកធ្ងន់ពេកសម្រាប់ធ្នឹម។ ធ្វើសកម្មភាពម៉ឺងម៉ាត់ តែទន់ភ្លន់ ហើយកុំខ្លាចឈរតែម្នាក់ឯង។',
+  'The midpoint of your cycle brings change, movement and freedom. Expect the unexpected, and be ready to adapt and explore new paths.': 'ចំណុចកណ្តាលនៃវដ្តរបស់អ្នកនាំមកនូវការផ្លាស់ប្តូរ ចលនា និងសេរីភាព។ រំពឹងទុកនូវរឿងមិននឹកស្មានដល់ ហើយត្រៀមខ្លួនសម្របខ្លួន និងស្វែងរកផ្លូវថ្មី។',
+  'The new year angel (Tevoda) arrives. Clean the house, prepare an offering table and visit the pagoda.': 'ទេវតាឆ្នាំថ្មីយាងមកដល់។ សម្អាតផ្ទះ រៀបចំតុរៀបរណ្តាប់ និងទៅវត្ត។',
+  'The place of leadership. Act with fairness, and your influence is at its strongest.': 'ទីតាំងនៃការដឹកនាំ។ ធ្វើសកម្មភាពដោយយុត្តិធម៌ ហើយឥទ្ធិពលរបស់អ្នកនឹងខ្លាំងបំផុត។',
+  'The planets are 120° apart in the same element, flowing together naturally.': 'ភពទាំងពីរនៅឃ្លាតពីគ្នា ១២០° ក្នុងធាតុតែមួយ ហើយស៊ីសង្វាក់គ្នាដោយធម្មជាតិ។',
+  'The planets are 60° apart, a friendly link that opens doors when you make an effort.': 'ភពទាំងពីរនៅឃ្លាតពីគ្នា ៦០° ជាទំនាក់ទំនងរាក់ទាក់ ដែលបើកទ្វារឱកាស នៅពេលអ្នកខិតខំ។',
+  'The planets are 90° apart and pull in different directions, creating tension that pushes you to grow.': 'ភពទាំងពីរនៅឃ្លាតពីគ្នា ៩០° ហើយទាញទៅទិសខុសគ្នា បង្កើតភាពតានតឹងដែលជំរុញឱ្យអ្នករីកចម្រើន។',
+  'The planets face each other across the zodiac, asking you to balance two sides of your life.': 'ភពទាំងពីរប្រឈមមុខគ្នាឆ្លងកាត់រង្វង់រាសីចក្រ ដោយទាមទារឱ្យអ្នកធ្វើតុល្យភាពផ្នែកពីរនៃជីវិត។',
   'The planets involved': 'ភពដែលពាក់ព័ន្ធ',
-  'The rain will come. Wait with calm confidence, look after yourself, and act when the moment is clearly right.':
-      'ភ្លៀងនឹងមកដល់។ រង់ចាំដោយទំនុកចិត្តស្ងប់ស្ងាត់ ថែរក្សាខ្លួនឯង ហើយធ្វើសកម្មភាពពេលដែលពេលវេលាត្រឹមត្រូវច្បាស់។',
-  'The rarest of Master Numbers, the Master Teacher 33 represents pure selfless devotion, universal love, and spiritual enlightenment in practical service. You uplift the collective vibration of everyone who crosses your path.':
-      'លេខមេដែលកម្របំផុត មេគ្រូ ៣៣ តំណាងឱ្យការលះបង់បរិសុទ្ធដោយមិនគិតពីខ្លួនឯង ក្តីស្រលាញ់សកល និងការត្រាស់ដឹងខាងវិញ្ញាណក្នុងការបម្រើជាក់ស្តែង។ អ្នកលើកស្ទួយរំញ័ររួមរបស់មនុស្សគ្រប់គ្នាដែលជួបអ្នក។',
+  'The rain will come. Wait with calm confidence, look after yourself, and act when the moment is clearly right.': 'ភ្លៀងនឹងមកដល់។ រង់ចាំដោយទំនុកចិត្តស្ងប់ស្ងាត់ ថែរក្សាខ្លួនឯង ហើយធ្វើសកម្មភាពពេលដែលពេលវេលាត្រឹមត្រូវច្បាស់។',
+  'The rarest of Master Numbers, the Master Teacher 33 represents pure selfless devotion, universal love, and spiritual enlightenment in practical service. You uplift the collective vibration of everyone who crosses your path.': 'លេខមេដែលកម្របំផុត មេគ្រូ ៣៣ តំណាងឱ្យការលះបង់បរិសុទ្ធដោយមិនគិតពីខ្លួនឯង ក្តីស្រលាញ់សកល និងការត្រាស់ដឹងខាងវិញ្ញាណក្នុងការបម្រើជាក់ស្តែង។ អ្នកលើកស្ទួយរំញ័ររួមរបស់មនុស្សគ្រប់គ្នាដែលជួបអ្នក។',
   'The seven day omens': 'ទិនទាំងប្រាំពីរ',
-  'The stem (top) leads the first five years of the decade, the branch (bottom) the last five.':
-      'ដើម (ខាងលើ) ដឹកនាំប្រាំឆ្នាំដំបូងនៃទសវត្សរ៍ ហើយមែក (ខាងក្រោម) ដឹកនាំប្រាំឆ្នាំចុងក្រោយ។',
-  'The two planets sit together and act as one. Their energies fuse and become a strong theme in your life.':
-      'ភពទាំងពីរស្ថិតនៅជាមួយគ្នា ហើយធ្វើសកម្មភាពដូចតែមួយ។ ថាមពលរបស់វាបញ្ចូលគ្នា ហើយក្លាយជាប្រធានបទដ៏សំខាន់ក្នុងជីវិតអ្នក។',
-  'The ultimate business number—powerfully suited for finance, real estate, investment, and corporate leadership. Your name resonates with abundance and authority, naturally attracting wealth, high-profile clients, and large-scale deals. Born to build empires.':
-      'លេខអាជីវកម្មកំពូល សមស្របខ្លាំងសម្រាប់ហិរញ្ញវត្ថុ អចលនទ្រព្យ ការវិនិយោគ និងការដឹកនាំក្រុមហ៊ុន។ ឈ្មោះរបស់អ្នកឆ្លុះបញ្ចាំងភាពបរិបូរណ៍ និងអំណាច ទាក់ទាញទ្រព្យសម្បត្តិ អតិថិជនកម្រិតខ្ពស់ និងកិច្ចព្រមព្រៀងធំៗដោយធម្មជាតិ។ កើតមកដើម្បីកសាងអាណាចក្រ។',
-  'The well serves everyone. Return to your deep source, keep it clean, and draw from it for others.':
-      'អណ្តូងបម្រើមនុស្សគ្រប់គ្នា។ ត្រឡប់ទៅប្រភពជ្រៅរបស់អ្នក រក្សាវាឱ្យស្អាត ហើយដងយកពីវាសម្រាប់អ្នកដទៃ។',
-  'The wind changes; adjust your sails, not your destination.':
-      'ខ្យល់ប្តូរទិស ចូរកែក្ដោងរបស់អ្នក មិនមែនគោលដៅទេ។',
-  'The worst day. Avoid travel, ceremonies, surgery and new ventures; rest and make merit instead.':
-      'ថ្ងៃអាក្រក់បំផុត។ ជៀសវាងការធ្វើដំណើរ ពិធីបុណ្យ ការវះកាត់ និងការចាប់ផ្តើមអ្វីថ្មី ហើយគួរសម្រាក និងធ្វើបុណ្យជំនួសវិញ។',
-  'The year animal is in harmony with yours. Support comes easily, so build on it.':
-      'សត្វប្រចាំឆ្នាំចុះសម្រុងនឹងសត្វរបស់អ្នក។ ការគាំទ្រមកដល់ងាយស្រួល ដូច្នេះចូរប្រើវាឱ្យបានល្អ។',
-  'The year animal opposes yours. Expect change; stay flexible and do not force things.':
-      'សត្វប្រចាំឆ្នាំប្រឆាំងនឹងសត្វរបស់អ្នក។ រំពឹងថានឹងមានការផ្លាស់ប្តូរ ត្រូវបត់បែន ហើយកុំបង្ខំអ្វីៗ។',
-  'The year count turns. Bathe Buddha statues and pour scented water over elders to ask for blessings.':
-      'ការរាប់ឆ្នាំផ្លាស់ប្តូរ។ ស្រង់ព្រះពុទ្ធរូប និងស្រោចទឹកអប់លើចាស់ទុំ ដើម្បីសុំពរ។',
-  'The year of your own {}, traditionally an unsettled year (犯太岁).':
-      'ឆ្នាំ{}របស់អ្នកផ្ទាល់ ដែលតាមប្រពៃណីជាឆ្នាំមិនសូវស្ងប់ (犯太岁)។',
-  'These numbers do not appear in the name. They point to qualities this person is here to learn. Tap a number to learn more.':
-      'លេខទាំងនេះមិនមាននៅក្នុងឈ្មោះទេ។ វាចង្អុលបង្ហាញពីគុណសម្បត្តិដែលមនុស្សនេះមកដើម្បីរៀន។ ចុចលើលេខ ដើម្បីដឹងបន្ថែម។',
-  'Things are picking up. Good for laying foundations and building skills and relationships.':
-      'អ្វីៗកំពុងប្រសើរឡើង។ ល្អសម្រាប់ការចាក់គ្រឹះ និងកសាងជំនាញ និងទំនាក់ទំនង។',
-  'Things linked to {} start moving forward again.':
-      'អ្វីៗដែលទាក់ទងនឹង{} ចាប់ផ្តើមដើរទៅមុខវិញ។',
+  'The stem (top) leads the first five years of the decade, the branch (bottom) the last five.': 'ដើម (ខាងលើ) ដឹកនាំប្រាំឆ្នាំដំបូងនៃទសវត្សរ៍ ហើយមែក (ខាងក្រោម) ដឹកនាំប្រាំឆ្នាំចុងក្រោយ។',
+  'The two planets sit together and act as one. Their energies fuse and become a strong theme in your life.': 'ភពទាំងពីរស្ថិតនៅជាមួយគ្នា ហើយធ្វើសកម្មភាពដូចតែមួយ។ ថាមពលរបស់វាបញ្ចូលគ្នា ហើយក្លាយជាប្រធានបទដ៏សំខាន់ក្នុងជីវិតអ្នក។',
+  'The ultimate business number—powerfully suited for finance, real estate, investment, and corporate leadership. Your name resonates with abundance and authority, naturally attracting wealth, high-profile clients, and large-scale deals. Born to build empires.': 'លេខអាជីវកម្មកំពូល សមស្របខ្លាំងសម្រាប់ហិរញ្ញវត្ថុ អចលនទ្រព្យ ការវិនិយោគ និងការដឹកនាំក្រុមហ៊ុន។ ឈ្មោះរបស់អ្នកឆ្លុះបញ្ចាំងភាពបរិបូរណ៍ និងអំណាច ទាក់ទាញទ្រព្យសម្បត្តិ អតិថិជនកម្រិតខ្ពស់ និងកិច្ចព្រមព្រៀងធំៗដោយធម្មជាតិ។ កើតមកដើម្បីកសាងអាណាចក្រ។',
+  'The well serves everyone. Return to your deep source, keep it clean, and draw from it for others.': 'អណ្តូងបម្រើមនុស្សគ្រប់គ្នា។ ត្រឡប់ទៅប្រភពជ្រៅរបស់អ្នក រក្សាវាឱ្យស្អាត ហើយដងយកពីវាសម្រាប់អ្នកដទៃ។',
+  'The wind changes; adjust your sails, not your destination.': 'ខ្យល់ប្តូរទិស ចូរកែក្ដោងរបស់អ្នក មិនមែនគោលដៅទេ។',
+  'The worst day. Avoid travel, ceremonies, surgery and new ventures; rest and make merit instead.': 'ថ្ងៃអាក្រក់បំផុត។ ជៀសវាងការធ្វើដំណើរ ពិធីបុណ្យ ការវះកាត់ និងការចាប់ផ្តើមអ្វីថ្មី ហើយគួរសម្រាក និងធ្វើបុណ្យជំនួសវិញ។',
+  'The year animal is in harmony with yours. Support comes easily, so build on it.': 'សត្វប្រចាំឆ្នាំចុះសម្រុងនឹងសត្វរបស់អ្នក។ ការគាំទ្រមកដល់ងាយស្រួល ដូច្នេះចូរប្រើវាឱ្យបានល្អ។',
+  'The year animal opposes yours. Expect change; stay flexible and do not force things.': 'សត្វប្រចាំឆ្នាំប្រឆាំងនឹងសត្វរបស់អ្នក។ រំពឹងថានឹងមានការផ្លាស់ប្តូរ ត្រូវបត់បែន ហើយកុំបង្ខំអ្វីៗ។',
+  'The year count turns. Bathe Buddha statues and pour scented water over elders to ask for blessings.': 'ការរាប់ឆ្នាំផ្លាស់ប្តូរ។ ស្រង់ព្រះពុទ្ធរូប និងស្រោចទឹកអប់លើចាស់ទុំ ដើម្បីសុំពរ។',
+  'The year of your own {}, traditionally an unsettled year (犯太岁).': 'ឆ្នាំ{}របស់អ្នកផ្ទាល់ ដែលតាមប្រពៃណីជាឆ្នាំមិនសូវស្ងប់ (犯太岁)។',
+  'These numbers do not appear in the name. They point to qualities this person is here to learn. Tap a number to learn more.': 'លេខទាំងនេះមិនមាននៅក្នុងឈ្មោះទេ។ វាចង្អុលបង្ហាញពីគុណសម្បត្តិដែលមនុស្សនេះមកដើម្បីរៀន។ ចុចលើលេខ ដើម្បីដឹងបន្ថែម។',
+  'Things are picking up. Good for laying foundations and building skills and relationships.': 'អ្វីៗកំពុងប្រសើរឡើង។ ល្អសម្រាប់ការចាក់គ្រឹះ និងកសាងជំនាញ និងទំនាក់ទំនង។',
+  'Things linked to {} start moving forward again.': 'អ្វីៗដែលទាក់ទងនឹង{} ចាប់ផ្តើមដើរទៅមុខវិញ។',
   'This Season': 'រដូវនេះ',
-  'This day is not one of the owner\'s best numbers. Pick one of the dates below if you can.':
-      'ថ្ងៃនេះមិនមែនជាលេខល្អបំផុតរបស់ម្ចាស់ទេ។ បើអាច សូមជ្រើសរើសថ្ងៃណាមួយខាងក្រោម។',
+  'This day is not one of the owner\'s best numbers. Pick one of the dates below if you can.': 'ថ្ងៃនេះមិនមែនជាលេខល្អបំផុតរបស់ម្ចាស់ទេ។ បើអាច សូមជ្រើសរើសថ្ងៃណាមួយខាងក្រោម។',
   'This decade': 'ទសវត្សរ៍នេះ',
-  'This is a time of growth and steady progress. Your efforts are aligning with the right energy. Stay consistent and keep moving forward.':
-      'នេះជាពេលនៃការលូតលាស់ និងការរីកចម្រើនជាប់លាប់។ ការខិតខំរបស់អ្នកកំពុងស្របនឹងថាមពលត្រឹមត្រូវ។ រក្សាភាពជាប់លាប់ ហើយបន្តទៅមុខ។',
-  'This month brings elements your chart does not need. Go steadily and lean on your favourable elements.':
-      'ខែនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកមិនត្រូវការ។ ធ្វើអ្វីៗដោយនឹងនរ ហើយពឹងលើធាតុដែលល្អសម្រាប់អ្នក។',
-  'This month brings elements your chart needs. A good month to move forward.':
-      'ខែនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកត្រូវការ។ ជាខែល្អដើម្បីឈានទៅមុខ។',
-  'This month, I build with focus and care.':
-      'ខែនេះ ខ្ញុំកសាងដោយការផ្តោតអារម្មណ៍ និងការយកចិត្តទុកដាក់។',
-  'This month, I care for others and myself.':
-      'ខែនេះ ខ្ញុំមើលថែអ្នកដទៃ និងខ្លួនឯង។',
+  'This is a time of growth and steady progress. Your efforts are aligning with the right energy. Stay consistent and keep moving forward.': 'នេះជាពេលនៃការលូតលាស់ និងការរីកចម្រើនជាប់លាប់។ ការខិតខំរបស់អ្នកកំពុងស្របនឹងថាមពលត្រឹមត្រូវ។ រក្សាភាពជាប់លាប់ ហើយបន្តទៅមុខ។',
+  'This month brings elements your chart does not need. Go steadily and lean on your favourable elements.': 'ខែនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកមិនត្រូវការ។ ធ្វើអ្វីៗដោយនឹងនរ ហើយពឹងលើធាតុដែលល្អសម្រាប់អ្នក។',
+  'This month brings elements your chart needs. A good month to move forward.': 'ខែនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកត្រូវការ។ ជាខែល្អដើម្បីឈានទៅមុខ។',
+  'This month, I build with focus and care.': 'ខែនេះ ខ្ញុំកសាងដោយការផ្តោតអារម្មណ៍ និងការយកចិត្តទុកដាក់។',
+  'This month, I care for others and myself.': 'ខែនេះ ខ្ញុំមើលថែអ្នកដទៃ និងខ្លួនឯង។',
   'This month, I flow with change.': 'ខែនេះ ខ្ញុំហូរទៅតាមការផ្លាស់ប្តូរ។',
   'This month, I let go with gratitude.': 'ខែនេះ ខ្ញុំលែងលះដោយការដឹងគុណ។',
-  'This month, I listen to my inner wisdom.':
-      'ខែនេះ ខ្ញុំស្តាប់ប្រាជ្ញាខាងក្នុងរបស់ខ្ញុំ។',
-  'This month, I move with patience and grace.':
-      'ខែនេះ ខ្ញុំដើរទៅមុខដោយការអត់ធ្មត់ និងភាពថ្លៃថ្នូរ។',
-  'This month, I share my light with joy.':
-      'ខែនេះ ខ្ញុំចែករំលែកពន្លឺរបស់ខ្ញុំដោយសេចក្តីរីករាយ។',
+  'This month, I listen to my inner wisdom.': 'ខែនេះ ខ្ញុំស្តាប់ប្រាជ្ញាខាងក្នុងរបស់ខ្ញុំ។',
+  'This month, I move with patience and grace.': 'ខែនេះ ខ្ញុំដើរទៅមុខដោយការអត់ធ្មត់ និងភាពថ្លៃថ្នូរ។',
+  'This month, I share my light with joy.': 'ខែនេះ ខ្ញុំចែករំលែកពន្លឺរបស់ខ្ញុំដោយសេចក្តីរីករាយ។',
   'This month, I step into my power.': 'ខែនេះ ខ្ញុំប្រើប្រាស់អំណាចរបស់ខ្ញុំ។',
   'This month, I take the first step.': 'ខែនេះ ខ្ញុំបោះជំហានដំបូង។',
-  'This number comes from the letters of the name. Soul Urge uses the vowels and Personality uses the consonants, so a name without any of them gives 0, which has no meaning. Check the full birth name is spelled out.':
-      'លេខនេះគណនាពីអក្សរនៃឈ្មោះ។ បំណងព្រលឹងប្រើស្រៈ ហើយបុគ្គលិកលក្ខណៈប្រើព្យញ្ជនៈ ដូច្នេះឈ្មោះដែលគ្មានអក្សរទាំងនោះ នឹងទទួលបានលេខ 0 ដែលគ្មានអត្ថន័យ។ សូមពិនិត្យថាបានសរសេរឈ្មោះកំណើតពេញ។',
-  'This removes the profile from this device. Saved readings and journal entries are kept.':
-      'វានឹងលុបប្រវត្តិរូបនេះចេញពីឧបករណ៍នេះ។ ការទស្សន៍ទាយ និងកំណត់ហេតុដែលបានរក្សាទុក នៅតែមាន។',
+  'This number comes from the letters of the name. Soul Urge uses the vowels and Personality uses the consonants, so a name without any of them gives 0, which has no meaning. Check the full birth name is spelled out.': 'លេខនេះគណនាពីអក្សរនៃឈ្មោះ។ បំណងព្រលឹងប្រើស្រៈ ហើយបុគ្គលិកលក្ខណៈប្រើព្យញ្ជនៈ ដូច្នេះឈ្មោះដែលគ្មានអក្សរទាំងនោះ នឹងទទួលបានលេខ 0 ដែលគ្មានអត្ថន័យ។ សូមពិនិត្យថាបានសរសេរឈ្មោះកំណើតពេញ។',
+  'This removes the profile from this device. Saved readings and journal entries are kept.': 'វានឹងលុបប្រវត្តិរូបនេះចេញពីឧបករណ៍នេះ។ ការទស្សន៍ទាយ និងកំណត់ហេតុដែលបានរក្សាទុក នៅតែមាន។',
   'This year': 'ឆ្នាំនេះ',
-  'This year opens a new nine-year cycle. What you start now sets the tone for years to come, so choose your direction with care and act on it. Independence and courage are rewarded.':
-      'ឆ្នាំនេះបើកវដ្តប្រាំបួនឆ្នាំថ្មី។ អ្វីដែលអ្នកចាប់ផ្តើមឥឡូវនេះ នឹងកំណត់ទិសដៅសម្រាប់ឆ្នាំខាងមុខ ដូច្នេះចូរជ្រើសរើសផ្លូវដោយប្រុងប្រយ័ត្ន ហើយអនុវត្តវា។ ភាពឯករាជ្យ និងភាពក្លាហាននឹងទទួលបានផលល្អ។',
-  'Thoughtful, precise and helpful. You find meaning in improving things and serving others.':
-      'គិតពិចារណា ច្បាស់លាស់ និងចូលចិត្តជួយ។ អ្នករកឃើញអត្ថន័យក្នុងការកែលម្អអ្វីៗ និងបម្រើអ្នកដទៃ។',
-  'Thrives in creative industries, marketing agencies, entertainment, and brand-building businesses. Your name resonates with expressive energy, making you a natural fit for media companies, design studios, and any venture where communication and charisma drive success.':
-      'រីកចម្រើនក្នុងឧស្សាហកម្មច្នៃប្រឌិត ទីភ្នាក់ងារទីផ្សារ ការកម្សាន្ត និងអាជីវកម្មកសាងម៉ាក។ ឈ្មោះរបស់អ្នកឆ្លុះបញ្ចាំងថាមពលបញ្ចេញ ធ្វើឱ្យអ្នកសមស្របដោយធម្មជាតិសម្រាប់ក្រុមហ៊ុនប្រព័ន្ធផ្សព្វផ្សាយ ស្ទូឌីយោរចនា និងអាជីវកម្មណាដែលការប្រាស្រ័យទាក់ទង និងមន្តស្នេហ៍នាំមកនូវជោគជ័យ។',
-  'Thrives in healing, education, and community-centred enterprises—clinics, training academies, counselling practices, and social ventures. Your name carries nurturing authority that earns deep trust; guard against over-giving and price your service fairly.':
-      'រីកចម្រើនក្នុងសហគ្រាសព្យាបាល អប់រំ និងសហគមន៍ ដូចជាគ្លីនិក សាលាបណ្តុះបណ្តាល ការប្រឹក្សា និងអាជីវកម្មសង្គម។ ឈ្មោះរបស់អ្នកមានអំណាចថែរក្សា ដែលទទួលបានការទុកចិត្តជ្រាលជ្រៅ ប្រយ័ត្នការផ្តល់ឱ្យលើសកម្រិត ហើយកំណត់តម្លៃសេវាឱ្យសមរម្យ។',
-  'Through patient effort, I create lasting success.':
-      'តាមរយៈការខិតខំដោយអត់ធ្មត់ ខ្ញុំបង្កើតជោគជ័យយូរអង្វែង។',
+  'This year opens a new nine-year cycle. What you start now sets the tone for years to come, so choose your direction with care and act on it. Independence and courage are rewarded.': 'ឆ្នាំនេះបើកវដ្តប្រាំបួនឆ្នាំថ្មី។ អ្វីដែលអ្នកចាប់ផ្តើមឥឡូវនេះ នឹងកំណត់ទិសដៅសម្រាប់ឆ្នាំខាងមុខ ដូច្នេះចូរជ្រើសរើសផ្លូវដោយប្រុងប្រយ័ត្ន ហើយអនុវត្តវា។ ភាពឯករាជ្យ និងភាពក្លាហាននឹងទទួលបានផលល្អ។',
+  'Thoughtful, precise and helpful. You find meaning in improving things and serving others.': 'គិតពិចារណា ច្បាស់លាស់ និងចូលចិត្តជួយ។ អ្នករកឃើញអត្ថន័យក្នុងការកែលម្អអ្វីៗ និងបម្រើអ្នកដទៃ។',
+  'Three lines are changing. The present and the outcome carry equal weight, so read both hexagrams together.': 'មានបន្ទាត់បីកំពុងប្រែប្រួល។ បច្ចុប្បន្ន និងលទ្ធផលមានទម្ងន់ស្មើគ្នា ដូច្នេះត្រូវអានហិចសាក្រាមទាំងពីររួមគ្នា។',
+  'Threshold': 'មាត់ទ្វារ',
+  'Thrives in creative industries, marketing agencies, entertainment, and brand-building businesses. Your name resonates with expressive energy, making you a natural fit for media companies, design studios, and any venture where communication and charisma drive success.': 'រីកចម្រើនក្នុងឧស្សាហកម្មច្នៃប្រឌិត ទីភ្នាក់ងារទីផ្សារ ការកម្សាន្ត និងអាជីវកម្មកសាងម៉ាក។ ឈ្មោះរបស់អ្នកឆ្លុះបញ្ចាំងថាមពលបញ្ចេញ ធ្វើឱ្យអ្នកសមស្របដោយធម្មជាតិសម្រាប់ក្រុមហ៊ុនប្រព័ន្ធផ្សព្វផ្សាយ ស្ទូឌីយោរចនា និងអាជីវកម្មណាដែលការប្រាស្រ័យទាក់ទង និងមន្តស្នេហ៍នាំមកនូវជោគជ័យ។',
+  'Thrives in healing, education, and community-centred enterprises—clinics, training academies, counselling practices, and social ventures. Your name carries nurturing authority that earns deep trust; guard against over-giving and price your service fairly.': 'រីកចម្រើនក្នុងសហគ្រាសព្យាបាល អប់រំ និងសហគមន៍ ដូចជាគ្លីនិក សាលាបណ្តុះបណ្តាល ការប្រឹក្សា និងអាជីវកម្មសង្គម។ ឈ្មោះរបស់អ្នកមានអំណាចថែរក្សា ដែលទទួលបានការទុកចិត្តជ្រាលជ្រៅ ប្រយ័ត្នការផ្តល់ឱ្យលើសកម្រិត ហើយកំណត់តម្លៃសេវាឱ្យសមរម្យ។',
+  'Through patient effort, I create lasting success.': 'តាមរយៈការខិតខំដោយអត់ធ្មត់ ខ្ញុំបង្កើតជោគជ័យយូរអង្វែង។',
   'Thunder': 'ផ្គរលាន់',
   'Tiger': 'ខាល',
   'Time of birth': 'ម៉ោងកំណើត',
   'Time of birth (optional)': 'ម៉ោងកំណើត (ស្រេចចិត្ត)',
-  'Time to roll up your sleeves. This is a year of work, order and building solid foundations. Effort now creates security that lasts.':
-      'ដល់ពេលត្រូវខិតខំធ្វើការហើយ។ នេះជាឆ្នាំនៃការងារ សណ្តាប់ធ្នាប់ និងការកសាងគ្រឹះរឹងមាំ។ ការខិតខំឥឡូវនេះបង្កើតសុវត្ថិភាពយូរអង្វែង។',
-  'To lead well, first learn to follow. Adapt to the time and rest when the day is done.':
-      'ដើម្បីដឹកនាំបានល្អ ត្រូវរៀនដើរតាមជាមុនសិន។ សម្របខ្លួនតាមពេលវេលា ហើយសម្រាកពេលថ្ងៃបញ្ចប់។',
+  'Time to roll up your sleeves. This is a year of work, order and building solid foundations. Effort now creates security that lasts.': 'ដល់ពេលត្រូវខិតខំធ្វើការហើយ។ នេះជាឆ្នាំនៃការងារ សណ្តាប់ធ្នាប់ និងការកសាងគ្រឹះរឹងមាំ។ ការខិតខំឥឡូវនេះបង្កើតសុវត្ថិភាពយូរអង្វែង។',
+  'To lead well, first learn to follow. Adapt to the time and rest when the day is done.': 'ដើម្បីដឹកនាំបានល្អ ត្រូវរៀនដើរតាមជាមុនសិន។ សម្របខ្លួនតាមពេលវេលា ហើយសម្រាកពេលថ្ងៃបញ្ចប់។',
   'Today': 'ថ្ងៃនេះ',
-  'Today brings elements your chart does not need. Go steadily and keep things simple.':
-      'ថ្ងៃនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកមិនត្រូវការ។ ធ្វើអ្វីៗដោយនឹងនរ និងសាមញ្ញ។',
-  'Today brings elements your chart needs. A good day to move forward.':
-      'ថ្ងៃនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកត្រូវការ។ ជាថ្ងៃល្អដើម្បីឈានទៅមុខ។',
-  'Today the Moon is in {}, your {} house of {}.':
-      'ថ្ងៃនេះ ព្រះចន្ទស្ថិតនៅរាសី{} ដែលជាផ្ទះ{}របស់អ្នក ផ្ទះនៃ{}។',
+  'Today brings elements your chart does not need. Go steadily and keep things simple.': 'ថ្ងៃនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកមិនត្រូវការ។ ធ្វើអ្វីៗដោយនឹងនរ និងសាមញ្ញ។',
+  'Today brings elements your chart needs. A good day to move forward.': 'ថ្ងៃនេះនាំមកនូវធាតុដែលតារាងរបស់អ្នកត្រូវការ។ ជាថ្ងៃល្អដើម្បីឈានទៅមុខ។',
+  'Today the Moon is in {}, your {} house of {}.': 'ថ្ងៃនេះ ព្រះចន្ទស្ថិតនៅរាសី{} ដែលជាផ្ទះ{}របស់អ្នក ផ្ទះនៃ{}។',
   'Today · {}': 'ថ្ងៃនេះ · {}',
   'Today\'s Guidance': 'ការណែនាំថ្ងៃនេះ',
   'Today\'s Reading': 'ការទស្សន៍ទាយថ្ងៃនេះ',
   'Today\'s theme is “{}”. {}': 'ប្រធានបទថ្ងៃនេះគឺ “{}”។ {}',
-  'Today, I act with power and integrity.':
-      'ថ្ងៃនេះ ខ្ញុំធ្វើសកម្មភាពដោយអំណាច និងសុចរិតភាព។',
+  'Today, I act with power and integrity.': 'ថ្ងៃនេះ ខ្ញុំធ្វើសកម្មភាពដោយអំណាច និងសុចរិតភាព។',
   'Today, I build something solid.': 'ថ្ងៃនេះ ខ្ញុំកសាងអ្វីមួយដែលរឹងមាំ។',
   'Today, I choose harmony.': 'ថ្ងៃនេះ ខ្ញុំជ្រើសរើសភាពសុខដុម។',
   'Today, I embrace the unexpected.': 'ថ្ងៃនេះ ខ្ញុំទទួលយករឿងមិននឹកស្មានដល់។',
   'Today, I express myself freely.': 'ថ្ងៃនេះ ខ្ញុំបង្ហាញខ្លួនដោយសេរី។',
   'Today, I give and receive love.': 'ថ្ងៃនេះ ខ្ញុំផ្តល់ និងទទួលក្តីស្រលាញ់។',
   'Today, I lead with confidence.': 'ថ្ងៃនេះ ខ្ញុំដឹកនាំដោយទំនុកចិត្ត។',
-  'Today, I let go of what no longer serves me.':
-      'ថ្ងៃនេះ ខ្ញុំលែងលះអ្វីដែលលែងមានប្រយោជន៍សម្រាប់ខ្ញុំ។',
-  'Today, I trust my inner voice.':
-      'ថ្ងៃនេះ ខ្ញុំទុកចិត្តលើសំឡេងខាងក្នុងរបស់ខ្ញុំ។',
+  'Today, I let go of what no longer serves me.': 'ថ្ងៃនេះ ខ្ញុំលែងលះអ្វីដែលលែងមានប្រយោជន៍សម្រាប់ខ្ញុំ។',
+  'Today, I trust my inner voice.': 'ថ្ងៃនេះ ខ្ញុំទុកចិត្តលើសំឡេងខាងក្នុងរបស់ខ្ញុំ។',
   'Today: {}. {}': 'ថ្ងៃនេះ៖ {}. {}',
   'Tolerance and forgiveness': 'ការអត់ឱន និងការអភ័យទោស',
   'Tomorrow': 'ថ្ងៃស្អែក',
-  'Too much comfort can turn into laziness or overindulgence.':
-      'ផាសុកភាពច្រើនពេក អាចក្លាយជាភាពខ្ជិលច្រអូស ឬការលោភលន់។',
+  'Too much comfort can turn into laziness or overindulgence.': 'ផាសុកភាពច្រើនពេក អាចក្លាយជាភាពខ្ជិលច្រអូស ឬការលោភលន់។',
   'Top 3 numbers': 'លេខល្អបំផុតទាំង ៣',
   'Tosak': 'ទោស័ក',
   'Track your money for a month': 'កត់ត្រាលុយរបស់អ្នករយៈពេលមួយខែ',
@@ -3071,62 +2250,45 @@ const Map<String, String> kmStrings = {
   'Travel': 'ធ្វើដំណើរ',
   'Travel Pioneer': 'អ្នកត្រួសត្រាយការធ្វើដំណើរ',
   'Travel or try something new': 'ធ្វើដំណើរ ឬសាកល្បងអ្វីដែលថ្មី',
-  'Travel somewhere new this year, even nearby':
-      'ធ្វើដំណើរទៅកន្លែងថ្មីក្នុងឆ្នាំនេះ ទោះបីនៅជិតក៏ដោយ',
-  'Travel, Transition, Discretion':
-      'ការធ្វើដំណើរ ការផ្លាស់ប្តូរ ការប្រុងប្រយ័ត្ន',
-  'Travel, e-commerce, and fast-pivoting tech where change itself is the product.':
-      'ការធ្វើដំណើរ ពាណិជ្ជកម្មអេឡិចត្រូនិក និងបច្ចេកវិទ្យាដែលប្តូរទិសរហ័ស ដែលការផ្លាស់ប្តូរខ្លួនវាគឺជាផលិតផល។',
+  'Travel somewhere new this year, even nearby': 'ធ្វើដំណើរទៅកន្លែងថ្មីក្នុងឆ្នាំនេះ ទោះបីនៅជិតក៏ដោយ',
+  'Travel, Transition, Discretion': 'ការធ្វើដំណើរ ការផ្លាស់ប្តូរ ការប្រុងប្រយ័ត្ន',
+  'Travel, e-commerce, and fast-pivoting tech where change itself is the product.': 'ការធ្វើដំណើរ ពាណិជ្ជកម្មអេឡិចត្រូនិក និងបច្ចេកវិទ្យាដែលប្តូរទិសរហ័ស ដែលការផ្លាស់ប្តូរខ្លួនវាគឺជាផលិតផល។',
   'Travel, learn and meet new people': 'ធ្វើដំណើរ រៀនសូត្រ និងជួបមនុស្សថ្មី',
   'Travelling Horse': 'សេះធ្វើដំណើរ',
   'Treading': 'ការដើរដោយប្រុងប្រយ័ត្ន',
-  'Treat every setback as a teacher and ask what it shows you':
-      'ចាត់ទុករាល់ការបរាជ័យជាគ្រូ ហើយសួរថាវាបង្ហាញអ្វីដល់អ្នក',
-  'Treat the friction as fuel. Small steady actions resolve it.':
-      'ចាត់ទុកការកកិតជាប្រេងឥន្ធនៈ។ សកម្មភាពតូចៗ តែទៀងទាត់ នឹងដោះស្រាយវាបាន។',
+  'Treat every setback as a teacher and ask what it shows you': 'ចាត់ទុករាល់ការបរាជ័យជាគ្រូ ហើយសួរថាវាបង្ហាញអ្វីដល់អ្នក',
+  'Treat the friction as fuel. Small steady actions resolve it.': 'ចាត់ទុកការកកិតជាប្រេងឥន្ធនៈ។ សកម្មភាពតូចៗ តែទៀងទាត់ នឹងដោះស្រាយវាបាន។',
   'Treisak': 'ត្រីស័ក',
   'Trine': 'ត្រីកោណ',
-  'True joy is shared. Conversation, friendship and learning together bring lasting happiness.':
-      'សេចក្តីរីករាយពិតត្រូវបានចែករំលែក។ ការសន្ទនា មិត្តភាព និងការរៀនជាមួយគ្នា នាំមកនូវសុភមង្គលយូរអង្វែង។',
+  'True joy is shared. Conversation, friendship and learning together bring lasting happiness.': 'សេចក្តីរីករាយពិតត្រូវបានចែករំលែក។ ការសន្ទនា មិត្តភាព និងការរៀនជាមួយគ្នា នាំមកនូវសុភមង្គលយូរអង្វែង។',
   'Trust your intuition': 'ទុកចិត្តលើវិចារណញ្ញាណរបស់អ្នក',
   'Trusting a higher purpose': 'ការទុកចិត្តលើគោលបំណងខ្ពស់ជាង',
-  'Trusting that change can bring growth':
-      'ការជឿថាការផ្លាស់ប្តូរអាចនាំមកនូវការរីកចម្រើន',
-  'Trusting your intuition and inner knowing':
-      'ការទុកចិត្តវិចារណញ្ញាណ និងការដឹងខាងក្នុង',
+  'Trusting that change can bring growth': 'ការជឿថាការផ្លាស់ប្តូរអាចនាំមកនូវការរីកចម្រើន',
+  'Trusting your intuition and inner knowing': 'ការទុកចិត្តវិចារណញ្ញាណ និងការដឹងខាងក្នុង',
   'Truth': 'សច្ចភាព',
-  'Try one new thing each week: food, route, hobby or place':
-      'សាកល្បងរឿងថ្មីមួយរៀងរាល់សប្តាហ៍៖ អាហារ ផ្លូវ ចំណង់ចំណូលចិត្ត ឬកន្លែង',
+  'Try one new thing each week: food, route, hobby or place': 'សាកល្បងរឿងថ្មីមួយរៀងរាល់សប្តាហ៍៖ អាហារ ផ្លូវ ចំណង់ចំណូលចិត្ត ឬកន្លែង',
   'Try something new': 'សាកល្បងអ្វីថ្មី',
-  'Trying new experiences, places and people':
-      'ការសាកល្បងបទពិសោធន៍ កន្លែង និងមនុស្សថ្មីៗ',
-  'Turn inward. Study, meditate and trust your intuition.':
-      'បែរមើលខាងក្នុង។ សិក្សា ធ្វើសមាធិ និងទុកចិត្តវិចារណញ្ញាណរបស់អ្នក។',
-  'Turning frustration into productive action':
-      'ការប្រែការខកចិត្តទៅជាសកម្មភាពមានផល',
-  'Turns {} at Khmer New Year, {} ({} days).':
-      'នឹងឡើងអាយុ {} នៅចូលឆ្នាំខ្មែរ {} ({} ថ្ងៃ)។',
+  'Trying new experiences, places and people': 'ការសាកល្បងបទពិសោធន៍ កន្លែង និងមនុស្សថ្មីៗ',
+  'Turn inward. Study, meditate and trust your intuition.': 'បែរមើលខាងក្នុង។ សិក្សា ធ្វើសមាធិ និងទុកចិត្តវិចារណញ្ញាណរបស់អ្នក។',
+  'Turning frustration into productive action': 'ការប្រែការខកចិត្តទៅជាសកម្មភាពមានផល',
+  'Turns {} at Khmer New Year, {} ({} days).': 'នឹងឡើងអាយុ {} នៅចូលឆ្នាំខ្មែរ {} ({} ថ្ងៃ)។',
   'Turquoise': 'ខៀវបៃតង',
-  'Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.':
-      'វាយឈ្មោះអាជីវកម្ម ដើម្បីមើលលេខរបស់វា។ បញ្ចូលម្ចាស់ ដើម្បីពិនិត្យថាតើឈ្មោះសមនឹងគាត់កម្រិតណា និងលេខណាសមនឹងគាត់ជាងគេ។',
+  'Two lines are changing. Tradition reads the upper one as the main answer, with the lower as background.': 'មានបន្ទាត់ពីរកំពុងប្រែប្រួល។ តាមប្រពៃណី បន្ទាត់ខាងលើជាចម្លើយចម្បង ហើយបន្ទាត់ខាងក្រោមជាផ្ទៃខាងក្រោយ។',
+  'Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.': 'វាយឈ្មោះអាជីវកម្ម ដើម្បីមើលលេខរបស់វា។ បញ្ចូលម្ចាស់ ដើម្បីពិនិត្យថាតើឈ្មោះសមនឹងគាត់កម្រិតណា និងលេខណាសមនឹងគាត់ជាងគេ។',
   'Unconditional compassion': 'ក្តីមេត្តាគ្មានលក្ខខណ្ឌ',
   'Unfinished projects piling up': 'គម្រោងមិនទាន់ចប់គរគ្នា',
   'Union, Alliance, Belonging': 'សហភាព សម្ព័ន្ធភាព ការជាកម្មសិទ្ធិ',
-  'Unite with people who share your values. Join wholeheartedly, and do not wait too long to commit.':
-      'រួបរួមជាមួយមនុស្សដែលមានតម្លៃដូចអ្នក។ ចូលរួមដោយអស់ពីចិត្ត ហើយកុំរង់ចាំយូរពេកក្នុងការប្តេជ្ញាចិត្ត។',
+  'Unite with people who share your values. Join wholeheartedly, and do not wait too long to commit.': 'រួបរួមជាមួយមនុស្សដែលមានតម្លៃដូចអ្នក។ ចូលរួមដោយអស់ពីចិត្ត ហើយកុំរង់ចាំយូរពេកក្នុងការប្តេជ្ញាចិត្ត។',
   'Universal Healing': 'ការព្យាបាលសកល',
   'Universal Love': 'ក្តីស្រលាញ់សកល',
-  'Universal visionaries walking in deep spiritual fellowship.':
-      'អ្នកមានចក្ខុវិស័យសកល ដែលដើរជាមួយគ្នាក្នុងមិត្តភាពខាងវិញ្ញាណជ្រាលជ្រៅ។',
+  'Universal visionaries walking in deep spiritual fellowship.': 'អ្នកមានចក្ខុវិស័យសកល ដែលដើរជាមួយគ្នាក្នុងមិត្តភាពខាងវិញ្ញាណជ្រាលជ្រៅ។',
   'Unknown': 'មិនដឹង',
   'Unrivaled manifestation power': 'អំណាចសម្រេចគោលដៅគ្មានគូប្រៀប',
   'Unsave reading': 'ដកការរក្សាទុក',
   'Unshakable perseverance': 'ការតស៊ូមិនរង្គោះរង្គើ',
-  'Unshakeable fortress of reliability and dedication.':
-      'បន្ទាយមិនរង្គោះរង្គើនៃភាពជឿទុកចិត្ត និងការលះបង់។',
+  'Unshakeable fortress of reliability and dedication.': 'បន្ទាយមិនរង្គោះរង្គើនៃភាពជឿទុកចិត្ត និងការលះបង់។',
   'Unshakeable willpower': 'ឆន្ទៈមិនរង្គោះរង្គើ',
-  'Unyielding perseverance, stubborn grit, and refusal to surrender.':
-      'ការតស៊ូមិនរាថយ ភាពរឹងប៉ឹង និងការមិនព្រមចុះចាញ់។',
+  'Unyielding perseverance, stubborn grit, and refusal to surrender.': 'ការតស៊ូមិនរាថយ ភាពរឹងប៉ឹង និងការមិនព្រមចុះចាញ់។',
   'Unyielding persistence': 'ការតស៊ូមិនរាថយ',
   'Upcoming Nobleman Days': 'ថ្ងៃមានអ្នកជួយជ្រោមជ្រែងខាងមុខ',
   'Upcoming good days': 'ថ្ងៃល្អខាងមុខ',
@@ -3134,25 +2296,19 @@ const Map<String, String> kmStrings = {
   'Uranus & Saturn': 'ភពអ៊ុយរ៉ានុស និងភពសៅរ៍',
   'Use a recommended number in the {}.': 'ប្រើលេខដែលបានណែនាំក្នុង{}។',
   'Use my details': 'ប្រើព័ត៌មានរបស់ខ្ញុំ',
-  'Use the drive for hard goals. Avoid rash decisions, injury and quarrels.':
-      'ប្រើឆន្ទៈសម្រាប់គោលដៅលំបាក។ ជៀសវាងការសម្រេចចិត្តប្រញាប់ របួស និងការឈ្លោះប្រកែក។',
-  'Use this combined power on purpose rather than letting it run you.':
-      'ចូរប្រើកម្លាំងរួមនេះដោយចេតនា ជាជាងទុកឱ្យវាគ្រប់គ្រងអ្នក។',
+  'Use the drive for hard goals. Avoid rash decisions, injury and quarrels.': 'ប្រើឆន្ទៈសម្រាប់គោលដៅលំបាក។ ជៀសវាងការសម្រេចចិត្តប្រញាប់ របួស និងការឈ្លោះប្រកែក។',
+  'Use this combined power on purpose rather than letting it run you.': 'ចូរប្រើកម្លាំងរួមនេះដោយចេតនា ជាជាងទុកឱ្យវាគ្រប់គ្រងអ្នក។',
   'Use with care': 'ប្រើដោយប្រុងប្រយ័ត្ន',
-  'Use your energy: a brisk walk or workout clears the mind.':
-      'ប្រើថាមពលរបស់អ្នក៖ ការដើរលឿន ឬហាត់ប្រាណជួយឱ្យចិត្តភ្លឺស្វាង។',
-  'Using authority with fairness and integrity':
-      'ការប្រើអំណាចដោយយុត្តិធម៌ និងសុចរិតភាព',
+  'Use your energy: a brisk walk or workout clears the mind.': 'ប្រើថាមពលរបស់អ្នក៖ ការដើរលឿន ឬហាត់ប្រាណជួយឱ្យចិត្តភ្លឺស្វាង។',
+  'Using authority with fairness and integrity': 'ការប្រើអំណាចដោយយុត្តិធម៌ និងសុចរិតភាព',
   'Using freedom responsibly': 'ការប្រើសេរីភាពដោយទទួលខុសត្រូវ',
   'Valuing hard work over shortcuts': 'ការឱ្យតម្លៃការខិតខំជាងផ្លូវកាត់',
   'Vast organizational genius': 'ទេពកោសល្យរៀបចំដ៏ធំធេង',
   'Venus': 'ភពសុក្រ',
-  'Venus shows how you love, what you find beautiful, and how you attract people, pleasure and money.':
-      'ភពសុក្របង្ហាញពីរបៀបដែលអ្នកស្រលាញ់ អ្វីដែលអ្នកយល់ថាស្រស់ស្អាត និងរបៀបដែលអ្នកទាក់ទាញមនុស្ស សេចក្តីសុខ និងលុយកាក់។',
+  'Venus shows how you love, what you find beautiful, and how you attract people, pleasure and money.': 'ភពសុក្របង្ហាញពីរបៀបដែលអ្នកស្រលាញ់ អ្វីដែលអ្នកយល់ថាស្រស់ស្អាត និងរបៀបដែលអ្នកទាក់ទាញមនុស្ស សេចក្តីសុខ និងលុយកាក់។',
   'Versatility': 'ភាពចម្រុះជំនាញ',
   'Version': 'កំណែ',
-  'Very high longevity and deep mutual respect.':
-      'ភាពយូរអង្វែងខ្ពស់ណាស់ និងការគោរពគ្នាយ៉ាងជ្រាលជ្រៅ។',
+  'Very high longevity and deep mutual respect.': 'ភាពយូរអង្វែងខ្ពស់ណាស់ និងការគោរពគ្នាយ៉ាងជ្រាលជ្រៅ។',
   'Victory over Genocide Day': 'ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍',
   'View': 'មើល',
   'Viewing': 'កំពុងមើល',
@@ -3164,15 +2320,11 @@ const Map<String, String> kmStrings = {
   'Visionary Philosopher': 'ទស្សនវិទូមានចក្ខុវិស័យ',
   'Visionary execution': 'ការអនុវត្តប្រកបដោយចក្ខុវិស័យ',
   'Visionary foresight': 'ការមើលឃើញទុកជាមុន',
-  'Volunteer or help a stranger each month':
-      'ធ្វើការស្ម័គ្រចិត្ត ឬជួយមនុស្សមិនស្គាល់ រៀងរាល់ខែ',
-  'Vulnerable to emotional turbulence, mood shifts, and easily wounded feelings.':
-      'ងាយរងភាពច្របូកច្របល់ផ្លូវអារម្មណ៍ ការប្រែប្រួលអារម្មណ៍ និងអារម្មណ៍ងាយឈឺចាប់។',
-  'Wait one day before replying to anything that upsets you':
-      'រង់ចាំមួយថ្ងៃមុនឆ្លើយតបនឹងអ្វីដែលធ្វើឱ្យអ្នកខកចិត្ត',
+  'Volunteer or help a stranger each month': 'ធ្វើការស្ម័គ្រចិត្ត ឬជួយមនុស្សមិនស្គាល់ រៀងរាល់ខែ',
+  'Vulnerable to emotional turbulence, mood shifts, and easily wounded feelings.': 'ងាយរងភាពច្របូកច្របល់ផ្លូវអារម្មណ៍ ការប្រែប្រួលអារម្មណ៍ និងអារម្មណ៍ងាយឈឺចាប់។',
+  'Wait one day before replying to anything that upsets you': 'រង់ចាំមួយថ្ងៃមុនឆ្លើយតបនឹងអ្វីដែលធ្វើឱ្យអ្នកខកចិត្ត',
   'Waiting': 'ការរង់ចាំ',
-  'Waiting for perfect conditions before you begin':
-      'រង់ចាំលក្ខខណ្ឌល្អឥតខ្ចោះមុននឹងចាប់ផ្តើម',
+  'Waiting for perfect conditions before you begin': 'រង់ចាំលក្ខខណ្ឌល្អឥតខ្ចោះមុននឹងចាប់ផ្តើម',
   'Waiting for permission': 'រង់ចាំការអនុញ្ញាត',
   'Waning Crescent': 'ចន្ទរោចជិតងងឹត',
   'Waning Gibbous': 'ចន្ទរោចដំបូង',
@@ -3180,15 +2332,12 @@ const Map<String, String> kmStrings = {
   'Warm': 'កក់ក្តៅ',
   'Warm, effortless bond': 'ចំណងកក់ក្តៅ និងងាយស្រួល',
   'Warm, generous and big-hearted': 'កក់ក្តៅ ចិត្តទូលាយ និងមានចិត្តធំ',
-  'Warm, protective, artistic, and generous. People instinctively perceive you as a loving guardian figure who can soothe wounded spirits.':
-      'កក់ក្តៅ ចូលចិត្តការពារ មានសិល្បៈ និងចិត្តទូលាយ។ មនុស្សមើលឃើញអ្នកដោយសភាវគតិថាជាអ្នកការពារពោរពេញដោយក្តីស្រលាញ់ ដែលអាចលួងលោមចិត្តដែលរងរបួស។',
+  'Warm, protective, artistic, and generous. People instinctively perceive you as a loving guardian figure who can soothe wounded spirits.': 'កក់ក្តៅ ចូលចិត្តការពារ មានសិល្បៈ និងចិត្តទូលាយ។ មនុស្សមើលឃើញអ្នកដោយសភាវគតិថាជាអ្នកការពារពោរពេញដោយក្តីស្រលាញ់ ដែលអាចលួងលោមចិត្តដែលរងរបួស។',
   'Warmth and responsibility': 'ភាពកក់ក្តៅ និងការទទួលខុសត្រូវ',
   'Watch for': 'ប្រយ័ត្ន',
-  'Watch for co-dependency; nurture individual hobbies.':
-      'ប្រយ័ត្នការពឹងផ្អែកគ្នាហួសហេតុ ចូរថែរក្សាចំណង់ចំណូលចិត្តផ្ទាល់ខ្លួន។',
+  'Watch for co-dependency; nurture individual hobbies.': 'ប្រយ័ត្នការពឹងផ្អែកគ្នាហួសហេតុ ចូរថែរក្សាចំណង់ចំណូលចិត្តផ្ទាល់ខ្លួន។',
   'Watch out for': 'គួរប្រយ័ត្ន',
-  'Watch your stress level and take short breaks.':
-      'តាមដានកម្រិតភាពតានតឹង ហើយសម្រាកខ្លីៗ។',
+  'Watch your stress level and take short breaks.': 'តាមដានកម្រិតភាពតានតឹង ហើយសម្រាកខ្លីៗ។',
   'Water': 'ទឹក',
   'Water / Moon': 'ទឹក / ព្រះចន្ទ',
   'Water / Neptune': 'ទឹក / ភពណិបទូន',
@@ -3203,13 +2352,11 @@ const Map<String, String> kmStrings = {
   'Wealth': 'ទ្រព្យ',
   'Weight {}%': 'ទម្ងន់ {}%',
   'Wellbeing': 'សុខុមាលភាព',
-  'Wellness, education, food, and home—businesses people come back to for care.':
-      'សុខុមាលភាព ការអប់រំ អាហារ និងផ្ទះសម្បែង ជាអាជីវកម្មដែលមនុស្សត្រឡប់មកវិញដើម្បីការយកចិត្តទុកដាក់។',
+  'Wellness, education, food, and home—businesses people come back to for care.': 'សុខុមាលភាព ការអប់រំ អាហារ និងផ្ទះសម្បែង ជាអាជីវកម្មដែលមនុស្សត្រឡប់មកវិញដើម្បីការយកចិត្តទុកដាក់។',
   'West': 'ខាងលិច',
   'What and how do I love?': 'តើខ្ញុំស្រលាញ់អ្វី ហើយស្រលាញ់យ៉ាងដូចម្តេច?',
   'What did you notice today?': 'តើថ្ងៃនេះអ្នកបានសង្កេតឃើញអ្វីខ្លះ?',
-  'What do I need to feel at home?':
-      'តើខ្ញុំត្រូវការអ្វី ដើម្បីមានអារម្មណ៍កក់ក្តៅដូចនៅផ្ទះ?',
+  'What do I need to feel at home?': 'តើខ្ញុំត្រូវការអ្វី ដើម្បីមានអារម្មណ៍កក់ក្តៅដូចនៅផ្ទះ?',
   'What guidance do I need about…': 'តើខ្ញុំត្រូវការការណែនាំអ្វីអំពី…',
   'What it means': 'អត្ថន័យ',
   'What must I build with patience?': 'តើខ្ញុំត្រូវកសាងអ្វីដោយការអត់ធ្មត់?',
@@ -3220,325 +2367,205 @@ const Map<String, String> kmStrings = {
   'When it is stressed': 'ពេលមានសម្ពាធ',
   'Where It Is Heading': 'ទិសដៅទៅមុខ',
   'Where do I find growth and luck?': 'តើខ្ញុំរកឃើញការរីកចម្រើន និងសំណាងនៅឯណា?',
-  'Where in your life do you feel “{}” right now? Write down one small action that honours this reading.':
-      'តើក្នុងជីវិតរបស់អ្នក កន្លែងណាដែលអ្នកមានអារម្មណ៍ “{}” នៅពេលនេះ? សរសេរសកម្មភាពតូចមួយ ដែលគោរពតាមការទស្សន៍ទាយនេះ។',
-  'Where there is care, there is home.':
-      'ទីណាមានការយកចិត្តទុកដាក់ ទីនោះជាផ្ទះ។',
+  'Where in your life do you feel “{}” right now? Write down one small action that honours this reading.': 'តើក្នុងជីវិតរបស់អ្នក កន្លែងណាដែលអ្នកមានអារម្មណ៍ “{}” នៅពេលនេះ? សរសេរសកម្មភាពតូចមួយ ដែលគោរពតាមការទស្សន៍ទាយនេះ។',
+  'Where there is care, there is home.': 'ទីណាមានការយកចិត្តទុកដាក់ ទីនោះជាផ្ទះ។',
   'Where to apply your number': 'កន្លែងដែលត្រូវប្រើលេខរបស់អ្នក',
-  'Where you were born. Birth time adds your BaZi Hour pillar, and with the time zone gives a more exact Astrology chart. Leave the time as Unknown if you are not sure.':
-      'កន្លែងដែលអ្នកកើត។ ម៉ោងកំណើតបន្ថែមសសរម៉ោងប៉ាជឺ ហើយរួមជាមួយល្វែងម៉ោង ធ្វើឱ្យផែនទីតារាសាស្ត្រកាន់តែច្បាស់។ ទុកម៉ោងជា មិនដឹង ប្រសិនបើអ្នកមិនប្រាកដ។',
-  'Whirlwind of adventures, discovery, and spontaneity.':
-      'ខ្យល់កួចនៃការផ្សងព្រេង ការរកឃើញ និងភាពភ្លាមៗ។',
+  'Where you were born. Birth time adds your BaZi Hour pillar, and with the time zone gives a more exact Astrology chart. Leave the time as Unknown if you are not sure.': 'កន្លែងដែលអ្នកកើត។ ម៉ោងកំណើតបន្ថែមសសរម៉ោងប៉ាជឺ ហើយរួមជាមួយល្វែងម៉ោង ធ្វើឱ្យផែនទីតារាសាស្ត្រកាន់តែច្បាស់។ ទុកម៉ោងជា មិនដឹង ប្រសិនបើអ្នកមិនប្រាកដ។',
+  'Whirlwind of adventures, discovery, and spontaneity.': 'ខ្យល់កួចនៃការផ្សងព្រេង ការរកឃើញ និងភាពភ្លាមៗ។',
   'White': 'ស',
   'White, gold, silver': 'ស, មាស, ប្រាក់',
-  'Who am I, and what do I want to create?':
-      'ខ្ញុំជានរណា ហើយខ្ញុំចង់បង្កើតអ្វី?',
+  'Who am I, and what do I want to create?': 'ខ្ញុំជានរណា ហើយខ្ញុំចង់បង្កើតអ្វី?',
   'Who would you like to compare?': 'តើអ្នកចង់ប្រៀបធៀបជាមួយនរណា?',
   'Who you grow into in later life': 'មនុស្សដែលអ្នកនឹងក្លាយជានៅវ័យក្រោយ',
   'Why this score': 'ហេតុអ្វីបានពិន្ទុនេះ',
-  'Widen your circle and say yes to invitations':
-      'ពង្រីករង្វង់មិត្តភក្តិ ហើយទទួលយកការអញ្ជើញ',
+  'Widen your circle and say yes to invitations': 'ពង្រីករង្វង់មិត្តភក្តិ ហើយទទួលយកការអញ្ជើញ',
   'Wider perspective': 'ទស្សនៈទូលំទូលាយជាង',
   'Wind': 'ខ្យល់',
   'Winter': 'រដូវរងា',
   'Wisdom': 'ប្រាជ្ញា',
-  'Wisdom, adaptability and depth. Water people are perceptive and flow around obstacles.':
-      'ប្រាជ្ញា ភាពបត់បែន និងភាពជ្រាលជ្រៅ។ មនុស្សធាតុទឹកយល់ដឹងស៊ីជម្រៅ និងហូរជុំវិញឧបសគ្គ។',
+  'Wisdom, adaptability and depth. Water people are perceptive and flow around obstacles.': 'ប្រាជ្ញា ភាពបត់បែន និងភាពជ្រាលជ្រៅ។ មនុស្សធាតុទឹកយល់ដឹងស៊ីជម្រៅ និងហូរជុំវិញឧបសគ្គ។',
   'Wise': 'ឈ្លាសវៃ',
-  'With no 1 in the name, this soul did not practise standing alone in past lives. In this life it is here to learn to trust its own judgement, take the first step and lead its own way.':
-      'ដោយសារគ្មានលេខ ១ ក្នុងឈ្មោះ ព្រលឹងនេះមិនបានហាត់ឈរតែម្នាក់ឯងក្នុងជាតិមុនទេ។ ក្នុងជាតិនេះ វាមកដើម្បីរៀនទុកចិត្តការវិនិច្ឆ័យរបស់ខ្លួន បោះជំហានដំបូង និងដឹកនាំផ្លូវរបស់ខ្លួន។',
-  'With no 2 in the name, the gentle arts of partnership are new to this soul. It is here to learn patience, sensitivity to others and the quiet strength of working together.':
-      'ដោយសារគ្មានលេខ ២ ក្នុងឈ្មោះ សិល្បៈទន់ភ្លន់នៃភាពជាដៃគូគឺថ្មីសម្រាប់ព្រលឹងនេះ។ វាមកដើម្បីរៀនការអត់ធ្មត់ ភាពរសើបចំពោះអ្នកដទៃ និងកម្លាំងស្ងប់ស្ងាត់នៃការធ្វើការជាមួយគ្នា។',
-  'With no 3 in the name, this soul is learning to let its inner world out. It is here to discover its voice, its creativity and the lightness of simply enjoying life.':
-      'ដោយសារគ្មានលេខ ៣ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនបញ្ចេញពិភពខាងក្នុងរបស់ខ្លួន។ វាមកដើម្បីរកឃើញសំឡេង ការច្នៃប្រឌិត និងភាពស្រាលនៃការរីករាយនឹងជីវិត។',
-  'With no 4 in the name, steady effort did not come easily in past lives. This life asks the soul to build solid foundations through order, routine and patient hard work.':
-      'ដោយសារគ្មានលេខ ៤ ក្នុងឈ្មោះ ការខិតខំជាប់លាប់មិនងាយស្រួលក្នុងជាតិមុនទេ។ ជីវិតនេះទាមទារឱ្យព្រលឹងកសាងមូលដ្ឋានរឹងមាំ តាមរយៈសណ្តាប់ធ្នាប់ ទម្លាប់ និងការខិតខំដោយអត់ធ្មត់។',
-  'With no 5 in the name, this soul tends to hold on to the familiar. It is here to learn to welcome change, take healthy risks and experience the wider world.':
-      'ដោយសារគ្មានលេខ ៥ ក្នុងឈ្មោះ ព្រលឹងនេះមានទំនោរកាន់ខ្ជាប់នូវអ្វីដែលធ្លាប់ស្គាល់។ វាមកដើម្បីរៀនស្វាគមន៍ការផ្លាស់ប្តូរ ប្រថុយប្រថានដោយសមរម្យ និងស្គាល់ពិភពលោកកាន់តែទូលំទូលាយ។',
-  'With no 6 in the name, commitment to family and community is a lesson for this lifetime. The soul is here to learn loving responsibility, care for others and harmony at home.':
-      'ដោយសារគ្មានលេខ ៦ ក្នុងឈ្មោះ ការប្តេជ្ញាចិត្តចំពោះគ្រួសារ និងសហគមន៍ជាមេរៀនសម្រាប់ជាតិនេះ។ ព្រលឹងមកដើម្បីរៀនការទទួលខុសត្រូវដោយក្តីស្រលាញ់ ការថែរក្សាអ្នកដទៃ និងភាពចុះសម្រុងក្នុងផ្ទះ។',
-  'With no 7 in the name, this soul is learning to look beneath the surface. It is here to develop faith, reflection and deeper spiritual or intellectual understanding.':
-      'ដោយសារគ្មានលេខ ៧ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនមើលឱ្យជ្រៅជាងផ្ទៃខាងក្រៅ។ វាមកដើម្បីអភិវឌ្ឍជំនឿ ការពិចារណា និងការយល់ដឹងខាងវិញ្ញាណ ឬបញ្ញាកាន់តែជ្រៅ។',
-  'With no 8 in the name, money and authority are unfamiliar ground. This soul is here to learn to manage resources wisely and to use power with fairness.':
-      'ដោយសារគ្មានលេខ ៨ ក្នុងឈ្មោះ លុយ និងអំណាចជាដែនដីមិនធ្លាប់ស្គាល់។ ព្រលឹងនេះមកដើម្បីរៀនគ្រប់គ្រងធនធានដោយឈ្លាសវៃ និងប្រើអំណាចដោយយុត្តិធម៌។',
-  'With no 9 in the name, this soul is learning to open its heart to the wider world. It is here to practise compassion, forgiveness and service beyond its own circle.':
-      'ដោយសារគ្មានលេខ ៩ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនបើកចិត្តទៅកាន់ពិភពលោកទូលំទូលាយ។ វាមកដើម្បីអនុវត្តក្តីមេត្តា ការអភ័យទោស និងការបម្រើលើសពីរង្វង់ផ្ទាល់ខ្លួន។',
-  'With the business name {}: {}% harmony':
-      'ជាមួយឈ្មោះអាជីវកម្ម {}៖ ភាពចុះសម្រុង {}%',
+  'With no 1 in the name, this soul did not practise standing alone in past lives. In this life it is here to learn to trust its own judgement, take the first step and lead its own way.': 'ដោយសារគ្មានលេខ ១ ក្នុងឈ្មោះ ព្រលឹងនេះមិនបានហាត់ឈរតែម្នាក់ឯងក្នុងជាតិមុនទេ។ ក្នុងជាតិនេះ វាមកដើម្បីរៀនទុកចិត្តការវិនិច្ឆ័យរបស់ខ្លួន បោះជំហានដំបូង និងដឹកនាំផ្លូវរបស់ខ្លួន។',
+  'With no 2 in the name, the gentle arts of partnership are new to this soul. It is here to learn patience, sensitivity to others and the quiet strength of working together.': 'ដោយសារគ្មានលេខ ២ ក្នុងឈ្មោះ សិល្បៈទន់ភ្លន់នៃភាពជាដៃគូគឺថ្មីសម្រាប់ព្រលឹងនេះ។ វាមកដើម្បីរៀនការអត់ធ្មត់ ភាពរសើបចំពោះអ្នកដទៃ និងកម្លាំងស្ងប់ស្ងាត់នៃការធ្វើការជាមួយគ្នា។',
+  'With no 3 in the name, this soul is learning to let its inner world out. It is here to discover its voice, its creativity and the lightness of simply enjoying life.': 'ដោយសារគ្មានលេខ ៣ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនបញ្ចេញពិភពខាងក្នុងរបស់ខ្លួន។ វាមកដើម្បីរកឃើញសំឡេង ការច្នៃប្រឌិត និងភាពស្រាលនៃការរីករាយនឹងជីវិត។',
+  'With no 4 in the name, steady effort did not come easily in past lives. This life asks the soul to build solid foundations through order, routine and patient hard work.': 'ដោយសារគ្មានលេខ ៤ ក្នុងឈ្មោះ ការខិតខំជាប់លាប់មិនងាយស្រួលក្នុងជាតិមុនទេ។ ជីវិតនេះទាមទារឱ្យព្រលឹងកសាងមូលដ្ឋានរឹងមាំ តាមរយៈសណ្តាប់ធ្នាប់ ទម្លាប់ និងការខិតខំដោយអត់ធ្មត់។',
+  'With no 5 in the name, this soul tends to hold on to the familiar. It is here to learn to welcome change, take healthy risks and experience the wider world.': 'ដោយសារគ្មានលេខ ៥ ក្នុងឈ្មោះ ព្រលឹងនេះមានទំនោរកាន់ខ្ជាប់នូវអ្វីដែលធ្លាប់ស្គាល់។ វាមកដើម្បីរៀនស្វាគមន៍ការផ្លាស់ប្តូរ ប្រថុយប្រថានដោយសមរម្យ និងស្គាល់ពិភពលោកកាន់តែទូលំទូលាយ។',
+  'With no 6 in the name, commitment to family and community is a lesson for this lifetime. The soul is here to learn loving responsibility, care for others and harmony at home.': 'ដោយសារគ្មានលេខ ៦ ក្នុងឈ្មោះ ការប្តេជ្ញាចិត្តចំពោះគ្រួសារ និងសហគមន៍ជាមេរៀនសម្រាប់ជាតិនេះ។ ព្រលឹងមកដើម្បីរៀនការទទួលខុសត្រូវដោយក្តីស្រលាញ់ ការថែរក្សាអ្នកដទៃ និងភាពចុះសម្រុងក្នុងផ្ទះ។',
+  'With no 7 in the name, this soul is learning to look beneath the surface. It is here to develop faith, reflection and deeper spiritual or intellectual understanding.': 'ដោយសារគ្មានលេខ ៧ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនមើលឱ្យជ្រៅជាងផ្ទៃខាងក្រៅ។ វាមកដើម្បីអភិវឌ្ឍជំនឿ ការពិចារណា និងការយល់ដឹងខាងវិញ្ញាណ ឬបញ្ញាកាន់តែជ្រៅ។',
+  'With no 8 in the name, money and authority are unfamiliar ground. This soul is here to learn to manage resources wisely and to use power with fairness.': 'ដោយសារគ្មានលេខ ៨ ក្នុងឈ្មោះ លុយ និងអំណាចជាដែនដីមិនធ្លាប់ស្គាល់។ ព្រលឹងនេះមកដើម្បីរៀនគ្រប់គ្រងធនធានដោយឈ្លាសវៃ និងប្រើអំណាចដោយយុត្តិធម៌។',
+  'With no 9 in the name, this soul is learning to open its heart to the wider world. It is here to practise compassion, forgiveness and service beyond its own circle.': 'ដោយសារគ្មានលេខ ៩ ក្នុងឈ្មោះ ព្រលឹងនេះកំពុងរៀនបើកចិត្តទៅកាន់ពិភពលោកទូលំទូលាយ។ វាមកដើម្បីអនុវត្តក្តីមេត្តា ការអភ័យទោស និងការបម្រើលើសពីរង្វង់ផ្ទាល់ខ្លួន។',
+  'With the business name {}: {}% harmony': 'ជាមួយឈ្មោះអាជីវកម្ម {}៖ ភាពចុះសម្រុង {}%',
   'Withdrawal, Timing, Self-Preservation': 'ការដកខ្លួន ពេលវេលា ការការពារខ្លួន',
   'Witty': 'ឆ្លាតវៃ',
-  'Witty, charming and easy to talk to':
-      'ឆ្លាតវៃក្នុងការនិយាយ មានមន្តស្នេហ៍ និងងាយស្រួលនិយាយជាមួយ',
+  'Witty, charming and easy to talk to': 'ឆ្លាតវៃក្នុងការនិយាយ មានមន្តស្នេហ៍ និងងាយស្រួលនិយាយជាមួយ',
   'Wood': 'ឈើ',
   'Work': 'ការងារ',
   'Work & money': 'ការងារ និងលុយកាក់',
-  'Work and order. Build steadily and get organised.':
-      'ការងារ និងសណ្តាប់ធ្នាប់។ កសាងបន្តិចម្តងៗ និងរៀបចំឱ្យមានរបៀប។',
+  'Work and order. Build steadily and get organised.': 'ការងារ និងសណ្តាប់ធ្នាប់។ កសាងបន្តិចម្តងៗ និងរៀបចំឱ្យមានរបៀប។',
   'Work on the Decayed': 'ការជួសជុលអ្វីដែលពុកផុយ',
-  'Work with others and share credit':
-      'ធ្វើការជាមួយអ្នកដទៃ ហើយចែករំលែកកិត្តិយស',
+  'Work with others and share credit': 'ធ្វើការជាមួយអ្នកដទៃ ហើយចែករំលែកកិត្តិយស',
   'Workable': 'អាចប្រើបាន',
   'Workaholic burnout': 'ការអស់កម្លាំងដោយសារញៀនការងារ',
   'Workaholism': 'ការញៀនការងារ',
   'Working too much and resting too little': 'ធ្វើការច្រើនពេក ហើយសម្រាកតិចពេក',
   'Working without breaks': 'ការធ្វើការដោយមិនសម្រាក',
   'World Philanthropist': 'សប្បុរសជនពិភពលោក',
-  'Worrying about everyone except yourself':
-      'បារម្ភពីគ្រប់គ្នា លើកលែងតែខ្លួនឯង',
+  'Worrying about everyone except yourself': 'បារម្ភពីគ្រប់គ្នា លើកលែងតែខ្លួនឯង',
   'Worrying over small things': 'បារម្ភពីរឿងតូចតាច',
-  'Wrap up projects and clear your desk before the next cycle.':
-      'បញ្ចប់គម្រោង ហើយសម្អាតតុការងាររបស់អ្នកមុនវដ្តបន្ទាប់។',
-  'Wrap up projects and tie loose ends. Hold off on major launches until next year; settle debts.':
-      'បញ្ចប់គម្រោង និងដោះស្រាយចំណុចដែលនៅសល់។ ពន្យារការចាប់ផ្តើមធំៗរហូតដល់ឆ្នាំក្រោយ ហើយសងបំណុល។',
+  'Wrap up projects and clear your desk before the next cycle.': 'បញ្ចប់គម្រោង ហើយសម្អាតតុការងាររបស់អ្នកមុនវដ្តបន្ទាប់។',
+  'Wrap up projects and tie loose ends. Hold off on major launches until next year; settle debts.': 'បញ្ចប់គម្រោង និងដោះស្រាយចំណុចដែលនៅសល់។ ពន្យារការចាប់ផ្តើមធំៗរហូតដល់ឆ្នាំក្រោយ ហើយសងបំណុល។',
   'Write Another': 'សរសេរមួយទៀត',
   'Write a Reflection': 'សរសេរការឆ្លុះបញ្ចាំង',
-  'Write a letter of forgiveness, even if you never send it':
-      'សរសេរសំបុត្រអភ័យទោស ទោះបីមិនផ្ញើក៏ដោយ',
-  'Write down your reflections, dreams and the signs you notice.':
-      'សរសេរការឆ្លុះបញ្ចាំង សុបិន និងនិមិត្តសញ្ញាដែលអ្នកសង្កេតឃើញ។',
+  'Write a letter of forgiveness, even if you never send it': 'សរសេរសំបុត្រអភ័យទោស ទោះបីមិនផ្ញើក៏ដោយ',
+  'Write down your reflections, dreams and the signs you notice.': 'សរសេរការឆ្លុះបញ្ចាំង សុបិន និងនិមិត្តសញ្ញាដែលអ្នកសង្កេតឃើញ។',
   'Write first entry': 'សរសេរកំណត់ហេតុដំបូង',
-  'Write, draw, sing or dance for ten minutes a day, just for you':
-      'សរសេរ គូរ ច្រៀង ឬរាំ ១០នាទីក្នុងមួយថ្ងៃ សម្រាប់តែខ្លួនឯង',
+  'Write, draw, sing or dance for ten minutes a day, just for you': 'សរសេរ គូរ ច្រៀង ឬរាំ ១០នាទីក្នុងមួយថ្ងៃ សម្រាប់តែខ្លួនឯង',
   'Write, speak, create or perform': 'សរសេរ និយាយ បង្កើត ឬសម្តែង',
-  'Writing, teaching, media, marketing, sales and anything with variety suits you. Two careers or side projects at once can be perfect for you.':
-      'ការសរសេរ ការបង្រៀន ប្រព័ន្ធផ្សព្វផ្សាយ ទីផ្សារ ការលក់ និងការងារណាដែលមានភាពចម្រុះ សមនឹងអ្នក។ ការធ្វើអាជីពពីរ ឬគម្រោងបន្ទាប់បន្សំក្នុងពេលតែមួយ អាចល្អឥតខ្ចោះសម្រាប់អ្នក។',
+  'Writing, teaching, media, marketing, sales and anything with variety suits you. Two careers or side projects at once can be perfect for you.': 'ការសរសេរ ការបង្រៀន ប្រព័ន្ធផ្សព្វផ្សាយ ទីផ្សារ ការលក់ និងការងារណាដែលមានភាពចម្រុះ សមនឹងអ្នក។ ការធ្វើអាជីពពីរ ឬគម្រោងបន្ទាប់បន្សំក្នុងពេលតែមួយ អាចល្អឥតខ្ចោះសម្រាប់អ្នក។',
   'Wu': 'អ៊ូ',
   'Xin': 'ស៊ីន',
   'YEAR': 'ឆ្នាំ',
   'Yang': 'យ៉ាង',
   'Year': 'ឆ្នាំ',
   'Year ': 'ឆ្នាំ ',
-  'Year 1: A New 9-Year Cycle Begins. Plant seeds, take bold initiatives, launch new projects, and assert your personal independence. The universe supports fresh beginnings.':
-      'ឆ្នាំទី១៖ វដ្ត ៩ឆ្នាំថ្មីចាប់ផ្តើម។ សាបព្រួសគ្រាប់ពូជ ផ្តួចផ្តើមដោយក្លាហាន ចាប់ផ្តើមគម្រោងថ្មី និងបញ្ជាក់ឯករាជ្យភាពផ្ទាល់ខ្លួន។ ចក្រវាឡគាំទ្រការចាប់ផ្តើមថ្មី។',
-  'Year 2: Cultivation & Patience. Nurture the seeds planted last year. Focus on partnerships, diplomatic alliances, patience, and fine-tuning details behind the scenes.':
-      'ឆ្នាំទី២៖ ការដាំដុះ និងការអត់ធ្មត់។ ថែរក្សាគ្រាប់ពូជដែលបានសាបព្រួសឆ្នាំមុន។ ផ្តោតលើភាពជាដៃគូ សម្ព័ន្ធភាព ការអត់ធ្មត់ និងការកែលម្អព័ត៌មានលម្អិតនៅពីក្រោយឆាក។',
-  'Year 3: Creative Expansion & Social Joy. Your self-expression blossoms. Express yourself through writing, public engagement, creative arts, and joyful celebration.':
-      'ឆ្នាំទី៣៖ ការពង្រីកច្នៃប្រឌិត និងសេចក្តីរីករាយក្នុងសង្គម។ ការបញ្ចេញខ្លួនរបស់អ្នករីកដុះដាល។ បញ្ចេញខ្លួនតាមរយៈការសរសេរ ការចូលរួមសាធារណៈ សិល្បៈច្នៃប្រឌិត និងការអបអរដោយរីករាយ។',
-  'Year 4: Discipline & Foundation Building. Roll up your sleeves and construct the solid structures. Focus on health, career systems, savings, and physical grounding.':
-      'ឆ្នាំទី៤៖ វិន័យ និងការកសាងមូលដ្ឋាន។ ចាប់ផ្តើមធ្វើការ និងកសាងរចនាសម្ព័ន្ធរឹងមាំ។ ផ្តោតលើសុខភាព ប្រព័ន្ធអាជីព ការសន្សំ និងស្ថិរភាពរូបកាយ។',
-  'Year 5: Major Shifts & Dynamic Freedom. The midpoint of the cycle brings winds of change, travel, new opportunities, and breaking free from outdated limitations.':
-      'ឆ្នាំទី៥៖ ការផ្លាស់ប្តូរធំ និងសេរីភាពសកម្ម។ ចំណុចកណ្តាលនៃវដ្តនាំមកនូវខ្យល់នៃការផ្លាស់ប្តូរ ការធ្វើដំណើរ ឱកាសថ្មី និងការរំដោះខ្លួនពីការដាក់កម្រិតហួសសម័យ។',
-  'Year 6: Family, Home & Harmonious Responsibilities. Dedicate your energy to loved ones, home improvement, marriage, health, and community service.':
-      'ឆ្នាំទី៦៖ គ្រួសារ ផ្ទះ និងការទទួលខុសត្រូវដោយចុះសម្រុង។ ឧទ្ទិសថាមពលរបស់អ្នកដល់មនុស្សជាទីស្រលាញ់ ការកែលម្អផ្ទះ អាពាហ៍ពិពាហ៍ សុខភាព និងសេវាសហគមន៍។',
-  'Year 7: Spiritual Sabbatical & Inner Deepening. Step back into study, meditation, rest, and intellectual research. Inner growth triumphs over outer ambition this year.':
-      'ឆ្នាំទី៧៖ ការសម្រាកខាងវិញ្ញាណ និងការស៊ីជម្រៅខាងក្នុង។ ថយក្រោយមកសិក្សា ធ្វើសមាធិ សម្រាក និងស្រាវជ្រាវ។ ការរីកចម្រើនខាងក្នុងឈ្នះមហិច្ឆតាខាងក្រៅក្នុងឆ្នាំនេះ។',
-  'Year 8: Harvest, Power & Material Manifestation. The fruits of your 9-year labor arrive. Step into executive authority, financial expansion, and karmic harvest.':
-      'ឆ្នាំទី៨៖ ការប្រមូលផល អំណាច និងការសម្រេចផ្នែកសម្ភារៈ។ ផ្លែផ្កានៃការខិតខំ ៩ឆ្នាំរបស់អ្នកមកដល់។ ឈានចូលអំណាចដឹកនាំ ការពង្រីកហិរញ្ញវត្ថុ និងការប្រមូលផលនៃកម្ម។',
-  'Year 9: Completion & Sacred Release. Clear out the old, forgive debts and grievances, complete unfinished business, and prepare your slate for the next 9-year cycle.':
-      'ឆ្នាំទី៩៖ ការបញ្ចប់ និងការដោះលែងដ៏ពិសិដ្ឋ។ សម្អាតរបស់ចាស់ អភ័យទោសបំណុល និងការអន់ចិត្ត បញ្ចប់កិច្ចការដែលនៅសល់ និងរៀបចំខ្លួនសម្រាប់វដ្ត ៩ឆ្នាំបន្ទាប់។',
+  'Year 1: A New 9-Year Cycle Begins. Plant seeds, take bold initiatives, launch new projects, and assert your personal independence. The universe supports fresh beginnings.': 'ឆ្នាំទី១៖ វដ្ត ៩ឆ្នាំថ្មីចាប់ផ្តើម។ សាបព្រួសគ្រាប់ពូជ ផ្តួចផ្តើមដោយក្លាហាន ចាប់ផ្តើមគម្រោងថ្មី និងបញ្ជាក់ឯករាជ្យភាពផ្ទាល់ខ្លួន។ ចក្រវាឡគាំទ្រការចាប់ផ្តើមថ្មី។',
+  'Year 2: Cultivation & Patience. Nurture the seeds planted last year. Focus on partnerships, diplomatic alliances, patience, and fine-tuning details behind the scenes.': 'ឆ្នាំទី២៖ ការដាំដុះ និងការអត់ធ្មត់។ ថែរក្សាគ្រាប់ពូជដែលបានសាបព្រួសឆ្នាំមុន។ ផ្តោតលើភាពជាដៃគូ សម្ព័ន្ធភាព ការអត់ធ្មត់ និងការកែលម្អព័ត៌មានលម្អិតនៅពីក្រោយឆាក។',
+  'Year 3: Creative Expansion & Social Joy. Your self-expression blossoms. Express yourself through writing, public engagement, creative arts, and joyful celebration.': 'ឆ្នាំទី៣៖ ការពង្រីកច្នៃប្រឌិត និងសេចក្តីរីករាយក្នុងសង្គម។ ការបញ្ចេញខ្លួនរបស់អ្នករីកដុះដាល។ បញ្ចេញខ្លួនតាមរយៈការសរសេរ ការចូលរួមសាធារណៈ សិល្បៈច្នៃប្រឌិត និងការអបអរដោយរីករាយ។',
+  'Year 4: Discipline & Foundation Building. Roll up your sleeves and construct the solid structures. Focus on health, career systems, savings, and physical grounding.': 'ឆ្នាំទី៤៖ វិន័យ និងការកសាងមូលដ្ឋាន។ ចាប់ផ្តើមធ្វើការ និងកសាងរចនាសម្ព័ន្ធរឹងមាំ។ ផ្តោតលើសុខភាព ប្រព័ន្ធអាជីព ការសន្សំ និងស្ថិរភាពរូបកាយ។',
+  'Year 5: Major Shifts & Dynamic Freedom. The midpoint of the cycle brings winds of change, travel, new opportunities, and breaking free from outdated limitations.': 'ឆ្នាំទី៥៖ ការផ្លាស់ប្តូរធំ និងសេរីភាពសកម្ម។ ចំណុចកណ្តាលនៃវដ្តនាំមកនូវខ្យល់នៃការផ្លាស់ប្តូរ ការធ្វើដំណើរ ឱកាសថ្មី និងការរំដោះខ្លួនពីការដាក់កម្រិតហួសសម័យ។',
+  'Year 6: Family, Home & Harmonious Responsibilities. Dedicate your energy to loved ones, home improvement, marriage, health, and community service.': 'ឆ្នាំទី៦៖ គ្រួសារ ផ្ទះ និងការទទួលខុសត្រូវដោយចុះសម្រុង។ ឧទ្ទិសថាមពលរបស់អ្នកដល់មនុស្សជាទីស្រលាញ់ ការកែលម្អផ្ទះ អាពាហ៍ពិពាហ៍ សុខភាព និងសេវាសហគមន៍។',
+  'Year 7: Spiritual Sabbatical & Inner Deepening. Step back into study, meditation, rest, and intellectual research. Inner growth triumphs over outer ambition this year.': 'ឆ្នាំទី៧៖ ការសម្រាកខាងវិញ្ញាណ និងការស៊ីជម្រៅខាងក្នុង។ ថយក្រោយមកសិក្សា ធ្វើសមាធិ សម្រាក និងស្រាវជ្រាវ។ ការរីកចម្រើនខាងក្នុងឈ្នះមហិច្ឆតាខាងក្រៅក្នុងឆ្នាំនេះ។',
+  'Year 8: Harvest, Power & Material Manifestation. The fruits of your 9-year labor arrive. Step into executive authority, financial expansion, and karmic harvest.': 'ឆ្នាំទី៨៖ ការប្រមូលផល អំណាច និងការសម្រេចផ្នែកសម្ភារៈ។ ផ្លែផ្កានៃការខិតខំ ៩ឆ្នាំរបស់អ្នកមកដល់។ ឈានចូលអំណាចដឹកនាំ ការពង្រីកហិរញ្ញវត្ថុ និងការប្រមូលផលនៃកម្ម។',
+  'Year 9: Completion & Sacred Release. Clear out the old, forgive debts and grievances, complete unfinished business, and prepare your slate for the next 9-year cycle.': 'ឆ្នាំទី៩៖ ការបញ្ចប់ និងការដោះលែងដ៏ពិសិដ្ឋ។ សម្អាតរបស់ចាស់ អភ័យទោសបំណុល និងការអន់ចិត្ត បញ្ចប់កិច្ចការដែលនៅសល់ និងរៀបចំខ្លួនសម្រាប់វដ្ត ៩ឆ្នាំបន្ទាប់។',
   'Year Cycles': 'វដ្តប្រចាំឆ្នាំ',
   'Year Pillar': 'សសរឆ្នាំ',
   'Year branch (family and roots)': 'មែកឆ្នាំ (គ្រួសារ និងឫសគល់)',
   'Year {}': 'ឆ្នាំ {}',
   'Year {} Cosmic Theme': 'ប្រធានបទចក្រវាឡឆ្នាំ {}',
   'Year {} of 9': 'ឆ្នាំទី {} នៃ ៩',
-  'Year, Month and Day pillars come from the Chinese solar calendar. The Hour pillar comes from your birth time, or is left open without one.':
-      'សសរឆ្នាំ ខែ និងថ្ងៃ មកពីប្រតិទិនសុរិយគតិចិន។ សសរម៉ោងមកពីម៉ោងកំណើតរបស់អ្នក ឬទុកចំហប្រសិនបើគ្មាន។',
+  'Year, Month and Day pillars come from the Chinese solar calendar. The Hour pillar comes from your birth time, or is left open without one.': 'សសរឆ្នាំ ខែ និងថ្ងៃ មកពីប្រតិទិនសុរិយគតិចិន។ សសរម៉ោងមកពីម៉ោងកំណើតរបស់អ្នក ឬទុកចំហប្រសិនបើគ្មាន។',
   'Yellow': 'លឿង',
   'Yellow, beige, brown': 'លឿង, ពណ៌ក្រែម, ត្នោត',
   'Yi': 'យី',
+  'Yielding': 'ការអនុលោម',
+  'Yielding yin has reached its limit and is turning to yang. The waiting here is over: it is time to act.': 'យីនដ៏ទន់ភ្លន់បានដល់ដែនកំណត់ ហើយកំពុងប្រែទៅជាយ៉ាង។ ការរង់ចាំនៅត្រង់នេះបានចប់ហើយ៖ ដល់ពេលត្រូវធ្វើសកម្មភាព។',
   'Yin': 'យីន',
   'You & {}': 'អ្នក និង {}',
-  'You approach life gently and cooperatively. You read the room first, look for harmony and put others at ease. People find you warm and tactful; just make sure your own needs are heard too.':
-      'អ្នកចូលទៅជិតជីវិតដោយទន់ភ្លន់ និងសហការ។ អ្នកសង្កេតបរិយាកាសជាមុន ស្វែងរកភាពចុះសម្រុង ហើយធ្វើឱ្យអ្នកដទៃមានអារម្មណ៍ស្រួល។ មនុស្សឃើញអ្នកកក់ក្តៅ និងប៉ិនប្រសប់ គ្រាន់តែត្រូវប្រាកដថាតម្រូវការរបស់អ្នកផ្ទាល់ក៏ត្រូវបានគេស្តាប់ដែរ។',
-  'You are a traveller in unfamiliar territory. Be modest, careful and courteous, and do not linger.':
-      'អ្នកជាអ្នកធ្វើដំណើរក្នុងដែនដីមិនធ្លាប់ស្គាល់។ សុភាពរាបសា ប្រុងប្រយ័ត្ន និងគួរសម ហើយកុំនៅយូរ។',
-  'You are at a peak of abundance. Shine like the midday sun and enjoy it without fearing the decline.':
-      'អ្នកស្ថិតនៅកំពូលនៃភាពបរិបូរណ៍។ ភ្លឺដូចព្រះអាទិត្យពេលថ្ងៃត្រង់ ហើយរីករាយនឹងវាដោយមិនខ្លាចការធ្លាក់ចុះ។',
-  'You are called to build enterprises, structures, and systems that stand the test of time. Your work represents trustworthiness, stability, and impeccable craftsmanship.':
-      'អ្នកត្រូវបានហៅឱ្យកសាងសហគ្រាស រចនាសម្ព័ន្ធ និងប្រព័ន្ធដែលឈរជាប់តាមពេលវេលា។ ការងាររបស់អ្នកតំណាងឱ្យភាពគួរឱ្យទុកចិត្ត ស្ថិរភាព និងស្នាដៃល្អឥតខ្ចោះ។',
-  'You are close to the goal but not there yet. Proceed carefully and the crossing will succeed.':
-      'អ្នកជិតដល់គោលដៅហើយ ប៉ុន្តែមិនទាន់ដល់ទេ។ បន្តដោយប្រុងប្រយ័ត្ន ហើយការឆ្លងកាត់នឹងជោគជ័យ។',
-  'You are curious, adaptable and quick to say yes to something new. Variety energises you and you handle surprises well. Give yourself enough structure that restlessness does not scatter your energy.':
-      'អ្នកចង់ដឹងចង់ឃើញ បត់បែនបាន និងឆាប់យល់ព្រមលើរឿងថ្មីៗ។ ភាពចម្រុះផ្តល់ថាមពលដល់អ្នក ហើយអ្នកដោះស្រាយការភ្ញាក់ផ្អើលបានល្អ។ ផ្តល់របៀបរៀបរយគ្រប់គ្រាន់ដល់ខ្លួនឯង ដើម្បីកុំឱ្យភាពអន្ទះសាធ្វើឱ្យថាមពលរបស់អ្នករាយប៉ាយ។',
-  'You are steady, practical and dependable. You like to understand the plan before you act, and others trust you to follow through. Stay open to change so caution does not become rigidity.':
-      'អ្នកខ្ជាប់ខ្ជួន ជាក់ស្តែង និងអាចពឹងពាក់បាន។ អ្នកចូលចិត្តយល់ផែនការមុនពេលធ្វើ ហើយអ្នកដទៃទុកចិត្តថាអ្នកនឹងធ្វើដល់ទីបញ្ចប់។ ត្រូវបើកចិត្តទទួលការផ្លាស់ប្តូរ ដើម្បីកុំឱ្យការប្រុងប្រយ័ត្នក្លាយជាភាពរឹងរូស។',
-  'You are walking near something powerful. Good manners and careful steps keep you safe and earn respect.':
-      'អ្នកកំពុងដើរជិតអ្វីមួយដែលមានអំណាច។ មារយាទល្អ និងជំហានប្រុងប្រយ័ត្ន រក្សាអ្នកឱ្យមានសុវត្ថិភាព និងទទួលបានការគោរព។',
-  'You are worthy before you achieve anything. Enjoy the climb, not only the summit.':
-      'អ្នកមានតម្លៃ មុនពេលអ្នកសម្រេចបានអ្វីទាំងអស់។ ចូររីករាយនឹងដំណើរឡើងភ្នំ មិនមែនត្រឹមតែកំពូលភ្នំទេ។',
+  'You approach life gently and cooperatively. You read the room first, look for harmony and put others at ease. People find you warm and tactful; just make sure your own needs are heard too.': 'អ្នកចូលទៅជិតជីវិតដោយទន់ភ្លន់ និងសហការ។ អ្នកសង្កេតបរិយាកាសជាមុន ស្វែងរកភាពចុះសម្រុង ហើយធ្វើឱ្យអ្នកដទៃមានអារម្មណ៍ស្រួល។ មនុស្សឃើញអ្នកកក់ក្តៅ និងប៉ិនប្រសប់ គ្រាន់តែត្រូវប្រាកដថាតម្រូវការរបស់អ្នកផ្ទាល់ក៏ត្រូវបានគេស្តាប់ដែរ។',
+  'You are a traveller in unfamiliar territory. Be modest, careful and courteous, and do not linger.': 'អ្នកជាអ្នកធ្វើដំណើរក្នុងដែនដីមិនធ្លាប់ស្គាល់។ សុភាពរាបសា ប្រុងប្រយ័ត្ន និងគួរសម ហើយកុំនៅយូរ។',
+  'You are at a peak of abundance. Shine like the midday sun and enjoy it without fearing the decline.': 'អ្នកស្ថិតនៅកំពូលនៃភាពបរិបូរណ៍។ ភ្លឺដូចព្រះអាទិត្យពេលថ្ងៃត្រង់ ហើយរីករាយនឹងវាដោយមិនខ្លាចការធ្លាក់ចុះ។',
+  'You are called to build enterprises, structures, and systems that stand the test of time. Your work represents trustworthiness, stability, and impeccable craftsmanship.': 'អ្នកត្រូវបានហៅឱ្យកសាងសហគ្រាស រចនាសម្ព័ន្ធ និងប្រព័ន្ធដែលឈរជាប់តាមពេលវេលា។ ការងាររបស់អ្នកតំណាងឱ្យភាពគួរឱ្យទុកចិត្ត ស្ថិរភាព និងស្នាដៃល្អឥតខ្ចោះ។',
+  'You are close to the goal but not there yet. Proceed carefully and the crossing will succeed.': 'អ្នកជិតដល់គោលដៅហើយ ប៉ុន្តែមិនទាន់ដល់ទេ។ បន្តដោយប្រុងប្រយ័ត្ន ហើយការឆ្លងកាត់នឹងជោគជ័យ។',
+  'You are curious, adaptable and quick to say yes to something new. Variety energises you and you handle surprises well. Give yourself enough structure that restlessness does not scatter your energy.': 'អ្នកចង់ដឹងចង់ឃើញ បត់បែនបាន និងឆាប់យល់ព្រមលើរឿងថ្មីៗ។ ភាពចម្រុះផ្តល់ថាមពលដល់អ្នក ហើយអ្នកដោះស្រាយការភ្ញាក់ផ្អើលបានល្អ។ ផ្តល់របៀបរៀបរយគ្រប់គ្រាន់ដល់ខ្លួនឯង ដើម្បីកុំឱ្យភាពអន្ទះសាធ្វើឱ្យថាមពលរបស់អ្នករាយប៉ាយ។',
+  'You are steady, practical and dependable. You like to understand the plan before you act, and others trust you to follow through. Stay open to change so caution does not become rigidity.': 'អ្នកខ្ជាប់ខ្ជួន ជាក់ស្តែង និងអាចពឹងពាក់បាន។ អ្នកចូលចិត្តយល់ផែនការមុនពេលធ្វើ ហើយអ្នកដទៃទុកចិត្តថាអ្នកនឹងធ្វើដល់ទីបញ្ចប់។ ត្រូវបើកចិត្តទទួលការផ្លាស់ប្តូរ ដើម្បីកុំឱ្យការប្រុងប្រយ័ត្នក្លាយជាភាពរឹងរូស។',
+  'You are walking near something powerful. Good manners and careful steps keep you safe and earn respect.': 'អ្នកកំពុងដើរជិតអ្វីមួយដែលមានអំណាច។ មារយាទល្អ និងជំហានប្រុងប្រយ័ត្ន រក្សាអ្នកឱ្យមានសុវត្ថិភាព និងទទួលបានការគោរព។',
+  'You are worthy before you achieve anything. Enjoy the climb, not only the summit.': 'អ្នកមានតម្លៃ មុនពេលអ្នកសម្រេចបានអ្វីទាំងអស់។ ចូររីករាយនឹងដំណើរឡើងភ្នំ មិនមែនត្រឹមតែកំពូលភ្នំទេ។',
+  'You asked: “{}”': 'អ្នកបានសួរ៖ “{}”',
   'You asked: “{}”\n\n{}': 'អ្នកបានសួរ៖ “{}”\n\n{}',
   'You both need {}. {}': 'អ្នកទាំងពីរត្រូវការ{}។ {}',
-  'You carry natural authority. You size up situations quickly, think in terms of goals and results, and others often see you as capable and ambitious. Balance strength with warmth so people feel included.':
-      'អ្នកមានអំណាចដោយធម្មជាតិ។ អ្នកវាយតម្លៃស្ថានការណ៍បានរហ័ស គិតតាមគោលដៅ និងលទ្ធផល ហើយអ្នកដទៃតែងមើលឃើញអ្នកថាមានសមត្ថភាព និងមហិច្ឆតា។ រក្សាតុល្យភាពរវាងកម្លាំង និងភាពកក់ក្តៅ ដើម្បីឱ្យមនុស្សមានអារម្មណ៍ថាត្រូវបានរួមបញ្ចូល។',
-  'You crave material mastery, high achievement, executive respect, and the autonomy that substantial wealth and influence provide.':
-      'អ្នកប្រាថ្នាភាពស្ទាត់ជំនាញខាងសម្ភារៈ សមិទ្ធផលខ្ពស់ ការគោរពជាអ្នកដឹកនាំ និងស្វ័យភាពដែលទ្រព្យសម្បត្តិ និងឥទ្ធិពលផ្តល់ឱ្យ។',
-  'You deeply desire to be needed, appreciated, and surrounded by loving family, peace, and beautiful harmonious surroundings.':
-      'អ្នកប្រាថ្នាយ៉ាងជ្រៅចង់ឱ្យគេត្រូវការ ឱ្យតម្លៃ និងនៅជុំវិញដោយគ្រួសារពោរពេញដោយក្តីស្រលាញ់ សន្តិភាព និងបរិយាកាសស្រស់ស្អាតចុះសម្រុង។',
-  'You do not yet have all the answers. Approach a good teacher with sincerity and be willing to learn.':
-      'អ្នកមិនទាន់មានចម្លើយគ្រប់យ៉ាងនៅឡើយទេ។ ចូលទៅជិតគ្រូល្អដោយស្មោះ ហើយសុខចិត្តរៀន។',
-  'You excel at work that builds tangible results over time: finance, property, food, design, farming, crafts. Stability motivates you.':
-      'អ្នកពូកែការងារដែលបង្កើតលទ្ធផលជាក់ស្តែងតាមពេលវេលា៖ ហិរញ្ញវត្ថុ អចលនទ្រព្យ អាហារ ការរចនា កសិកម្ម សិប្បកម្ម។ ស្ថិរភាពជំរុញទឹកចិត្តអ្នក។',
-  'You feel calm, nurtured and able to care for others.':
-      'អ្នកមានអារម្មណ៍ស្ងប់ ទទួលបានការថែរក្សា និងអាចថែរក្សាអ្នកដទៃបាន។',
-  'You feel confident, creative and clear about your direction.':
-      'អ្នកមានទំនុកចិត្ត ច្នៃប្រឌិត និងច្បាស់លាស់អំពីទិសដៅរបស់ខ្លួន។',
-  'You feel mature, focused and rewarded for hard work.':
-      'អ្នកមានភាពចាស់ទុំ ផ្តោតអារម្មណ៍ និងទទួលបានផលពីការខិតខំ។',
-  'You feel motivated, brave and physically energetic.':
-      'អ្នកមានទឹកចិត្ត ក្លាហាន និងមានថាមពលរាងកាយពេញលេញ។',
+  'You carry natural authority. You size up situations quickly, think in terms of goals and results, and others often see you as capable and ambitious. Balance strength with warmth so people feel included.': 'អ្នកមានអំណាចដោយធម្មជាតិ។ អ្នកវាយតម្លៃស្ថានការណ៍បានរហ័ស គិតតាមគោលដៅ និងលទ្ធផល ហើយអ្នកដទៃតែងមើលឃើញអ្នកថាមានសមត្ថភាព និងមហិច្ឆតា។ រក្សាតុល្យភាពរវាងកម្លាំង និងភាពកក់ក្តៅ ដើម្បីឱ្យមនុស្សមានអារម្មណ៍ថាត្រូវបានរួមបញ្ចូល។',
+  'You crave material mastery, high achievement, executive respect, and the autonomy that substantial wealth and influence provide.': 'អ្នកប្រាថ្នាភាពស្ទាត់ជំនាញខាងសម្ភារៈ សមិទ្ធផលខ្ពស់ ការគោរពជាអ្នកដឹកនាំ និងស្វ័យភាពដែលទ្រព្យសម្បត្តិ និងឥទ្ធិពលផ្តល់ឱ្យ។',
+  'You deeply desire to be needed, appreciated, and surrounded by loving family, peace, and beautiful harmonious surroundings.': 'អ្នកប្រាថ្នាយ៉ាងជ្រៅចង់ឱ្យគេត្រូវការ ឱ្យតម្លៃ និងនៅជុំវិញដោយគ្រួសារពោរពេញដោយក្តីស្រលាញ់ សន្តិភាព និងបរិយាកាសស្រស់ស្អាតចុះសម្រុង។',
+  'You do not yet have all the answers. Approach a good teacher with sincerity and be willing to learn.': 'អ្នកមិនទាន់មានចម្លើយគ្រប់យ៉ាងនៅឡើយទេ។ ចូលទៅជិតគ្រូល្អដោយស្មោះ ហើយសុខចិត្តរៀន។',
+  'You excel at work that builds tangible results over time: finance, property, food, design, farming, crafts. Stability motivates you.': 'អ្នកពូកែការងារដែលបង្កើតលទ្ធផលជាក់ស្តែងតាមពេលវេលា៖ ហិរញ្ញវត្ថុ អចលនទ្រព្យ អាហារ ការរចនា កសិកម្ម សិប្បកម្ម។ ស្ថិរភាពជំរុញទឹកចិត្តអ្នក។',
+  'You feel calm, nurtured and able to care for others.': 'អ្នកមានអារម្មណ៍ស្ងប់ ទទួលបានការថែរក្សា និងអាចថែរក្សាអ្នកដទៃបាន។',
+  'You feel confident, creative and clear about your direction.': 'អ្នកមានទំនុកចិត្ត ច្នៃប្រឌិត និងច្បាស់លាស់អំពីទិសដៅរបស់ខ្លួន។',
+  'You feel mature, focused and rewarded for hard work.': 'អ្នកមានភាពចាស់ទុំ ផ្តោតអារម្មណ៍ និងទទួលបានផលពីការខិតខំ។',
+  'You feel motivated, brave and physically energetic.': 'អ្នកមានទឹកចិត្ត ក្លាហាន និងមានថាមពលរាងកាយពេញលេញ។',
   'You fill each other\'s gaps': 'អ្នកបំពេញចន្លោះខ្វះខាតឱ្យគ្នា',
-  'You greet the world with optimism and charm. Conversation, humour and creativity come easily, and you lift the mood wherever you go. Keep your focus so the sparkle turns into results.':
-      'អ្នកស្វាគមន៍ពិភពលោកដោយសុទិដ្ឋិនិយម និងមន្តស្នេហ៍។ ការសន្ទនា ភាពកំប្លែង និងការច្នៃប្រឌិតមកដោយងាយ ហើយអ្នកលើកស្ទួយបរិយាកាសគ្រប់ទីកន្លែង។ រក្សាការផ្តោតអារម្មណ៍ ដើម្បីឱ្យពន្លឺនោះក្លាយជាលទ្ធផល។',
-  'You hide behind a mask and others misread who you really are.':
-      'អ្នកលាក់ខ្លួននៅពីក្រោយរបាំងមុខ ហើយអ្នកដទៃយល់ខុសពីខ្លួនពិតរបស់អ្នក។',
-  'You lead with care. Your first instinct is to help, protect and make things comfortable for others, and people come to you for support. Remember to look after yourself as kindly as you look after everyone else.':
-      'អ្នកដឹកនាំដោយការយកចិត្តទុកដាក់។ សភាវគតិដំបូងរបស់អ្នកគឺជួយ ការពារ និងធ្វើឱ្យអ្នកដទៃមានផាសុកភាព ហើយមនុស្សមករកអ្នកដើម្បីការគាំទ្រ។ ចងចាំថែរក្សាខ្លួនឯងដោយសប្បុរស ដូចដែលអ្នកថែរក្សាអ្នកដទៃដែរ។',
-  'You love grandly and want to feel adored in return. Romance, loyalty and appreciation keep your heart open. Share the spotlight with your partner.':
-      'អ្នកស្រលាញ់យ៉ាងធំធេង ហើយចង់ទទួលបានការស្រលាញ់ពេញចិត្តត្រឡប់មកវិញ។ មនោសញ្ចេតនា ភាពស្មោះស្ម័គ្រ និងការដឹងគុណ ធ្វើឱ្យបេះដូងអ្នកបើកចំហ។ ចែករំលែកពន្លឺឆាកជាមួយដៃគូរបស់អ្នក។',
-  'You love romantically and selflessly. Choose a partner who protects your sensitivity, and keep your own identity within the relationship.':
-      'អ្នកស្រលាញ់បែបមនោសញ្ចេតនា និងដោយមិនគិតពីខ្លួនឯង។ ជ្រើសរើសដៃគូដែលការពារភាពរសើបរបស់អ្នក ហើយរក្សាអត្តសញ្ញាណផ្ទាល់ខ្លួនក្នុងទំនាក់ទំនង។',
-  'You love slowly and deeply. Security, touch and small acts of care matter more than grand words. Let your partner see your softer side.':
-      'អ្នកស្រលាញ់យឺតៗ ប៉ុន្តែជ្រាលជ្រៅ។ សុវត្ថិភាព ការប៉ះពាល់ និងទង្វើយកចិត្តទុកដាក់តូចៗ សំខាន់ជាងពាក្យពេចន៍ធំដុំ។ ចូរឱ្យដៃគូបានឃើញផ្នែកទន់ភ្លន់របស់អ្នក។',
-  'You love the chase and need a partner who can match your energy. Keep the spark alive with shared adventures, and practise listening before reacting.':
-      'អ្នកចូលចិត្តការដេញតាម ហើយត្រូវការដៃគូដែលមានថាមពលស្មើអ្នក។ រក្សាភាពរំភើបក្នុងស្នេហាដោយការផ្សងព្រេងជាមួយគ្នា ហើយហាត់ស្តាប់មុននឹងប្រតិកម្ម។',
-  'You love with your whole heart and need to feel emotionally safe. Say what you need instead of hoping it will be guessed.':
-      'អ្នកស្រលាញ់អស់ពីចិត្ត ហើយត្រូវការអារម្មណ៍សុវត្ថិភាព។ ចូរប្រាប់ពីអ្វីដែលអ្នកត្រូវការ ជំនួសឱ្យការសង្ឃឹមថាគេនឹងទាយត្រូវ។',
-  'You make a natural, confident first impression and adapt easily.':
-      'អ្នកបង្កើតចំណាប់អារម្មណ៍ដំបូងដោយធម្មជាតិ និងប្រកបដោយទំនុកចិត្ត ហើយសម្របខ្លួនបានងាយ។',
-  'You may be in a subordinate position. Act with tact and keep your eye on the lasting outcome.':
-      'អ្នកប្រហែលជាស្ថិតក្នុងតំណែងក្រោមគេ។ ធ្វើសកម្មភាពដោយប៉ិនប្រសប់ ហើយមើលទៅលទ្ធផលយូរអង្វែង។',
-  'You may feel lost, seek approval or overplay the shadow side of your sign.':
-      'អ្នកអាចមានអារម្មណ៍វង្វេង ស្វែងរកការយល់ព្រមពីគេ ឬបញ្ចេញផ្នែកងងឹតនៃរាសីរបស់អ្នកខ្លាំងពេក។',
-  'You may feel more sensitive than usual. Protect your sleep and calm, and choose gentle activities such as walking or yoga.':
-      'អ្នកអាចមានអារម្មណ៍រសើបជាងធម្មតា។ ការពារការគេង និងភាពស្ងប់ស្ងាត់របស់អ្នក ហើយជ្រើសរើសសកម្មភាពស្រាលៗ ដូចជាការដើរ ឬយូហ្គា។',
-  'You may feel tired from caring for others. Set boundaries and look after your own heart and body.':
-      'អ្នកអាចហត់នឿយពីការមើលថែអ្នកដទៃ។ កំណត់ព្រំដែន ហើយថែរក្សាចិត្ត និងរាងកាយរបស់ខ្លួនឯង។',
-  'You may need space this month. Be honest about it and share your thoughts.':
-      'អ្នកប្រហែលជាត្រូវការចន្លោះផ្ទាល់ខ្លួននៅខែនេះ។ និយាយដោយស្មោះត្រង់ ហើយចែករំលែកគំនិតរបស់អ្នក។',
-  'You meet life head-on. In new situations you take charge, decide quickly and prefer to lead rather than wait. Others see you as confident and independent; watch that it does not come across as impatient or bossy.':
-      'អ្នកប្រឈមមុខនឹងជីវិតដោយផ្ទាល់។ ក្នុងស្ថានការណ៍ថ្មី អ្នកទទួលបន្ទុក សម្រេចចិត្តរហ័ស ហើយចូលចិត្តដឹកនាំជាជាងរង់ចាំ។ អ្នកដទៃមើលឃើញអ្នកថាមានទំនុកចិត្ត និងឯករាជ្យ ប៉ុន្តែប្រយ័ត្នកុំឱ្យមើលទៅដូចជាមិនអត់ធ្មត់ ឬចូលចិត្តបញ្ជា។',
-  'You meet life with a broad, compassionate outlook. You are tolerant, generous and see the bigger picture, so people of all kinds feel accepted by you. Let go gracefully of what no longer serves you.':
-      'អ្នកជួបជីវិតដោយទស្សនៈទូលំទូលាយ និងមានមេត្តា។ អ្នកអត់ឱន ចិត្តទូលាយ និងមើលឃើញរូបភាពធំ ដូច្នេះមនុស្សគ្រប់ប្រភេទមានអារម្មណ៍ថាត្រូវបានអ្នកទទួលយក។ ចូរដោះលែងនូវអ្វីដែលលែងមានប្រយោជន៍សម្រាប់អ្នកដោយសុភាពរាបសា។',
-  'You need a partner who is also your best friend and favourite conversation. Variety keeps you interested; honesty about your feelings keeps you close.':
-      'អ្នកត្រូវការដៃគូដែលជាមិត្តល្អបំផុត និងជាអ្នកដែលអ្នកចូលចិត្តជជែកជាមួយជាងគេ។ ភាពចម្រុះធ្វើឱ្យអ្នកចាប់អារម្មណ៍ ហើយភាពស្មោះត្រង់អំពីអារម្មណ៍ធ្វើឱ្យអ្នកទាំងពីរនៅជិតស្និទ្ធ។',
-  'You need freedom and a partner who is also a fellow explorer. Shared adventures and honest talk keep love alive.':
-      'អ្នកត្រូវការសេរីភាព និងដៃគូដែលចូលចិត្តស្វែងរកដូចគ្នា។ ការផ្សងព្រេងជាមួយគ្នា និងការនិយាយដោយស្មោះត្រង់ រក្សាក្តីស្រលាញ់ឱ្យរស់រវើក។',
+  'You greet the world with optimism and charm. Conversation, humour and creativity come easily, and you lift the mood wherever you go. Keep your focus so the sparkle turns into results.': 'អ្នកស្វាគមន៍ពិភពលោកដោយសុទិដ្ឋិនិយម និងមន្តស្នេហ៍។ ការសន្ទនា ភាពកំប្លែង និងការច្នៃប្រឌិតមកដោយងាយ ហើយអ្នកលើកស្ទួយបរិយាកាសគ្រប់ទីកន្លែង។ រក្សាការផ្តោតអារម្មណ៍ ដើម្បីឱ្យពន្លឺនោះក្លាយជាលទ្ធផល។',
+  'You hide behind a mask and others misread who you really are.': 'អ្នកលាក់ខ្លួននៅពីក្រោយរបាំងមុខ ហើយអ្នកដទៃយល់ខុសពីខ្លួនពិតរបស់អ្នក។',
+  'You lead with care. Your first instinct is to help, protect and make things comfortable for others, and people come to you for support. Remember to look after yourself as kindly as you look after everyone else.': 'អ្នកដឹកនាំដោយការយកចិត្តទុកដាក់។ សភាវគតិដំបូងរបស់អ្នកគឺជួយ ការពារ និងធ្វើឱ្យអ្នកដទៃមានផាសុកភាព ហើយមនុស្សមករកអ្នកដើម្បីការគាំទ្រ។ ចងចាំថែរក្សាខ្លួនឯងដោយសប្បុរស ដូចដែលអ្នកថែរក្សាអ្នកដទៃដែរ។',
+  'You love grandly and want to feel adored in return. Romance, loyalty and appreciation keep your heart open. Share the spotlight with your partner.': 'អ្នកស្រលាញ់យ៉ាងធំធេង ហើយចង់ទទួលបានការស្រលាញ់ពេញចិត្តត្រឡប់មកវិញ។ មនោសញ្ចេតនា ភាពស្មោះស្ម័គ្រ និងការដឹងគុណ ធ្វើឱ្យបេះដូងអ្នកបើកចំហ។ ចែករំលែកពន្លឺឆាកជាមួយដៃគូរបស់អ្នក។',
+  'You love romantically and selflessly. Choose a partner who protects your sensitivity, and keep your own identity within the relationship.': 'អ្នកស្រលាញ់បែបមនោសញ្ចេតនា និងដោយមិនគិតពីខ្លួនឯង។ ជ្រើសរើសដៃគូដែលការពារភាពរសើបរបស់អ្នក ហើយរក្សាអត្តសញ្ញាណផ្ទាល់ខ្លួនក្នុងទំនាក់ទំនង។',
+  'You love slowly and deeply. Security, touch and small acts of care matter more than grand words. Let your partner see your softer side.': 'អ្នកស្រលាញ់យឺតៗ ប៉ុន្តែជ្រាលជ្រៅ។ សុវត្ថិភាព ការប៉ះពាល់ និងទង្វើយកចិត្តទុកដាក់តូចៗ សំខាន់ជាងពាក្យពេចន៍ធំដុំ។ ចូរឱ្យដៃគូបានឃើញផ្នែកទន់ភ្លន់របស់អ្នក។',
+  'You love the chase and need a partner who can match your energy. Keep the spark alive with shared adventures, and practise listening before reacting.': 'អ្នកចូលចិត្តការដេញតាម ហើយត្រូវការដៃគូដែលមានថាមពលស្មើអ្នក។ រក្សាភាពរំភើបក្នុងស្នេហាដោយការផ្សងព្រេងជាមួយគ្នា ហើយហាត់ស្តាប់មុននឹងប្រតិកម្ម។',
+  'You love with your whole heart and need to feel emotionally safe. Say what you need instead of hoping it will be guessed.': 'អ្នកស្រលាញ់អស់ពីចិត្ត ហើយត្រូវការអារម្មណ៍សុវត្ថិភាព។ ចូរប្រាប់ពីអ្វីដែលអ្នកត្រូវការ ជំនួសឱ្យការសង្ឃឹមថាគេនឹងទាយត្រូវ។',
+  'You make a natural, confident first impression and adapt easily.': 'អ្នកបង្កើតចំណាប់អារម្មណ៍ដំបូងដោយធម្មជាតិ និងប្រកបដោយទំនុកចិត្ត ហើយសម្របខ្លួនបានងាយ។',
+  'You may be in a subordinate position. Act with tact and keep your eye on the lasting outcome.': 'អ្នកប្រហែលជាស្ថិតក្នុងតំណែងក្រោមគេ។ ធ្វើសកម្មភាពដោយប៉ិនប្រសប់ ហើយមើលទៅលទ្ធផលយូរអង្វែង។',
+  'You may feel lost, seek approval or overplay the shadow side of your sign.': 'អ្នកអាចមានអារម្មណ៍វង្វេង ស្វែងរកការយល់ព្រមពីគេ ឬបញ្ចេញផ្នែកងងឹតនៃរាសីរបស់អ្នកខ្លាំងពេក។',
+  'You may feel more sensitive than usual. Protect your sleep and calm, and choose gentle activities such as walking or yoga.': 'អ្នកអាចមានអារម្មណ៍រសើបជាងធម្មតា។ ការពារការគេង និងភាពស្ងប់ស្ងាត់របស់អ្នក ហើយជ្រើសរើសសកម្មភាពស្រាលៗ ដូចជាការដើរ ឬយូហ្គា។',
+  'You may feel tired from caring for others. Set boundaries and look after your own heart and body.': 'អ្នកអាចហត់នឿយពីការមើលថែអ្នកដទៃ។ កំណត់ព្រំដែន ហើយថែរក្សាចិត្ត និងរាងកាយរបស់ខ្លួនឯង។',
+  'You may need space this month. Be honest about it and share your thoughts.': 'អ្នកប្រហែលជាត្រូវការចន្លោះផ្ទាល់ខ្លួននៅខែនេះ។ និយាយដោយស្មោះត្រង់ ហើយចែករំលែកគំនិតរបស់អ្នក។',
+  'You meet life head-on. In new situations you take charge, decide quickly and prefer to lead rather than wait. Others see you as confident and independent; watch that it does not come across as impatient or bossy.': 'អ្នកប្រឈមមុខនឹងជីវិតដោយផ្ទាល់។ ក្នុងស្ថានការណ៍ថ្មី អ្នកទទួលបន្ទុក សម្រេចចិត្តរហ័ស ហើយចូលចិត្តដឹកនាំជាជាងរង់ចាំ។ អ្នកដទៃមើលឃើញអ្នកថាមានទំនុកចិត្ត និងឯករាជ្យ ប៉ុន្តែប្រយ័ត្នកុំឱ្យមើលទៅដូចជាមិនអត់ធ្មត់ ឬចូលចិត្តបញ្ជា។',
+  'You meet life with a broad, compassionate outlook. You are tolerant, generous and see the bigger picture, so people of all kinds feel accepted by you. Let go gracefully of what no longer serves you.': 'អ្នកជួបជីវិតដោយទស្សនៈទូលំទូលាយ និងមានមេត្តា។ អ្នកអត់ឱន ចិត្តទូលាយ និងមើលឃើញរូបភាពធំ ដូច្នេះមនុស្សគ្រប់ប្រភេទមានអារម្មណ៍ថាត្រូវបានអ្នកទទួលយក។ ចូរដោះលែងនូវអ្វីដែលលែងមានប្រយោជន៍សម្រាប់អ្នកដោយសុភាពរាបសា។',
+  'You need a partner who is also your best friend and favourite conversation. Variety keeps you interested; honesty about your feelings keeps you close.': 'អ្នកត្រូវការដៃគូដែលជាមិត្តល្អបំផុត និងជាអ្នកដែលអ្នកចូលចិត្តជជែកជាមួយជាងគេ។ ភាពចម្រុះធ្វើឱ្យអ្នកចាប់អារម្មណ៍ ហើយភាពស្មោះត្រង់អំពីអារម្មណ៍ធ្វើឱ្យអ្នកទាំងពីរនៅជិតស្និទ្ធ។',
+  'You need freedom and a partner who is also a fellow explorer. Shared adventures and honest talk keep love alive.': 'អ្នកត្រូវការសេរីភាព និងដៃគូដែលចូលចិត្តស្វែងរកដូចគ្នា។ ការផ្សងព្រេងជាមួយគ្នា និងការនិយាយដោយស្មោះត្រង់ រក្សាក្តីស្រលាញ់ឱ្យរស់រវើក។',
   'You nourish': 'អ្នកបំប៉ន',
-  'You observe before you engage. Thoughtful and a little reserved at first, you want to understand what lies beneath the surface. Once trust is built, others discover your depth and insight.':
-      'អ្នកសង្កេតមុនពេលចូលរួម។ គិតពិចារណា និងស្ងៀមស្ងាត់បន្តិចនៅដំបូង អ្នកចង់យល់ពីអ្វីដែលនៅពីក្រោមផ្ទៃ។ ពេលការទុកចិត្តត្រូវបានកសាង អ្នកដទៃនឹងរកឃើញភាពជ្រាលជ្រៅ និងការយល់ដឹងរបស់អ្នក។',
-  'You project solid dependability, calm gravitas, honesty, and grounded poise. Others look to you as a bedrock in times of chaos.':
-      'អ្នកបង្ហាញភាពអាចពឹងពាក់បានរឹងមាំ ភាពធ្ងន់ធ្ងរស្ងប់ស្ងាត់ ភាពស្មោះត្រង់ និងឥរិយាបថនឹងនរ។ អ្នកដទៃមើលអ្នកជាគ្រឹះរឹងមាំក្នុងពេលច្របូកច្របល់។',
-  'You radiate calm, approachability, refined manners, and warmth. People instinctively confide in you because they feel genuinely heard.':
-      'អ្នកបញ្ចេញភាពស្ងប់ ភាពងាយចូលជិត មារយាទល្អ និងភាពកក់ក្តៅ។ មនុស្សទុកចិត្តនិយាយប្រាប់អ្នកដោយសភាវគតិ ព្រោះពួកគេមានអារម្មណ៍ថាត្រូវបានស្តាប់ពិតប្រាកដ។',
+  'You observe before you engage. Thoughtful and a little reserved at first, you want to understand what lies beneath the surface. Once trust is built, others discover your depth and insight.': 'អ្នកសង្កេតមុនពេលចូលរួម។ គិតពិចារណា និងស្ងៀមស្ងាត់បន្តិចនៅដំបូង អ្នកចង់យល់ពីអ្វីដែលនៅពីក្រោមផ្ទៃ។ ពេលការទុកចិត្តត្រូវបានកសាង អ្នកដទៃនឹងរកឃើញភាពជ្រាលជ្រៅ និងការយល់ដឹងរបស់អ្នក។',
+  'You project solid dependability, calm gravitas, honesty, and grounded poise. Others look to you as a bedrock in times of chaos.': 'អ្នកបង្ហាញភាពអាចពឹងពាក់បានរឹងមាំ ភាពធ្ងន់ធ្ងរស្ងប់ស្ងាត់ ភាពស្មោះត្រង់ និងឥរិយាបថនឹងនរ។ អ្នកដទៃមើលអ្នកជាគ្រឹះរឹងមាំក្នុងពេលច្របូកច្របល់។',
+  'You radiate calm, approachability, refined manners, and warmth. People instinctively confide in you because they feel genuinely heard.': 'អ្នកបញ្ចេញភាពស្ងប់ ភាពងាយចូលជិត មារយាទល្អ និងភាពកក់ក្តៅ។ មនុស្សទុកចិត្តនិយាយប្រាប់អ្នកដោយសភាវគតិ ព្រោះពួកគេមានអារម្មណ៍ថាត្រូវបានស្តាប់ពិតប្រាកដ។',
   'You shape': 'អ្នកគ្រប់គ្រង',
-  'You shine in leadership, performance, entertainment, design, teaching and any role where your creativity is seen. Recognition fuels your best work.':
-      'អ្នកភ្លឺចែងចាំងក្នុងការដឹកនាំ ការសម្តែង ការកម្សាន្ត ការរចនា ការបង្រៀន និងតួនាទីណាដែលគេមើលឃើញភាពច្នៃប្រឌិតរបស់អ្នក។ ការទទួលស្គាល់ជំរុញឱ្យអ្នកធ្វើការបានល្អបំផុត។',
-  'You show love through acts of service and practical care. Let your partner help you too, and remember that love does not need to be perfect.':
-      'អ្នកបង្ហាញក្តីស្រលាញ់តាមរយៈការជួយធ្វើ និងការយកចិត្តទុកដាក់ជាក់ស្តែង។ ចូរឱ្យដៃគូជួយអ្នកវិញខ្លះ ហើយចងចាំថាក្តីស្រលាញ់មិនចាំបាច់ល្អឥតខ្ចោះទេ។',
-  'You take love seriously and build it to last. You show care through providing and protecting. Make time for tenderness, not just responsibility.':
-      'អ្នកយកចិត្តទុកដាក់ធ្ងន់ធ្ងរលើស្នេហា ហើយកសាងវាឱ្យស្ថិតស្ថេរយូរអង្វែង។ អ្នកបង្ហាញការយកចិត្តទុកដាក់តាមរយៈការផ្គត់ផ្គង់ និងការការពារ។ ចូរចំណាយពេលសម្រាប់ភាពទន់ភ្លន់ផង មិនមែនត្រឹមតែការទទួលខុសត្រូវទេ។',
-  'You thrive where you can lead, compete or launch something new: entrepreneurship, sports, sales, emergency work. Routine without challenge drains you.':
-      'អ្នករីកចម្រើននៅកន្លែងដែលអ្នកអាចដឹកនាំ ប្រកួតប្រជែង ឬចាប់ផ្តើមអ្វីថ្មី៖ សហគ្រិនភាព កីឡា ការលក់ ការងារសង្គ្រោះបន្ទាន់។ ទម្លាប់ដដែលៗដែលគ្មានបញ្ហាប្រឈម ធ្វើឱ្យអ្នកអស់កម្លាំង។',
-  'You want soul-deep connection and total trust. Once committed you are devoted. Let people earn your trust gradually instead of testing them.':
-      'អ្នកចង់បានទំនាក់ទំនងជ្រៅដល់ព្រលឹង និងការទុកចិត្តទាំងស្រុង។ ពេលបានប្តេជ្ញាចិត្តហើយ អ្នកលះបង់អស់ពីចិត្ត។ ចូរឱ្យអ្នកដទៃទទួលបានការទុកចិត្តពីអ្នកបន្តិចម្តងៗ ជំនួសឱ្យការសាកល្បងពួកគេ។',
-  'You will return to the welcome screen. Your profiles, I Ching history and journal stay saved on this device.':
-      'អ្នកនឹងត្រឡប់ទៅអេក្រង់ស្វាគមន៍វិញ។ ប្រវត្តិរូប ប្រវត្តិ I Ching និងកំណត់ហេតុរបស់អ្នកនៅតែរក្សាទុកលើឧបករណ៍នេះ។',
-  'You will return to the welcome screen. Your profiles, readings and journal stay saved on this device.':
-      'អ្នកនឹងត្រឡប់ទៅអេក្រង់ស្វាគមន៍វិញ។ ប្រវត្តិរូប ការទស្សន៍ទាយ និងកំណត់ហេតុរបស់អ្នក នៅតែរក្សាទុកនៅលើឧបករណ៍នេះ។',
+  'You shine in leadership, performance, entertainment, design, teaching and any role where your creativity is seen. Recognition fuels your best work.': 'អ្នកភ្លឺចែងចាំងក្នុងការដឹកនាំ ការសម្តែង ការកម្សាន្ត ការរចនា ការបង្រៀន និងតួនាទីណាដែលគេមើលឃើញភាពច្នៃប្រឌិតរបស់អ្នក។ ការទទួលស្គាល់ជំរុញឱ្យអ្នកធ្វើការបានល្អបំផុត។',
+  'You show love through acts of service and practical care. Let your partner help you too, and remember that love does not need to be perfect.': 'អ្នកបង្ហាញក្តីស្រលាញ់តាមរយៈការជួយធ្វើ និងការយកចិត្តទុកដាក់ជាក់ស្តែង។ ចូរឱ្យដៃគូជួយអ្នកវិញខ្លះ ហើយចងចាំថាក្តីស្រលាញ់មិនចាំបាច់ល្អឥតខ្ចោះទេ។',
+  'You take love seriously and build it to last. You show care through providing and protecting. Make time for tenderness, not just responsibility.': 'អ្នកយកចិត្តទុកដាក់ធ្ងន់ធ្ងរលើស្នេហា ហើយកសាងវាឱ្យស្ថិតស្ថេរយូរអង្វែង។ អ្នកបង្ហាញការយកចិត្តទុកដាក់តាមរយៈការផ្គត់ផ្គង់ និងការការពារ។ ចូរចំណាយពេលសម្រាប់ភាពទន់ភ្លន់ផង មិនមែនត្រឹមតែការទទួលខុសត្រូវទេ។',
+  'You thrive where you can lead, compete or launch something new: entrepreneurship, sports, sales, emergency work. Routine without challenge drains you.': 'អ្នករីកចម្រើននៅកន្លែងដែលអ្នកអាចដឹកនាំ ប្រកួតប្រជែង ឬចាប់ផ្តើមអ្វីថ្មី៖ សហគ្រិនភាព កីឡា ការលក់ ការងារសង្គ្រោះបន្ទាន់។ ទម្លាប់ដដែលៗដែលគ្មានបញ្ហាប្រឈម ធ្វើឱ្យអ្នកអស់កម្លាំង។',
+  'You want soul-deep connection and total trust. Once committed you are devoted. Let people earn your trust gradually instead of testing them.': 'អ្នកចង់បានទំនាក់ទំនងជ្រៅដល់ព្រលឹង និងការទុកចិត្តទាំងស្រុង។ ពេលបានប្តេជ្ញាចិត្តហើយ អ្នកលះបង់អស់ពីចិត្ត។ ចូរឱ្យអ្នកដទៃទទួលបានការទុកចិត្តពីអ្នកបន្តិចម្តងៗ ជំនួសឱ្យការសាកល្បងពួកគេ។',
+  'You will return to the welcome screen. Your profiles, I Ching history and journal stay saved on this device.': 'អ្នកនឹងត្រឡប់ទៅអេក្រង់ស្វាគមន៍វិញ។ ប្រវត្តិរូប ប្រវត្តិ I Ching និងកំណត់ហេតុរបស់អ្នកនៅតែរក្សាទុកលើឧបករណ៍នេះ។',
+  'You will return to the welcome screen. Your profiles, readings and journal stay saved on this device.': 'អ្នកនឹងត្រឡប់ទៅអេក្រង់ស្វាគមន៍វិញ។ ប្រវត្តិរូប ការទស្សន៍ទាយ និងកំណត់ហេតុរបស់អ្នក នៅតែរក្សាទុកនៅលើឧបករណ៍នេះ។',
+  'Young yang · stable': 'យ៉ាងក្មេង · មានស្ថិរភាព',
+  'Young yin · stable': 'យីនក្មេង · មានស្ថិរភាព',
   'Your 9-year cycle': 'វដ្ត ៩ ឆ្នាំរបស់អ្នក',
   'Your Animal Year': 'ឆ្នាំសត្វរបស់អ្នក',
   'Your Chinese Zodiac': 'ឆ្នាំកំណើតចិនរបស់អ្នក',
-  'Your I Ching readings will appear here.':
-      'ការទស្សន៍ទាយអ៊ីជីងរបស់អ្នកនឹងបង្ហាញនៅទីនេះ។',
+  'Your I Ching readings will appear here.': 'ការទស្សន៍ទាយអ៊ីជីងរបស់អ្នកនឹងបង្ហាញនៅទីនេះ។',
   'Your Khmer zodiac': 'ឆ្នាំកំណើតខ្មែររបស់អ្នក',
   'Your Life Path Number': 'លេខផ្លូវជីវិតរបស់អ្នក',
   'Your Moon Sign': 'រាសីព្រះចន្ទរបស់អ្នក',
-  'Your Moon shows your emotional needs and what makes you feel at home.':
-      'ព្រះចន្ទបង្ហាញពីតម្រូវការផ្លូវចិត្តរបស់អ្នក និងអ្វីដែលធ្វើឲ្យអ្នកមានអារម្មណ៍កក់ក្តៅ។',
-  'Your Moon sign is your emotional nature: what you need to feel safe, how you react under stress, and what truly comforts you.':
-      'រាសីព្រះចន្ទ គឺជាធម្មជាតិផ្លូវអារម្មណ៍របស់អ្នក៖ អ្វីដែលអ្នកត្រូវការដើម្បីមានអារម្មណ៍សុវត្ថិភាព របៀបដែលអ្នកប្រតិកម្មពេលមានសម្ពាធ និងអ្វីដែលពិតជាធ្វើឱ្យអ្នកកក់ក្តៅចិត្ត។',
+  'Your Moon shows your emotional needs and what makes you feel at home.': 'ព្រះចន្ទបង្ហាញពីតម្រូវការផ្លូវចិត្តរបស់អ្នក និងអ្វីដែលធ្វើឲ្យអ្នកមានអារម្មណ៍កក់ក្តៅ។',
+  'Your Moon sign is your emotional nature: what you need to feel safe, how you react under stress, and what truly comforts you.': 'រាសីព្រះចន្ទ គឺជាធម្មជាតិផ្លូវអារម្មណ៍របស់អ្នក៖ អ្វីដែលអ្នកត្រូវការដើម្បីមានអារម្មណ៍សុវត្ថិភាព របៀបដែលអ្នកប្រតិកម្មពេលមានសម្ពាធ និងអ្វីដែលពិតជាធ្វើឱ្យអ្នកកក់ក្តៅចិត្ត។',
   'Your Profile': 'ប្រវត្តិរូបរបស់អ្នក',
   'Your Rising Sign': 'លគ្នរបស់អ្នក',
-  'Your Rising sign (Ascendant) is the sign rising on the eastern horizon at your birth. It shapes your first impression, your style and how you approach new situations.':
-      'លគ្នរបស់អ្នក គឺជារាសីដែលកំពុងរះនៅជើងមេឃខាងកើត នៅពេលអ្នកកើត។ វាកំណត់ចំណាប់អារម្មណ៍ដំបូង រចនាបថ និងរបៀបដែលអ្នកចូលទៅរកស្ថានភាពថ្មីៗ។',
-  'Your Rising sign is the face you show the world and the first impression you make.':
-      'លគ្នរបស់អ្នក គឺជារូបភាពដែលអ្នកបង្ហាញដល់ពិភពលោក និងចំណាប់អារម្មណ៍ដំបូងដែលអ្នកផ្តល់ឱ្យអ្នកដទៃ។',
+  'Your Rising sign (Ascendant) is the sign rising on the eastern horizon at your birth. It shapes your first impression, your style and how you approach new situations.': 'លគ្នរបស់អ្នក គឺជារាសីដែលកំពុងរះនៅជើងមេឃខាងកើត នៅពេលអ្នកកើត។ វាកំណត់ចំណាប់អារម្មណ៍ដំបូង រចនាបថ និងរបៀបដែលអ្នកចូលទៅរកស្ថានភាពថ្មីៗ។',
+  'Your Rising sign is the face you show the world and the first impression you make.': 'លគ្នរបស់អ្នក គឺជារូបភាពដែលអ្នកបង្ហាញដល់ពិភពលោក និងចំណាប់អារម្មណ៍ដំបូងដែលអ្នកផ្តល់ឱ្យអ្នកដទៃ។',
+  'Your Six Lines': 'បន្ទាត់ទាំងប្រាំមួយរបស់អ្នក',
   'Your Sun Sign': 'រាសីព្រះអាទិត្យរបស់អ្នក',
-  'Your Sun sign is your core self: your identity, purpose and the energy you are here to grow into. It is what makes you feel most alive.':
-      'រាសីព្រះអាទិត្យ គឺជាស្នូលនៃខ្លួនអ្នក៖ អត្តសញ្ញាណ គោលបំណង និងថាមពលដែលអ្នកកើតមកដើម្បីអភិវឌ្ឍ។ វាជាអ្វីដែលធ្វើឱ្យអ្នកមានអារម្មណ៍រស់រវើកបំផុត។',
-  'Your body loves routine, good food and nature. Protect your throat and neck, and keep moving so comfort does not become stagnation.':
-      'រាងកាយរបស់អ្នកចូលចិត្តទម្លាប់ អាហារល្អ និងធម្មជាតិ។ ថែរក្សាបំពង់ក និងក ហើយបន្តធ្វើចលនា ដើម្បីកុំឱ្យភាពសុខស្រួលក្លាយជាការនៅស្ងៀម។',
-  'Your body needs care. Keep regular routines, watch your back and joints, and make time to rest.':
-      'រាងកាយរបស់អ្នកត្រូវការការថែទាំ។ រក្សាទម្លាប់ទៀងទាត់ ប្រយ័ត្នខ្នង និងសន្លាក់ ហើយចំណាយពេលសម្រាក។',
+  'Your Sun sign is your core self: your identity, purpose and the energy you are here to grow into. It is what makes you feel most alive.': 'រាសីព្រះអាទិត្យ គឺជាស្នូលនៃខ្លួនអ្នក៖ អត្តសញ្ញាណ គោលបំណង និងថាមពលដែលអ្នកកើតមកដើម្បីអភិវឌ្ឍ។ វាជាអ្វីដែលធ្វើឱ្យអ្នកមានអារម្មណ៍រស់រវើកបំផុត។',
+  'Your body loves routine, good food and nature. Protect your throat and neck, and keep moving so comfort does not become stagnation.': 'រាងកាយរបស់អ្នកចូលចិត្តទម្លាប់ អាហារល្អ និងធម្មជាតិ។ ថែរក្សាបំពង់ក និងក ហើយបន្តធ្វើចលនា ដើម្បីកុំឱ្យភាពសុខស្រួលក្លាយជាការនៅស្ងៀម។',
+  'Your body needs care. Keep regular routines, watch your back and joints, and make time to rest.': 'រាងកាយរបស់អ្នកត្រូវការការថែទាំ។ រក្សាទម្លាប់ទៀងទាត់ ប្រយ័ត្នខ្នង និងសន្លាក់ ហើយចំណាយពេលសម្រាក។',
   'Your confidence is noticed': 'ទំនុកចិត្តរបស់អ្នកត្រូវបានគេកត់សម្គាល់',
-  'Your core numbers are clear of the 13/4, 14/5, 16/7, and 19/1 karmic burdens. You can build forward without past karmic resistance.':
-      'លេខស្នូលរបស់អ្នកគ្មានបន្ទុកកម្ម ១៣/៤ ១៤/៥ ១៦/៧ និង ១៩/១ ទេ។ អ្នកអាចកសាងទៅមុខដោយគ្មានឧបសគ្គកម្មពីអតីតកាល។',
-  'Your destiny calls you to manifest innovative visions into existence. You excel when steering your own course rather than following the footsteps of the crowd.':
-      'វាសនារបស់អ្នកហៅអ្នកឱ្យប្រែចក្ខុវិស័យថ្មីៗទៅជាការពិត។ អ្នកពូកែបំផុតពេលកាន់ចង្កូតផ្លូវរបស់ខ្លួនឯង ជាជាងដើរតាមគន្លងហ្វូងមនុស្ស។',
-  'Your destiny involves uplifting communities, protecting the vulnerable, establishing harmonious homes, and raising aesthetic standards in your surroundings.':
-      'វាសនារបស់អ្នករួមមានការលើកស្ទួយសហគមន៍ ការការពារជនងាយរងគ្រោះ ការកសាងផ្ទះដែលចុះសម្រុង និងការលើកកម្ពស់សោភ័ណភាពនៅជុំវិញខ្លួន។',
-  'Your destiny is to build financial empires, manage vast resources ethically, and use material power to create lasting philanthropic prosperity.':
-      'វាសនារបស់អ្នកគឺកសាងអាណាចក្រហិរញ្ញវត្ថុ គ្រប់គ្រងធនធានដ៏ធំប្រកបដោយសីលធម៌ និងប្រើអំណាចសម្ភារៈដើម្បីបង្កើតភាពរុងរឿងប្រកបដោយសប្បុរសធម៌យូរអង្វែង។',
-  'Your digestion follows your stress. Simple routines, clean food and time off your to-do list keep you well.':
-      'ការរំលាយអាហាររបស់អ្នកប្រែប្រួលតាមស្ត្រេស។ ទម្លាប់សាមញ្ញ អាហារស្អាត និងពេលសម្រាកពីបញ្ជីកិច្ចការ ជួយឱ្យអ្នកមានសុខភាពល្អ។',
-  'Your divine mission is to heal divisions, bring balance, and cultivate supportive alliances. You bring out the finest qualities in everyone you collaborate with.':
-      'បេសកកម្មដ៏ពិសិដ្ឋរបស់អ្នកគឺព្យាបាលការបែកបាក់ នាំមកនូវតុល្យភាព និងបណ្តុះសម្ព័ន្ធភាពដែលគាំទ្រគ្នា។ អ្នកទាញយកគុណសម្បត្តិល្អបំផុតពីមនុស្សគ្រប់គ្នាដែលអ្នកសហការជាមួយ។',
-  'Your emerging superpower during the second half of life.':
-      'មហាអំណាចដែលកំពុងលេចឡើងរបស់អ្នក ក្នុងពាក់កណ្តាលទីពីរនៃជីវិត។',
-  'Your feet and immune system are sensitive. Sleep, meditation, water and time alone help you recharge.':
-      'ជើង និងប្រព័ន្ធភាពស៊ាំរបស់អ្នកងាយរងផលប៉ះពាល់។ ការគេង សមាធិ ទឹក និងពេលនៅម្នាក់ឯង ជួយបញ្ចូលថាមពលអ្នកឡើងវិញ។',
-  'Your full birth name and date of birth unlock your numerology, astrology and BaZi readings. Everything stays on this device.':
-      'ឈ្មោះពេញពេលកំណើត និងថ្ងៃខែឆ្នាំកំណើតរបស់អ្នក បើកការទស្សន៍ទាយលេខវិទ្យា តារាសាស្ត្រ និងប៉ាជឺ។ អ្វីៗទាំងអស់នៅតែលើឧបករណ៍នេះ។',
-  'Your growth becomes visible and joyful. This year is for self-expression, creativity and connection. Share your ideas and enjoy what you have built.':
-      'ការលូតលាស់របស់អ្នកក្លាយជាអ្វីដែលគេមើលឃើញ និងពោរពេញដោយសេចក្តីរីករាយ។ ឆ្នាំនេះសម្រាប់ការបង្ហាញខ្លួន ការច្នៃប្រឌិត និងការភ្ជាប់ទំនាក់ទំនង។ ចែករំលែកគំនិតរបស់អ្នក ហើយរីករាយនឹងអ្វីដែលអ្នកបានកសាង។',
-  'Your heart and back need care. Joyful exercise like dance or sport keeps your energy high; avoid burning out to please others.':
-      'បេះដូង និងខ្នងរបស់អ្នកត្រូវការការថែទាំ។ លំហាត់ប្រាណដែលសប្បាយដូចជារាំ ឬលេងកីឡា រក្សាថាមពលអ្នកឱ្យខ្ពស់ ចូរជៀសវាងការហត់នឿយហួសកម្លាំងដើម្បីផ្គាប់ចិត្តអ្នកដទៃ។',
-  'Your inner self yearns for security, predictable order, clear expectations, and the quiet satisfaction of a job performed with excellence.':
-      'ខ្លួនខាងក្នុងរបស់អ្នកប្រាថ្នាសុវត្ថិភាព សណ្តាប់ធ្នាប់ដែលអាចទាយទុកបាន ការរំពឹងច្បាស់លាស់ និងការពេញចិត្តស្ងប់ស្ងាត់ពីការងារដែលបានធ្វើយ៉ាងល្អឥតខ្ចោះ។',
+  'Your core numbers are clear of the 13/4, 14/5, 16/7, and 19/1 karmic burdens. You can build forward without past karmic resistance.': 'លេខស្នូលរបស់អ្នកគ្មានបន្ទុកកម្ម ១៣/៤ ១៤/៥ ១៦/៧ និង ១៩/១ ទេ។ អ្នកអាចកសាងទៅមុខដោយគ្មានឧបសគ្គកម្មពីអតីតកាល។',
+  'Your destiny calls you to manifest innovative visions into existence. You excel when steering your own course rather than following the footsteps of the crowd.': 'វាសនារបស់អ្នកហៅអ្នកឱ្យប្រែចក្ខុវិស័យថ្មីៗទៅជាការពិត។ អ្នកពូកែបំផុតពេលកាន់ចង្កូតផ្លូវរបស់ខ្លួនឯង ជាជាងដើរតាមគន្លងហ្វូងមនុស្ស។',
+  'Your destiny involves uplifting communities, protecting the vulnerable, establishing harmonious homes, and raising aesthetic standards in your surroundings.': 'វាសនារបស់អ្នករួមមានការលើកស្ទួយសហគមន៍ ការការពារជនងាយរងគ្រោះ ការកសាងផ្ទះដែលចុះសម្រុង និងការលើកកម្ពស់សោភ័ណភាពនៅជុំវិញខ្លួន។',
+  'Your destiny is to build financial empires, manage vast resources ethically, and use material power to create lasting philanthropic prosperity.': 'វាសនារបស់អ្នកគឺកសាងអាណាចក្រហិរញ្ញវត្ថុ គ្រប់គ្រងធនធានដ៏ធំប្រកបដោយសីលធម៌ និងប្រើអំណាចសម្ភារៈដើម្បីបង្កើតភាពរុងរឿងប្រកបដោយសប្បុរសធម៌យូរអង្វែង។',
+  'Your digestion follows your stress. Simple routines, clean food and time off your to-do list keep you well.': 'ការរំលាយអាហាររបស់អ្នកប្រែប្រួលតាមស្ត្រេស។ ទម្លាប់សាមញ្ញ អាហារស្អាត និងពេលសម្រាកពីបញ្ជីកិច្ចការ ជួយឱ្យអ្នកមានសុខភាពល្អ។',
+  'Your divine mission is to heal divisions, bring balance, and cultivate supportive alliances. You bring out the finest qualities in everyone you collaborate with.': 'បេសកកម្មដ៏ពិសិដ្ឋរបស់អ្នកគឺព្យាបាលការបែកបាក់ នាំមកនូវតុល្យភាព និងបណ្តុះសម្ព័ន្ធភាពដែលគាំទ្រគ្នា។ អ្នកទាញយកគុណសម្បត្តិល្អបំផុតពីមនុស្សគ្រប់គ្នាដែលអ្នកសហការជាមួយ។',
+  'Your emerging superpower during the second half of life.': 'មហាអំណាចដែលកំពុងលេចឡើងរបស់អ្នក ក្នុងពាក់កណ្តាលទីពីរនៃជីវិត។',
+  'Your feet and immune system are sensitive. Sleep, meditation, water and time alone help you recharge.': 'ជើង និងប្រព័ន្ធភាពស៊ាំរបស់អ្នកងាយរងផលប៉ះពាល់។ ការគេង សមាធិ ទឹក និងពេលនៅម្នាក់ឯង ជួយបញ្ចូលថាមពលអ្នកឡើងវិញ។',
+  'Your full birth name and date of birth unlock your numerology, astrology and BaZi readings. Everything stays on this device.': 'ឈ្មោះពេញពេលកំណើត និងថ្ងៃខែឆ្នាំកំណើតរបស់អ្នក បើកការទស្សន៍ទាយលេខវិទ្យា តារាសាស្ត្រ និងប៉ាជឺ។ អ្វីៗទាំងអស់នៅតែលើឧបករណ៍នេះ។',
+  'Your growth becomes visible and joyful. This year is for self-expression, creativity and connection. Share your ideas and enjoy what you have built.': 'ការលូតលាស់របស់អ្នកក្លាយជាអ្វីដែលគេមើលឃើញ និងពោរពេញដោយសេចក្តីរីករាយ។ ឆ្នាំនេះសម្រាប់ការបង្ហាញខ្លួន ការច្នៃប្រឌិត និងការភ្ជាប់ទំនាក់ទំនង។ ចែករំលែកគំនិតរបស់អ្នក ហើយរីករាយនឹងអ្វីដែលអ្នកបានកសាង។',
+  'Your heart and back need care. Joyful exercise like dance or sport keeps your energy high; avoid burning out to please others.': 'បេះដូង និងខ្នងរបស់អ្នកត្រូវការការថែទាំ។ លំហាត់ប្រាណដែលសប្បាយដូចជារាំ ឬលេងកីឡា រក្សាថាមពលអ្នកឱ្យខ្ពស់ ចូរជៀសវាងការហត់នឿយហួសកម្លាំងដើម្បីផ្គាប់ចិត្តអ្នកដទៃ។',
+  'Your inner position. Things go well when you stay modest, steady and true to yourself.': 'ទីតាំងខាងក្នុងរបស់អ្នក។ អ្វីៗដំណើរការល្អ នៅពេលអ្នកនៅតែសុភាពរាបសា នឹងនរ និងស្មោះត្រង់នឹងខ្លួនឯង។',
+  'Your inner self yearns for security, predictable order, clear expectations, and the quiet satisfaction of a job performed with excellence.': 'ខ្លួនខាងក្នុងរបស់អ្នកប្រាថ្នាសុវត្ថិភាព សណ្តាប់ធ្នាប់ដែលអាចទាយទុកបាន ការរំពឹងច្បាស់លាស់ និងការពេញចិត្តស្ងប់ស្ងាត់ពីការងារដែលបានធ្វើយ៉ាងល្អឥតខ្ចោះ។',
   'Your journal is empty': 'កំណត់ហេតុរបស់អ្នកនៅទទេ',
-  'Your journey is an exploration of joyful creative expression. You are here to uplift, entertain, inspire, and awaken the world’s imagination through words, art, and vibrant social connection.':
-      'ដំណើររបស់អ្នកគឺការរុករកការបញ្ចេញច្នៃប្រឌិតដោយរីករាយ។ អ្នកមកដើម្បីលើកស្ទួយ កម្សាន្ត បំផុសគំនិត និងដាស់ការស្រមើស្រមៃរបស់ពិភពលោក តាមរយៈពាក្យសម្តី សិល្បៈ និងទំនាក់ទំនងសង្គមដ៏រស់រវើក។',
-  'Your journey represents the completion of the soul’s cycle—the integration of all lessons. You are here to serve universal humanity without prejudice, embodying forgiveness, wisdom, and selfless generosity.':
-      'ដំណើររបស់អ្នកតំណាងឱ្យការបញ្ចប់វដ្តនៃព្រលឹង ពោលគឺការរួមបញ្ចូលមេរៀនទាំងអស់។ អ្នកមកដើម្បីបម្រើមនុស្សជាតិទាំងមូលដោយគ្មានការរើសអើង តំណាងឱ្យការអភ័យទោស ប្រាជ្ញា និងចិត្តទូលាយដោយមិនគិតពីខ្លួនឯង។',
-  'Your known pillars, including hidden stems, contain no {}. Bringing in {} tones, or activities linked to {}, can help restore balance.':
-      'សសររបស់អ្នក រួមទាំងដើមលាក់ គ្មានធាតុ{}ទេ។ ការប្រើពណ៌{} ឬសកម្មភាពដែលទាក់ទងនឹង{} អាចជួយស្តារតុល្យភាពឡើងវិញ។',
-  'Your life journey centers on creating harmony, bridging opposing perspectives, and mastering emotional wisdom. You possess profound sensitivity to energetic subtleties and human feelings.':
-      'ដំណើរជីវិតរបស់អ្នកផ្តោតលើការបង្កើតភាពចុះសម្រុង ការភ្ជាប់ទស្សនៈផ្ទុយគ្នា និងការស្ទាត់ជំនាញប្រាជ្ញាផ្លូវអារម្មណ៍។ អ្នកមានភាពរសើបជ្រាលជ្រៅចំពោះថាមពលល្អិតៗ និងអារម្មណ៍មនុស្ស។',
-  'Your life path is one of forging original pathways and standing tall in your authentic autonomy. You are destined to initiate breakthroughs, lead projects, and inspire others through self-reliance and bold decision-making.':
-      'ផ្លូវជីវិតរបស់អ្នកគឺការបើកផ្លូវថ្មី និងឈរយ៉ាងមោទនភាពក្នុងឯករាជ្យភាពពិតរបស់អ្នក។ អ្នកកើតមកដើម្បីផ្តួចផ្តើមការរកឃើញថ្មីៗ ដឹកនាំគម្រោង និងបំផុសគំនិតអ្នកដទៃតាមរយៈការពឹងខ្លួនឯង និងការសម្រេចចិត្តដោយក្លាហាន។',
-  'Your life path is one of selfless love, healing service, and domestic beauty. You are the emotional heart of your community, family, and workplace, providing sanctuary and compassionate counsel.':
-      'ផ្លូវជីវិតរបស់អ្នកគឺក្តីស្រលាញ់ដោយមិនគិតពីខ្លួនឯង សេវាព្យាបាល និងសម្រស់នៃផ្ទះសម្បែង។ អ្នកជាបេះដូងផ្លូវអារម្មណ៍នៃសហគមន៍ គ្រួសារ និងកន្លែងធ្វើការរបស់អ្នក ផ្តល់ជម្រក និងដំបូន្មានប្រកបដោយក្តីមេត្តា។',
-  'Your light is enough without applause. Lead with generosity and others will follow.':
-      'ពន្លឺរបស់អ្នកគ្រប់គ្រាន់ហើយ ទោះគ្មានការទះដៃក៏ដោយ។ ដឹកនាំដោយចិត្តទូលាយ នោះអ្នកដទៃនឹងដើរតាម។',
-  'Your luck pillars step {} from the month pillar {}. The first begins around age {}, then each lasts ten years.':
-      'សសរសំណាងរបស់អ្នកដើរ{}ពីសសរខែ {}។ សសរទីមួយចាប់ផ្តើមប្រហែលអាយុ {} បន្ទាប់មកនីមួយៗមានរយៈពេលដប់ឆ្នាំ។',
-  'Your name contains every digit from 1 to 9 at least once. You possess a well-rounded toolkit of human experiences.':
-      'ឈ្មោះរបស់អ្នកមានខ្ទង់គ្រប់ពី ១ ដល់ ៩ យ៉ាងហោចណាស់ម្តង។ អ្នកមានបទពិសោធន៍មនុស្សគ្រប់ជ្រុងជ្រោយ។',
-  'Your nerves need rest from screens and chatter. Breathing exercises, walks and good sleep calm a busy mind.':
-      'ប្រព័ន្ធប្រសាទរបស់អ្នកត្រូវការសម្រាកពីអេក្រង់ និងការជជែកច្រើន។ លំហាត់ដកដង្ហើម ការដើរលេង និងការគេងលក់ស្រួល ជួយឱ្យចិត្តដែលរវល់ស្ងប់វិញ។',
-  'Your own animal year. Move carefully, protect your health and money, and avoid big risks.':
-      'ឆ្នាំសត្វរបស់អ្នកផ្ទាល់។ ធ្វើអ្វីដោយប្រុងប្រយ័ត្ន ការពារសុខភាព និងប្រាក់កាស ហើយជៀសវាងការប្រថុយធំៗ។',
-  'Your own energy is doubled. Confidence rises, and you prefer to act on your own terms.':
-      'ថាមពលផ្ទាល់ខ្លួនរបស់អ្នកកើនទ្វេដង។ ទំនុកចិត្តកើនឡើង ហើយអ្នកចូលចិត្តធ្វើតាមវិធីរបស់អ្នក។',
+  'Your journey is an exploration of joyful creative expression. You are here to uplift, entertain, inspire, and awaken the world’s imagination through words, art, and vibrant social connection.': 'ដំណើររបស់អ្នកគឺការរុករកការបញ្ចេញច្នៃប្រឌិតដោយរីករាយ។ អ្នកមកដើម្បីលើកស្ទួយ កម្សាន្ត បំផុសគំនិត និងដាស់ការស្រមើស្រមៃរបស់ពិភពលោក តាមរយៈពាក្យសម្តី សិល្បៈ និងទំនាក់ទំនងសង្គមដ៏រស់រវើក។',
+  'Your journey represents the completion of the soul’s cycle—the integration of all lessons. You are here to serve universal humanity without prejudice, embodying forgiveness, wisdom, and selfless generosity.': 'ដំណើររបស់អ្នកតំណាងឱ្យការបញ្ចប់វដ្តនៃព្រលឹង ពោលគឺការរួមបញ្ចូលមេរៀនទាំងអស់។ អ្នកមកដើម្បីបម្រើមនុស្សជាតិទាំងមូលដោយគ្មានការរើសអើង តំណាងឱ្យការអភ័យទោស ប្រាជ្ញា និងចិត្តទូលាយដោយមិនគិតពីខ្លួនឯង។',
+  'Your known pillars, including hidden stems, contain no {}. Bringing in {} tones, or activities linked to {}, can help restore balance.': 'សសររបស់អ្នក រួមទាំងដើមលាក់ គ្មានធាតុ{}ទេ។ ការប្រើពណ៌{} ឬសកម្មភាពដែលទាក់ទងនឹង{} អាចជួយស្តារតុល្យភាពឡើងវិញ។',
+  'Your life journey centers on creating harmony, bridging opposing perspectives, and mastering emotional wisdom. You possess profound sensitivity to energetic subtleties and human feelings.': 'ដំណើរជីវិតរបស់អ្នកផ្តោតលើការបង្កើតភាពចុះសម្រុង ការភ្ជាប់ទស្សនៈផ្ទុយគ្នា និងការស្ទាត់ជំនាញប្រាជ្ញាផ្លូវអារម្មណ៍។ អ្នកមានភាពរសើបជ្រាលជ្រៅចំពោះថាមពលល្អិតៗ និងអារម្មណ៍មនុស្ស។',
+  'Your life path is one of forging original pathways and standing tall in your authentic autonomy. You are destined to initiate breakthroughs, lead projects, and inspire others through self-reliance and bold decision-making.': 'ផ្លូវជីវិតរបស់អ្នកគឺការបើកផ្លូវថ្មី និងឈរយ៉ាងមោទនភាពក្នុងឯករាជ្យភាពពិតរបស់អ្នក។ អ្នកកើតមកដើម្បីផ្តួចផ្តើមការរកឃើញថ្មីៗ ដឹកនាំគម្រោង និងបំផុសគំនិតអ្នកដទៃតាមរយៈការពឹងខ្លួនឯង និងការសម្រេចចិត្តដោយក្លាហាន។',
+  'Your life path is one of selfless love, healing service, and domestic beauty. You are the emotional heart of your community, family, and workplace, providing sanctuary and compassionate counsel.': 'ផ្លូវជីវិតរបស់អ្នកគឺក្តីស្រលាញ់ដោយមិនគិតពីខ្លួនឯង សេវាព្យាបាល និងសម្រស់នៃផ្ទះសម្បែង។ អ្នកជាបេះដូងផ្លូវអារម្មណ៍នៃសហគមន៍ គ្រួសារ និងកន្លែងធ្វើការរបស់អ្នក ផ្តល់ជម្រក និងដំបូន្មានប្រកបដោយក្តីមេត្តា។',
+  'Your light is enough without applause. Lead with generosity and others will follow.': 'ពន្លឺរបស់អ្នកគ្រប់គ្រាន់ហើយ ទោះគ្មានការទះដៃក៏ដោយ។ ដឹកនាំដោយចិត្តទូលាយ នោះអ្នកដទៃនឹងដើរតាម។',
+  'Your luck pillars step {} from the month pillar {}. The first begins around age {}, then each lasts ten years.': 'សសរសំណាងរបស់អ្នកដើរ{}ពីសសរខែ {}។ សសរទីមួយចាប់ផ្តើមប្រហែលអាយុ {} បន្ទាប់មកនីមួយៗមានរយៈពេលដប់ឆ្នាំ។',
+  'Your name contains every digit from 1 to 9 at least once. You possess a well-rounded toolkit of human experiences.': 'ឈ្មោះរបស់អ្នកមានខ្ទង់គ្រប់ពី ១ ដល់ ៩ យ៉ាងហោចណាស់ម្តង។ អ្នកមានបទពិសោធន៍មនុស្សគ្រប់ជ្រុងជ្រោយ។',
+  'Your nerves need rest from screens and chatter. Breathing exercises, walks and good sleep calm a busy mind.': 'ប្រព័ន្ធប្រសាទរបស់អ្នកត្រូវការសម្រាកពីអេក្រង់ និងការជជែកច្រើន។ លំហាត់ដកដង្ហើម ការដើរលេង និងការគេងលក់ស្រួល ជួយឱ្យចិត្តដែលរវល់ស្ងប់វិញ។',
+  'Your own animal year. Move carefully, protect your health and money, and avoid big risks.': 'ឆ្នាំសត្វរបស់អ្នកផ្ទាល់។ ធ្វើអ្វីដោយប្រុងប្រយ័ត្ន ការពារសុខភាព និងប្រាក់កាស ហើយជៀសវាងការប្រថុយធំៗ។',
+  'Your own energy is doubled. Confidence rises, and you prefer to act on your own terms.': 'ថាមពលផ្ទាល់ខ្លួនរបស់អ្នកកើនទ្វេដង។ ទំនុកចិត្តកើនឡើង ហើយអ្នកចូលចិត្តធ្វើតាមវិធីរបស់អ្នក។',
   'Your path and purpose in this life': 'ផ្លូវ និងគោលបំណងរបស់អ្នកក្នុងជីវិតនេះ',
-  'Your path is a thrilling odyssey of dynamic change, sensory exploration, and total freedom. You thrive on the frontier of life, embracing cultural diversity, travel, and swift evolution.':
-      'ផ្លូវរបស់អ្នកគឺជាដំណើរដ៏រំភើបនៃការផ្លាស់ប្តូរសកម្ម ការរុករកតាមញាណ និងសេរីភាពពេញលេញ។ អ្នករីកចម្រើននៅព្រំដែននៃជីវិត ទទួលយកភាពចម្រុះវប្បធម៌ ការធ្វើដំណើរ និងការវិវត្តរហ័ស។',
-  'Your path is the mastery of material reality, business leadership, and karmic justice. You are endowed with immense capacity to organize human and financial capital to achieve monumental goals.':
-      'ផ្លូវរបស់អ្នកគឺការស្ទាត់ជំនាញលើពិភពសម្ភារៈ ការដឹកនាំអាជីវកម្ម និងយុត្តិធម៌នៃកម្ម។ អ្នកមានសមត្ថភាពដ៏ធំក្នុងការរៀបចំធនធានមនុស្ស និងហិរញ្ញវត្ថុ ដើម្បីសម្រេចគោលដៅធំៗ។',
-  'Your path is the sacred quest for hidden truth, intellectual mastery, and spiritual wisdom. You look far beneath superficial appearances to decode the spiritual and scientific laws of the universe.':
-      'ផ្លូវរបស់អ្នកគឺការស្វែងរកដ៏ពិសិដ្ឋនូវសច្ចភាពលាក់កំបាំង ការស្ទាត់ជំនាញបញ្ញា និងប្រាជ្ញាខាងវិញ្ញាណ។ អ្នកមើលឆ្លងកាត់រូបរាងខាងក្រៅ ដើម្បីស្រាយច្បាប់វិញ្ញាណ និងវិទ្យាសាស្ត្រនៃចក្រវាឡ។',
-  'Your power is great. Use it only for what is right; real strength does not need to show off.':
-      'អំណាចរបស់អ្នកធំណាស់។ ប្រើវាតែសម្រាប់អ្វីដែលត្រឹមត្រូវ កម្លាំងពិតមិនចាំបាច់អួតទេ។',
-  'Your sacred mission is to turn abstract dreams into tangible, enduring reality. You lay down the sturdy foundations, legal frameworks, and practical systems upon which civilization flourishes.':
-      'បេសកកម្មដ៏ពិសិដ្ឋរបស់អ្នកគឺប្រែក្តីស្រមៃអរូបីទៅជាការពិតជាក់ស្តែង និងស្ថិតស្ថេរ។ អ្នកចាក់គ្រឹះរឹងមាំ ក្របខ័ណ្ឌច្បាប់ និងប្រព័ន្ធជាក់ស្តែង ដែលអរិយធម៌រីកចម្រើនលើវា។',
-  'Your soul craves a world free of suffering, deep artistic beauty, spiritual fellowship, and contributing to the greater good of humankind.':
-      'ព្រលឹងរបស់អ្នកប្រាថ្នាពិភពលោកដែលគ្មានទុក្ខវេទនា សម្រស់សិល្បៈជ្រាលជ្រៅ មិត្តភាពខាងវិញ្ញាណ និងការចូលរួមចំណែកដល់ប្រយោជន៍រួមនៃមនុស្សជាតិ។',
-  'Your soul desires the alleviation of all suffering and the realization of universal peace and spiritual brotherhood.':
-      'ព្រលឹងរបស់អ្នកប្រាថ្នាការកាត់បន្ថយទុក្ខវេទនាទាំងអស់ និងការសម្រេចបាននូវសន្តិភាពសកល និងភាតរភាពខាងវិញ្ញាណ។',
-  'Your soul is driven by grand, world-scale ambitions—leaving a permanent, uplifting legacy stamped upon human history.':
-      'ព្រលឹងរបស់អ្នកត្រូវបានជំរុញដោយមហិច្ឆតាធំកម្រិតពិភពលោក ពោលគឺការទុកកេរ្តិ៍ដំណែលអចិន្ត្រៃយ៍ និងលើកស្ទួយ ក្នុងប្រវត្តិសាស្ត្រមនុស្សជាតិ។',
-  'Your soul longs for serene solitude, intellectual depth, communion with nature, and unvarnished cosmic truth.':
-      'ព្រលឹងរបស់អ្នកប្រាថ្នាភាពឯកោស្ងប់ស្ងាត់ ភាពជ្រាលជ្រៅខាងបញ្ញា ការរួមរស់ជាមួយធម្មជាតិ និងសច្ចភាពនៃចក្រវាឡដ៏បរិសុទ្ធ។',
-  'Your soul seeks genuine love, emotional reciprocity, peaceful environments, and deep heartfelt connection with kindred spirits.':
-      'ព្រលឹងរបស់អ្នកស្វែងរកក្តីស្រលាញ់ពិត ការតបស្នងផ្លូវអារម្មណ៍ បរិយាកាសសន្តិភាព និងទំនាក់ទំនងជ្រាលជ្រៅពីបេះដូងជាមួយមនុស្សដែលមានចិត្តដូចគ្នា។',
-  'Your soul seeks spiritual enlightenment, profound mystical connection, and lifting humanity to a higher moral plane.':
-      'ព្រលឹងរបស់អ្នកស្វែងរកការត្រាស់ដឹងខាងវិញ្ញាណ ការភ្ជាប់ទំនាក់ទំនងអាថ៌កំបាំងជ្រាលជ្រៅ និងការលើកមនុស្សជាតិទៅកម្រិតសីលធម៌ខ្ពស់ជាង។',
-  'Your soul suffocates in monotonous routine. You crave open horizons, spontaneous travels, intellectual stimulation, and multifaceted adventures.':
-      'ព្រលឹងរបស់អ្នកថប់ដង្ហើមក្នុងទម្លាប់ដដែលៗ។ អ្នកប្រាថ្នាជើងមេឃបើកចំហ ការធ្វើដំណើរភ្លាមៗ ការជំរុញបញ្ញា និងការផ្សងព្រេងច្រើនបែប។',
-  'Your stomach reacts to your emotions. Eat calmly, journal your feelings and spend time near water.':
-      'ក្រពះរបស់អ្នកឆ្លើយតបនឹងអារម្មណ៍។ ញ៉ាំអាហារដោយស្ងប់ស្ងាត់ សរសេរកំណត់ហេតុអំពីអារម្មណ៍ ហើយចំណាយពេលនៅជិតទឹក។',
+  'Your path is a thrilling odyssey of dynamic change, sensory exploration, and total freedom. You thrive on the frontier of life, embracing cultural diversity, travel, and swift evolution.': 'ផ្លូវរបស់អ្នកគឺជាដំណើរដ៏រំភើបនៃការផ្លាស់ប្តូរសកម្ម ការរុករកតាមញាណ និងសេរីភាពពេញលេញ។ អ្នករីកចម្រើននៅព្រំដែននៃជីវិត ទទួលយកភាពចម្រុះវប្បធម៌ ការធ្វើដំណើរ និងការវិវត្តរហ័ស។',
+  'Your path is the mastery of material reality, business leadership, and karmic justice. You are endowed with immense capacity to organize human and financial capital to achieve monumental goals.': 'ផ្លូវរបស់អ្នកគឺការស្ទាត់ជំនាញលើពិភពសម្ភារៈ ការដឹកនាំអាជីវកម្ម និងយុត្តិធម៌នៃកម្ម។ អ្នកមានសមត្ថភាពដ៏ធំក្នុងការរៀបចំធនធានមនុស្ស និងហិរញ្ញវត្ថុ ដើម្បីសម្រេចគោលដៅធំៗ។',
+  'Your path is the sacred quest for hidden truth, intellectual mastery, and spiritual wisdom. You look far beneath superficial appearances to decode the spiritual and scientific laws of the universe.': 'ផ្លូវរបស់អ្នកគឺការស្វែងរកដ៏ពិសិដ្ឋនូវសច្ចភាពលាក់កំបាំង ការស្ទាត់ជំនាញបញ្ញា និងប្រាជ្ញាខាងវិញ្ញាណ។ អ្នកមើលឆ្លងកាត់រូបរាងខាងក្រៅ ដើម្បីស្រាយច្បាប់វិញ្ញាណ និងវិទ្យាសាស្ត្រនៃចក្រវាឡ។',
+  'Your power is great. Use it only for what is right; real strength does not need to show off.': 'អំណាចរបស់អ្នកធំណាស់។ ប្រើវាតែសម្រាប់អ្វីដែលត្រឹមត្រូវ កម្លាំងពិតមិនចាំបាច់អួតទេ។',
+  'Your sacred mission is to turn abstract dreams into tangible, enduring reality. You lay down the sturdy foundations, legal frameworks, and practical systems upon which civilization flourishes.': 'បេសកកម្មដ៏ពិសិដ្ឋរបស់អ្នកគឺប្រែក្តីស្រមៃអរូបីទៅជាការពិតជាក់ស្តែង និងស្ថិតស្ថេរ។ អ្នកចាក់គ្រឹះរឹងមាំ ក្របខ័ណ្ឌច្បាប់ និងប្រព័ន្ធជាក់ស្តែង ដែលអរិយធម៌រីកចម្រើនលើវា។',
+  'Your soul craves a world free of suffering, deep artistic beauty, spiritual fellowship, and contributing to the greater good of humankind.': 'ព្រលឹងរបស់អ្នកប្រាថ្នាពិភពលោកដែលគ្មានទុក្ខវេទនា សម្រស់សិល្បៈជ្រាលជ្រៅ មិត្តភាពខាងវិញ្ញាណ និងការចូលរួមចំណែកដល់ប្រយោជន៍រួមនៃមនុស្សជាតិ។',
+  'Your soul desires the alleviation of all suffering and the realization of universal peace and spiritual brotherhood.': 'ព្រលឹងរបស់អ្នកប្រាថ្នាការកាត់បន្ថយទុក្ខវេទនាទាំងអស់ និងការសម្រេចបាននូវសន្តិភាពសកល និងភាតរភាពខាងវិញ្ញាណ។',
+  'Your soul is driven by grand, world-scale ambitions—leaving a permanent, uplifting legacy stamped upon human history.': 'ព្រលឹងរបស់អ្នកត្រូវបានជំរុញដោយមហិច្ឆតាធំកម្រិតពិភពលោក ពោលគឺការទុកកេរ្តិ៍ដំណែលអចិន្ត្រៃយ៍ និងលើកស្ទួយ ក្នុងប្រវត្តិសាស្ត្រមនុស្សជាតិ។',
+  'Your soul longs for serene solitude, intellectual depth, communion with nature, and unvarnished cosmic truth.': 'ព្រលឹងរបស់អ្នកប្រាថ្នាភាពឯកោស្ងប់ស្ងាត់ ភាពជ្រាលជ្រៅខាងបញ្ញា ការរួមរស់ជាមួយធម្មជាតិ និងសច្ចភាពនៃចក្រវាឡដ៏បរិសុទ្ធ។',
+  'Your soul seeks genuine love, emotional reciprocity, peaceful environments, and deep heartfelt connection with kindred spirits.': 'ព្រលឹងរបស់អ្នកស្វែងរកក្តីស្រលាញ់ពិត ការតបស្នងផ្លូវអារម្មណ៍ បរិយាកាសសន្តិភាព និងទំនាក់ទំនងជ្រាលជ្រៅពីបេះដូងជាមួយមនុស្សដែលមានចិត្តដូចគ្នា។',
+  'Your soul seeks spiritual enlightenment, profound mystical connection, and lifting humanity to a higher moral plane.': 'ព្រលឹងរបស់អ្នកស្វែងរកការត្រាស់ដឹងខាងវិញ្ញាណ ការភ្ជាប់ទំនាក់ទំនងអាថ៌កំបាំងជ្រាលជ្រៅ និងការលើកមនុស្សជាតិទៅកម្រិតសីលធម៌ខ្ពស់ជាង។',
+  'Your soul suffocates in monotonous routine. You crave open horizons, spontaneous travels, intellectual stimulation, and multifaceted adventures.': 'ព្រលឹងរបស់អ្នកថប់ដង្ហើមក្នុងទម្លាប់ដដែលៗ។ អ្នកប្រាថ្នាជើងមេឃបើកចំហ ការធ្វើដំណើរភ្លាមៗ ការជំរុញបញ្ញា និងការផ្សងព្រេងច្រើនបែប។',
+  'Your stomach reacts to your emotions. Eat calmly, journal your feelings and spend time near water.': 'ក្រពះរបស់អ្នកឆ្លើយតបនឹងអារម្មណ៍។ ញ៉ាំអាហារដោយស្ងប់ស្ងាត់ សរសេរកំណត់ហេតុអំពីអារម្មណ៍ ហើយចំណាយពេលនៅជិតទឹក។',
   'Your voice carries': 'សំឡេងរបស់អ្នកត្រូវបានគេស្តាប់',
+  'Your years': 'ឆ្នាំរបស់អ្នក',
   'Your {} Number': 'លេខ{}របស់អ្នក',
   'Youthful Folly': 'ភាពល្ងង់ខ្លៅនៃយុវវ័យ',
   'a calm, cooperative pace': 'ល្បឿនស្ងប់ និងសហការគ្នា',
@@ -3549,28 +2576,23 @@ const Map<String, String> kmStrings = {
   'an Earth month (the turn between seasons)': 'ខែធាតុដី (ពេលផ្លាស់ប្តូររដូវ)',
   'asks for patience and structure in': 'ទាមទារការអត់ធ្មត់ និងរបៀបរៀបរយក្នុង',
   'backward': 'ថយក្រោយ',
-  'be visible, network, present and share your ideas; seek warmth and light.':
-      'បង្ហាញខ្លួន ពង្រីកទំនាក់ទំនង ធ្វើបទបង្ហាញ និងចែករំលែកគំនិត ស្វែងរកភាពកក់ក្តៅ និងពន្លឺ។',
+  'be visible, network, present and share your ideas; seek warmth and light.': 'បង្ហាញខ្លួន ពង្រីកទំនាក់ទំនង ធ្វើបទបង្ហាញ និងចែករំលែកគំនិត ស្វែងរកភាពកក់ក្តៅ និងពន្លឺ។',
   'bold moves, rivals and risk': 'ការសម្រេចចិត្តក្លាហាន គូប្រជែង និងហានិភ័យ',
-  'brilliance, rebellion and self-expression':
-      'ភាពប៉ិនប្រសប់ ការបះបោរ និងការបញ្ចេញខ្លួន',
+  'brilliance, rebellion and self-expression': 'ភាពប៉ិនប្រសប់ ការបះបោរ និងការបញ្ចេញខ្លួន',
   'brings conversations and ideas about': 'នាំមកនូវការសន្ទនា និងគំនិតអំពី',
   'brings warmth and ease to': 'នាំភាពកក់ក្តៅ និងភាពងាយស្រួលដល់',
-  'build routines, invest in property or savings, and keep commitments.':
-      'កសាងទម្លាប់ វិនិយោគលើអចលនទ្រព្យ ឬការសន្សំ និងរក្សាការប្តេជ្ញាចិត្ត។',
+  'build routines, invest in property or savings, and keep commitments.': 'កសាងទម្លាប់ វិនិយោគលើអចលនទ្រព្យ ឬការសន្សំ និងរក្សាការប្តេជ្ញាចិត្ត។',
   'care given back to them': 'ការយកចិត្តទុកដាក់ត្រឡប់មកវិញ',
   'career, recognition and order': 'អាជីព ការទទួលស្គាល់ និងសណ្តាប់ធ្នាប់',
   'career, reputation and ambitions': 'អាជីព កេរ្តិ៍ឈ្មោះ និងមហិច្ឆតា',
   'career, status and discipline': 'អាជីព ឋានៈ និងវិន័យ',
   'clear authority over their part': 'សិទ្ធិច្បាស់លាស់លើផ្នែករបស់គាត់',
-  'communication, learning and short trips':
-      'ការប្រាស្រ័យទាក់ទង ការរៀនសូត្រ និងការធ្វើដំណើរខ្លីៗ',
+  'communication, learning and short trips': 'ការប្រាស្រ័យទាក់ទង ការរៀនសូត្រ និងការធ្វើដំណើរខ្លីៗ',
   'creative room': 'ឱកាសច្នៃប្រឌិត',
   'creativity, enjoyment and talent': 'ការច្នៃប្រឌិត ការរីករាយ និងទេពកោសល្យ',
   'creativity, expression and children': 'ការច្នៃប្រឌិត ការបញ្ចេញ និងកូនៗ',
   'expands opportunities in': 'ពង្រីកឱកាសក្នុង',
-  'fed by the season, gaining strength':
-      'ត្រូវបានរដូវបំប៉ន កំពុងទទួលបានកម្លាំង',
+  'fed by the season, gaining strength': 'ត្រូវបានរដូវបំប៉ន កំពុងទទួលបានកម្លាំង',
   'feeding the season, resting': 'កំពុងបំប៉នរដូវ និងសម្រាក',
   'fires up your drive for': 'ដុតបញ្ឆេះកម្លាំងរបស់អ្នកសម្រាប់',
   'forward': 'ទៅមុខ',
@@ -3588,12 +2610,10 @@ const Map<String, String> kmStrings = {
   'in season, at full strength': 'ក្នុងរដូវរបស់ខ្លួន មានកម្លាំងពេញលេញ',
   'in your sign': 'នៅក្នុងរាសីរបស់អ្នក',
   'in {} days': 'ក្នុងរយៈពេល {} ថ្ងៃទៀត',
-  'intuition, unusual study and solitude':
-      'វិចារណញ្ញាណ ការសិក្សាប្លែកៗ និងភាពឯកោ',
+  'intuition, unusual study and solitude': 'វិចារណញ្ញាណ ការសិក្សាប្លែកៗ និងភាពឯកោ',
   'kindness when you disagree': 'ភាពសប្បុរសពេលមិនយល់ស្របគ្នា',
   'lacks': 'ខ្វះ',
-  'learn, plan and grow something new; time with plants and nature helps.':
-      'រៀន រៀបផែនការ និងដាំដុះអ្វីថ្មី ការចំណាយពេលជាមួយរុក្ខជាតិ និងធម្មជាតិជួយបាន។',
+  'learn, plan and grow something new; time with plants and nature helps.': 'រៀន រៀបផែនការ និងដាំដុះអ្វីថ្មី ការចំណាយពេលជាមួយរុក្ខជាតិ និងធម្មជាតិជួយបាន។',
   'learning, support and mentors': 'ការរៀនសូត្រ ការគាំទ្រ និងគ្រូណែនាំ',
   'low-key time together': 'ពេលវេលាស្ងប់ស្ងាត់ជាមួយគ្នា',
   'measurable goals': 'គោលដៅដែលអាចវាស់វែងបាន',
@@ -3604,11 +2624,9 @@ const Map<String, String> kmStrings = {
   'open-minded company': 'មិត្តដែលមានចិត្តទូលាយ',
   'opposite your Sun': 'ទល់មុខព្រះអាទិត្យរបស់អ្នក',
   'order at home': 'សណ្តាប់ធ្នាប់នៅផ្ទះ',
-  'organise, refine your skills, set clear rules and finish what you start.':
-      'រៀបចំ កែលម្អជំនាញ កំណត់ច្បាប់ច្បាស់លាស់ និងបញ្ចប់អ្វីដែលអ្នកចាប់ផ្តើម។',
+  'organise, refine your skills, set clear rules and finish what you start.': 'រៀបចំ កែលម្អជំនាញ កំណត់ច្បាប់ច្បាស់លាស់ និងបញ្ចប់អ្វីដែលអ្នកចាប់ផ្តើម។',
   'partnerships and close relationships': 'ភាពជាដៃគូ និងទំនាក់ទំនងជិតស្និទ្ធ',
-  'peers, independence and self-belief':
-      'មិត្តរួមវ័យ ឯករាជ្យភាព និងជំនឿលើខ្លួនឯង',
+  'peers, independence and self-belief': 'មិត្តរួមវ័យ ឯករាជ្យភាព និងជំនឿលើខ្លួនឯង',
   'plans made in advance': 'ផែនការដែលរៀបចំទុកជាមុន',
   'pressure, challenge and authority': 'សម្ពាធ បញ្ហាប្រឈម និងអំណាច',
   'puts the spotlight on': 'បញ្ចាំងពន្លឺលើ',
@@ -3619,63 +2637,50 @@ const Map<String, String> kmStrings = {
   'reliability and routine': 'ភាពជឿទុកចិត្តបាន និងទម្លាប់',
   'respect for their ambitions': 'ការគោរពមហិច្ឆតារបស់គាត់',
   'respect for their independence': 'ការគោរពឯករាជ្យរបស់គាត់',
-  'rest, reflection and the inner life':
-      'ការសម្រាក ការឆ្លុះបញ្ចាំង និងជីវិតខាងក្នុង',
-  'restrained by the season, at its lowest':
-      'ត្រូវបានរដូវគ្រប់គ្រង នៅកម្រិតទាបបំផុត',
+  'rest, reflection and the inner life': 'ការសម្រាក ការឆ្លុះបញ្ចាំង និងជីវិតខាងក្នុង',
+  'restrained by the season, at its lowest': 'ត្រូវបានរដូវគ្រប់គ្រង នៅកម្រិតទាបបំផុត',
   'romance, creativity and joy': 'មនោសញ្ចេតនា ការច្នៃប្រឌិត និងសេចក្តីរីករាយ',
   'room to help others too': 'ឱកាសជួយអ្នកដទៃផងដែរ',
   'room to lead': 'ឱកាសដឹកនាំ',
   'self, image and new beginnings': 'ខ្លួនឯង រូបភាព និងការចាប់ផ្តើមថ្មី',
   'sextile your Sun': 'ធ្វើមុំ៦០° ជាមួយព្រះអាទិត្យរបស់អ្នក',
-  'shared resources, intimacy and transformation':
-      'ធនធានរួម ភាពស្និទ្ធស្នាល និងការផ្លាស់ប្តូរ',
+  'shared resources, intimacy and transformation': 'ធនធានរួម ភាពស្និទ្ធស្នាល និងការផ្លាស់ប្តូរ',
   'someone who enjoys their stories': 'នរណាម្នាក់ដែលចូលចិត្តស្តាប់រឿងរបស់គាត់',
   'space to do their own thing': 'សេរីភាពធ្វើរឿងផ្ទាល់ខ្លួន',
   'space without guilt': 'សេរីភាពដោយគ្មានអារម្មណ៍ខុស',
   'square your Sun': 'ធ្វើមុំ៩០° ជាមួយព្រះអាទិត្យរបស់អ្នក',
-  'steady income, effort and responsibility':
-      'ចំណូលទៀងទាត់ ការខិតខំ និងការទទួលខុសត្រូវ',
+  'steady income, effort and responsibility': 'ចំណូលទៀងទាត់ ការខិតខំ និងការទទួលខុសត្រូវ',
   'stirs your feelings around': 'រំញោចអារម្មណ៍របស់អ្នកអំពី',
   'support, learning and protection': 'ការគាំទ្រ ការរៀនសូត្រ និងការការពារ',
   'time to think things through': 'ពេលវេលាគិតឱ្យល្អិតល្អន់',
   'to feel appreciated': 'អារម្មណ៍ថាត្រូវបានគេឱ្យតម្លៃ',
   'to feel needed and appreciated': 'អារម្មណ៍ថាត្រូវបានគេត្រូវការ និងឱ្យតម្លៃ',
-  'travel, research and communicate; rest well and stay flexible.':
-      'ធ្វើដំណើរ ស្រាវជ្រាវ និងប្រាស្រ័យទាក់ទង សម្រាកឱ្យបានល្អ និងបត់បែន។',
+  'travel, research and communicate; rest well and stay flexible.': 'ធ្វើដំណើរ ស្រាវជ្រាវ និងប្រាស្រ័យទាក់ទង សម្រាកឱ្យបានល្អ និងបត់បែន។',
   'travel, study and higher meaning': 'ការធ្វើដំណើរ ការសិក្សា និងអត្ថន័យខ្ពស់',
   'trine your Sun': 'ធ្វើមុំ១២០° ជាមួយព្រះអាទិត្យរបស់អ្នក',
   'trust and time alone': 'ការទុកចិត្ត និងពេលវេលានៅម្នាក់ឯង',
   'variety and movement': 'ភាពចម្រុះ និងចលនា',
-  'windfalls, business and generosity':
-      'លាភដែលមិនបានរំពឹង អាជីវកម្ម និងចិត្តទូលាយ',
+  'windfalls, business and generosity': 'លាភដែលមិនបានរំពឹង អាជីវកម្ម និងចិត្តទូលាយ',
   'work that matters': 'ការងារដែលមានអត្ថន័យ',
   '{}\n→ Affinity {}%': '{}\n→ ភាពស៊ីគ្នា {}%',
   '{} (Sak {})': '{} (ស័ក {})',
-  '{} ({}: {}) is favourable for you. It {}.':
-      '{} ({}៖ {}) ល្អសម្រាប់អ្នក។ វា{}។',
-  '{} ({}: {}) is not one your chart needs. It {}, so pace yourself.':
-      '{} ({}៖ {}) មិនមែនជាអ្វីដែលផែនទីរបស់អ្នកត្រូវការទេ។ វា{} ដូច្នេះសូមដើរយឺតៗ។',
+  '{} ({}: {}) is favourable for you. It {}.': '{} ({}៖ {}) ល្អសម្រាប់អ្នក។ វា{}។',
+  '{} ({}: {}) is not one your chart needs. It {}, so pace yourself.': '{} ({}៖ {}) មិនមែនជាអ្វីដែលផែនទីរបស់អ្នកត្រូវការទេ។ វា{} ដូច្នេះសូមដើរយឺតៗ។',
   '{} Annual Pillar': 'សសរប្រចាំឆ្នាំ {}',
   '{} FOUND': 'រកឃើញ {}',
   '{} Missing': 'ខ្វះ {}',
   '{} Personal Day {}': '{} ថ្ងៃផ្ទាល់ខ្លួន {}',
-  '{} The highlighted Day stem is the Day Master.':
-      '{} ដើមថ្ងៃដែលបានគូសបញ្ជាក់ គឺជាម្ចាស់ថ្ងៃ។',
-  '{} The {} on top points to {}; the {} below points to {}.':
-      '{} {}នៅខាងលើចង្អុលទៅ{}; {}នៅខាងក្រោមចង្អុលទៅ{}។',
+  '{} The highlighted Day stem is the Day Master.': '{} ដើមថ្ងៃដែលបានគូសបញ្ជាក់ គឺជាម្ចាស់ថ្ងៃ។',
+  '{} The {} on top points to {}; the {} below points to {}.': '{} {}នៅខាងលើចង្អុលទៅ{}; {}នៅខាងក្រោមចង្អុលទៅ{}។',
   '{} and {}': '{} និង {}',
   '{} brings': '{} នាំមក',
-  '{} brings {}, which your chart already has enough of or finds draining. Go steadily and lean on your favourable elements.':
-      '{}នាំមកនូវធាតុ{} ដែលផែនទីរបស់អ្នកមានគ្រប់គ្រាន់ហើយ ឬធ្វើឱ្យអស់កម្លាំង។ ដើរទៅមុខបន្តិចម្តងៗ ហើយពឹងលើធាតុដែលល្អសម្រាប់អ្នក។',
-  '{} brings {}, which your chart needs. Energy works with you, so it is a time to move forward.':
-      '{}នាំមកនូវធាតុ{} ដែលផែនទីរបស់អ្នកត្រូវការ។ ថាមពលធ្វើការជាមួយអ្នក ដូច្នេះជាពេលដើម្បីឈានទៅមុខ។',
+  '{} brings {}, which your chart already has enough of or finds draining. Go steadily and lean on your favourable elements.': '{}នាំមកនូវធាតុ{} ដែលផែនទីរបស់អ្នកមានគ្រប់គ្រាន់ហើយ ឬធ្វើឱ្យអស់កម្លាំង។ ដើរទៅមុខបន្តិចម្តងៗ ហើយពឹងលើធាតុដែលល្អសម្រាប់អ្នក។',
+  '{} brings {}, which your chart needs. Energy works with you, so it is a time to move forward.': '{}នាំមកនូវធាតុ{} ដែលផែនទីរបស់អ្នកត្រូវការ។ ថាមពលធ្វើការជាមួយអ្នក ដូច្នេះជាពេលដើម្បីឈានទៅមុខ។',
   '{} energy': 'ថាមពល{}',
   '{} enters {}': '{} ចូលរាសី{}',
   '{} house': 'ផ្ទះ{}',
   '{} in {}': '{}នៅរាសី{}',
-  '{} mixes help and challenge: {} supports you, while {} asks for balance.':
-      '{}លាយជំនួយ និងបញ្ហាប្រឈម៖ ធាតុ{}គាំទ្រអ្នក ខណៈធាតុ{}ទាមទារតុល្យភាព។',
+  '{} mixes help and challenge: {} supports you, while {} asks for balance.': '{}លាយជំនួយ និងបញ្ហាប្រឈម៖ ធាតុ{}គាំទ្រអ្នក ខណៈធាតុ{}ទាមទារតុល្យភាព។',
   '{} month': 'ខែ {}',
   '{} needs {}, and {} needs {}. {}': '{} ត្រូវការ{} ហើយ {} ត្រូវការ{}។ {}',
   '{} of 3 present': 'មាន {} ក្នុងចំណោម ៣',
@@ -3689,8 +2694,7 @@ const Map<String, String> kmStrings = {
   '{} {} Day Master': 'ម្ចាស់ថ្ងៃ {} {}',
   '{} {} over {} {}': '{} {} លើ {} {}',
   '{} {} {} (your {} house).': '{} {} {} (ផ្ទះ{}របស់អ្នក)។',
-  '{} {} × Business {} = {} (weight {}%)':
-      '{} {} × អាជីវកម្ម {} = {} (ទម្ងន់ {}%)',
+  '{} {} × Business {} = {} (weight {}%)': '{} {} × អាជីវកម្ម {} = {} (ទម្ងន់ {}%)',
   '{} · BE {}': '{} · ព.ស. {}',
   '{} · Nobleman day': '{} · ថ្ងៃមានអ្នកជួយជ្រោមជ្រែង',
   '{} · {}% lit': '{} · ភ្លឺ {}%',

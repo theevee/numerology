@@ -43,21 +43,17 @@ class AdService {
   InterstitialAd? _interstitial;
   int _screenChanges = 0;
 
-  /// Show an app-open ad at most this often (cold start or return to app).
+  /// Show an app-open ad at most this often (on return to the app).
   static const _appOpenGap = Duration(minutes: 4);
 
   /// Show an interstitial on every Nth screen change.
-  static const _interstitialEvery = 3;
+  static const _interstitialEvery = 5;
 
   /// App-open ads expire after 4 hours.
   static const _appOpenMaxAge = Duration(hours: 4);
 
-  DateTime? _startedAt;
-  static const _coldStartWindow = Duration(seconds: 5);
-
   Future<void> init() async {
     if (!supported || _ready) return;
-    _startedAt = DateTime.now();
     await MobileAds.instance.initialize();
     _ready = true;
     _loadAppOpen();
@@ -79,17 +75,11 @@ class AdService {
       adUnitId: AdIds.appOpen,
       request: const AdRequest(),
       adLoadCallback: AppOpenAdLoadCallback(
+        // Never shown on launch: only when the user comes back to the app
+        // from the background (see init).
         onAdLoaded: (ad) {
           _appOpenAd = ad;
           _appOpenLoadedAt = DateTime.now();
-          // Cold start: show the first ad only if it arrived quickly, so it
-          // doesn't pop up after the user has already started reading.
-          final started = _startedAt;
-          _startedAt = null;
-          if (started != null &&
-              DateTime.now().difference(started) < _coldStartWindow) {
-            showAppOpenIfReady();
-          }
         },
         onAdFailedToLoad: (e) => debugPrint('AppOpenAd failed: $e'),
       ),
@@ -294,6 +284,7 @@ class _AdBannerState extends State<AdBanner> {
       listener: BannerAdListener(
         onAdLoaded: (_) {
           if (!mounted) return;
+          _failures = 0;
           setState(() => _loaded = true);
           widget.onHeight?.call(size.height.toDouble());
         },
@@ -303,13 +294,30 @@ class _AdBannerState extends State<AdBanner> {
           if (!mounted) return;
           setState(() => _ad = null);
           widget.onHeight?.call(0);
+          _retryLater(width);
         },
       ),
     )..load();
   }
 
+  /// A failed banner (often "no fill" on a new or low-traffic app) used to
+  /// stay gone for the whole session. Try again, waiting longer each time
+  /// (30 s, 1 min, 2 min … up to 5 min).
+  Timer? _retry;
+  int _failures = 0;
+
+  void _retryLater(int width) {
+    _failures++;
+    final wait = Duration(seconds: (30 << (_failures - 1)).clamp(30, 300));
+    _retry?.cancel();
+    _retry = Timer(wait, () {
+      if (mounted && _width == width) _load(width);
+    });
+  }
+
   @override
   void dispose() {
+    _retry?.cancel();
     _ad?.dispose();
     super.dispose();
   }

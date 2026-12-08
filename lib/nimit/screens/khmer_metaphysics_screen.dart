@@ -148,7 +148,7 @@ class _KhmerMetaphysicsScreenState extends State<KhmerMetaphysicsScreen> {
       _LuckyDaysCard(
         animal: animal,
         fromProfile: fromProfile,
-        onAnimal: onAnimal,
+        onAll: () => setState(() => _tab = 2),
       ),
       const SectionTitle('Upcoming good days'),
       NimitCard(
@@ -344,16 +344,18 @@ class _KhmerMetaphysicsScreenState extends State<KhmerMetaphysicsScreen> {
       : (a.month == b.month ? a.monthName : '${a.monthName} – ${b.monthName}');
 }
 
-/// The weekday omens for one birth-year animal, with a picker.
+/// The weekday omens for one birth-year animal.
 class _LuckyDaysCard extends StatelessWidget {
   final int animal;
   final bool fromProfile;
-  final ValueChanged<int?> onAnimal;
+
+  /// Opens the full weekday table (Advanced tab).
+  final VoidCallback onAll;
 
   const _LuckyDaysCard({
     required this.animal,
     required this.fromProfile,
-    required this.onAnimal,
+    required this.onAll,
   });
 
   @override
@@ -396,43 +398,15 @@ class _LuckyDaysCard extends StatelessWidget {
                   ],
                 ),
               ),
-              PopupMenuButton<int>(
-                tooltip: tr('Change year'),
-                initialValue: animal,
-                onSelected: onAnimal,
-                itemBuilder: (_) => [
-                  for (final (i, a) in KhmerYear.animals.indexed)
-                    PopupMenuItem(
-                      value: i,
-                      child: Text(
-                        L10n.isKhmer
-                            ? '${KhmerYear.animalEmoji[i]}  ឆ្នាំ${a.$2}'
-                            : '${KhmerYear.animalEmoji[i]}  ${a.$1}',
-                      ),
-                    ),
-                ],
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 6,
-                    vertical: 4,
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        L10n.isKhmer ? 'ឆ្នាំ$name' : name,
-                        style: NimitText.body.copyWith(
-                          color: NimitColors.goldDeep,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                      const Icon(
-                        Icons.expand_more,
-                        size: 18,
-                        color: NimitColors.goldDeep,
-                      ),
-                    ],
-                  ),
+              TextButton(
+                onPressed: onAll,
+                style: TextButton.styleFrom(
+                  foregroundColor: NimitColors.goldDeep,
+                  visualDensity: VisualDensity.compact,
+                ),
+                child: const Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [Text('All'), Icon(Icons.chevron_right, size: 18)],
                 ),
               ),
             ],
@@ -441,9 +415,10 @@ class _LuckyDaysCard extends StatelessWidget {
           Row(
             children: [
               for (var w = 1; w <= 7; w++)
-                Expanded(
-                  child: _OmenPill(weekday: w, animal: animal),
-                ),
+                if (KhmerDayOmenService.omenOf(animal, w).good)
+                  Expanded(
+                    child: _OmenPill(weekday: w, animal: animal),
+                  ),
             ],
           ),
         ],
@@ -462,9 +437,9 @@ class _OmenPill extends StatelessWidget {
     final o = KhmerDayOmenService.omenOf(animal, weekday);
     final c = _omenColor(o);
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 2),
+      padding: const EdgeInsets.symmetric(horizontal: 3),
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 6),
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
         decoration: BoxDecoration(
           color: c.withValues(alpha: o.good ? 0.14 : 0.06),
           borderRadius: BorderRadius.circular(8),
@@ -699,6 +674,8 @@ class _Legend extends StatelessWidget {
   }
 }
 
+/// The selected day as a compact card: date, lunar date and one pill per
+/// omen / event. Tapping opens [_KhmerDayScreen] with the full meanings.
 class _DayDetail extends StatelessWidget {
   final DateTime date;
   final KhmerLunarDate lunar;
@@ -716,62 +693,188 @@ class _DayDetail extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = _omenColor(omen);
     return NimitCard(
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (_) => _KhmerDayScreen(
+            date: date,
+            lunar: lunar,
+            events: events,
+            omen: omen,
+            animal: animal,
+          ),
+        ),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            DateFormat('EEEE, d MMMM yyyy').format(date),
-            style: NimitText.section,
-          ),
-          const SizedBox(height: 2),
-          Text(
-            [lunar.localLabel, ?lunar.moonName].join(' · '),
-            style: NimitText.caption,
-          ),
-          const SizedBox(height: 10),
-          _OmenRow(omen: omen, animal: animal),
-          const SizedBox(height: 10),
-          if (events.isEmpty)
-            const Text(
-              'An ordinary day, with no holiday or holy day.',
-              style: NimitText.body,
-            )
-          else
-            for (final (i, e) in events.indexed) ...[
-              if (i > 0) const SizedBox(height: 10),
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  TintCircle(
-                    icon: switch (e.kind) {
-                      KhmerEventKind.holiday => Icons.celebration_outlined,
-                      KhmerEventKind.buddhist => Icons.temple_buddhist_outlined,
-                      KhmerEventKind.sil => _moonIcon(lunar),
-                    },
-                    color: _kindColor(e.kind),
-                    size: 34,
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          _eventName(e),
-                          style: NimitText.section.copyWith(
-                            fontSize: 15,
-                            color: _kindColor(e.kind),
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(e.about, style: NimitText.body),
-                      ],
+          Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      DateFormat('EEEE, d MMMM yyyy').format(date),
+                      style: NimitText.section,
                     ),
+                    const SizedBox(height: 2),
+                    Text(
+                      [lunar.localLabel, ?lunar.moonName].join(' · '),
+                      style: NimitText.caption,
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right, color: NimitColors.inkMuted),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              _DayPill(
+                icon: omen.good
+                    ? Icons.thumb_up_alt_outlined
+                    : Icons.warning_amber_rounded,
+                label: L10n.isKhmer
+                    ? '${omen.khmer} · ${omen.good ? 'ថ្ងៃល្អ' : 'ថ្ងៃមិនល្អ'}'
+                    : '${omen.english} · ${omen.good ? 'good day' : 'bad day'}',
+                color: c,
+              ),
+              for (final e in events)
+                _DayPill(
+                  icon: _eventIcon(e, lunar),
+                  label: _eventName(e),
+                  color: _kindColor(e.kind),
+                ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Icon and short label in a rounded tint.
+class _DayPill extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final Color color;
+  const _DayPill({
+    required this.icon,
+    required this.label,
+    required this.color,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.fromLTRB(10, 6, 12, 6),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.1),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 16, color: color),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text(
+              label,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: color,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+IconData _eventIcon(KhmerEvent e, KhmerLunarDate lunar) => switch (e.kind) {
+  KhmerEventKind.holiday => Icons.celebration_outlined,
+  KhmerEventKind.buddhist => Icons.temple_buddhist_outlined,
+  KhmerEventKind.sil => _moonIcon(lunar),
+};
+
+/// Full meaning of one calendar day: its omen and any holiday or holy day.
+class _KhmerDayScreen extends StatelessWidget {
+  final DateTime date;
+  final KhmerLunarDate lunar;
+  final List<KhmerEvent> events;
+  final DayOmen omen;
+  final int animal;
+
+  const _KhmerDayScreen({
+    required this.date,
+    required this.lunar,
+    required this.events,
+    required this.omen,
+    required this.animal,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return DetailScaffold(
+      title: DateFormat('EEEE d MMMM').format(date),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+        children: [
+          NimitCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  DateFormat('EEEE, d MMMM yyyy').format(date),
+                  style: NimitText.section,
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  [lunar.localLabel, ?lunar.moonName].join(' · '),
+                  style: NimitText.caption,
+                ),
+                const SizedBox(height: 10),
+                _OmenRow(omen: omen, animal: animal),
+                for (final e in events) ...[
+                  const SizedBox(height: 12),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      TintCircle(
+                        icon: _eventIcon(e, lunar),
+                        color: _kindColor(e.kind),
+                        size: 34,
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              _eventName(e),
+                              style: NimitText.section.copyWith(
+                                fontSize: 15,
+                                color: _kindColor(e.kind),
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(e.about, style: NimitText.body),
+                          ],
+                        ),
+                      ),
+                    ],
                   ),
                 ],
-              ),
-            ],
+              ],
+            ),
+          ),
         ],
       ),
     );

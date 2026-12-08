@@ -1,1115 +1,1124 @@
 {
- "The Pioneer & Independent Leader": [
-  "lib/constants/numerology_interpretations.dart:41"
- ],
- "The Trailblazer": [
-  "lib/constants/numerology_interpretations.dart:42"
- ],
- "Leadership": [
-  "lib/constants/numerology_interpretations.dart:44"
- ],
- "Independence": [
-  "lib/constants/numerology_interpretations.dart:45"
- ],
- "Originality": [
-  "lib/constants/numerology_interpretations.dart:46"
- ],
- "Ambition": [
-  "lib/constants/numerology_interpretations.dart:47"
- ],
- "Courage": [
-  "lib/constants/numerology_interpretations.dart:48"
- ],
- "Your life path is one of forging original pathways and standing tall in your authentic autonomy. You are destined to initiate breakthroughs, lead projects, and inspire others through self-reliance and bold decision-making.": [
-  "lib/constants/numerology_interpretations.dart:51"
- ],
- "Your destiny calls you to manifest innovative visions into existence. You excel when steering your own course rather than following the footsteps of the crowd.": [
+ "Not enough letters in the name to work this out": [
   "lib/constants/numerology_interpretations.dart:53"
  ],
+ "Not enough letters": [
+  "lib/constants/numerology_interpretations.dart:54"
+ ],
+ "This number comes from the letters of the name. Soul Urge uses the vowels and Personality uses the consonants, so a name without any of them gives 0, which has no meaning. Check the full birth name is spelled out.": [
+  "lib/constants/numerology_interpretations.dart:70"
+ ],
+ "The Pioneer & Independent Leader": [
+  "lib/constants/numerology_interpretations.dart:75"
+ ],
+ "The Trailblazer": [
+  "lib/constants/numerology_interpretations.dart:76"
+ ],
+ "Leadership": [
+  "lib/constants/numerology_interpretations.dart:78"
+ ],
+ "Independence": [
+  "lib/constants/numerology_interpretations.dart:79"
+ ],
+ "Originality": [
+  "lib/constants/numerology_interpretations.dart:80"
+ ],
+ "Ambition": [
+  "lib/constants/numerology_interpretations.dart:81"
+ ],
+ "Courage": [
+  "lib/constants/numerology_interpretations.dart:82"
+ ],
+ "Your life path is one of forging original pathways and standing tall in your authentic autonomy. You are destined to initiate breakthroughs, lead projects, and inspire others through self-reliance and bold decision-making.": [
+  "lib/constants/numerology_interpretations.dart:85"
+ ],
+ "Your destiny calls you to manifest innovative visions into existence. You excel when steering your own course rather than following the footsteps of the crowd.": [
+  "lib/constants/numerology_interpretations.dart:87"
+ ],
  "Deep inside, your soul craves sovereignty, creative freedom, and the ability to dictate your own destiny without constraint or micromanagement.": [
-  "lib/constants/numerology_interpretations.dart:55"
+  "lib/constants/numerology_interpretations.dart:89"
  ],
  "Others perceive you as charismatic, self-assured, decisive, and commanding—someone who naturally commands respect and steps forward in a crisis.": [
-  "lib/constants/numerology_interpretations.dart:57"
+  "lib/constants/numerology_interpretations.dart:91"
  ],
  "Endowed with natural executive abilities, high vitality, and a relentless drive to initiate action.": [
-  "lib/constants/numerology_interpretations.dart:59"
+  "lib/constants/numerology_interpretations.dart:93"
  ],
  "A natural-born startup founder and solo entrepreneur. Your name vibrates with pioneering energy, making you ideal for launching innovative ventures, leading from the front, and carving entirely new markets.": [
-  "lib/constants/numerology_interpretations.dart:61"
+  "lib/constants/numerology_interpretations.dart:95"
  ],
  "Inventive thinking": [
-  "lib/constants/numerology_interpretations.dart:63"
+  "lib/constants/numerology_interpretations.dart:97"
  ],
  "Unshakeable willpower": [
-  "lib/constants/numerology_interpretations.dart:64"
+  "lib/constants/numerology_interpretations.dart:98"
  ],
  "Decisive leadership": [
-  "lib/constants/numerology_interpretations.dart:65"
+  "lib/constants/numerology_interpretations.dart:99"
  ],
  "Self-motivation": [
-  "lib/constants/numerology_interpretations.dart:66"
+  "lib/constants/numerology_interpretations.dart:100"
  ],
  "Impatience": [
-  "lib/constants/numerology_interpretations.dart:69"
+  "lib/constants/numerology_interpretations.dart:103"
  ],
  "Stubbornness": [
-  "lib/constants/numerology_interpretations.dart:70",
+  "lib/constants/numerology_interpretations.dart:104",
   "lib/nimit/services/cycle_insights.dart:287"
  ],
  "Ego resistance": [
-  "lib/constants/numerology_interpretations.dart:71"
+  "lib/constants/numerology_interpretations.dart:105"
  ],
  "Reluctance to seek help": [
-  "lib/constants/numerology_interpretations.dart:72"
- ],
- "Entrepreneur": [
-  "lib/constants/numerology_interpretations.dart:75"
- ],
- "Director / CEO": [
-  "lib/constants/numerology_interpretations.dart:76"
- ],
- "Inventor": [
-  "lib/constants/numerology_interpretations.dart:77"
- ],
- "Creative Producer": [
-  "lib/constants/numerology_interpretations.dart:78"
- ],
- "Military Officer": [
-  "lib/constants/numerology_interpretations.dart:79"
- ],
- "Ruby / Garnet": [
-  "lib/constants/numerology_interpretations.dart:81"
- ],
- "Fire / Sun": [
-  "lib/constants/numerology_interpretations.dart:82"
- ],
- "The Diplomat & Intuitive Peacemaker": [
-  "lib/constants/numerology_interpretations.dart:86"
- ],
- "The Harmonizer": [
-  "lib/constants/numerology_interpretations.dart:87"
- ],
- "Diplomacy": [
-  "lib/constants/numerology_interpretations.dart:89"
- ],
- "Intuition": [
-  "lib/constants/numerology_interpretations.dart:90"
- ],
- "Empathy": [
-  "lib/constants/numerology_interpretations.dart:91"
- ],
- "Partnership": [
-  "lib/constants/numerology_interpretations.dart:92"
- ],
- "Gentleness": [
-  "lib/constants/numerology_interpretations.dart:93"
- ],
- "Your life journey centers on creating harmony, bridging opposing perspectives, and mastering emotional wisdom. You possess profound sensitivity to energetic subtleties and human feelings.": [
-  "lib/constants/numerology_interpretations.dart:96"
- ],
- "Your divine mission is to heal divisions, bring balance, and cultivate supportive alliances. You bring out the finest qualities in everyone you collaborate with.": [
-  "lib/constants/numerology_interpretations.dart:98"
- ],
- "Your soul seeks genuine love, emotional reciprocity, peaceful environments, and deep heartfelt connection with kindred spirits.": [
-  "lib/constants/numerology_interpretations.dart:100"
- ],
- "You radiate calm, approachability, refined manners, and warmth. People instinctively confide in you because they feel genuinely heard.": [
-  "lib/constants/numerology_interpretations.dart:102"
- ],
- "Gifted with perceptive emotional antennae, artistic taste, and diplomatic grace that defuses tension effortlessly.": [
-  "lib/constants/numerology_interpretations.dart:104"
- ],
- "Excels in partnership-based businesses, consulting, and service-oriented ventures. Your name carries cooperative energy, making you perfect for mediation firms, HR consultancies, and collaborative enterprises that thrive on empathy and trust.": [
   "lib/constants/numerology_interpretations.dart:106"
  ],
- "Deep empathy": [
-  "lib/constants/numerology_interpretations.dart:108"
- ],
- "Discreet diplomacy": [
+ "Entrepreneur": [
   "lib/constants/numerology_interpretations.dart:109"
  ],
- "Subtle intuition": [
+ "Director / CEO": [
   "lib/constants/numerology_interpretations.dart:110"
  ],
- "Patience & loyalty": [
+ "Inventor": [
   "lib/constants/numerology_interpretations.dart:111"
  ],
- "Over-sensitivity": [
-  "lib/constants/numerology_interpretations.dart:114"
+ "Creative Producer": [
+  "lib/constants/numerology_interpretations.dart:112"
  ],
- "Avoiding confrontation": [
+ "Military Officer": [
+  "lib/constants/numerology_interpretations.dart:113"
+ ],
+ "Ruby / Garnet": [
   "lib/constants/numerology_interpretations.dart:115"
  ],
- "Self-doubt": [
+ "Fire / Sun": [
   "lib/constants/numerology_interpretations.dart:116"
  ],
- "Codependency": [
-  "lib/constants/numerology_interpretations.dart:117"
- ],
- "Diplomat / Mediator": [
+ "The Diplomat & Intuitive Peacemaker": [
   "lib/constants/numerology_interpretations.dart:120"
  ],
- "Psychologist": [
+ "The Harmonizer": [
   "lib/constants/numerology_interpretations.dart:121"
  ],
- "Counselor": [
-  "lib/constants/numerology_interpretations.dart:122"
- ],
- "Architect of Alliances": [
+ "Diplomacy": [
   "lib/constants/numerology_interpretations.dart:123"
  ],
- "Artist": [
+ "Intuition": [
   "lib/constants/numerology_interpretations.dart:124"
  ],
- "Moonstone / Pearl": [
+ "Empathy": [
+  "lib/constants/numerology_interpretations.dart:125"
+ ],
+ "Partnership": [
   "lib/constants/numerology_interpretations.dart:126"
  ],
- "Water / Moon": [
+ "Gentleness": [
   "lib/constants/numerology_interpretations.dart:127"
  ],
- "The Creative Communicator & Expressive Catalyst": [
-  "lib/constants/numerology_interpretations.dart:131"
+ "Your life journey centers on creating harmony, bridging opposing perspectives, and mastering emotional wisdom. You possess profound sensitivity to energetic subtleties and human feelings.": [
+  "lib/constants/numerology_interpretations.dart:130"
  ],
- "The Joyful Creator": [
+ "Your divine mission is to heal divisions, bring balance, and cultivate supportive alliances. You bring out the finest qualities in everyone you collaborate with.": [
   "lib/constants/numerology_interpretations.dart:132"
  ],
- "Creativity": [
+ "Your soul seeks genuine love, emotional reciprocity, peaceful environments, and deep heartfelt connection with kindred spirits.": [
   "lib/constants/numerology_interpretations.dart:134"
  ],
- "Self-Expression": [
-  "lib/constants/numerology_interpretations.dart:135"
- ],
- "Joy": [
+ "You radiate calm, approachability, refined manners, and warmth. People instinctively confide in you because they feel genuinely heard.": [
   "lib/constants/numerology_interpretations.dart:136"
  ],
- "Charisma": [
-  "lib/constants/numerology_interpretations.dart:137"
- ],
- "Optimism": [
+ "Gifted with perceptive emotional antennae, artistic taste, and diplomatic grace that defuses tension effortlessly.": [
   "lib/constants/numerology_interpretations.dart:138"
  ],
- "Your journey is an exploration of joyful creative expression. You are here to uplift, entertain, inspire, and awaken the world’s imagination through words, art, and vibrant social connection.": [
-  "lib/constants/numerology_interpretations.dart:141"
+ "Excels in partnership-based businesses, consulting, and service-oriented ventures. Your name carries cooperative energy, making you perfect for mediation firms, HR consultancies, and collaborative enterprises that thrive on empathy and trust.": [
+  "lib/constants/numerology_interpretations.dart:140"
  ],
- "Destined to be a cultural voice, storyteller, or creative luminary. Your words and artistic creations possess transformative power to illuminate dark days.": [
+ "Deep empathy": [
+  "lib/constants/numerology_interpretations.dart:142"
+ ],
+ "Discreet diplomacy": [
   "lib/constants/numerology_interpretations.dart:143"
  ],
- "At your core, you yearn for free self-expression, creative recognition, playful laughter, and an affectionate social circle.": [
+ "Subtle intuition": [
+  "lib/constants/numerology_interpretations.dart:144"
+ ],
+ "Patience & loyalty": [
   "lib/constants/numerology_interpretations.dart:145"
  ],
- "Charming, witty, stylish, and effervescent. Your presence lights up a room, and people are drawn to your humor and effortless sparkle.": [
-  "lib/constants/numerology_interpretations.dart:147"
+ "Over-sensitivity": [
+  "lib/constants/numerology_interpretations.dart:148"
  ],
- "Blessed with spontaneous wit, verbal flair, artistic ingenuity, and an eternally youthful zest for life.": [
+ "Avoiding confrontation": [
   "lib/constants/numerology_interpretations.dart:149"
  ],
- "Thrives in creative industries, marketing agencies, entertainment, and brand-building businesses. Your name resonates with expressive energy, making you a natural fit for media companies, design studios, and any venture where communication and charisma drive success.": [
+ "Self-doubt": [
+  "lib/constants/numerology_interpretations.dart:150"
+ ],
+ "Codependency": [
   "lib/constants/numerology_interpretations.dart:151"
  ],
- "Eloquent articulation": [
-  "lib/constants/numerology_interpretations.dart:153"
- ],
- "Abundant creativity": [
+ "Diplomat / Mediator": [
   "lib/constants/numerology_interpretations.dart:154"
  ],
- "Irresistible charm": [
+ "Psychologist": [
   "lib/constants/numerology_interpretations.dart:155"
  ],
- "Infectious optimism": [
+ "Counselor": [
   "lib/constants/numerology_interpretations.dart:156"
  ],
- "Scattered focus": [
-  "lib/constants/numerology_interpretations.dart:159"
+ "Architect of Alliances": [
+  "lib/constants/numerology_interpretations.dart:157"
  ],
- "Emotional superficiality when stressed": [
+ "Artist": [
+  "lib/constants/numerology_interpretations.dart:158"
+ ],
+ "Moonstone / Pearl": [
   "lib/constants/numerology_interpretations.dart:160"
  ],
- "Procrastination": [
+ "Water / Moon": [
   "lib/constants/numerology_interpretations.dart:161"
  ],
- "Extravagance": [
-  "lib/constants/numerology_interpretations.dart:162"
- ],
- "Author / Journalist": [
+ "The Creative Communicator & Expressive Catalyst": [
   "lib/constants/numerology_interpretations.dart:165"
  ],
- "Actor / Performer": [
+ "The Joyful Creator": [
   "lib/constants/numerology_interpretations.dart:166"
  ],
- "Designer": [
-  "lib/constants/numerology_interpretations.dart:167"
- ],
- "Public Speaker": [
+ "Creativity": [
   "lib/constants/numerology_interpretations.dart:168"
  ],
- "Brand Strategist": [
+ "Self-Expression": [
   "lib/constants/numerology_interpretations.dart:169"
  ],
- "Citrine / Topaz": [
+ "Joy": [
+  "lib/constants/numerology_interpretations.dart:170"
+ ],
+ "Charisma": [
   "lib/constants/numerology_interpretations.dart:171"
  ],
- "Air / Jupiter": [
+ "Optimism": [
   "lib/constants/numerology_interpretations.dart:172"
  ],
- "The Master Builder & Pillar of Stability": [
-  "lib/constants/numerology_interpretations.dart:176"
+ "Your journey is an exploration of joyful creative expression. You are here to uplift, entertain, inspire, and awaken the world’s imagination through words, art, and vibrant social connection.": [
+  "lib/constants/numerology_interpretations.dart:175"
  ],
- "The Architect": [
+ "Destined to be a cultural voice, storyteller, or creative luminary. Your words and artistic creations possess transformative power to illuminate dark days.": [
   "lib/constants/numerology_interpretations.dart:177"
  ],
- "Discipline": [
+ "At your core, you yearn for free self-expression, creative recognition, playful laughter, and an affectionate social circle.": [
   "lib/constants/numerology_interpretations.dart:179"
  ],
- "Reliability": [
-  "lib/constants/numerology_interpretations.dart:180"
- ],
- "Systematic Order": [
+ "Charming, witty, stylish, and effervescent. Your presence lights up a room, and people are drawn to your humor and effortless sparkle.": [
   "lib/constants/numerology_interpretations.dart:181"
  ],
- "Practicality": [
-  "lib/constants/numerology_interpretations.dart:182"
- ],
- "Integrity": [
+ "Blessed with spontaneous wit, verbal flair, artistic ingenuity, and an eternally youthful zest for life.": [
   "lib/constants/numerology_interpretations.dart:183"
  ],
- "Your sacred mission is to turn abstract dreams into tangible, enduring reality. You lay down the sturdy foundations, legal frameworks, and practical systems upon which civilization flourishes.": [
-  "lib/constants/numerology_interpretations.dart:186"
+ "Thrives in creative industries, marketing agencies, entertainment, and brand-building businesses. Your name resonates with expressive energy, making you a natural fit for media companies, design studios, and any venture where communication and charisma drive success.": [
+  "lib/constants/numerology_interpretations.dart:185"
  ],
- "You are called to build enterprises, structures, and systems that stand the test of time. Your work represents trustworthiness, stability, and impeccable craftsmanship.": [
+ "Eloquent articulation": [
+  "lib/constants/numerology_interpretations.dart:187"
+ ],
+ "Abundant creativity": [
   "lib/constants/numerology_interpretations.dart:188"
  ],
- "Your inner self yearns for security, predictable order, clear expectations, and the quiet satisfaction of a job performed with excellence.": [
+ "Irresistible charm": [
+  "lib/constants/numerology_interpretations.dart:189"
+ ],
+ "Infectious optimism": [
   "lib/constants/numerology_interpretations.dart:190"
  ],
- "You project solid dependability, calm gravitas, honesty, and grounded poise. Others look to you as a bedrock in times of chaos.": [
-  "lib/constants/numerology_interpretations.dart:192"
+ "Scattered focus": [
+  "lib/constants/numerology_interpretations.dart:193"
  ],
- "Endowed with methodical precision, logistical mastery, exceptional work ethic, and unwavering loyalty.": [
+ "Emotional superficiality when stressed": [
   "lib/constants/numerology_interpretations.dart:194"
  ],
- "Built for structured, process-driven enterprises—construction, engineering, accounting, and logistics. Your name carries the vibration of stability and reliability, making your business one that clients trust with their most critical operations.": [
+ "Procrastination": [
+  "lib/constants/numerology_interpretations.dart:195"
+ ],
+ "Extravagance": [
   "lib/constants/numerology_interpretations.dart:196"
  ],
- "Unyielding persistence": [
-  "lib/constants/numerology_interpretations.dart:198"
- ],
- "Organizational mastery": [
+ "Author / Journalist": [
   "lib/constants/numerology_interpretations.dart:199"
  ],
- "High integrity": [
+ "Actor / Performer": [
   "lib/constants/numerology_interpretations.dart:200"
  ],
- "Pragmatism": [
+ "Designer": [
   "lib/constants/numerology_interpretations.dart:201"
  ],
- "Rigidity": [
-  "lib/constants/numerology_interpretations.dart:204"
+ "Public Speaker": [
+  "lib/constants/numerology_interpretations.dart:202"
  ],
- "Fear of sudden change": [
+ "Brand Strategist": [
+  "lib/constants/numerology_interpretations.dart:203"
+ ],
+ "Citrine / Topaz": [
   "lib/constants/numerology_interpretations.dart:205"
  ],
- "Workaholism": [
+ "Air / Jupiter": [
   "lib/constants/numerology_interpretations.dart:206"
  ],
- "Overly critical eye": [
-  "lib/constants/numerology_interpretations.dart:207"
- ],
- "Civil Engineer": [
+ "The Master Builder & Pillar of Stability": [
   "lib/constants/numerology_interpretations.dart:210"
  ],
- "Financial Strategist": [
+ "The Architect": [
   "lib/constants/numerology_interpretations.dart:211"
  ],
- "Software Architect": [
-  "lib/constants/numerology_interpretations.dart:212"
- ],
- "Operations Executive": [
+ "Discipline": [
   "lib/constants/numerology_interpretations.dart:213"
  ],
- "Lawyer": [
+ "Reliability": [
   "lib/constants/numerology_interpretations.dart:214"
  ],
- "Emerald / Jade": [
+ "Systematic Order": [
+  "lib/constants/numerology_interpretations.dart:215"
+ ],
+ "Practicality": [
   "lib/constants/numerology_interpretations.dart:216"
  ],
- "Earth / Saturn": [
-  "lib/constants/numerology_interpretations.dart:217",
-  "lib/constants/numerology_interpretations.dart:391"
+ "Integrity": [
+  "lib/constants/numerology_interpretations.dart:217"
  ],
- "The Dynamic Free Spirit & Adventurer": [
-  "lib/constants/numerology_interpretations.dart:221"
+ "Your sacred mission is to turn abstract dreams into tangible, enduring reality. You lay down the sturdy foundations, legal frameworks, and practical systems upon which civilization flourishes.": [
+  "lib/constants/numerology_interpretations.dart:220"
  ],
- "The Visionary Explorer": [
+ "You are called to build enterprises, structures, and systems that stand the test of time. Your work represents trustworthiness, stability, and impeccable craftsmanship.": [
   "lib/constants/numerology_interpretations.dart:222"
  ],
- "Freedom": [
+ "Your inner self yearns for security, predictable order, clear expectations, and the quiet satisfaction of a job performed with excellence.": [
   "lib/constants/numerology_interpretations.dart:224"
  ],
- "Versatility": [
-  "lib/constants/numerology_interpretations.dart:225"
- ],
- "Adventure": [
+ "You project solid dependability, calm gravitas, honesty, and grounded poise. Others look to you as a bedrock in times of chaos.": [
   "lib/constants/numerology_interpretations.dart:226"
  ],
- "Curiosity": [
-  "lib/constants/numerology_interpretations.dart:227",
-  "lib/constants/numerology_interpretations.dart:245"
- ],
- "Adaptability": [
+ "Endowed with methodical precision, logistical mastery, exceptional work ethic, and unwavering loyalty.": [
   "lib/constants/numerology_interpretations.dart:228"
  ],
- "Your path is a thrilling odyssey of dynamic change, sensory exploration, and total freedom. You thrive on the frontier of life, embracing cultural diversity, travel, and swift evolution.": [
-  "lib/constants/numerology_interpretations.dart:231"
+ "Built for structured, process-driven enterprises—construction, engineering, accounting, and logistics. Your name carries the vibration of stability and reliability, making your business one that clients trust with their most critical operations.": [
+  "lib/constants/numerology_interpretations.dart:230"
  ],
- "Destined to catalyze progressive change, shatter stale dogmas, and teach humanity the art of adaptable, fear-free living.": [
+ "Unyielding persistence": [
+  "lib/constants/numerology_interpretations.dart:232"
+ ],
+ "Organizational mastery": [
   "lib/constants/numerology_interpretations.dart:233"
  ],
- "Your soul suffocates in monotonous routine. You crave open horizons, spontaneous travels, intellectual stimulation, and multifaceted adventures.": [
+ "High integrity": [
+  "lib/constants/numerology_interpretations.dart:234"
+ ],
+ "Pragmatism": [
   "lib/constants/numerology_interpretations.dart:235"
  ],
- "Charismatic, magnetic, modern, and exciting. You radiate youthful curiosity, worldliness, and fearless enthusiasm.": [
-  "lib/constants/numerology_interpretations.dart:237"
+ "Rigidity": [
+  "lib/constants/numerology_interpretations.dart:238"
  ],
- "Equipped with quicksilver adaptability, multifaceted talents, persuasive speech, and high resilience to change.": [
+ "Fear of sudden change": [
   "lib/constants/numerology_interpretations.dart:239"
  ],
- "Ideal for travel, e-commerce, tech startups, and fast-pivoting ventures. Your name vibrates with dynamic change and versatility, attracting customers who seek innovation, excitement, and fresh experiences. Great for businesses that disrupt the status quo.": [
+ "Workaholism": [
+  "lib/constants/numerology_interpretations.dart:240"
+ ],
+ "Overly critical eye": [
   "lib/constants/numerology_interpretations.dart:241"
  ],
- "Swift adaptability": [
-  "lib/constants/numerology_interpretations.dart:243"
- ],
- "Magnetic communication": [
+ "Civil Engineer": [
   "lib/constants/numerology_interpretations.dart:244"
  ],
- "Resourcefulness": [
+ "Financial Strategist": [
+  "lib/constants/numerology_interpretations.dart:245"
+ ],
+ "Software Architect": [
   "lib/constants/numerology_interpretations.dart:246"
  ],
- "Restlessness": [
-  "lib/constants/numerology_interpretations.dart:249"
+ "Operations Executive": [
+  "lib/constants/numerology_interpretations.dart:247"
  ],
- "Impulsiveness": [
+ "Lawyer": [
+  "lib/constants/numerology_interpretations.dart:248"
+ ],
+ "Emerald / Jade": [
   "lib/constants/numerology_interpretations.dart:250"
  ],
- "Difficulty with long commitments": [
-  "lib/constants/numerology_interpretations.dart:251"
+ "Earth / Saturn": [
+  "lib/constants/numerology_interpretations.dart:251",
+  "lib/constants/numerology_interpretations.dart:425"
  ],
- "Overindulgence": [
-  "lib/constants/numerology_interpretations.dart:252"
- ],
- "Foreign Correspondent": [
+ "The Dynamic Free Spirit & Adventurer": [
   "lib/constants/numerology_interpretations.dart:255"
  ],
- "Travel Pioneer": [
+ "The Visionary Explorer": [
   "lib/constants/numerology_interpretations.dart:256"
  ],
- "Public Relations Specialist": [
-  "lib/constants/numerology_interpretations.dart:257"
- ],
- "Pilot / Explorer": [
+ "Freedom": [
   "lib/constants/numerology_interpretations.dart:258"
  ],
- "Marketing Visionary": [
+ "Versatility": [
   "lib/constants/numerology_interpretations.dart:259"
  ],
- "Aquamarine / Turquoise": [
-  "lib/constants/numerology_interpretations.dart:261"
+ "Adventure": [
+  "lib/constants/numerology_interpretations.dart:260"
  ],
- "Air / Mercury": [
+ "Curiosity": [
+  "lib/constants/numerology_interpretations.dart:261",
+  "lib/constants/numerology_interpretations.dart:279"
+ ],
+ "Adaptability": [
   "lib/constants/numerology_interpretations.dart:262"
  ],
- "The Nurturing Guardian & Healer": [
-  "lib/constants/numerology_interpretations.dart:266"
+ "Your path is a thrilling odyssey of dynamic change, sensory exploration, and total freedom. You thrive on the frontier of life, embracing cultural diversity, travel, and swift evolution.": [
+  "lib/constants/numerology_interpretations.dart:265"
  ],
- "The Cosmic Caregiver": [
+ "Destined to catalyze progressive change, shatter stale dogmas, and teach humanity the art of adaptable, fear-free living.": [
   "lib/constants/numerology_interpretations.dart:267"
  ],
+ "Your soul suffocates in monotonous routine. You crave open horizons, spontaneous travels, intellectual stimulation, and multifaceted adventures.": [
+  "lib/constants/numerology_interpretations.dart:269"
+ ],
+ "Charismatic, magnetic, modern, and exciting. You radiate youthful curiosity, worldliness, and fearless enthusiasm.": [
+  "lib/constants/numerology_interpretations.dart:271"
+ ],
+ "Equipped with quicksilver adaptability, multifaceted talents, persuasive speech, and high resilience to change.": [
+  "lib/constants/numerology_interpretations.dart:273"
+ ],
+ "Ideal for travel, e-commerce, tech startups, and fast-pivoting ventures. Your name vibrates with dynamic change and versatility, attracting customers who seek innovation, excitement, and fresh experiences. Great for businesses that disrupt the status quo.": [
+  "lib/constants/numerology_interpretations.dart:275"
+ ],
+ "Swift adaptability": [
+  "lib/constants/numerology_interpretations.dart:277"
+ ],
+ "Magnetic communication": [
+  "lib/constants/numerology_interpretations.dart:278"
+ ],
+ "Resourcefulness": [
+  "lib/constants/numerology_interpretations.dart:280"
+ ],
+ "Restlessness": [
+  "lib/constants/numerology_interpretations.dart:283"
+ ],
+ "Impulsiveness": [
+  "lib/constants/numerology_interpretations.dart:284"
+ ],
+ "Difficulty with long commitments": [
+  "lib/constants/numerology_interpretations.dart:285"
+ ],
+ "Overindulgence": [
+  "lib/constants/numerology_interpretations.dart:286"
+ ],
+ "Foreign Correspondent": [
+  "lib/constants/numerology_interpretations.dart:289"
+ ],
+ "Travel Pioneer": [
+  "lib/constants/numerology_interpretations.dart:290"
+ ],
+ "Public Relations Specialist": [
+  "lib/constants/numerology_interpretations.dart:291"
+ ],
+ "Pilot / Explorer": [
+  "lib/constants/numerology_interpretations.dart:292"
+ ],
+ "Marketing Visionary": [
+  "lib/constants/numerology_interpretations.dart:293"
+ ],
+ "Aquamarine / Turquoise": [
+  "lib/constants/numerology_interpretations.dart:295"
+ ],
+ "Air / Mercury": [
+  "lib/constants/numerology_interpretations.dart:296"
+ ],
+ "The Nurturing Guardian & Healer": [
+  "lib/constants/numerology_interpretations.dart:300"
+ ],
+ "The Cosmic Caregiver": [
+  "lib/constants/numerology_interpretations.dart:301"
+ ],
  "Love": [
-  "lib/constants/numerology_interpretations.dart:268",
+  "lib/constants/numerology_interpretations.dart:302",
   "lib/nimit/screens/astro_detail_screen.dart:153",
   "lib/nimit/widgets/cycle_insight_view.dart:102"
  ],
  "Responsibility": [
-  "lib/constants/numerology_interpretations.dart:268"
+  "lib/constants/numerology_interpretations.dart:302"
  ],
  "Nurturance": [
-  "lib/constants/numerology_interpretations.dart:268"
+  "lib/constants/numerology_interpretations.dart:302"
  ],
  "Harmony": [
-  "lib/constants/numerology_interpretations.dart:268"
+  "lib/constants/numerology_interpretations.dart:302"
  ],
  "Family": [
-  "lib/constants/numerology_interpretations.dart:268",
+  "lib/constants/numerology_interpretations.dart:302",
   "lib/nimit/screens/compatibility_screen.dart:152"
  ],
  "Your life path is one of selfless love, healing service, and domestic beauty. You are the emotional heart of your community, family, and workplace, providing sanctuary and compassionate counsel.": [
-  "lib/constants/numerology_interpretations.dart:270"
+  "lib/constants/numerology_interpretations.dart:304"
  ],
  "Your destiny involves uplifting communities, protecting the vulnerable, establishing harmonious homes, and raising aesthetic standards in your surroundings.": [
-  "lib/constants/numerology_interpretations.dart:272"
- ],
- "You deeply desire to be needed, appreciated, and surrounded by loving family, peace, and beautiful harmonious surroundings.": [
-  "lib/constants/numerology_interpretations.dart:274"
- ],
- "Warm, protective, artistic, and generous. People instinctively perceive you as a loving guardian figure who can soothe wounded spirits.": [
-  "lib/constants/numerology_interpretations.dart:276"
- ],
- "Gifted with therapeutic presence, eye for design and symmetry, moral integrity, and exceptional parental warmth.": [
-  "lib/constants/numerology_interpretations.dart:278"
- ],
- "Perfect for hospitality, healthcare, interior design, education, and wellness enterprises. Your name radiates nurturing warmth and responsibility, drawing loyal clientele who value personal care, beautiful spaces, and heartfelt community service.": [
-  "lib/constants/numerology_interpretations.dart:280"
- ],
- "Unconditional compassion": [
-  "lib/constants/numerology_interpretations.dart:282"
- ],
- "Artistic aesthetics": [
-  "lib/constants/numerology_interpretations.dart:283"
- ],
- "Protective loyalty": [
-  "lib/constants/numerology_interpretations.dart:284"
- ],
- "Community leadership": [
-  "lib/constants/numerology_interpretations.dart:285"
- ],
- "Tendency to micromanage loved ones": [
-  "lib/constants/numerology_interpretations.dart:288"
- ],
- "Martyr syndrome": [
-  "lib/constants/numerology_interpretations.dart:289"
- ],
- "Difficulty letting go": [
-  "lib/constants/numerology_interpretations.dart:290"
- ],
- "Self-neglect": [
-  "lib/constants/numerology_interpretations.dart:291"
- ],
- "Doctor / Nurse": [
-  "lib/constants/numerology_interpretations.dart:294"
- ],
- "Teacher / Educator": [
-  "lib/constants/numerology_interpretations.dart:295"
- ],
- "Interior Architect": [
-  "lib/constants/numerology_interpretations.dart:296"
- ],
- "Family Counselor": [
-  "lib/constants/numerology_interpretations.dart:297"
- ],
- "Social Reformer": [
-  "lib/constants/numerology_interpretations.dart:298"
- ],
- "Rose Quartz / Opal": [
-  "lib/constants/numerology_interpretations.dart:300"
- ],
- "Earth / Venus": [
-  "lib/constants/numerology_interpretations.dart:301"
- ],
- "The Mystic Scholar & Spiritual Seeker": [
-  "lib/constants/numerology_interpretations.dart:305"
- ],
- "The Wise Philosopher": [
   "lib/constants/numerology_interpretations.dart:306"
  ],
- "Wisdom": [
-  "lib/constants/numerology_interpretations.dart:308",
-  "lib/constants/numerology_interpretations.dart:536"
+ "You deeply desire to be needed, appreciated, and surrounded by loving family, peace, and beautiful harmonious surroundings.": [
+  "lib/constants/numerology_interpretations.dart:308"
  ],
- "Analysis": [
-  "lib/constants/numerology_interpretations.dart:309"
- ],
- "Spiritual Insight": [
+ "Warm, protective, artistic, and generous. People instinctively perceive you as a loving guardian figure who can soothe wounded spirits.": [
   "lib/constants/numerology_interpretations.dart:310"
  ],
- "Solitude": [
-  "lib/constants/numerology_interpretations.dart:311"
- ],
- "Truth": [
+ "Gifted with therapeutic presence, eye for design and symmetry, moral integrity, and exceptional parental warmth.": [
   "lib/constants/numerology_interpretations.dart:312"
  ],
- "Your path is the sacred quest for hidden truth, intellectual mastery, and spiritual wisdom. You look far beneath superficial appearances to decode the spiritual and scientific laws of the universe.": [
-  "lib/constants/numerology_interpretations.dart:315"
+ "Perfect for hospitality, healthcare, interior design, education, and wellness enterprises. Your name radiates nurturing warmth and responsibility, drawing loyal clientele who value personal care, beautiful spaces, and heartfelt community service.": [
+  "lib/constants/numerology_interpretations.dart:314"
  ],
- "Destined to be an authority in specialized knowledge, scientific research, mystical philosophy, or esoteric understanding.": [
+ "Unconditional compassion": [
+  "lib/constants/numerology_interpretations.dart:316"
+ ],
+ "Artistic aesthetics": [
   "lib/constants/numerology_interpretations.dart:317"
  ],
- "Your soul longs for serene solitude, intellectual depth, communion with nature, and unvarnished cosmic truth.": [
+ "Protective loyalty": [
+  "lib/constants/numerology_interpretations.dart:318"
+ ],
+ "Community leadership": [
   "lib/constants/numerology_interpretations.dart:319"
  ],
- "Enigmatic, dignified, perceptive, and thoughtful. You possess a quiet depth that makes others feel you can see through their facades.": [
-  "lib/constants/numerology_interpretations.dart:321"
+ "Tendency to micromanage loved ones": [
+  "lib/constants/numerology_interpretations.dart:322"
  ],
- "Endowed with razor-sharp analytical powers, profound intuition, technical acumen, and an independent meditative mind.": [
+ "Martyr syndrome": [
   "lib/constants/numerology_interpretations.dart:323"
  ],
- "Suited for research firms, technology labs, data analytics, and specialized consulting. Your name carries the vibration of deep expertise and intellectual rigor, attracting clients who need precision, thoroughness, and cutting-edge technical insight.": [
+ "Difficulty letting go": [
+  "lib/constants/numerology_interpretations.dart:324"
+ ],
+ "Self-neglect": [
   "lib/constants/numerology_interpretations.dart:325"
  ],
- "Deep contemplative intellect": [
-  "lib/constants/numerology_interpretations.dart:327"
- ],
- "Technical precision": [
+ "Doctor / Nurse": [
   "lib/constants/numerology_interpretations.dart:328"
  ],
- "Spiritual intuition": [
+ "Teacher / Educator": [
   "lib/constants/numerology_interpretations.dart:329"
  ],
- "Discernment": [
+ "Interior Architect": [
   "lib/constants/numerology_interpretations.dart:330"
  ],
- "Aloofness / cynicism": [
-  "lib/constants/numerology_interpretations.dart:333"
+ "Family Counselor": [
+  "lib/constants/numerology_interpretations.dart:331"
  ],
- "Overthinking": [
+ "Social Reformer": [
+  "lib/constants/numerology_interpretations.dart:332"
+ ],
+ "Rose Quartz / Opal": [
   "lib/constants/numerology_interpretations.dart:334"
  ],
- "Secretiveness": [
+ "Earth / Venus": [
   "lib/constants/numerology_interpretations.dart:335"
  ],
- "Emotional detachment": [
-  "lib/constants/numerology_interpretations.dart:336"
- ],
- "Scientific Researcher": [
+ "The Mystic Scholar & Spiritual Seeker": [
   "lib/constants/numerology_interpretations.dart:339"
  ],
- "Data Scientist / Cryptographer": [
+ "The Wise Philosopher": [
   "lib/constants/numerology_interpretations.dart:340"
  ],
- "Philosopher": [
-  "lib/constants/numerology_interpretations.dart:341"
+ "Wisdom": [
+  "lib/constants/numerology_interpretations.dart:342",
+  "lib/constants/numerology_interpretations.dart:570"
  ],
- "Investigator": [
-  "lib/constants/numerology_interpretations.dart:342"
+ "Analysis": [
+  "lib/constants/numerology_interpretations.dart:343"
  ],
- "Spiritual Teacher": [
-  "lib/constants/numerology_interpretations.dart:343",
-  "lib/constants/numerology_interpretations.dart:474"
+ "Spiritual Insight": [
+  "lib/constants/numerology_interpretations.dart:344"
  ],
- "Amethyst / Lapis Lazuli": [
+ "Solitude": [
   "lib/constants/numerology_interpretations.dart:345"
  ],
- "Water / Neptune": [
+ "Truth": [
   "lib/constants/numerology_interpretations.dart:346"
  ],
- "The Executive Powerhouse & Manifestor of Abundance": [
-  "lib/constants/numerology_interpretations.dart:350"
+ "Your path is the sacred quest for hidden truth, intellectual mastery, and spiritual wisdom. You look far beneath superficial appearances to decode the spiritual and scientific laws of the universe.": [
+  "lib/constants/numerology_interpretations.dart:349"
  ],
- "The Sovereign Leader": [
+ "Destined to be an authority in specialized knowledge, scientific research, mystical philosophy, or esoteric understanding.": [
   "lib/constants/numerology_interpretations.dart:351"
  ],
+ "Your soul longs for serene solitude, intellectual depth, communion with nature, and unvarnished cosmic truth.": [
+  "lib/constants/numerology_interpretations.dart:353"
+ ],
+ "Enigmatic, dignified, perceptive, and thoughtful. You possess a quiet depth that makes others feel you can see through their facades.": [
+  "lib/constants/numerology_interpretations.dart:355"
+ ],
+ "Endowed with razor-sharp analytical powers, profound intuition, technical acumen, and an independent meditative mind.": [
+  "lib/constants/numerology_interpretations.dart:357"
+ ],
+ "Suited for research firms, technology labs, data analytics, and specialized consulting. Your name carries the vibration of deep expertise and intellectual rigor, attracting clients who need precision, thoroughness, and cutting-edge technical insight.": [
+  "lib/constants/numerology_interpretations.dart:359"
+ ],
+ "Deep contemplative intellect": [
+  "lib/constants/numerology_interpretations.dart:361"
+ ],
+ "Technical precision": [
+  "lib/constants/numerology_interpretations.dart:362"
+ ],
+ "Spiritual intuition": [
+  "lib/constants/numerology_interpretations.dart:363"
+ ],
+ "Discernment": [
+  "lib/constants/numerology_interpretations.dart:364"
+ ],
+ "Aloofness / cynicism": [
+  "lib/constants/numerology_interpretations.dart:367"
+ ],
+ "Overthinking": [
+  "lib/constants/numerology_interpretations.dart:368"
+ ],
+ "Secretiveness": [
+  "lib/constants/numerology_interpretations.dart:369"
+ ],
+ "Emotional detachment": [
+  "lib/constants/numerology_interpretations.dart:370"
+ ],
+ "Scientific Researcher": [
+  "lib/constants/numerology_interpretations.dart:373"
+ ],
+ "Data Scientist / Cryptographer": [
+  "lib/constants/numerology_interpretations.dart:374"
+ ],
+ "Philosopher": [
+  "lib/constants/numerology_interpretations.dart:375"
+ ],
+ "Investigator": [
+  "lib/constants/numerology_interpretations.dart:376"
+ ],
+ "Spiritual Teacher": [
+  "lib/constants/numerology_interpretations.dart:377",
+  "lib/constants/numerology_interpretations.dart:508"
+ ],
+ "Amethyst / Lapis Lazuli": [
+  "lib/constants/numerology_interpretations.dart:379"
+ ],
+ "Water / Neptune": [
+  "lib/constants/numerology_interpretations.dart:380"
+ ],
+ "The Executive Powerhouse & Manifestor of Abundance": [
+  "lib/constants/numerology_interpretations.dart:384"
+ ],
+ "The Sovereign Leader": [
+  "lib/constants/numerology_interpretations.dart:385"
+ ],
  "Abundance": [
-  "lib/constants/numerology_interpretations.dart:353",
+  "lib/constants/numerology_interpretations.dart:387",
   "lib/nimit/services/iching_service.dart:498"
  ],
  "Executive Power": [
-  "lib/constants/numerology_interpretations.dart:354"
+  "lib/constants/numerology_interpretations.dart:388"
  ],
  "Mastery": [
-  "lib/constants/numerology_interpretations.dart:355"
+  "lib/constants/numerology_interpretations.dart:389"
  ],
  "Karma": [
-  "lib/constants/numerology_interpretations.dart:356",
+  "lib/constants/numerology_interpretations.dart:390",
   "lib/nimit/screens/advanced_tab.dart:36",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:45"
  ],
  "Efficiency": [
-  "lib/constants/numerology_interpretations.dart:357"
+  "lib/constants/numerology_interpretations.dart:391"
  ],
  "Your path is the mastery of material reality, business leadership, and karmic justice. You are endowed with immense capacity to organize human and financial capital to achieve monumental goals.": [
-  "lib/constants/numerology_interpretations.dart:360"
+  "lib/constants/numerology_interpretations.dart:394"
  ],
  "Your destiny is to build financial empires, manage vast resources ethically, and use material power to create lasting philanthropic prosperity.": [
-  "lib/constants/numerology_interpretations.dart:362"
- ],
- "You crave material mastery, high achievement, executive respect, and the autonomy that substantial wealth and influence provide.": [
-  "lib/constants/numerology_interpretations.dart:364"
- ],
- "Authoritative, polished, dignified, and undeniably powerful. You carry yourself with the natural gravitas of a global leader.": [
-  "lib/constants/numerology_interpretations.dart:366"
- ],
- "Possesses superior commercial acumen, executive judgment, physical stamina, and understanding of karmic balance.": [
-  "lib/constants/numerology_interpretations.dart:368"
- ],
- "The ultimate business number—powerfully suited for finance, real estate, investment, and corporate leadership. Your name resonates with abundance and authority, naturally attracting wealth, high-profile clients, and large-scale deals. Born to build empires.": [
-  "lib/constants/numerology_interpretations.dart:370"
- ],
- "Visionary execution": [
-  "lib/constants/numerology_interpretations.dart:372"
- ],
- "Financial mastery": [
-  "lib/constants/numerology_interpretations.dart:373"
- ],
- "Resilience under high pressure": [
-  "lib/constants/numerology_interpretations.dart:374"
- ],
- "Fair judgment": [
-  "lib/constants/numerology_interpretations.dart:375"
- ],
- "Materialism": [
-  "lib/constants/numerology_interpretations.dart:378"
- ],
- "Domineering attitude": [
-  "lib/constants/numerology_interpretations.dart:379"
- ],
- "Suppression of vulnerability": [
-  "lib/constants/numerology_interpretations.dart:380"
- ],
- "Workaholic burnout": [
-  "lib/constants/numerology_interpretations.dart:381"
- ],
- "Investment Banker / CFO": [
-  "lib/constants/numerology_interpretations.dart:384"
- ],
- "Corporate CEO": [
-  "lib/constants/numerology_interpretations.dart:385"
- ],
- "Real Estate Mogul": [
-  "lib/constants/numerology_interpretations.dart:386"
- ],
- "Judge / Magistrate": [
-  "lib/constants/numerology_interpretations.dart:387"
- ],
- "Philanthropist": [
-  "lib/constants/numerology_interpretations.dart:388"
- ],
- "Sapphire / Obsidian": [
-  "lib/constants/numerology_interpretations.dart:390"
- ],
- "The Universal Humanitarian & Compassionate Sage": [
-  "lib/constants/numerology_interpretations.dart:395"
- ],
- "The Enlightened Philanthropist": [
   "lib/constants/numerology_interpretations.dart:396"
  ],
- "Universal Love": [
+ "You crave material mastery, high achievement, executive respect, and the autonomy that substantial wealth and influence provide.": [
   "lib/constants/numerology_interpretations.dart:398"
  ],
- "Compassion": [
-  "lib/constants/numerology_interpretations.dart:399"
- ],
- "Idealism": [
+ "Authoritative, polished, dignified, and undeniably powerful. You carry yourself with the natural gravitas of a global leader.": [
   "lib/constants/numerology_interpretations.dart:400"
  ],
- "Artistry": [
-  "lib/constants/numerology_interpretations.dart:401"
- ],
- "Completion": [
+ "Possesses superior commercial acumen, executive judgment, physical stamina, and understanding of karmic balance.": [
   "lib/constants/numerology_interpretations.dart:402"
  ],
- "Your journey represents the completion of the soul’s cycle—the integration of all lessons. You are here to serve universal humanity without prejudice, embodying forgiveness, wisdom, and selfless generosity.": [
-  "lib/constants/numerology_interpretations.dart:405"
+ "The ultimate business number—powerfully suited for finance, real estate, investment, and corporate leadership. Your name resonates with abundance and authority, naturally attracting wealth, high-profile clients, and large-scale deals. Born to build empires.": [
+  "lib/constants/numerology_interpretations.dart:404"
  ],
- "Called to influence humanity on a broad global scale through art, social reform, humanitarian initiatives, and spiritual teachings.": [
+ "Visionary execution": [
+  "lib/constants/numerology_interpretations.dart:406"
+ ],
+ "Financial mastery": [
   "lib/constants/numerology_interpretations.dart:407"
  ],
- "Your soul craves a world free of suffering, deep artistic beauty, spiritual fellowship, and contributing to the greater good of humankind.": [
+ "Resilience under high pressure": [
+  "lib/constants/numerology_interpretations.dart:408"
+ ],
+ "Fair judgment": [
   "lib/constants/numerology_interpretations.dart:409"
  ],
- "Magnanimous, aristocratic, warm, and inspiring. People feel elevated and seen in your compassionate presence.": [
-  "lib/constants/numerology_interpretations.dart:411"
+ "Materialism": [
+  "lib/constants/numerology_interpretations.dart:412"
  ],
- "Endowed with universal empathy, dramatic artistic talent, intuitive vision, and broad philosophical tolerance.": [
+ "Domineering attitude": [
   "lib/constants/numerology_interpretations.dart:413"
  ],
- "Flourishes in non-profit organizations, global philanthropy, arts, and socially conscious enterprises. Your name carries the vibration of universal compassion, attracting customers and partners who share your vision of making the world a better, more beautiful place.": [
+ "Suppression of vulnerability": [
+  "lib/constants/numerology_interpretations.dart:414"
+ ],
+ "Workaholic burnout": [
   "lib/constants/numerology_interpretations.dart:415"
  ],
- "Boundless generosity": [
-  "lib/constants/numerology_interpretations.dart:417"
- ],
- "Artistic brilliance": [
+ "Investment Banker / CFO": [
   "lib/constants/numerology_interpretations.dart:418"
  ],
- "Broad perspective": [
+ "Corporate CEO": [
   "lib/constants/numerology_interpretations.dart:419"
  ],
- "Spiritual forgiveness": [
+ "Real Estate Mogul": [
   "lib/constants/numerology_interpretations.dart:420"
  ],
- "Difficulty with personal boundaries": [
-  "lib/constants/numerology_interpretations.dart:423"
+ "Judge / Magistrate": [
+  "lib/constants/numerology_interpretations.dart:421"
  ],
- "Living in impractical ideals": [
+ "Philanthropist": [
+  "lib/constants/numerology_interpretations.dart:422"
+ ],
+ "Sapphire / Obsidian": [
   "lib/constants/numerology_interpretations.dart:424"
  ],
- "Carrying world grief": [
-  "lib/constants/numerology_interpretations.dart:425"
- ],
- "Mood swings": [
-  "lib/constants/numerology_interpretations.dart:426"
- ],
- "International Humanitarian": [
+ "The Universal Humanitarian & Compassionate Sage": [
   "lib/constants/numerology_interpretations.dart:429"
  ],
- "Diplomat / UN Envoy": [
+ "The Enlightened Philanthropist": [
   "lib/constants/numerology_interpretations.dart:430"
  ],
- "Environmental Leader": [
-  "lib/constants/numerology_interpretations.dart:431"
- ],
- "Fine Artist / Musician": [
+ "Universal Love": [
   "lib/constants/numerology_interpretations.dart:432"
  ],
- "Spiritual Mentor": [
+ "Compassion": [
   "lib/constants/numerology_interpretations.dart:433"
  ],
- "Diamond / Clear Quartz": [
+ "Idealism": [
+  "lib/constants/numerology_interpretations.dart:434"
+ ],
+ "Artistry": [
   "lib/constants/numerology_interpretations.dart:435"
  ],
- "Fire / Mars & Neptune": [
+ "Completion": [
   "lib/constants/numerology_interpretations.dart:436"
  ],
- "The Master Intuitive & Spiritual Illuminator (11/2)": [
-  "lib/constants/numerology_interpretations.dart:440"
+ "Your journey represents the completion of the soul’s cycle—the integration of all lessons. You are here to serve universal humanity without prejudice, embodying forgiveness, wisdom, and selfless generosity.": [
+  "lib/constants/numerology_interpretations.dart:439"
  ],
- "The Cosmic Messenger": [
+ "Called to influence humanity on a broad global scale through art, social reform, humanitarian initiatives, and spiritual teachings.": [
   "lib/constants/numerology_interpretations.dart:441"
  ],
- "Spiritual Illumination": [
+ "Your soul craves a world free of suffering, deep artistic beauty, spiritual fellowship, and contributing to the greater good of humankind.": [
   "lib/constants/numerology_interpretations.dart:443"
  ],
- "High Intuition": [
-  "lib/constants/numerology_interpretations.dart:444"
- ],
- "Inspiration": [
+ "Magnanimous, aristocratic, warm, and inspiring. People feel elevated and seen in your compassionate presence.": [
   "lib/constants/numerology_interpretations.dart:445"
  ],
+ "Endowed with universal empathy, dramatic artistic talent, intuitive vision, and broad philosophical tolerance.": [
+  "lib/constants/numerology_interpretations.dart:447"
+ ],
+ "Flourishes in non-profit organizations, global philanthropy, arts, and socially conscious enterprises. Your name carries the vibration of universal compassion, attracting customers and partners who share your vision of making the world a better, more beautiful place.": [
+  "lib/constants/numerology_interpretations.dart:449"
+ ],
+ "Boundless generosity": [
+  "lib/constants/numerology_interpretations.dart:451"
+ ],
+ "Artistic brilliance": [
+  "lib/constants/numerology_interpretations.dart:452"
+ ],
+ "Broad perspective": [
+  "lib/constants/numerology_interpretations.dart:453"
+ ],
+ "Spiritual forgiveness": [
+  "lib/constants/numerology_interpretations.dart:454"
+ ],
+ "Difficulty with personal boundaries": [
+  "lib/constants/numerology_interpretations.dart:457"
+ ],
+ "Living in impractical ideals": [
+  "lib/constants/numerology_interpretations.dart:458"
+ ],
+ "Carrying world grief": [
+  "lib/constants/numerology_interpretations.dart:459"
+ ],
+ "Mood swings": [
+  "lib/constants/numerology_interpretations.dart:460"
+ ],
+ "International Humanitarian": [
+  "lib/constants/numerology_interpretations.dart:463"
+ ],
+ "Diplomat / UN Envoy": [
+  "lib/constants/numerology_interpretations.dart:464"
+ ],
+ "Environmental Leader": [
+  "lib/constants/numerology_interpretations.dart:465"
+ ],
+ "Fine Artist / Musician": [
+  "lib/constants/numerology_interpretations.dart:466"
+ ],
+ "Spiritual Mentor": [
+  "lib/constants/numerology_interpretations.dart:467"
+ ],
+ "Diamond / Clear Quartz": [
+  "lib/constants/numerology_interpretations.dart:469"
+ ],
+ "Fire / Mars & Neptune": [
+  "lib/constants/numerology_interpretations.dart:470"
+ ],
+ "The Master Intuitive & Spiritual Illuminator (11/2)": [
+  "lib/constants/numerology_interpretations.dart:474"
+ ],
+ "The Cosmic Messenger": [
+  "lib/constants/numerology_interpretations.dart:475"
+ ],
+ "Spiritual Illumination": [
+  "lib/constants/numerology_interpretations.dart:477"
+ ],
+ "High Intuition": [
+  "lib/constants/numerology_interpretations.dart:478"
+ ],
+ "Inspiration": [
+  "lib/constants/numerology_interpretations.dart:479"
+ ],
  "Visionary": [
-  "lib/constants/numerology_interpretations.dart:446",
+  "lib/constants/numerology_interpretations.dart:480",
   "lib/nimit/services/astrology_service.dart:196"
  ],
  "Channeling": [
-  "lib/constants/numerology_interpretations.dart:447"
- ],
- "As a Master Number 11, you are a spiritual antenna transmitting high-frequency insight into the world. You bridge the mundane and divine, inspiring thousands through your intuitive clarity and visionary ideas.": [
-  "lib/constants/numerology_interpretations.dart:450"
- ],
- "Destined to be an inspirational guide, spiritual reformer, or creative genius whose work awakens human consciousness.": [
-  "lib/constants/numerology_interpretations.dart:452"
- ],
- "Your soul seeks spiritual enlightenment, profound mystical connection, and lifting humanity to a higher moral plane.": [
-  "lib/constants/numerology_interpretations.dart:454"
- ],
- "Ethereal, magnetic, sensitive, and deeply perceptive. Others sense an otherworldly luminescence in your energy.": [
-  "lib/constants/numerology_interpretations.dart:456"
- ],
- "Endowed with lightning-flash intuition, prophetic dreams, poetic inspiration, and intense nervous energy.": [
-  "lib/constants/numerology_interpretations.dart:458"
- ],
- "Resonates with visionary, consciousness-raising ventures—coaching practices, wellness brands, spiritual publishing, and inspirational media. Your name carries an illuminating frequency that attracts people seeking meaning, so lead with your message rather than hard-sell tactics.": [
-  "lib/constants/numerology_interpretations.dart:460"
- ],
- "Visionary foresight": [
-  "lib/constants/numerology_interpretations.dart:462"
- ],
- "High vibrational intuition": [
-  "lib/constants/numerology_interpretations.dart:463"
- ],
- "Inspiring leadership": [
-  "lib/constants/numerology_interpretations.dart:464"
- ],
- "Creative genius": [
-  "lib/constants/numerology_interpretations.dart:465"
- ],
- "Nervous exhaustion": [
-  "lib/constants/numerology_interpretations.dart:468"
- ],
- "Over-sensory overload": [
-  "lib/constants/numerology_interpretations.dart:469"
- ],
- "Imposter syndrome": [
-  "lib/constants/numerology_interpretations.dart:470"
- ],
- "Self-criticism": [
-  "lib/constants/numerology_interpretations.dart:471"
- ],
- "Visionary Philosopher": [
-  "lib/constants/numerology_interpretations.dart:475"
- ],
- "Psychic Counselor": [
-  "lib/constants/numerology_interpretations.dart:476"
- ],
- "Inventive Artist": [
-  "lib/constants/numerology_interpretations.dart:477"
- ],
- "Transformational Speaker": [
-  "lib/constants/numerology_interpretations.dart:478"
- ],
- "Labradorite / Selenite": [
-  "lib/constants/numerology_interpretations.dart:480"
- ],
- "Air & Spirit / Uranus": [
   "lib/constants/numerology_interpretations.dart:481"
  ],
- "The Master Builder & Manifestor of Dreams (22/4)": [
-  "lib/constants/numerology_interpretations.dart:485"
+ "As a Master Number 11, you are a spiritual antenna transmitting high-frequency insight into the world. You bridge the mundane and divine, inspiring thousands through your intuitive clarity and visionary ideas.": [
+  "lib/constants/numerology_interpretations.dart:484"
  ],
- "The World Architect": [
+ "Destined to be an inspirational guide, spiritual reformer, or creative genius whose work awakens human consciousness.": [
   "lib/constants/numerology_interpretations.dart:486"
  ],
- "Master Builder": [
+ "Your soul seeks spiritual enlightenment, profound mystical connection, and lifting humanity to a higher moral plane.": [
   "lib/constants/numerology_interpretations.dart:488"
  ],
- "Practical Vision": [
-  "lib/constants/numerology_interpretations.dart:489"
- ],
- "Global Impact": [
+ "Ethereal, magnetic, sensitive, and deeply perceptive. Others sense an otherworldly luminescence in your energy.": [
   "lib/constants/numerology_interpretations.dart:490"
  ],
- "Monumental Success": [
-  "lib/constants/numerology_interpretations.dart:491"
- ],
- "Transcendence": [
+ "Endowed with lightning-flash intuition, prophetic dreams, poetic inspiration, and intense nervous energy.": [
   "lib/constants/numerology_interpretations.dart:492"
  ],
- "The Master Number 22 is widely regarded as the most powerful creative vibration in numerology. You possess the spiritual vision of the 11 combined with the grounded structural genius of the 4, capable of manifesting monumental projects for humanity.": [
-  "lib/constants/numerology_interpretations.dart:495"
+ "Resonates with visionary, consciousness-raising ventures—coaching practices, wellness brands, spiritual publishing, and inspirational media. Your name carries an illuminating frequency that attracts people seeking meaning, so lead with your message rather than hard-sell tactics.": [
+  "lib/constants/numerology_interpretations.dart:494"
  ],
- "Destined to construct tangible systems, global institutions, or technological infrastructure that serve generations to come.": [
+ "Visionary foresight": [
+  "lib/constants/numerology_interpretations.dart:496"
+ ],
+ "High vibrational intuition": [
   "lib/constants/numerology_interpretations.dart:497"
  ],
- "Your soul is driven by grand, world-scale ambitions—leaving a permanent, uplifting legacy stamped upon human history.": [
+ "Inspiring leadership": [
+  "lib/constants/numerology_interpretations.dart:498"
+ ],
+ "Creative genius": [
   "lib/constants/numerology_interpretations.dart:499"
  ],
- "Commanding, composed, remarkably capable, and possessing quiet monumental strength. When you speak, people know reality will shift.": [
-  "lib/constants/numerology_interpretations.dart:501"
+ "Nervous exhaustion": [
+  "lib/constants/numerology_interpretations.dart:502"
  ],
- "Gifted with supreme executive power, infallible practical intuition, and ability to handle immense responsibility calmly.": [
+ "Over-sensory overload": [
   "lib/constants/numerology_interpretations.dart:503"
  ],
- "Built for enterprises of scale—infrastructure, international expansion, institution-building, and legacy ventures. Your name vibrates with master-builder authority, equipping you to turn sweeping visions into durable organizations that outlast you.": [
+ "Imposter syndrome": [
+  "lib/constants/numerology_interpretations.dart:504"
+ ],
+ "Self-criticism": [
   "lib/constants/numerology_interpretations.dart:505"
  ],
- "Unrivaled manifestation power": [
-  "lib/constants/numerology_interpretations.dart:507"
- ],
- "Vast organizational genius": [
-  "lib/constants/numerology_interpretations.dart:508"
- ],
- "Unshakable perseverance": [
+ "Visionary Philosopher": [
   "lib/constants/numerology_interpretations.dart:509"
  ],
- "Global vision": [
+ "Psychic Counselor": [
   "lib/constants/numerology_interpretations.dart:510"
  ],
- "Crushing internal pressure": [
-  "lib/constants/numerology_interpretations.dart:513"
+ "Inventive Artist": [
+  "lib/constants/numerology_interpretations.dart:511"
  ],
- "Fear of failure on high stage": [
+ "Transformational Speaker": [
+  "lib/constants/numerology_interpretations.dart:512"
+ ],
+ "Labradorite / Selenite": [
   "lib/constants/numerology_interpretations.dart:514"
  ],
- "Impatience with small thinkers": [
+ "Air & Spirit / Uranus": [
   "lib/constants/numerology_interpretations.dart:515"
  ],
- "Global Enterprise Founder": [
-  "lib/constants/numerology_interpretations.dart:518"
- ],
- "Megaproject Architect": [
+ "The Master Builder & Manifestor of Dreams (22/4)": [
   "lib/constants/numerology_interpretations.dart:519"
  ],
- "Statesperson": [
+ "The World Architect": [
   "lib/constants/numerology_interpretations.dart:520"
  ],
- "International Planner": [
-  "lib/constants/numerology_interpretations.dart:521"
- ],
- "Pioneering Engineer": [
+ "Master Builder": [
   "lib/constants/numerology_interpretations.dart:522"
  ],
- "Jade / Black Tourmaline": [
+ "Practical Vision": [
+  "lib/constants/numerology_interpretations.dart:523"
+ ],
+ "Global Impact": [
   "lib/constants/numerology_interpretations.dart:524"
  ],
- "Earth & Spirit / Vulcan": [
+ "Monumental Success": [
   "lib/constants/numerology_interpretations.dart:525"
  ],
- "The Master Teacher & Avatar of Compassion (33/6)": [
+ "Transcendence": [
+  "lib/constants/numerology_interpretations.dart:526"
+ ],
+ "The Master Number 22 is widely regarded as the most powerful creative vibration in numerology. You possess the spiritual vision of the 11 combined with the grounded structural genius of the 4, capable of manifesting monumental projects for humanity.": [
   "lib/constants/numerology_interpretations.dart:529"
  ],
- "The Cosmic Healer": [
-  "lib/constants/numerology_interpretations.dart:530"
+ "Destined to construct tangible systems, global institutions, or technological infrastructure that serve generations to come.": [
+  "lib/constants/numerology_interpretations.dart:531"
  ],
- "Christ Consciousness": [
-  "lib/constants/numerology_interpretations.dart:532"
- ],
- "Universal Healing": [
+ "Your soul is driven by grand, world-scale ambitions—leaving a permanent, uplifting legacy stamped upon human history.": [
   "lib/constants/numerology_interpretations.dart:533"
  ],
- "Selfless Devotion": [
-  "lib/constants/numerology_interpretations.dart:534"
- ],
- "Spiritual Guidance": [
+ "Commanding, composed, remarkably capable, and possessing quiet monumental strength. When you speak, people know reality will shift.": [
   "lib/constants/numerology_interpretations.dart:535"
  ],
- "The rarest of Master Numbers, the Master Teacher 33 represents pure selfless devotion, universal love, and spiritual enlightenment in practical service. You uplift the collective vibration of everyone who crosses your path.": [
+ "Gifted with supreme executive power, infallible practical intuition, and ability to handle immense responsibility calmly.": [
+  "lib/constants/numerology_interpretations.dart:537"
+ ],
+ "Built for enterprises of scale—infrastructure, international expansion, institution-building, and legacy ventures. Your name vibrates with master-builder authority, equipping you to turn sweeping visions into durable organizations that outlast you.": [
   "lib/constants/numerology_interpretations.dart:539"
  ],
- "Called to be a beacon of unconditional love, guiding communities through profound collective transformation and healing.": [
+ "Unrivaled manifestation power": [
   "lib/constants/numerology_interpretations.dart:541"
  ],
- "Your soul desires the alleviation of all suffering and the realization of universal peace and spiritual brotherhood.": [
+ "Vast organizational genius": [
+  "lib/constants/numerology_interpretations.dart:542"
+ ],
+ "Unshakable perseverance": [
   "lib/constants/numerology_interpretations.dart:543"
  ],
- "Radiates serene, healing warmth and unconditional acceptance. Your aura offers immediate solace to distressed souls.": [
-  "lib/constants/numerology_interpretations.dart:545"
+ "Global vision": [
+  "lib/constants/numerology_interpretations.dart:544"
  ],
- "Thrives in healing, education, and community-centred enterprises—clinics, training academies, counselling practices, and social ventures. Your name carries nurturing authority that earns deep trust; guard against over-giving and price your service fairly.": [
+ "Crushing internal pressure": [
   "lib/constants/numerology_interpretations.dart:547"
  ],
- "Gifted with miraculous empathy, artistic grace, healing touch, and selfless wisdom beyond standard human years.": [
+ "Fear of failure on high stage": [
+  "lib/constants/numerology_interpretations.dart:548"
+ ],
+ "Impatience with small thinkers": [
   "lib/constants/numerology_interpretations.dart:549"
  ],
- "Miraculous compassion": [
-  "lib/constants/numerology_interpretations.dart:551"
- ],
- "Spiritual healing presence": [
+ "Global Enterprise Founder": [
   "lib/constants/numerology_interpretations.dart:552"
  ],
- "Supreme artistic touch": [
+ "Megaproject Architect": [
   "lib/constants/numerology_interpretations.dart:553"
  ],
- "Selfless wisdom": [
+ "Statesperson": [
   "lib/constants/numerology_interpretations.dart:554"
  ],
- "Carrying the emotional weight of the world": [
-  "lib/constants/numerology_interpretations.dart:557"
+ "International Planner": [
+  "lib/constants/numerology_interpretations.dart:555"
  ],
- "Boundary dissolution": [
+ "Pioneering Engineer": [
+  "lib/constants/numerology_interpretations.dart:556"
+ ],
+ "Jade / Black Tourmaline": [
   "lib/constants/numerology_interpretations.dart:558"
  ],
- "Martyrdom": [
+ "Earth & Spirit / Vulcan": [
   "lib/constants/numerology_interpretations.dart:559"
  ],
- "Spiritual Leader": [
-  "lib/constants/numerology_interpretations.dart:562"
- ],
- "Master Holistic Healer": [
+ "The Master Teacher & Avatar of Compassion (33/6)": [
   "lib/constants/numerology_interpretations.dart:563"
  ],
- "World Philanthropist": [
+ "The Cosmic Healer": [
   "lib/constants/numerology_interpretations.dart:564"
  ],
- "Pioneering Social Saint": [
-  "lib/constants/numerology_interpretations.dart:565"
- ],
- "Master Artist": [
+ "Christ Consciousness": [
   "lib/constants/numerology_interpretations.dart:566"
  ],
- "Moldavite / Rose Quartz": [
+ "Universal Healing": [
+  "lib/constants/numerology_interpretations.dart:567"
+ ],
+ "Selfless Devotion": [
   "lib/constants/numerology_interpretations.dart:568"
  ],
- "All Elements / Divine Spirit": [
+ "Spiritual Guidance": [
   "lib/constants/numerology_interpretations.dart:569"
  ],
- "Founder-led startups, original products, and solo practices where you hold the wheel.": [
-  "lib/constants/numerology_interpretations.dart:576"
+ "The rarest of Master Numbers, the Master Teacher 33 represents pure selfless devotion, universal love, and spiritual enlightenment in practical service. You uplift the collective vibration of everyone who crosses your path.": [
+  "lib/constants/numerology_interpretations.dart:573"
  ],
- "Partnerships, agencies, and service firms that run on trust, mediation, and repeat clients.": [
+ "Called to be a beacon of unconditional love, guiding communities through profound collective transformation and healing.": [
+  "lib/constants/numerology_interpretations.dart:575"
+ ],
+ "Your soul desires the alleviation of all suffering and the realization of universal peace and spiritual brotherhood.": [
   "lib/constants/numerology_interpretations.dart:577"
  ],
- "Creative studios, media, hospitality, and any brand that sells through charm and visibility.": [
-  "lib/constants/numerology_interpretations.dart:578"
- ],
- "Systems-heavy trades—construction, logistics, accounting—built on process and reliability.": [
+ "Radiates serene, healing warmth and unconditional acceptance. Your aura offers immediate solace to distressed souls.": [
   "lib/constants/numerology_interpretations.dart:579"
  ],
- "Travel, e-commerce, and fast-pivoting tech where change itself is the product.": [
-  "lib/constants/numerology_interpretations.dart:580"
- ],
- "Wellness, education, food, and home—businesses people come back to for care.": [
+ "Thrives in healing, education, and community-centred enterprises—clinics, training academies, counselling practices, and social ventures. Your name carries nurturing authority that earns deep trust; guard against over-giving and price your service fairly.": [
   "lib/constants/numerology_interpretations.dart:581"
  ],
- "Research, niche expertise, and premium consulting sold on depth rather than volume.": [
-  "lib/constants/numerology_interpretations.dart:582"
- ],
- "Finance, property, and scale—the strongest raw wealth current, and the least forgiving.": [
+ "Gifted with miraculous empathy, artistic grace, healing touch, and selfless wisdom beyond standard human years.": [
   "lib/constants/numerology_interpretations.dart:583"
  ],
- "Mission-driven, non-profit, and arts ventures whose story matters as much as the margin.": [
-  "lib/constants/numerology_interpretations.dart:584"
+ "Miraculous compassion": [
+  "lib/constants/numerology_interpretations.dart:585"
  ],
- "Trading / brand name": [
-  "lib/constants/numerology_interpretations.dart:589"
+ "Spiritual healing presence": [
+  "lib/constants/numerology_interpretations.dart:586"
  ],
- "Domain or handle": [
-  "lib/constants/numerology_interpretations.dart:590"
+ "Supreme artistic touch": [
+  "lib/constants/numerology_interpretations.dart:587"
  ],
- "Registration number": [
+ "Selfless wisdom": [
+  "lib/constants/numerology_interpretations.dart:588"
+ ],
+ "Carrying the emotional weight of the world": [
   "lib/constants/numerology_interpretations.dart:591"
  ],
- "Office or unit number": [
+ "Boundary dissolution": [
   "lib/constants/numerology_interpretations.dart:592"
  ],
- "Launch date": [
-  "lib/constants/numerology_interpretations.dart:593",
-  "lib/nimit/screens/calculate_screen.dart:1210"
+ "Martyrdom": [
+  "lib/constants/numerology_interpretations.dart:593"
  ],
- "Year 1: A New 9-Year Cycle Begins. Plant seeds, take bold initiatives, launch new projects, and assert your personal independence. The universe supports fresh beginnings.": [
+ "Spiritual Leader": [
+  "lib/constants/numerology_interpretations.dart:596"
+ ],
+ "Master Holistic Healer": [
   "lib/constants/numerology_interpretations.dart:597"
  ],
- "Year 2: Cultivation & Patience. Nurture the seeds planted last year. Focus on partnerships, diplomatic alliances, patience, and fine-tuning details behind the scenes.": [
+ "World Philanthropist": [
   "lib/constants/numerology_interpretations.dart:598"
  ],
- "Year 3: Creative Expansion & Social Joy. Your self-expression blossoms. Express yourself through writing, public engagement, creative arts, and joyful celebration.": [
+ "Pioneering Social Saint": [
   "lib/constants/numerology_interpretations.dart:599"
  ],
- "Year 4: Discipline & Foundation Building. Roll up your sleeves and construct the solid structures. Focus on health, career systems, savings, and physical grounding.": [
+ "Master Artist": [
   "lib/constants/numerology_interpretations.dart:600"
  ],
- "Year 5: Major Shifts & Dynamic Freedom. The midpoint of the cycle brings winds of change, travel, new opportunities, and breaking free from outdated limitations.": [
-  "lib/constants/numerology_interpretations.dart:601"
- ],
- "Year 6: Family, Home & Harmonious Responsibilities. Dedicate your energy to loved ones, home improvement, marriage, health, and community service.": [
+ "Moldavite / Rose Quartz": [
   "lib/constants/numerology_interpretations.dart:602"
  ],
- "Year 7: Spiritual Sabbatical & Inner Deepening. Step back into study, meditation, rest, and intellectual research. Inner growth triumphs over outer ambition this year.": [
+ "All Elements / Divine Spirit": [
   "lib/constants/numerology_interpretations.dart:603"
  ],
- "Year 8: Harvest, Power & Material Manifestation. The fruits of your 9-year labor arrive. Step into executive authority, financial expansion, and karmic harvest.": [
-  "lib/constants/numerology_interpretations.dart:604"
- ],
- "Year 9: Completion & Sacred Release. Clear out the old, forgive debts and grievances, complete unfinished business, and prepare your slate for the next 9-year cycle.": [
-  "lib/constants/numerology_interpretations.dart:605"
- ],
- "Missing 1: Needs to cultivate self-confidence, initiative, and assertiveness. Practice making independent decisions without waiting for validation.": [
-  "lib/constants/numerology_interpretations.dart:609"
- ],
- "Missing 2: Needs to develop patience, diplomatic tact, and listening skills. Learn to collaborate gracefully and trust your emotional intuition.": [
+ "Founder-led startups, original products, and solo practices where you hold the wheel.": [
   "lib/constants/numerology_interpretations.dart:610"
  ],
- "Missing 3: Needs to unblock joyful self-expression and creativity. Overcome fear of speaking up, share your talents, and embrace healthy optimism.": [
+ "Partnerships, agencies, and service firms that run on trust, mediation, and repeat clients.": [
   "lib/constants/numerology_interpretations.dart:611"
  ],
- "Missing 4: Needs to build discipline, punctuality, and organization. Practice consistency and respect for step-by-step methodology.": [
+ "Creative studios, media, hospitality, and any brand that sells through charm and visibility.": [
   "lib/constants/numerology_interpretations.dart:612"
  ],
- "Missing 5: Needs to welcome healthy change, overcome rigidity, and embrace adaptability. Step out of your comfort zone into adventure.": [
+ "Systems-heavy trades—construction, logistics, accounting—built on process and reliability.": [
   "lib/constants/numerology_interpretations.dart:613"
  ],
- "Missing 6: Needs to embrace compassionate responsibility and balance family service without running away from domestic duties.": [
+ "Travel, e-commerce, and fast-pivoting tech where change itself is the product.": [
   "lib/constants/numerology_interpretations.dart:614"
  ],
- "Missing 7: Needs to deepen faith, cultivate solitude, and explore spiritual/intellectual understanding rather than staying on the surface.": [
+ "Wellness, education, food, and home—businesses people come back to for care.": [
   "lib/constants/numerology_interpretations.dart:615"
  ],
- "Missing 8: Needs to master practical business sense, financial stewardship, and healthy relationship with power and material abundance.": [
+ "Research, niche expertise, and premium consulting sold on depth rather than volume.": [
   "lib/constants/numerology_interpretations.dart:616"
  ],
- "Missing 9: Needs to expand empathy to universal humanitarian love, practice forgiveness, and release narrow self-centered attitudes.": [
+ "Finance, property, and scale—the strongest raw wealth current, and the least forgiving.": [
   "lib/constants/numerology_interpretations.dart:617"
+ ],
+ "Mission-driven, non-profit, and arts ventures whose story matters as much as the margin.": [
+  "lib/constants/numerology_interpretations.dart:618"
+ ],
+ "Trading / brand name": [
+  "lib/constants/numerology_interpretations.dart:623"
+ ],
+ "Domain or handle": [
+  "lib/constants/numerology_interpretations.dart:624"
+ ],
+ "Registration number": [
+  "lib/constants/numerology_interpretations.dart:625"
+ ],
+ "Office or unit number": [
+  "lib/constants/numerology_interpretations.dart:626"
+ ],
+ "Launch date": [
+  "lib/constants/numerology_interpretations.dart:627",
+  "lib/nimit/screens/calculate_screen.dart:1272"
+ ],
+ "Year 1: A New 9-Year Cycle Begins. Plant seeds, take bold initiatives, launch new projects, and assert your personal independence. The universe supports fresh beginnings.": [
+  "lib/constants/numerology_interpretations.dart:631"
+ ],
+ "Year 2: Cultivation & Patience. Nurture the seeds planted last year. Focus on partnerships, diplomatic alliances, patience, and fine-tuning details behind the scenes.": [
+  "lib/constants/numerology_interpretations.dart:632"
+ ],
+ "Year 3: Creative Expansion & Social Joy. Your self-expression blossoms. Express yourself through writing, public engagement, creative arts, and joyful celebration.": [
+  "lib/constants/numerology_interpretations.dart:633"
+ ],
+ "Year 4: Discipline & Foundation Building. Roll up your sleeves and construct the solid structures. Focus on health, career systems, savings, and physical grounding.": [
+  "lib/constants/numerology_interpretations.dart:634"
+ ],
+ "Year 5: Major Shifts & Dynamic Freedom. The midpoint of the cycle brings winds of change, travel, new opportunities, and breaking free from outdated limitations.": [
+  "lib/constants/numerology_interpretations.dart:635"
+ ],
+ "Year 6: Family, Home & Harmonious Responsibilities. Dedicate your energy to loved ones, home improvement, marriage, health, and community service.": [
+  "lib/constants/numerology_interpretations.dart:636"
+ ],
+ "Year 7: Spiritual Sabbatical & Inner Deepening. Step back into study, meditation, rest, and intellectual research. Inner growth triumphs over outer ambition this year.": [
+  "lib/constants/numerology_interpretations.dart:637"
+ ],
+ "Year 8: Harvest, Power & Material Manifestation. The fruits of your 9-year labor arrive. Step into executive authority, financial expansion, and karmic harvest.": [
+  "lib/constants/numerology_interpretations.dart:638"
+ ],
+ "Year 9: Completion & Sacred Release. Clear out the old, forgive debts and grievances, complete unfinished business, and prepare your slate for the next 9-year cycle.": [
+  "lib/constants/numerology_interpretations.dart:639"
+ ],
+ "Missing 1: Needs to cultivate self-confidence, initiative, and assertiveness. Practice making independent decisions without waiting for validation.": [
+  "lib/constants/numerology_interpretations.dart:643"
+ ],
+ "Missing 2: Needs to develop patience, diplomatic tact, and listening skills. Learn to collaborate gracefully and trust your emotional intuition.": [
+  "lib/constants/numerology_interpretations.dart:644"
+ ],
+ "Missing 3: Needs to unblock joyful self-expression and creativity. Overcome fear of speaking up, share your talents, and embrace healthy optimism.": [
+  "lib/constants/numerology_interpretations.dart:645"
+ ],
+ "Missing 4: Needs to build discipline, punctuality, and organization. Practice consistency and respect for step-by-step methodology.": [
+  "lib/constants/numerology_interpretations.dart:646"
+ ],
+ "Missing 5: Needs to welcome healthy change, overcome rigidity, and embrace adaptability. Step out of your comfort zone into adventure.": [
+  "lib/constants/numerology_interpretations.dart:647"
+ ],
+ "Missing 6: Needs to embrace compassionate responsibility and balance family service without running away from domestic duties.": [
+  "lib/constants/numerology_interpretations.dart:648"
+ ],
+ "Missing 7: Needs to deepen faith, cultivate solitude, and explore spiritual/intellectual understanding rather than staying on the surface.": [
+  "lib/constants/numerology_interpretations.dart:649"
+ ],
+ "Missing 8: Needs to master practical business sense, financial stewardship, and healthy relationship with power and material abundance.": [
+  "lib/constants/numerology_interpretations.dart:650"
+ ],
+ "Missing 9: Needs to expand empathy to universal humanitarian love, practice forgiveness, and release narrow self-centered attitudes.": [
+  "lib/constants/numerology_interpretations.dart:651"
  ],
  "UTC{}{}{}": [
   "lib/models/numerology_models.dart:131"
  ],
  "Male": [
   "lib/models/numerology_models.dart:135",
-  "lib/nimit/screens/profile_form.dart:183",
+  "lib/nimit/screens/profile_form.dart:194",
   "lib/nimit/widgets/bazi_views.dart:261",
   "lib/nimit/widgets/bazi_views.dart:518"
  ],
  "Female": [
   "lib/models/numerology_models.dart:135",
-  "lib/nimit/screens/profile_form.dart:184",
+  "lib/nimit/screens/profile_form.dart:195",
   "lib/nimit/widgets/bazi_views.dart:262",
   "lib/nimit/widgets/bazi_views.dart:518"
  ],
@@ -1133,7 +1142,7 @@
  ],
  "English": [
   "lib/nimit/app_state.dart:18",
-  "lib/nimit/screens/profile_screen.dart:140"
+  "lib/nimit/screens/profile_screen.dart:126"
  ],
  "Nimit load failed: {}\n{}": [
   "lib/nimit/app_state.dart:46"
@@ -1149,7 +1158,7 @@
  "Business": [
   "lib/nimit/screens/advanced_tab.dart:36",
   "lib/nimit/screens/calculate_screen.dart:33",
-  "lib/nimit/screens/calculate_screen.dart:1156",
+  "lib/nimit/screens/calculate_screen.dart:1218",
   "lib/nimit/screens/compatibility_screen.dart:153"
  ],
  "Birth Grid": [
@@ -1163,12 +1172,12 @@
  "Arrows of Strength": [
   "lib/nimit/screens/advanced_tab.dart:52"
  ],
- "The 3 Planes of Expression": [
-  "lib/nimit/screens/advanced_tab.dart:55",
-  "lib/views/grid_tab.dart:52"
- ],
  "Arrows to Grow": [
-  "lib/nimit/screens/advanced_tab.dart:58"
+  "lib/nimit/screens/advanced_tab.dart:56"
+ ],
+ "The 3 Planes of Expression": [
+  "lib/nimit/screens/advanced_tab.dart:62",
+  "lib/views/grid_tab.dart:52"
  ],
  "Karmic Debt Numbers": [
   "lib/nimit/screens/advanced_tab.dart:67",
@@ -1281,10 +1290,10 @@
   "lib/nimit/screens/astro_detail_screen.dart:11",
   "lib/nimit/screens/astrology_screen.dart:27",
   "lib/nimit/screens/astrology_screen.dart:100",
-  "lib/nimit/screens/astrology_screen.dart:516",
+  "lib/nimit/screens/astrology_screen.dart:601",
   "lib/nimit/widgets/chart_wheel.dart:92",
   "lib/nimit/widgets/chart_wheel.dart:148",
-  "lib/nimit/widgets/guidance_carousel.dart:194"
+  "lib/nimit/widgets/guidance_carousel.dart:197"
  ],
  "{} in {}": [
   "lib/nimit/screens/astro_detail_screen.dart:45",
@@ -1312,11 +1321,11 @@
  ],
  "Strengths": [
   "lib/nimit/screens/astro_detail_screen.dart:134",
-  "lib/nimit/screens/numerology_screen.dart:371"
+  "lib/nimit/screens/numerology_screen.dart:369"
  ],
  "Challenges": [
   "lib/nimit/screens/astro_detail_screen.dart:141",
-  "lib/nimit/screens/numerology_screen.dart:378"
+  "lib/nimit/screens/numerology_screen.dart:376"
  ],
  "Areas of life": [
   "lib/nimit/screens/astro_detail_screen.dart:146",
@@ -1333,8 +1342,8 @@
  "Compatibility": [
   "lib/nimit/screens/astro_detail_screen.dart:176",
   "lib/nimit/screens/compatibility_screen.dart:116",
-  "lib/nimit/screens/home_screen.dart:85",
-  "lib/nimit/screens/profile_screen.dart:264"
+  "lib/nimit/screens/home_screen.dart:83",
+  "lib/nimit/screens/profile_screen.dart:239"
  ],
  "Flows easily with": [
   "lib/nimit/screens/astro_detail_screen.dart:181"
@@ -1372,15 +1381,15 @@
  "Birth chart": [
   "lib/nimit/screens/astro_detail_screen.dart:226",
   "lib/nimit/screens/astro_detail_screen.dart:265",
-  "lib/nimit/screens/astrology_screen.dart:376"
+  "lib/nimit/screens/astrology_screen.dart:461"
  ],
  "Flowing": [
   "lib/nimit/screens/astro_detail_screen.dart:229",
-  "lib/nimit/screens/astrology_screen.dart:423"
+  "lib/nimit/screens/astrology_screen.dart:508"
  ],
  "Dynamic": [
   "lib/nimit/screens/astro_detail_screen.dart:229",
-  "lib/nimit/screens/astrology_screen.dart:423"
+  "lib/nimit/screens/astrology_screen.dart:508"
  ],
  "Gift": [
   "lib/nimit/screens/astro_detail_screen.dart:240"
@@ -1398,8 +1407,8 @@
  "Astrology": [
   "lib/nimit/screens/astrology_screen.dart:61",
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:58",
-  "lib/nimit/screens/profile_screen.dart:252"
+  "lib/nimit/screens/home_screen.dart:56",
+  "lib/nimit/screens/profile_screen.dart:227"
  ],
  "Overview": [
   "lib/nimit/screens/astrology_screen.dart:62",
@@ -1421,7 +1430,7 @@
  ],
  "Sun": [
   "lib/nimit/screens/astrology_screen.dart:83",
-  "lib/nimit/screens/astrology_screen.dart:219",
+  "lib/nimit/screens/astrology_screen.dart:289",
   "lib/nimit/services/astrology_insights.dart:57",
   "lib/nimit/services/astrology_insights.dart:365",
   "lib/nimit/services/astrology_service.dart:128",
@@ -1435,15 +1444,15 @@
  "Moon": [
   "lib/nimit/screens/astrology_screen.dart:138",
   "lib/nimit/screens/astrology_screen.dart:157",
-  "lib/nimit/screens/astrology_screen.dart:220",
-  "lib/nimit/screens/astrology_screen.dart:476",
+  "lib/nimit/screens/astrology_screen.dart:290",
+  "lib/nimit/screens/astrology_screen.dart:561",
   "lib/nimit/services/astrology_insights.dart:374",
   "lib/nimit/services/astrology_service.dart:117",
   "lib/nimit/services/astrology_service.dart:213"
  ],
  "Your Moon Sign": [
   "lib/nimit/screens/astrology_screen.dart:140",
-  "lib/nimit/screens/astrology_screen.dart:643"
+  "lib/nimit/screens/astrology_screen.dart:720"
  ],
  "Rising": [
   "lib/nimit/screens/astrology_screen.dart:150",
@@ -1451,175 +1460,199 @@
  ],
  "Your Rising Sign": [
   "lib/nimit/screens/astrology_screen.dart:152",
-  "lib/nimit/screens/astrology_screen.dart:702"
+  "lib/nimit/screens/astrology_screen.dart:779"
  ],
  "This Season": [
   "lib/nimit/screens/astrology_screen.dart:156"
  ],
  "In the sky now": [
   "lib/nimit/screens/astrology_screen.dart:164",
-  "lib/nimit/screens/astrology_screen.dart:474",
+  "lib/nimit/screens/astrology_screen.dart:559",
   "lib/nimit/widgets/guidance_slides.dart:143"
  ],
+ "Jupiter": [
+  "lib/nimit/screens/astrology_screen.dart:201",
+  "lib/nimit/screens/astrology_screen.dart:294",
+  "lib/nimit/services/astrology_insights.dart:412",
+  "lib/nimit/services/astrology_service.dart:172",
+  "lib/nimit/services/astrology_service.dart:217",
+  "lib/nimit/widgets/guidance_slides.dart:113"
+ ],
+ "This year": [
+  "lib/nimit/screens/astrology_screen.dart:239",
+  "lib/nimit/screens/numerology_screen.dart:514",
+  "lib/nimit/services/bazi_reading.dart:155",
+  "lib/nimit/widgets/bazi_views.dart:308"
+ ],
+ "Jupiter in {}": [
+  "lib/nimit/screens/astrology_screen.dart:241",
+  "lib/nimit/widgets/guidance_slides.dart:167"
+ ],
  "{} {} {} (your {} house).": [
-  "lib/nimit/screens/astrology_screen.dart:213",
+  "lib/nimit/screens/astrology_screen.dart:283",
   "lib/nimit/widgets/guidance_slides.dart:118"
  ],
  "puts the spotlight on": [
-  "lib/nimit/screens/astrology_screen.dart:219",
+  "lib/nimit/screens/astrology_screen.dart:289",
   "lib/nimit/widgets/guidance_slides.dart:112"
  ],
  "stirs your feelings around": [
-  "lib/nimit/screens/astrology_screen.dart:220"
+  "lib/nimit/screens/astrology_screen.dart:290"
  ],
  "Mercury": [
-  "lib/nimit/screens/astrology_screen.dart:221",
+  "lib/nimit/screens/astrology_screen.dart:291",
   "lib/nimit/services/astrology_insights.dart:390",
   "lib/nimit/services/astrology_service.dart:106",
   "lib/nimit/services/astrology_service.dart:139",
   "lib/nimit/services/astrology_service.dart:214"
  ],
  "brings conversations and ideas about": [
-  "lib/nimit/screens/astrology_screen.dart:221"
+  "lib/nimit/screens/astrology_screen.dart:291"
  ],
  "Venus": [
-  "lib/nimit/screens/astrology_screen.dart:222",
+  "lib/nimit/screens/astrology_screen.dart:292",
   "lib/nimit/services/astrology_insights.dart:397",
   "lib/nimit/services/astrology_service.dart:95",
   "lib/nimit/services/astrology_service.dart:150",
   "lib/nimit/services/astrology_service.dart:215"
  ],
  "brings warmth and ease to": [
-  "lib/nimit/screens/astrology_screen.dart:222"
+  "lib/nimit/screens/astrology_screen.dart:292"
  ],
  "Mars": [
-  "lib/nimit/screens/astrology_screen.dart:223",
+  "lib/nimit/screens/astrology_screen.dart:293",
   "lib/nimit/services/astrology_insights.dart:405",
   "lib/nimit/services/astrology_service.dart:84",
   "lib/nimit/services/astrology_service.dart:216"
  ],
  "fires up your drive for": [
-  "lib/nimit/screens/astrology_screen.dart:223"
- ],
- "Jupiter": [
-  "lib/nimit/screens/astrology_screen.dart:224",
-  "lib/nimit/services/astrology_insights.dart:412",
-  "lib/nimit/services/astrology_service.dart:172",
-  "lib/nimit/services/astrology_service.dart:217",
-  "lib/nimit/widgets/guidance_slides.dart:113"
+  "lib/nimit/screens/astrology_screen.dart:293"
  ],
  "expands opportunities in": [
-  "lib/nimit/screens/astrology_screen.dart:224",
+  "lib/nimit/screens/astrology_screen.dart:294",
   "lib/nimit/widgets/guidance_slides.dart:113"
  ],
  "Saturn": [
-  "lib/nimit/screens/astrology_screen.dart:225",
+  "lib/nimit/screens/astrology_screen.dart:295",
   "lib/nimit/services/astrology_insights.dart:420",
   "lib/nimit/services/astrology_service.dart:183",
   "lib/nimit/services/astrology_service.dart:218"
  ],
  "asks for patience and structure in": [
-  "lib/nimit/screens/astrology_screen.dart:225"
+  "lib/nimit/screens/astrology_screen.dart:295"
  ],
  "Previous month": [
-  "lib/nimit/screens/astrology_screen.dart:262",
+  "lib/nimit/screens/astrology_screen.dart:332",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:194",
-  "lib/nimit/screens/numerology_screen.dart:597",
+  "lib/nimit/screens/numerology_screen.dart:659",
   "lib/nimit/widgets/bazi_views.dart:1041"
  ],
  "Next month": [
-  "lib/nimit/screens/astrology_screen.dart:274",
+  "lib/nimit/screens/astrology_screen.dart:344",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:215",
-  "lib/nimit/screens/numerology_screen.dart:648",
+  "lib/nimit/screens/numerology_screen.dart:710",
   "lib/nimit/widgets/bazi_views.dart:1063"
  ],
  "Supportive day": [
-  "lib/nimit/screens/astrology_screen.dart:316",
+  "lib/nimit/screens/astrology_screen.dart:386",
   "lib/nimit/services/astro_calendar_service.dart:22"
  ],
  "Testing day": [
-  "lib/nimit/screens/astrology_screen.dart:317",
+  "lib/nimit/screens/astrology_screen.dart:387",
   "lib/nimit/services/astro_calendar_service.dart:30"
  ],
  "Sky event": [
-  "lib/nimit/screens/astrology_screen.dart:318"
+  "lib/nimit/screens/astrology_screen.dart:388"
  ],
  "In {}": [
-  "lib/nimit/screens/astrology_screen.dart:325",
+  "lib/nimit/screens/astrology_screen.dart:395",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:270"
  ],
+ "Your years": [
+  "lib/nimit/screens/astrology_screen.dart:412",
+  "lib/nimit/screens/numerology_screen.dart:763"
+ ],
+ "Jupiter spends about a year in each sign and shows where life opens up for you. Five years back and five ahead, so you can plan what comes next.": [
+  "lib/nimit/screens/astrology_screen.dart:414"
+ ],
  "The day tone compares the Moon's sign at noon with your Sun sign. Positions are approximate, so a phase or sign change may fall a day either side.": [
-  "lib/nimit/screens/astrology_screen.dart:344"
+  "lib/nimit/screens/astrology_screen.dart:429"
  ],
  "Birth Chart": [
-  "lib/nimit/screens/astrology_screen.dart:357"
+  "lib/nimit/screens/astrology_screen.dart:442"
  ],
  "Key Planetary Influences": [
-  "lib/nimit/screens/astrology_screen.dart:364"
+  "lib/nimit/screens/astrology_screen.dart:449"
  ],
  "Aspects": [
-  "lib/nimit/screens/astrology_screen.dart:385"
+  "lib/nimit/screens/astrology_screen.dart:470"
  ],
  "UTC+7": [
-  "lib/nimit/screens/astrology_screen.dart:444"
+  "lib/nimit/screens/astrology_screen.dart:529"
  ],
  "Positions are calculated for noon ({}) on your birth date. Add your birth time in your profile for a more exact Moon.": [
-  "lib/nimit/screens/astrology_screen.dart:447"
+  "lib/nimit/screens/astrology_screen.dart:532"
  ],
  "Positions are calculated for {} ({}) on your birth date.": [
-  "lib/nimit/screens/astrology_screen.dart:448"
+  "lib/nimit/screens/astrology_screen.dart:533"
  ],
  "Sky for {}": [
-  "lib/nimit/screens/astrology_screen.dart:454"
+  "lib/nimit/screens/astrology_screen.dart:539"
  ],
  "Current Planet Positions": [
-  "lib/nimit/screens/astrology_screen.dart:462"
+  "lib/nimit/screens/astrology_screen.dart:547"
  ],
  "{} house": [
-  "lib/nimit/screens/astrology_screen.dart:479"
+  "lib/nimit/screens/astrology_screen.dart:564"
  ],
  "Houses are counted from your Sun sign ({} = 1st house).": [
-  "lib/nimit/screens/astrology_screen.dart:487"
+  "lib/nimit/screens/astrology_screen.dart:572"
  ],
  "Your Moon shows your emotional needs and what makes you feel at home.": [
-  "lib/nimit/screens/astrology_screen.dart:647"
+  "lib/nimit/screens/astrology_screen.dart:724"
  ],
  "Unknown": [
-  "lib/nimit/screens/astrology_screen.dart:705",
+  "lib/nimit/screens/astrology_screen.dart:782",
   "lib/nimit/screens/bazi_screen.dart:118",
-  "lib/nimit/screens/calculate_screen.dart:693",
-  "lib/nimit/screens/profile_form.dart:216"
+  "lib/nimit/screens/calculate_screen.dart:755",
+  "lib/nimit/screens/profile_form.dart:227"
  ],
  "Add your birth time to your profile to reveal your Rising sign.": [
-  "lib/nimit/screens/astrology_screen.dart:710"
+  "lib/nimit/screens/astrology_screen.dart:787"
  ],
  "Your Rising sign is the face you show the world and the first impression you make.": [
-  "lib/nimit/screens/astrology_screen.dart:720"
- ],
- "your {} house of {}.": [
-  "lib/nimit/screens/astrology_screen.dart:834"
+  "lib/nimit/screens/astrology_screen.dart:797"
  ],
  "Today · {}": [
-  "lib/nimit/screens/astrology_screen.dart:843",
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:525"
+  "lib/nimit/screens/astrology_screen.dart:916",
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:500"
+ ],
+ "your {} house of {}.": [
+  "lib/nimit/screens/astrology_screen.dart:922"
  ],
  "Today the Moon is in {}, {}": [
-  "lib/nimit/screens/astrology_screen.dart:850"
+  "lib/nimit/screens/astrology_screen.dart:925"
  ],
  "The Moon is in {}, {}": [
-  "lib/nimit/screens/astrology_screen.dart:851"
+  "lib/nimit/screens/astrology_screen.dart:926"
  ],
  "{} · {}% lit": [
-  "lib/nimit/screens/astrology_screen.dart:856"
+  "lib/nimit/screens/astrology_screen.dart:930"
+ ],
+ "Solar season": [
+  "lib/nimit/screens/astrology_screen.dart:978"
+ ],
+ "Retrograde": [
+  "lib/nimit/screens/astrology_screen.dart:980"
  ],
  "Moon {}": [
-  "lib/nimit/screens/astrology_screen.dart:862"
+  "lib/nimit/screens/astrology_screen.dart:1024"
  ],
  "It is your solar season: the Sun is travelling through your own sign. A time to renew your intentions.": [
-  "lib/nimit/screens/astrology_screen.dart:890"
+  "lib/nimit/screens/astrology_screen.dart:1052"
  ],
  "Retrograde: {}": [
-  "lib/nimit/screens/astrology_screen.dart:897"
+  "lib/nimit/screens/astrology_screen.dart:1059"
  ],
  "Favourable": [
   "lib/nimit/screens/bazi_pillar_screen.dart:11",
@@ -1687,8 +1720,8 @@
   "lib/nimit/screens/bazi_screen.dart:41",
   "lib/nimit/screens/calculate_screen.dart:40",
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:67",
-  "lib/nimit/screens/profile_screen.dart:256"
+  "lib/nimit/screens/home_screen.dart:65",
+  "lib/nimit/screens/profile_screen.dart:231"
  ],
  "Add your time of birth in My Profile to see the Hour pillar.": [
   "lib/nimit/screens/bazi_screen.dart:55"
@@ -1781,250 +1814,270 @@
   "lib/nimit/screens/calculate_screen.dart:55"
  ],
  "Calculate": [
-  "lib/nimit/screens/calculate_screen.dart:87"
+  "lib/nimit/screens/calculate_screen.dart:86"
  ],
  "Run a reading for anyone: family, friends, a business.": [
-  "lib/nimit/screens/calculate_screen.dart:97"
+  "lib/nimit/screens/calculate_screen.dart:96"
  ],
  "Optional": [
-  "lib/nimit/screens/calculate_screen.dart:310"
+  "lib/nimit/screens/calculate_screen.dart:309"
  ],
  "Select date": [
-  "lib/nimit/screens/calculate_screen.dart:310",
-  "lib/nimit/screens/profile_form.dart:165"
+  "lib/nimit/screens/calculate_screen.dart:309",
+  "lib/nimit/screens/profile_form.dart:176"
  ],
  "Use my details": [
-  "lib/nimit/screens/calculate_screen.dart:337"
+  "lib/nimit/screens/calculate_screen.dart:336"
+ ],
+ "New Profile": [
+  "lib/nimit/screens/calculate_screen.dart:405",
+  "lib/nimit/screens/profile_switcher.dart:75"
+ ],
+ "Add and switch": [
+  "lib/nimit/screens/calculate_screen.dart:408",
+  "lib/nimit/screens/profile_switcher.dart:76"
+ ],
+ "Now viewing {}": [
+  "lib/nimit/screens/calculate_screen.dart:419",
+  "lib/nimit/screens/profile_switcher.dart:144"
  ],
  "[A-Za-zÀ-ÿ]": [
-  "lib/nimit/screens/calculate_screen.dart:384",
-  "lib/nimit/screens/calculate_screen.dart:1202"
+  "lib/nimit/screens/calculate_screen.dart:432",
+  "lib/nimit/screens/calculate_screen.dart:1264"
  ],
- "Full name, or a business / baby name": [
-  "lib/nimit/screens/calculate_screen.dart:405"
+ "Full name": [
+  "lib/nimit/screens/calculate_screen.dart:454"
+ ],
+ "Latin letters only": [
+  "lib/nimit/screens/calculate_screen.dart:455",
+  "lib/nimit/screens/calculate_screen.dart:1284",
+  "lib/nimit/screens/calculate_screen.dart:1324"
  ],
  "Date of birth": [
-  "lib/nimit/screens/calculate_screen.dart:412",
-  "lib/nimit/screens/calculate_screen.dart:679",
-  "lib/nimit/screens/calculate_screen.dart:768",
-  "lib/nimit/screens/calculate_screen.dart:1001",
-  "lib/nimit/screens/profile_form.dart:101",
-  "lib/nimit/screens/profile_form.dart:160"
+  "lib/nimit/screens/calculate_screen.dart:464",
+  "lib/nimit/screens/calculate_screen.dart:741",
+  "lib/nimit/screens/calculate_screen.dart:830",
+  "lib/nimit/screens/calculate_screen.dart:1063",
+  "lib/nimit/screens/profile_form.dart:111",
+  "lib/nimit/screens/profile_form.dart:171"
  ],
- "Type a name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.": [
-  "lib/nimit/screens/calculate_screen.dart:420"
+ "Check name": [
+  "lib/nimit/screens/calculate_screen.dart:474"
+ ],
+ "Create profile": [
+  "lib/nimit/screens/calculate_screen.dart:482"
+ ],
+ "Enter a name and tap Check name to see its Destiny, Soul Urge and Personality numbers. Add a birth date for the Life Path too.": [
+  "lib/nimit/screens/calculate_screen.dart:487"
  ],
  "Life Path": [
-  "lib/nimit/screens/calculate_screen.dart:453",
-  "lib/nimit/screens/calculate_screen.dart:516",
-  "lib/nimit/screens/numerology_screen.dart:70",
+  "lib/nimit/screens/calculate_screen.dart:520",
+  "lib/nimit/screens/calculate_screen.dart:583",
+  "lib/nimit/screens/numerology_screen.dart:67",
   "lib/services/numerology_calculator.dart:515",
   "lib/services/numerology_calculator.dart:973"
  ],
  "Destiny": [
-  "lib/nimit/screens/calculate_screen.dart:454",
   "lib/nimit/screens/calculate_screen.dart:521",
-  "lib/nimit/screens/numerology_screen.dart:77",
+  "lib/nimit/screens/calculate_screen.dart:588",
+  "lib/nimit/screens/numerology_screen.dart:74",
   "lib/services/numerology_calculator.dart:493",
   "lib/services/numerology_calculator.dart:974"
  ],
  "Soul Urge": [
-  "lib/nimit/screens/calculate_screen.dart:455",
-  "lib/nimit/screens/calculate_screen.dart:526",
-  "lib/nimit/screens/numerology_screen.dart:84",
+  "lib/nimit/screens/calculate_screen.dart:522",
+  "lib/nimit/screens/calculate_screen.dart:593",
+  "lib/nimit/screens/numerology_screen.dart:81",
   "lib/services/numerology_calculator.dart:494",
   "lib/services/numerology_calculator.dart:975"
  ],
  "Personality": [
-  "lib/nimit/screens/calculate_screen.dart:456",
-  "lib/nimit/screens/calculate_screen.dart:531",
-  "lib/nimit/screens/numerology_screen.dart:91",
+  "lib/nimit/screens/calculate_screen.dart:523",
+  "lib/nimit/screens/calculate_screen.dart:598",
+  "lib/nimit/screens/numerology_screen.dart:88",
   "lib/services/numerology_calculator.dart:495"
  ],
  "Letter Values": [
-  "lib/nimit/screens/calculate_screen.dart:460",
-  "lib/nimit/screens/calculate_screen.dart:1492"
+  "lib/nimit/screens/calculate_screen.dart:527",
+  "lib/nimit/screens/calculate_screen.dart:1553"
  ],
  "Highlighted letters are vowels (Soul Urge). The others are consonants (Personality). All letters together make the Destiny number.": [
-  "lib/nimit/screens/calculate_screen.dart:507"
+  "lib/nimit/screens/calculate_screen.dart:574"
  ],
  "Meanings": [
-  "lib/nimit/screens/calculate_screen.dart:513"
- ],
- "As a business name": [
-  "lib/nimit/screens/calculate_screen.dart:536"
+  "lib/nimit/screens/calculate_screen.dart:580"
  ],
  "Missing Numbers (Karmic Lessons)": [
-  "lib/nimit/screens/calculate_screen.dart:541"
+  "lib/nimit/screens/calculate_screen.dart:603"
  ],
  "These numbers do not appear in the name. They point to qualities this person is here to learn. Tap a number to learn more.": [
-  "lib/nimit/screens/calculate_screen.dart:549"
+  "lib/nimit/screens/calculate_screen.dart:611"
  ],
  "Karmic Debts": [
-  "lib/nimit/screens/calculate_screen.dart:556",
-  "lib/nimit/screens/numerology_screen.dart:240"
+  "lib/nimit/screens/calculate_screen.dart:618",
+  "lib/nimit/screens/numerology_screen.dart:237"
  ],
  "No 13, 14, 16 or 19 in the Destiny, Soul Urge or Personality totals. Add a birth date to check the birth day and Life Path too.": [
-  "lib/nimit/screens/calculate_screen.dart:561"
+  "lib/nimit/screens/calculate_screen.dart:623"
  ],
  "No 13, 14, 16 or 19 in the birth day, Life Path, Destiny, Soul Urge or Personality totals.": [
-  "lib/nimit/screens/calculate_screen.dart:562"
+  "lib/nimit/screens/calculate_screen.dart:624"
  ],
  "13, 14, 16 or 19 appearing while a number is reduced. Tap one to learn more.": [
-  "lib/nimit/screens/calculate_screen.dart:571"
+  "lib/nimit/screens/calculate_screen.dart:633"
  ],
  "Birth hour": [
-  "lib/nimit/screens/calculate_screen.dart:689"
+  "lib/nimit/screens/calculate_screen.dart:751"
  ],
  "Pick a birth date to see the Four Pillars. Add the birth hour for the Hour pillar.": [
-  "lib/nimit/screens/calculate_screen.dart:702"
+  "lib/nimit/screens/calculate_screen.dart:764"
  ],
  "Add the birth hour to see the Hour pillar.": [
-  "lib/nimit/screens/calculate_screen.dart:736"
+  "lib/nimit/screens/calculate_screen.dart:798"
  ],
  "Hour pillar from the {} hour.": [
-  "lib/nimit/screens/calculate_screen.dart:737"
+  "lib/nimit/screens/calculate_screen.dart:799"
  ],
  "Pick a birth date to see the life graph: which 12-year periods rise, fall, or touch 0.": [
-  "lib/nimit/screens/calculate_screen.dart:775"
- ],
- "Day & month × birth year": [
-  "lib/nimit/screens/calculate_screen.dart:794"
- ],
- "Each digit is one 12-year period of life, from birth": [
-  "lib/nimit/screens/calculate_screen.dart:807"
- ],
- "Now: {}–{} · {}": [
   "lib/nimit/screens/calculate_screen.dart:837"
  ],
+ "Day & month × birth year": [
+  "lib/nimit/screens/calculate_screen.dart:856"
+ ],
+ "Each digit is one 12-year period of life, from birth": [
+  "lib/nimit/screens/calculate_screen.dart:869"
+ ],
+ "Now: {}–{} · {}": [
+  "lib/nimit/screens/calculate_screen.dart:899"
+ ],
  "Down to 0 in {}. Take extra care in these years.": [
-  "lib/nimit/screens/calculate_screen.dart:862"
+  "lib/nimit/screens/calculate_screen.dart:924"
  ],
  "Period by Period": [
-  "lib/nimit/screens/calculate_screen.dart:871"
+  "lib/nimit/screens/calculate_screen.dart:933"
  ],
  "Peak: {}–{} (level {}).": [
-  "lib/nimit/screens/calculate_screen.dart:889"
+  "lib/nimit/screens/calculate_screen.dart:951"
  ],
  "Age {}–{}": [
-  "lib/nimit/screens/calculate_screen.dart:935",
+  "lib/nimit/screens/calculate_screen.dart:997",
   "lib/nimit/widgets/bazi_views.dart:289"
  ],
  " · now": [
-  "lib/nimit/screens/calculate_screen.dart:946"
+  "lib/nimit/screens/calculate_screen.dart:1008"
  ],
  "Age on (leave empty for today)": [
-  "lib/nimit/screens/calculate_screen.dart:1007"
+  "lib/nimit/screens/calculate_screen.dart:1069"
  ],
  "Pick a birth date to count age the Khmer way: the birth year counts as 1, and a year is added at every Khmer New Year.": [
-  "lib/nimit/screens/calculate_screen.dart:1015"
+  "lib/nimit/screens/calculate_screen.dart:1077"
  ],
  "Khmer age": [
-  "lib/nimit/screens/calculate_screen.dart:1032"
+  "lib/nimit/screens/calculate_screen.dart:1094"
  ],
  "{} years": [
-  "lib/nimit/screens/calculate_screen.dart:1035"
+  "lib/nimit/screens/calculate_screen.dart:1097"
  ],
  "Counted by Khmer year": [
-  "lib/nimit/screens/calculate_screen.dart:1044"
+  "lib/nimit/screens/calculate_screen.dart:1106"
  ],
  "International age: {} {}": [
-  "lib/nimit/screens/calculate_screen.dart:1049"
+  "lib/nimit/screens/calculate_screen.dart:1111"
  ],
  "Born in": [
-  "lib/nimit/screens/calculate_screen.dart:1056"
+  "lib/nimit/screens/calculate_screen.dart:1118"
  ],
  "{} year": [
-  "lib/nimit/screens/calculate_screen.dart:1071",
+  "lib/nimit/screens/calculate_screen.dart:1133",
   "lib/nimit/widgets/bazi_views.dart:995"
  ],
  "{} (Sak {})": [
-  "lib/nimit/screens/calculate_screen.dart:1075"
+  "lib/nimit/screens/calculate_screen.dart:1137"
  ],
  "Chula Sakarat {} · Buddhist Era {}": [
-  "lib/nimit/screens/calculate_screen.dart:1080"
+  "lib/nimit/screens/calculate_screen.dart:1142"
  ],
  "Current Khmer Year": [
-  "lib/nimit/screens/calculate_screen.dart:1090"
+  "lib/nimit/screens/calculate_screen.dart:1152"
  ],
  "Began at Khmer New Year {} · Chula Sakarat {}": [
-  "lib/nimit/screens/calculate_screen.dart:1097"
+  "lib/nimit/screens/calculate_screen.dart:1159"
  ],
  "Turns {} at Khmer New Year, {} ({} days).": [
-  "lib/nimit/screens/calculate_screen.dart:1112"
+  "lib/nimit/screens/calculate_screen.dart:1174"
  ],
  "Born close to Khmer New Year (13–16 April). The exact switch time changes each year. If born before it, the birth year is the {}.": [
-  "lib/nimit/screens/calculate_screen.dart:1128"
+  "lib/nimit/screens/calculate_screen.dart:1190"
  ],
  "The Khmer year starts at Khmer New Year (taken as 14 April). Buddhist Era changes at Visak Bochea, around May.": [
-  "lib/nimit/screens/calculate_screen.dart:1136"
+  "lib/nimit/screens/calculate_screen.dart:1198"
  ],
  "Business name": [
-  "lib/nimit/screens/calculate_screen.dart:1210",
-  "lib/nimit/screens/calculate_screen.dart:1220"
+  "lib/nimit/screens/calculate_screen.dart:1272",
+  "lib/nimit/screens/calculate_screen.dart:1283"
  ],
  "Owner (optional)": [
-  "lib/nimit/screens/calculate_screen.dart:1225"
+  "lib/nimit/screens/calculate_screen.dart:1289"
  ],
  "Type a business name to see its number. Add the owner to check how well the name suits them and which numbers suit them best.": [
-  "lib/nimit/screens/calculate_screen.dart:1229"
+  "lib/nimit/screens/calculate_screen.dart:1293"
  ],
  "Owner's full name": [
-  "lib/nimit/screens/calculate_screen.dart:1258"
+  "lib/nimit/screens/calculate_screen.dart:1323"
  ],
  "Owner's date of birth": [
-  "lib/nimit/screens/calculate_screen.dart:1265"
+  "lib/nimit/screens/calculate_screen.dart:1331"
  ],
  "A launch or opening date carries its own number: every digit of the date added together. Choose a day whose number suits the owner.": [
-  "lib/nimit/screens/calculate_screen.dart:1299"
+  "lib/nimit/screens/calculate_screen.dart:1365"
  ],
  "Planned launch date": [
-  "lib/nimit/screens/calculate_screen.dart:1304"
+  "lib/nimit/screens/calculate_screen.dart:1370"
  ],
  "Owner": [
-  "lib/nimit/screens/calculate_screen.dart:1311"
+  "lib/nimit/screens/calculate_screen.dart:1377"
  ],
  "Add the owner's name and birth date to find launch dates that suit them.": [
-  "lib/nimit/screens/calculate_screen.dart:1318"
- ],
- "Launch date number": [
-  "lib/nimit/screens/calculate_screen.dart:1348"
- ],
- "With the business name {}: {}% harmony": [
   "lib/nimit/screens/calculate_screen.dart:1384"
  ],
+ "Launch date number": [
+  "lib/nimit/screens/calculate_screen.dart:1411"
+ ],
+ "With the business name {}: {}% harmony": [
+  "lib/nimit/screens/calculate_screen.dart:1447"
+ ],
  "This day is not one of the owner's best numbers. Pick one of the dates below if you can.": [
-  "lib/nimit/screens/calculate_screen.dart:1393"
+  "lib/nimit/screens/calculate_screen.dart:1456"
  ],
  "Best launch dates": [
-  "lib/nimit/screens/calculate_screen.dart:1422"
- ],
- "Days in the next {} days that carry one of the owner's top 3 numbers ({}). Tap one to check it.": [
-  "lib/nimit/screens/calculate_screen.dart:1424"
- ],
- "Business name number": [
-  "lib/nimit/screens/calculate_screen.dart:1465"
- ],
- "Best suited for": [
   "lib/nimit/screens/calculate_screen.dart:1485"
  ],
+ "Days in the next {} days that carry one of the owner's top 3 numbers ({}). Tap one to check it.": [
+  "lib/nimit/screens/calculate_screen.dart:1487"
+ ],
+ "Business name number": [
+  "lib/nimit/screens/calculate_screen.dart:1526"
+ ],
+ "Best suited for": [
+  "lib/nimit/screens/calculate_screen.dart:1546"
+ ],
  "Add the owner's name and birth date to see how well this name suits them.": [
-  "lib/nimit/screens/calculate_screen.dart:1536"
+  "lib/nimit/screens/calculate_screen.dart:1597"
  ],
  "Fit With the Owner": [
-  "lib/nimit/screens/calculate_screen.dart:1569"
+  "lib/nimit/screens/calculate_screen.dart:1630"
  ],
  "Owner's {} {}": [
-  "lib/nimit/screens/calculate_screen.dart:1607"
+  "lib/nimit/screens/calculate_screen.dart:1668"
  ],
  "{}% harmony": [
-  "lib/nimit/screens/calculate_screen.dart:1612"
+  "lib/nimit/screens/calculate_screen.dart:1673"
  ],
  "Best Numbers for This Owner": [
-  "lib/nimit/screens/calculate_screen.dart:1623"
+  "lib/nimit/screens/calculate_screen.dart:1684"
  ],
  "Use a recommended number in the {}.": [
-  "lib/nimit/screens/calculate_screen.dart:1665"
+  "lib/nimit/screens/calculate_screen.dart:1726"
  ],
  "Add a Person": [
   "lib/nimit/screens/compatibility_screen.dart:35"
@@ -2466,43 +2519,28 @@
   "lib/nimit/screens/cycle_detail_screen.dart:117"
  ],
  "Daily Guidance": [
-  "lib/nimit/screens/daily_guidance_screen.dart:117",
-  "lib/nimit/screens/profile_screen.dart:268",
+  "lib/nimit/screens/daily_guidance_screen.dart:116",
+  "lib/nimit/screens/profile_screen.dart:243",
   "lib/nimit/services/nimit_store.dart:20"
  ],
  "More": [
-  "lib/nimit/screens/daily_guidance_screen.dart:180",
-  "lib/nimit/screens/main_shell.dart:97"
+  "lib/nimit/screens/daily_guidance_screen.dart:179",
+  "lib/nimit/screens/main_shell.dart:78"
  ],
  "Personal Day {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:205",
-  "lib/nimit/screens/home_screen.dart:200"
+  "lib/nimit/screens/daily_guidance_screen.dart:204",
+  "lib/nimit/screens/home_screen.dart:198"
  ],
  "Auspicious Activities": [
-  "lib/nimit/screens/daily_guidance_screen.dart:242"
+  "lib/nimit/screens/daily_guidance_screen.dart:241"
  ],
  "Avoid": [
-  "lib/nimit/screens/daily_guidance_screen.dart:266"
- ],
- "Lucky Colour": [
-  "lib/nimit/screens/daily_guidance_screen.dart:285"
- ],
- "Lucky Number": [
-  "lib/nimit/screens/daily_guidance_screen.dart:290"
- ],
- "Reflect in Journal": [
-  "lib/nimit/screens/daily_guidance_screen.dart:295"
- ],
- "Daily Guidance · {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:299"
- ],
- "Today's theme is “{}”. {}": [
-  "lib/nimit/screens/daily_guidance_screen.dart:300"
+  "lib/nimit/screens/daily_guidance_screen.dart:265"
  ],
  "I Ching": [
   "lib/nimit/screens/divination_screen.dart:34",
-  "lib/nimit/screens/home_screen.dart:93",
-  "lib/nimit/screens/profile_screen.dart:260"
+  "lib/nimit/screens/home_screen.dart:91",
+  "lib/nimit/screens/profile_screen.dart:235"
  ],
  "Today's Reading": [
   "lib/nimit/screens/divination_screen.dart:35"
@@ -2519,131 +2557,133 @@
  "Get Deeper Insight": [
   "lib/nimit/screens/divination_screen.dart:174"
  ],
- "The Two Trigrams": [
-  "lib/nimit/screens/divination_screen.dart:206"
+ "Cast on {}": [
+  "lib/nimit/screens/divination_screen.dart:226"
  ],
- "Upper · outer world": [
-  "lib/nimit/screens/divination_screen.dart:211"
+ "The Answer": [
+  "lib/nimit/screens/divination_screen.dart:232"
  ],
- "Lower · inner world": [
-  "lib/nimit/screens/divination_screen.dart:213"
+ "You asked: “{}”": [
+  "lib/nimit/screens/divination_screen.dart:240"
+ ],
+ "Line {} · {}": [
+  "lib/nimit/screens/divination_screen.dart:256",
+  "lib/nimit/screens/divination_screen.dart:411",
+  "lib/nimit/screens/divination_screen.dart:482"
  ],
  "Changing Lines": [
-  "lib/nimit/screens/divination_screen.dart:216"
- ],
- "Line{} {} {} changing (counted from the bottom). These are the parts of the situation that are in motion. Pay special attention to them.": [
-  "lib/nimit/screens/divination_screen.dart:220"
+  "lib/nimit/screens/divination_screen.dart:269"
  ],
  "No lines are changing. The situation is stable, and the reading speaks directly to the present.": [
-  "lib/nimit/screens/divination_screen.dart:223"
+  "lib/nimit/screens/divination_screen.dart:273"
  ],
  "Where It Is Heading": [
-  "lib/nimit/screens/divination_screen.dart:228"
+  "lib/nimit/screens/divination_screen.dart:289"
  ],
- "Reflect": [
-  "lib/nimit/screens/divination_screen.dart:254"
+ "Your Six Lines": [
+  "lib/nimit/screens/divination_screen.dart:317"
+ ],
+ "The Two Trigrams": [
+  "lib/nimit/screens/divination_screen.dart:328"
+ ],
+ "Upper · outer world": [
+  "lib/nimit/screens/divination_screen.dart:335"
+ ],
+ "Lower · inner world": [
+  "lib/nimit/screens/divination_screen.dart:337"
+ ],
+ "Hidden Influence": [
+  "lib/nimit/screens/divination_screen.dart:341"
+ ],
+ "The inner lines of your hexagram form a second one. It shows the quieter force at work beneath the surface.": [
+  "lib/nimit/screens/divination_screen.dart:366"
+ ],
+ "Main line": [
+  "lib/nimit/screens/divination_screen.dart:426"
  ],
  "Ask another question": [
-  "lib/nimit/screens/divination_screen.dart:346"
+  "lib/nimit/screens/divination_screen.dart:589"
  ],
  "Hold your question in mind": [
-  "lib/nimit/screens/divination_screen.dart:360"
+  "lib/nimit/screens/divination_screen.dart:603"
  ],
  "Open questions work best: “What should I understand about…?” rather than yes or no.": [
-  "lib/nimit/screens/divination_screen.dart:371"
+  "lib/nimit/screens/divination_screen.dart:614"
  ],
  "What guidance do I need about…": [
-  "lib/nimit/screens/divination_screen.dart:382"
+  "lib/nimit/screens/divination_screen.dart:625"
  ],
  "Casting the coins…": [
-  "lib/nimit/screens/divination_screen.dart:388"
+  "lib/nimit/screens/divination_screen.dart:631"
  ],
  "Cast the Coins": [
-  "lib/nimit/screens/divination_screen.dart:388"
+  "lib/nimit/screens/divination_screen.dart:631"
  ],
  "No readings yet": [
-  "lib/nimit/screens/divination_screen.dart:418"
+  "lib/nimit/screens/divination_screen.dart:661"
  ],
  "Your I Ching readings will appear here.": [
-  "lib/nimit/screens/divination_screen.dart:419"
- ],
- "Where in your life do you feel “{}” right now? Write down one small action that honours this reading.": [
-  "lib/nimit/screens/divination_screen.dart:502"
- ],
- "Reflection saved to your Journal": [
-  "lib/nimit/screens/divination_screen.dart:520"
- ],
- "Write Another": [
-  "lib/nimit/screens/divination_screen.dart:533"
- ],
- "Write a Reflection": [
-  "lib/nimit/screens/divination_screen.dart:533"
- ],
- "I Ching · {}. {}{}": [
-  "lib/nimit/screens/divination_screen.dart:539"
- ],
- "You asked: “{}”\n\n{}": [
-  "lib/nimit/screens/divination_screen.dart:543"
+  "lib/nimit/screens/divination_screen.dart:662"
  ],
  "Numerology": [
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:50",
+  "lib/nimit/screens/home_screen.dart:48",
   "lib/nimit/screens/numerology_screen.dart:34",
-  "lib/nimit/screens/profile_screen.dart:248"
+  "lib/nimit/screens/profile_screen.dart:223"
  ],
  "Khmer": [
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/profile_screen.dart:140"
+  "lib/nimit/screens/profile_screen.dart:126"
  ],
  "Guidance": [
   "lib/nimit/screens/guidance_screen.dart:51",
-  "lib/nimit/screens/main_shell.dart:94"
+  "lib/nimit/screens/main_shell.dart:75"
  ],
  "Good morning,": [
-  "lib/nimit/screens/home_screen.dart:29"
+  "lib/nimit/screens/home_screen.dart:28"
  ],
  "Good afternoon,": [
-  "lib/nimit/screens/home_screen.dart:30"
+  "lib/nimit/screens/home_screen.dart:29"
  ],
  "Good evening,": [
-  "lib/nimit/screens/home_screen.dart:31"
+  "lib/nimit/screens/home_screen.dart:30"
  ],
  "Numbers & Life Path": [
-  "lib/nimit/screens/home_screen.dart:51"
+  "lib/nimit/screens/home_screen.dart:49"
  ],
  "Birth Chart & Planetary Influences": [
-  "lib/nimit/screens/home_screen.dart:59"
+  "lib/nimit/screens/home_screen.dart:57"
  ],
  "Four Pillars & Element Analysis": [
-  "lib/nimit/screens/home_screen.dart:68"
+  "lib/nimit/screens/home_screen.dart:66"
  ],
  "Khmer Metaphysics": [
-  "lib/nimit/screens/home_screen.dart:76",
+  "lib/nimit/screens/home_screen.dart:74",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:324",
-  "lib/nimit/screens/profile_screen.dart:272"
+  "lib/nimit/screens/profile_screen.dart:247"
  ],
  "Good Days, Calendar & Zodiac": [
-  "lib/nimit/screens/home_screen.dart:77"
+  "lib/nimit/screens/home_screen.dart:75"
  ],
  "Love, Family & Relationships": [
-  "lib/nimit/screens/home_screen.dart:86"
+  "lib/nimit/screens/home_screen.dart:84"
  ],
  "Ancient divination & daily hexagram": [
-  "lib/nimit/screens/home_screen.dart:94"
+  "lib/nimit/screens/home_screen.dart:92"
  ],
  "Today's Guidance": [
-  "lib/nimit/screens/home_screen.dart:196"
+  "lib/nimit/screens/home_screen.dart:194"
  ],
  "Upcoming Nobleman Days": [
-  "lib/nimit/screens/home_screen.dart:339"
+  "lib/nimit/screens/home_screen.dart:337"
  ],
  "Days when helpful people and support come to you.": [
-  "lib/nimit/screens/home_screen.dart:346"
+  "lib/nimit/screens/home_screen.dart:344"
  ],
  "Today": [
-  "lib/nimit/screens/home_screen.dart:405",
-  "lib/nimit/screens/numerology_screen.dart:513",
-  "lib/nimit/screens/numerology_screen.dart:634",
+  "lib/nimit/screens/home_screen.dart:403",
+  "lib/nimit/screens/numerology_screen.dart:592",
+  "lib/nimit/screens/numerology_screen.dart:696",
   "lib/nimit/widgets/bazi_views.dart:1142",
   "lib/nimit/widgets/guidance_slides.dart:33"
  ],
@@ -2651,8 +2691,7 @@
   "lib/nimit/screens/journal_screen.dart:21"
  ],
  "Journal": [
-  "lib/nimit/screens/journal_screen.dart:25",
-  "lib/nimit/screens/profile_screen.dart:77"
+  "lib/nimit/screens/journal_screen.dart:25"
  ],
  "journal-{}": [
   "lib/nimit/screens/journal_screen.dart:39"
@@ -2760,404 +2799,388 @@
   "lib/nimit/screens/khmer_metaphysics_screen.dart:315"
  ],
  "Good days": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:387"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:389"
  ],
  "Born in the {} year": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:392"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:394"
  ],
  "For the {} year": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:393"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:395"
  ],
- "Change year": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:400"
+ "All": [
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:409"
  ],
  "BE {}": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:535"
- ],
- "An ordinary day, with no holiday or holy day.": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:737"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:510"
  ],
  "{}{} · {} day for the {} year": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:819"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:922"
  ],
  "Your Khmer zodiac": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:1017"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1122"
  ],
  "{} year · {}": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:1021"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1126"
  ],
  "Khmer age {}": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:1027"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1132"
  ],
  "Good and bad days by year": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:1060"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1165"
  ],
  "Tap a year to use it across the screen.": [
-  "lib/nimit/screens/khmer_metaphysics_screen.dart:1067"
- ],
- "New Profile": [
-  "lib/nimit/screens/main_shell.dart:40",
-  "lib/nimit/screens/profile_switcher.dart:75"
- ],
- "Add and switch": [
-  "lib/nimit/screens/main_shell.dart:41",
-  "lib/nimit/screens/profile_switcher.dart:76"
+  "lib/nimit/screens/khmer_metaphysics_screen.dart:1172"
  ],
  "Home": [
-  "lib/nimit/screens/main_shell.dart:93"
+  "lib/nimit/screens/main_shell.dart:74"
  ],
- "Add profile": [
-  "lib/nimit/screens/main_shell.dart:95",
-  "lib/nimit/screens/profile_switcher.dart:67"
+ "Profiles": [
+  "lib/nimit/screens/main_shell.dart:76",
+  "lib/nimit/screens/profile_screen.dart:89",
+  "lib/nimit/screens/profile_switcher.dart:108"
  ],
  "Calculation": [
-  "lib/nimit/screens/main_shell.dart:96"
+  "lib/nimit/screens/main_shell.dart:77"
  ],
  "Your path and purpose in this life": [
-  "lib/nimit/screens/numerology_screen.dart:71"
+  "lib/nimit/screens/numerology_screen.dart:68"
  ],
  "What you are here to achieve": [
-  "lib/nimit/screens/numerology_screen.dart:78"
+  "lib/nimit/screens/numerology_screen.dart:75"
  ],
  "What your heart truly desires": [
-  "lib/nimit/screens/numerology_screen.dart:85"
+  "lib/nimit/screens/numerology_screen.dart:82"
  ],
  "How others see you at first": [
-  "lib/nimit/screens/numerology_screen.dart:92"
+  "lib/nimit/screens/numerology_screen.dart:89"
  ],
  "Birthday": [
-  "lib/nimit/screens/numerology_screen.dart:98"
+  "lib/nimit/screens/numerology_screen.dart:95"
  ],
  "A special gift from your birth day": [
-  "lib/nimit/screens/numerology_screen.dart:99"
+  "lib/nimit/screens/numerology_screen.dart:96"
  ],
  "Attitude": [
-  "lib/nimit/screens/numerology_screen.dart:105"
+  "lib/nimit/screens/numerology_screen.dart:102"
  ],
  "How you meet new people and situations": [
-  "lib/nimit/screens/numerology_screen.dart:106"
+  "lib/nimit/screens/numerology_screen.dart:103"
  ],
  "Maturity": [
-  "lib/nimit/screens/numerology_screen.dart:112"
+  "lib/nimit/screens/numerology_screen.dart:109"
  ],
  "Who you grow into in later life": [
-  "lib/nimit/screens/numerology_screen.dart:113"
+  "lib/nimit/screens/numerology_screen.dart:110"
  ],
  "You meet life head-on. In new situations you take charge, decide quickly and prefer to lead rather than wait. Others see you as confident and independent; watch that it does not come across as impatient or bossy.": [
-  "lib/nimit/screens/numerology_screen.dart:122"
+  "lib/nimit/screens/numerology_screen.dart:119"
  ],
  "You approach life gently and cooperatively. You read the room first, look for harmony and put others at ease. People find you warm and tactful; just make sure your own needs are heard too.": [
-  "lib/nimit/screens/numerology_screen.dart:123"
+  "lib/nimit/screens/numerology_screen.dart:120"
  ],
  "You greet the world with optimism and charm. Conversation, humour and creativity come easily, and you lift the mood wherever you go. Keep your focus so the sparkle turns into results.": [
-  "lib/nimit/screens/numerology_screen.dart:124"
+  "lib/nimit/screens/numerology_screen.dart:121"
  ],
  "You are steady, practical and dependable. You like to understand the plan before you act, and others trust you to follow through. Stay open to change so caution does not become rigidity.": [
-  "lib/nimit/screens/numerology_screen.dart:125"
+  "lib/nimit/screens/numerology_screen.dart:122"
  ],
  "You are curious, adaptable and quick to say yes to something new. Variety energises you and you handle surprises well. Give yourself enough structure that restlessness does not scatter your energy.": [
-  "lib/nimit/screens/numerology_screen.dart:126"
+  "lib/nimit/screens/numerology_screen.dart:123"
  ],
  "You lead with care. Your first instinct is to help, protect and make things comfortable for others, and people come to you for support. Remember to look after yourself as kindly as you look after everyone else.": [
-  "lib/nimit/screens/numerology_screen.dart:127"
+  "lib/nimit/screens/numerology_screen.dart:124"
  ],
  "You observe before you engage. Thoughtful and a little reserved at first, you want to understand what lies beneath the surface. Once trust is built, others discover your depth and insight.": [
-  "lib/nimit/screens/numerology_screen.dart:128"
+  "lib/nimit/screens/numerology_screen.dart:125"
  ],
  "You carry natural authority. You size up situations quickly, think in terms of goals and results, and others often see you as capable and ambitious. Balance strength with warmth so people feel included.": [
-  "lib/nimit/screens/numerology_screen.dart:129"
+  "lib/nimit/screens/numerology_screen.dart:126"
  ],
  "You meet life with a broad, compassionate outlook. You are tolerant, generous and see the bigger picture, so people of all kinds feel accepted by you. Let go gracefully of what no longer serves you.": [
-  "lib/nimit/screens/numerology_screen.dart:130"
+  "lib/nimit/screens/numerology_screen.dart:127"
  ],
  "Your Life Path Number": [
-  "lib/nimit/screens/numerology_screen.dart:160"
+  "lib/nimit/screens/numerology_screen.dart:157"
  ],
  "Tap for details →": [
-  "lib/nimit/screens/numerology_screen.dart:191"
+  "lib/nimit/screens/numerology_screen.dart:188"
  ],
  "Core Numbers": [
-  "lib/nimit/screens/numerology_screen.dart:201"
+  "lib/nimit/screens/numerology_screen.dart:198"
  ],
  "Karmic Lessons": [
-  "lib/nimit/screens/numerology_screen.dart:220"
+  "lib/nimit/screens/numerology_screen.dart:217"
  ],
  "Every number from 1 to 9 appears in your name, so there are no missing-number lessons.": [
-  "lib/nimit/screens/numerology_screen.dart:227"
+  "lib/nimit/screens/numerology_screen.dart:224"
  ],
  "Missing from your name: qualities you are here to learn. Tap a number to learn more.": [
-  "lib/nimit/screens/numerology_screen.dart:234"
+  "lib/nimit/screens/numerology_screen.dart:231"
  ],
  "Your {} Number": [
-  "lib/nimit/screens/numerology_screen.dart:319"
+  "lib/nimit/screens/numerology_screen.dart:316"
  ],
  "Key Traits": [
-  "lib/nimit/screens/numerology_screen.dart:351"
+  "lib/nimit/screens/numerology_screen.dart:349"
  ],
  "At a Glance": [
-  "lib/nimit/screens/numerology_screen.dart:383"
+  "lib/nimit/screens/numerology_screen.dart:381"
  ],
  "Best Careers": [
-  "lib/nimit/screens/numerology_screen.dart:390"
+  "lib/nimit/screens/numerology_screen.dart:388"
  ],
  "Gemstone": [
-  "lib/nimit/screens/numerology_screen.dart:396"
+  "lib/nimit/screens/numerology_screen.dart:394"
  ],
  "Element": [
-  "lib/nimit/screens/numerology_screen.dart:402"
+  "lib/nimit/screens/numerology_screen.dart:400"
  ],
  "New starts. Begin something and take the lead.": [
-  "lib/nimit/screens/numerology_screen.dart:417"
+  "lib/nimit/screens/numerology_screen.dart:416"
  ],
  "Patience and partnership. Cooperate and listen.": [
-  "lib/nimit/screens/numerology_screen.dart:418"
+  "lib/nimit/screens/numerology_screen.dart:417"
  ],
  "Expression and joy. Create, share and connect.": [
-  "lib/nimit/screens/numerology_screen.dart:419"
+  "lib/nimit/screens/numerology_screen.dart:418"
  ],
  "Work and order. Build steadily and get organised.": [
-  "lib/nimit/screens/numerology_screen.dart:420"
+  "lib/nimit/screens/numerology_screen.dart:419"
  ],
  "Change and freedom. Stay flexible and try new things.": [
-  "lib/nimit/screens/numerology_screen.dart:421"
+  "lib/nimit/screens/numerology_screen.dart:420"
  ],
  "Home and care. Give time to family and responsibilities.": [
-  "lib/nimit/screens/numerology_screen.dart:422"
+  "lib/nimit/screens/numerology_screen.dart:421"
  ],
  "Reflection. Study, rest and look inward.": [
-  "lib/nimit/screens/numerology_screen.dart:423"
+  "lib/nimit/screens/numerology_screen.dart:422"
  ],
  "Power and money. Push ambitions and handle finances.": [
-  "lib/nimit/screens/numerology_screen.dart:424"
+  "lib/nimit/screens/numerology_screen.dart:423"
  ],
  "Completion. Finish, let go and make room for what is next.": [
-  "lib/nimit/screens/numerology_screen.dart:425"
+  "lib/nimit/screens/numerology_screen.dart:424"
  ],
  "Year ": [
-  "lib/nimit/screens/numerology_screen.dart:430"
- ],
- "Personal Day": [
-  "lib/nimit/screens/numerology_screen.dart:510",
-  "lib/nimit/widgets/guidance_slides.dart:54"
- ],
- "Personal Month": [
-  "lib/nimit/screens/numerology_screen.dart:526",
-  "lib/nimit/screens/numerology_screen.dart:533",
-  "lib/nimit/widgets/guidance_slides.dart:63",
-  "lib/nimit/widgets/guidance_slides.dart:71"
- ],
- "Months ahead": [
-  "lib/nimit/screens/numerology_screen.dart:543"
+  "lib/nimit/screens/numerology_screen.dart:433"
  ],
  "Personal Year": [
-  "lib/nimit/screens/numerology_screen.dart:561",
-  "lib/nimit/screens/numerology_screen.dart:570",
+  "lib/nimit/screens/numerology_screen.dart:464",
+  "lib/nimit/screens/numerology_screen.dart:640",
   "lib/nimit/widgets/guidance_slides.dart:84",
   "lib/nimit/widgets/guidance_slides.dart:94"
  ],
  "Your 9-year cycle": [
-  "lib/nimit/screens/numerology_screen.dart:581"
+  "lib/nimit/screens/numerology_screen.dart:474"
+ ],
+ "Personal Day": [
+  "lib/nimit/screens/numerology_screen.dart:589",
+  "lib/nimit/widgets/guidance_slides.dart:54"
+ ],
+ "Personal Month": [
+  "lib/nimit/screens/numerology_screen.dart:605",
+  "lib/nimit/screens/numerology_screen.dart:612",
+  "lib/nimit/widgets/guidance_slides.dart:63",
+  "lib/nimit/widgets/guidance_slides.dart:71"
+ ],
+ "Months ahead": [
+  "lib/nimit/screens/numerology_screen.dart:622"
  ],
  "Small number: the Personal Day": [
-  "lib/nimit/screens/numerology_screen.dart:695"
+  "lib/nimit/screens/numerology_screen.dart:757"
+ ],
+ "Five years back and five ahead, so you can see where you have been and plan what comes next.": [
+  "lib/nimit/screens/numerology_screen.dart:765"
  ],
  "Year {} of 9": [
-  "lib/nimit/screens/numerology_screen.dart:773"
+  "lib/nimit/screens/numerology_screen.dart:850"
  ],
  "Next year: {}": [
-  "lib/nimit/screens/numerology_screen.dart:775"
+  "lib/nimit/screens/numerology_screen.dart:852"
  ],
  "[A-Za-z]": [
-  "lib/nimit/screens/profile_form.dart:90"
+  "lib/nimit/screens/profile_form.dart:100"
  ],
  "Time of birth": [
-  "lib/nimit/screens/profile_form.dart:111"
+  "lib/nimit/screens/profile_form.dart:121"
  ],
  "Full birth name (Latin)": [
-  "lib/nimit/screens/profile_form.dart:149"
+  "lib/nimit/screens/profile_form.dart:160"
  ],
  "Gender": [
-  "lib/nimit/screens/profile_form.dart:176",
+  "lib/nimit/screens/profile_form.dart:187",
   "lib/nimit/widgets/bazi_views.dart:515"
  ],
  "Time of birth (optional)": [
-  "lib/nimit/screens/profile_form.dart:204"
+  "lib/nimit/screens/profile_form.dart:215"
  ],
  "Clear time": [
-  "lib/nimit/screens/profile_form.dart:209"
+  "lib/nimit/screens/profile_form.dart:220"
  ],
  "Birth time zone": [
-  "lib/nimit/screens/profile_form.dart:233"
+  "lib/nimit/screens/profile_form.dart:244"
  ],
  "Where you were born. Birth time adds your BaZi Hour pillar, and with the time zone gives a more exact Astrology chart. Leave the time as Unknown if you are not sure.": [
-  "lib/nimit/screens/profile_form.dart:251"
+  "lib/nimit/screens/profile_form.dart:262"
  ],
  "Saving…": [
-  "lib/nimit/screens/profile_form.dart:257"
- ],
- "Hawaii": [
-  "lib/nimit/screens/profile_form.dart:267"
- ],
- "Alaska": [
   "lib/nimit/screens/profile_form.dart:268"
  ],
- "Los Angeles, Vancouver": [
-  "lib/nimit/screens/profile_form.dart:269"
- ],
- "Denver, Phoenix": [
-  "lib/nimit/screens/profile_form.dart:270"
- ],
- "Chicago, Mexico City": [
-  "lib/nimit/screens/profile_form.dart:271"
- ],
- "New York, Toronto": [
-  "lib/nimit/screens/profile_form.dart:272"
- ],
- "Santiago, Caracas": [
-  "lib/nimit/screens/profile_form.dart:273"
- ],
- "São Paulo, Buenos Aires": [
-  "lib/nimit/screens/profile_form.dart:274"
- ],
- "London, Lisbon, Accra": [
-  "lib/nimit/screens/profile_form.dart:275"
- ],
- "Paris, Berlin, Lagos": [
-  "lib/nimit/screens/profile_form.dart:276"
- ],
- "Cairo, Athens, Johannesburg": [
-  "lib/nimit/screens/profile_form.dart:277"
- ],
- "Moscow, Istanbul, Riyadh": [
+ "Hawaii": [
   "lib/nimit/screens/profile_form.dart:278"
  ],
- "Dubai": [
+ "Alaska": [
   "lib/nimit/screens/profile_form.dart:279"
  ],
- "Kabul": [
+ "Los Angeles, Vancouver": [
   "lib/nimit/screens/profile_form.dart:280"
  ],
- "Karachi, Tashkent": [
+ "Denver, Phoenix": [
   "lib/nimit/screens/profile_form.dart:281"
  ],
- "India, Sri Lanka": [
+ "Chicago, Mexico City": [
   "lib/nimit/screens/profile_form.dart:282"
  ],
- "Nepal": [
+ "New York, Toronto": [
   "lib/nimit/screens/profile_form.dart:283"
  ],
- "Dhaka": [
+ "Santiago, Caracas": [
   "lib/nimit/screens/profile_form.dart:284"
  ],
- "Myanmar": [
+ "São Paulo, Buenos Aires": [
   "lib/nimit/screens/profile_form.dart:285"
  ],
- "Cambodia, Thailand, Vietnam, Laos": [
+ "London, Lisbon, Accra": [
   "lib/nimit/screens/profile_form.dart:286"
  ],
- "China, Singapore, Philippines, Perth": [
+ "Paris, Berlin, Lagos": [
   "lib/nimit/screens/profile_form.dart:287"
  ],
- "Japan, Korea": [
+ "Cairo, Athens, Johannesburg": [
   "lib/nimit/screens/profile_form.dart:288"
  ],
- "Adelaide": [
+ "Moscow, Istanbul, Riyadh": [
   "lib/nimit/screens/profile_form.dart:289"
  ],
- "Sydney, Melbourne, Guam": [
+ "Dubai": [
   "lib/nimit/screens/profile_form.dart:290"
  ],
- "New Zealand, Fiji": [
+ "Kabul": [
   "lib/nimit/screens/profile_form.dart:291"
  ],
- "Language": [
-  "lib/nimit/screens/profile_screen.dart:56",
-  "lib/nimit/screens/profile_screen.dart:129"
+ "Karachi, Tashkent": [
+  "lib/nimit/screens/profile_form.dart:292"
  ],
- "My Profile": [
-  "lib/nimit/screens/profile_screen.dart:71",
-  "lib/nimit/screens/profile_screen.dart:157"
+ "India, Sri Lanka": [
+  "lib/nimit/screens/profile_form.dart:293"
+ ],
+ "Nepal": [
+  "lib/nimit/screens/profile_form.dart:294"
+ ],
+ "Dhaka": [
+  "lib/nimit/screens/profile_form.dart:295"
+ ],
+ "Myanmar": [
+  "lib/nimit/screens/profile_form.dart:296"
+ ],
+ "Cambodia, Thailand, Vietnam, Laos": [
+  "lib/nimit/screens/profile_form.dart:297"
+ ],
+ "China, Singapore, Philippines, Perth": [
+  "lib/nimit/screens/profile_form.dart:298"
+ ],
+ "Japan, Korea": [
+  "lib/nimit/screens/profile_form.dart:299"
+ ],
+ "Adelaide": [
+  "lib/nimit/screens/profile_form.dart:300"
+ ],
+ "Sydney, Melbourne, Guam": [
+  "lib/nimit/screens/profile_form.dart:301"
+ ],
+ "New Zealand, Fiji": [
+  "lib/nimit/screens/profile_form.dart:302"
+ ],
+ "Language": [
+  "lib/nimit/screens/profile_screen.dart:54",
+  "lib/nimit/screens/profile_screen.dart:115"
  ],
  "Settings": [
-  "lib/nimit/screens/profile_screen.dart:84",
-  "lib/nimit/screens/profile_screen.dart:197"
+  "lib/nimit/screens/profile_screen.dart:70",
+  "lib/nimit/screens/profile_screen.dart:172"
  ],
  "Help & Support": [
-  "lib/nimit/screens/profile_screen.dart:89"
+  "lib/nimit/screens/profile_screen.dart:75"
  ],
  "Log Out": [
-  "lib/nimit/screens/profile_screen.dart:94",
-  "lib/nimit/screens/profile_screen.dart:179"
- ],
- "Profiles": [
-  "lib/nimit/screens/profile_screen.dart:103",
-  "lib/nimit/screens/profile_switcher.dart:108"
- ],
- "Save changes": [
-  "lib/nimit/screens/profile_screen.dart:159",
-  "lib/nimit/screens/profile_switcher.dart:180"
+  "lib/nimit/screens/profile_screen.dart:80",
+  "lib/nimit/screens/profile_screen.dart:154"
  ],
  "Log out?": [
-  "lib/nimit/screens/profile_screen.dart:168"
+  "lib/nimit/screens/profile_screen.dart:143"
  ],
  "You will return to the welcome screen. Your profiles, I Ching history and journal stay saved on this device.": [
-  "lib/nimit/screens/profile_screen.dart:170"
+  "lib/nimit/screens/profile_screen.dart:145"
  ],
  "Cancel": [
-  "lib/nimit/screens/profile_screen.dart:175",
+  "lib/nimit/screens/profile_screen.dart:150",
   "lib/nimit/screens/profile_switcher.dart:197"
  ],
  "Clear I Ching history": [
-  "lib/nimit/screens/profile_screen.dart:201"
+  "lib/nimit/screens/profile_screen.dart:176"
  ],
  "I Ching history cleared": [
-  "lib/nimit/screens/profile_screen.dart:213"
+  "lib/nimit/screens/profile_screen.dart:188"
  ],
  "Privacy": [
-  "lib/nimit/screens/profile_screen.dart:219"
+  "lib/nimit/screens/profile_screen.dart:194"
  ],
  "All data is stored only on this device": [
-  "lib/nimit/screens/profile_screen.dart:220"
+  "lib/nimit/screens/profile_screen.dart:195"
  ],
  "Version": [
-  "lib/nimit/screens/profile_screen.dart:224"
+  "lib/nimit/screens/profile_screen.dart:199"
  ],
- "Nimit 1.1.0": [
-  "lib/nimit/screens/profile_screen.dart:225"
+ "Nimit 1.3.0": [
+  "lib/nimit/screens/profile_screen.dart:200"
  ],
  "How Nimit works": [
-  "lib/nimit/screens/profile_screen.dart:245"
+  "lib/nimit/screens/profile_screen.dart:220"
  ],
  "Pythagorean numerology from your full birth name and birth date: Life Path, Destiny, Soul Urge, Personality and your personal cycles.": [
-  "lib/nimit/screens/profile_screen.dart:249"
+  "lib/nimit/screens/profile_screen.dart:224"
  ],
  "Planet positions are calculated for your birth time in your birth time zone. Without a birth time, noon is used, so your Moon sign may be off near a sign boundary. The rising sign is not shown.": [
-  "lib/nimit/screens/profile_screen.dart:253"
+  "lib/nimit/screens/profile_screen.dart:228"
  ],
  "Year, Month and Day pillars come from the Chinese solar calendar. The Hour pillar comes from your birth time, or is left open without one.": [
-  "lib/nimit/screens/profile_screen.dart:257"
+  "lib/nimit/screens/profile_screen.dart:232"
  ],
  "I Ching readings use the traditional three-coin method. Changing lines point to a second hexagram that shows where things are heading.": [
-  "lib/nimit/screens/profile_screen.dart:261"
+  "lib/nimit/screens/profile_screen.dart:236"
  ],
  "Compares Life Path numbers using the classic numerology harmony groups.": [
-  "lib/nimit/screens/profile_screen.dart:265"
+  "lib/nimit/screens/profile_screen.dart:240"
  ],
  "Based on your Personal Day number, which changes every day.": [
-  "lib/nimit/screens/profile_screen.dart:269"
+  "lib/nimit/screens/profile_screen.dart:244"
  ],
  "Good and bad days come from the traditional table of birth-year animal and weekday. Lunar dates follow the traditional Chhankitek rules. Sacred days are 8 and 15 Kert, 8 Roch and the last day of each lunar month.": [
-  "lib/nimit/screens/profile_screen.dart:273"
+  "lib/nimit/screens/profile_screen.dart:248"
+ ],
+ "Add profile": [
+  "lib/nimit/screens/profile_switcher.dart:67"
  ],
  "Tap a person to see their readings": [
   "lib/nimit/screens/profile_switcher.dart:114"
  ],
- "Now viewing {}": [
-  "lib/nimit/screens/profile_switcher.dart:144"
- ],
  "Edit Profile": [
   "lib/nimit/screens/profile_switcher.dart:178",
   "lib/views/overview_tab.dart:98"
+ ],
+ "Save changes": [
+  "lib/nimit/screens/profile_switcher.dart:180"
  ],
  "Delete {}?": [
   "lib/nimit/screens/profile_switcher.dart:190"
@@ -3233,13 +3256,13 @@
   "lib/nimit/services/ad_service.dart:19"
  ],
  "AppOpenAd failed: {}": [
-  "lib/nimit/services/ad_service.dart:97"
+  "lib/nimit/services/ad_service.dart:84"
  ],
  "InterstitialAd failed: {}": [
-  "lib/nimit/services/ad_service.dart:137"
+  "lib/nimit/services/ad_service.dart:124"
  ],
  "BannerAd failed: {}": [
-  "lib/nimit/services/ad_service.dart:226"
+  "lib/nimit/services/ad_service.dart:292"
  ],
  "The Moon flows with your Sun sign. Feelings and plans line up, so act on what matters.": [
   "lib/nimit/services/astro_calendar_service.dart:23"
@@ -3332,6 +3355,7 @@
   "lib/nimit/services/astrology_service.dart:126",
   "lib/nimit/services/astrology_service.dart:170",
   "lib/nimit/services/bazi_service.dart:12",
+  "lib/nimit/services/iching_reading.dart:146",
   "lib/nimit/services/iching_service.dart:64",
   "lib/nimit/widgets/chart_wheel.dart:7"
  ],
@@ -3350,6 +3374,7 @@
   "lib/nimit/services/astrology_service.dart:137",
   "lib/nimit/services/astrology_service.dart:181",
   "lib/nimit/services/bazi_service.dart:13",
+  "lib/nimit/services/iching_reading.dart:151",
   "lib/nimit/services/iching_service.dart:69",
   "lib/nimit/widgets/chart_wheel.dart:8"
  ],
@@ -3360,6 +3385,7 @@
   "lib/nimit/services/astrology_service.dart:159",
   "lib/nimit/services/astrology_service.dart:203",
   "lib/nimit/services/bazi_service.dart:15",
+  "lib/nimit/services/iching_reading.dart:149",
   "lib/nimit/services/iching_service.dart:67"
  ],
  "Courage to start what others only talk about": [
@@ -4445,10 +4471,6 @@
  "Challenging": [
   "lib/nimit/services/bazi_reading.dart:150"
  ],
- "This year": [
-  "lib/nimit/services/bazi_reading.dart:155",
-  "lib/nimit/widgets/bazi_views.dart:308"
- ],
  "This decade": [
   "lib/nimit/services/bazi_reading.dart:155"
  ],
@@ -4832,7 +4854,7 @@
   "lib/nimit/services/bazi_service.dart:438",
   "lib/nimit/widgets/bazi_views.dart:147",
   "lib/nimit/widgets/bazi_views.dart:1188",
-  "lib/nimit/widgets/bazi_views.dart:1389"
+  "lib/nimit/widgets/bazi_views.dart:1407"
  ],
  "Hour": [
   "lib/nimit/services/bazi_service.dart:277",
@@ -5811,16 +5833,142 @@
  "White": [
   "lib/nimit/services/guidance_service.dart:326"
  ],
+ "Old yang · changing to yin": [
+  "lib/nimit/services/iching_reading.dart:24"
+ ],
+ "Old yin · changing to yang": [
+  "lib/nimit/services/iching_reading.dart:25"
+ ],
+ "Young yang · stable": [
+  "lib/nimit/services/iching_reading.dart:26"
+ ],
+ "Young yin · stable": [
+  "lib/nimit/services/iching_reading.dart:27"
+ ],
+ "Strong yang has reached its peak and is turning to yin. Ease off here: soften, listen and let go of force.": [
+  "lib/nimit/services/iching_reading.dart:32"
+ ],
+ "Yielding yin has reached its limit and is turning to yang. The waiting here is over: it is time to act.": [
+  "lib/nimit/services/iching_reading.dart:34"
+ ],
+ "The line sits in its proper place, so this change comes naturally.": [
+  "lib/nimit/services/iching_reading.dart:41"
+ ],
+ "The line is out of its proper place, so this part of the situation feels strained until it shifts.": [
+  "lib/nimit/services/iching_reading.dart:42"
+ ],
+ "Beginning": [
+  "lib/nimit/services/iching_reading.dart:52"
+ ],
+ "The first stirrings. The matter is just starting, and small, careful steps count the most.": [
+  "lib/nimit/services/iching_reading.dart:53"
+ ],
+ "Inner Centre": [
+  "lib/nimit/services/iching_reading.dart:57"
+ ],
+ "Your inner position. Things go well when you stay modest, steady and true to yourself.": [
+  "lib/nimit/services/iching_reading.dart:58"
+ ],
+ "Threshold": [
+  "lib/nimit/services/iching_reading.dart:62"
+ ],
+ "The edge between inner and outer. A time of risk and choices, so avoid overreaching.": [
+  "lib/nimit/services/iching_reading.dart:63"
+ ],
+ "Approach": [
+  "lib/nimit/services/iching_reading.dart:67",
+  "lib/nimit/services/iching_service.dart:246"
+ ],
+ "Close to the centre of influence. Move carefully and work with those in charge.": [
+  "lib/nimit/services/iching_reading.dart:68"
+ ],
+ "Ruling Place": [
+  "lib/nimit/services/iching_reading.dart:72"
+ ],
+ "The place of leadership. Act with fairness, and your influence is at its strongest.": [
+  "lib/nimit/services/iching_reading.dart:73"
+ ],
+ "Culmination": [
+  "lib/nimit/services/iching_reading.dart:77"
+ ],
+ "The end of the matter. Do not push further; know when to stop or step back.": [
+  "lib/nimit/services/iching_reading.dart:78"
+ ],
+ "Its partner line answers it, so you will find support here.": [
+  "lib/nimit/services/iching_reading.dart:99"
+ ],
+ "Its partner line does not answer it, so rely on your own steadiness here.": [
+  "lib/nimit/services/iching_reading.dart:100"
+ ],
+ "No lines are changing, so the answer lies in the hexagram's main message.": [
+  "lib/nimit/services/iching_reading.dart:114"
+ ],
+ "One line is changing. It is the heart of the answer, so read it first.": [
+  "lib/nimit/services/iching_reading.dart:116"
+ ],
+ "Two lines are changing. Tradition reads the upper one as the main answer, with the lower as background.": [
+  "lib/nimit/services/iching_reading.dart:118"
+ ],
+ "Three lines are changing. The present and the outcome carry equal weight, so read both hexagrams together.": [
+  "lib/nimit/services/iching_reading.dart:121"
+ ],
+ "Four lines are changing. The answer leans toward where things are heading, so read the outcome first.": [
+  "lib/nimit/services/iching_reading.dart:124"
+ ],
+ "Five lines are changing. Almost everything is in motion, so the outcome hexagram is the main answer.": [
+  "lib/nimit/services/iching_reading.dart:127"
+ ],
+ "All six lines are changing. The situation is turning into its opposite, so the outcome hexagram is the answer.": [
+  "lib/nimit/services/iching_reading.dart:130"
+ ],
+ "Heaven": [
+  "lib/nimit/services/iching_reading.dart:144",
+  "lib/nimit/services/iching_service.dart:62"
+ ],
+ "Strength · Metal": [
+  "lib/nimit/services/iching_reading.dart:144"
+ ],
+ "Lake": [
+  "lib/nimit/services/iching_reading.dart:145",
+  "lib/nimit/services/iching_service.dart:63"
+ ],
+ "Joy · Metal": [
+  "lib/nimit/services/iching_reading.dart:145"
+ ],
+ "Clarity · Fire": [
+  "lib/nimit/services/iching_reading.dart:146"
+ ],
+ "Thunder": [
+  "lib/nimit/services/iching_reading.dart:147",
+  "lib/nimit/services/iching_service.dart:65"
+ ],
+ "Movement · Wood": [
+  "lib/nimit/services/iching_reading.dart:147"
+ ],
+ "Wind": [
+  "lib/nimit/services/iching_reading.dart:148",
+  "lib/nimit/services/iching_service.dart:66"
+ ],
+ "Gentle influence · Wood": [
+  "lib/nimit/services/iching_reading.dart:148"
+ ],
+ "Danger and depth · Water": [
+  "lib/nimit/services/iching_reading.dart:149"
+ ],
+ "Mountain": [
+  "lib/nimit/services/iching_reading.dart:150",
+  "lib/nimit/services/iching_service.dart:68"
+ ],
+ "Stillness · Earth": [
+  "lib/nimit/services/iching_reading.dart:150"
+ ],
+ "Yielding · Earth": [
+  "lib/nimit/services/iching_reading.dart:151"
+ ],
  "Qian": [
   "lib/nimit/services/iching_service.dart:62"
  ],
- "Heaven": [
-  "lib/nimit/services/iching_service.dart:62"
- ],
  "Dui": [
-  "lib/nimit/services/iching_service.dart:63"
- ],
- "Lake": [
   "lib/nimit/services/iching_service.dart:63"
  ],
  "Li": [
@@ -5829,22 +5977,13 @@
  "Zhen": [
   "lib/nimit/services/iching_service.dart:65"
  ],
- "Thunder": [
-  "lib/nimit/services/iching_service.dart:65"
- ],
  "Xun": [
-  "lib/nimit/services/iching_service.dart:66"
- ],
- "Wind": [
   "lib/nimit/services/iching_service.dart:66"
  ],
  "Kan": [
   "lib/nimit/services/iching_service.dart:67"
  ],
  "Gen": [
-  "lib/nimit/services/iching_service.dart:68"
- ],
- "Mountain": [
   "lib/nimit/services/iching_service.dart:68"
  ],
  "Kun": [
@@ -6038,9 +6177,6 @@
  ],
  "Something has been neglected. Look at its causes, then put in steady effort to restore it.": [
   "lib/nimit/services/iching_service.dart:241"
- ],
- "Approach": [
-  "lib/nimit/services/iching_service.dart:246"
  ],
  "Growth, Opportunity, Care": [
   "lib/nimit/services/iching_service.dart:247"
@@ -7424,10 +7560,10 @@
  "NIMIT": [
   "lib/nimit/widgets/art.dart:165"
  ],
- "Strength": [
+ "Cycles": [
   "lib/nimit/widgets/bazi_views.dart:105"
  ],
- "Cycles": [
+ "Strength": [
   "lib/nimit/widgets/bazi_views.dart:105"
  ],
  "Four Pillars": [
@@ -7540,7 +7676,8 @@
   "lib/nimit/widgets/bazi_views.dart:999"
  ],
  "Nobleman day": [
-  "lib/nimit/widgets/bazi_views.dart:1119"
+  "lib/nimit/widgets/bazi_views.dart:1119",
+  "lib/nimit/widgets/bazi_views.dart:1388"
  ],
  "Nobleman Days": [
   "lib/nimit/widgets/bazi_views.dart:1126"
@@ -7554,15 +7691,15 @@
  "None of your saved profiles has your Nobleman sign yet. Add family and friends to find yours.": [
   "lib/nimit/widgets/bazi_views.dart:1246"
  ],
- "Nobleman day: a good day to ask for help and meet mentors.": [
-  "lib/nimit/widgets/bazi_views.dart:1409"
- ],
  "Noto Sans Symbols": [
   "lib/nimit/widgets/chart_wheel.dart:92",
   "lib/nimit/widgets/chart_wheel.dart:148"
  ],
+ "[\\p{Script=Latin}\\s'’.\\-]": [
+  "lib/nimit/widgets/common.dart:12"
+ ],
  "EN": [
-  "lib/nimit/widgets/common.dart:605"
+  "lib/nimit/widgets/common.dart:619"
  ],
  "Embrace": [
   "lib/nimit/widgets/cycle_insight_view.dart:17"
@@ -7575,9 +7712,6 @@
  ],
  "Sun in {}": [
   "lib/nimit/widgets/guidance_slides.dart:159"
- ],
- "Jupiter in {}": [
-  "lib/nimit/widgets/guidance_slides.dart:167"
  ],
  "Today brings elements your chart needs. A good day to move forward.": [
   "lib/nimit/widgets/guidance_slides.dart:183"

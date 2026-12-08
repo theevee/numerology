@@ -459,6 +459,78 @@ class _CalendarTabState extends State<_CalendarTab> {
   void _open(Widget screen) =>
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
 
+  /// Full reading for Personal Year [py], which falls in calendar [year].
+  Widget _yearScreen(int py, int year) => CycleDetailScreen(
+    title: 'Personal Year',
+    number: py,
+    insight: CycleInsights.of(
+      CycleKind.year,
+      NumerologyCalculator.toSingleDigitBase(py),
+    ),
+    caption: '$year',
+    guidance: NumerologyInterpretations.personalYearGuidance[py] ?? '',
+    color: NimitColors.amber,
+    extra: [
+      const SectionTitle('Your 9-year cycle'),
+      NimitCard(child: _NineYearCycle(current: py)),
+    ],
+  );
+
+  /// One calendar year in the 11-year list: its Personal Year and theme.
+  Widget _yearRow(int year, int py, {required bool current}) {
+    final (heading, _) = splitGuidance(
+      tr(NumerologyInterpretations.personalYearGuidance[py] ?? ''),
+    );
+    return InkWell(
+      onTap: () => _open(_yearScreen(py, year)),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+        decoration: current
+            ? BoxDecoration(
+                color: NimitColors.goldWash,
+                borderRadius: BorderRadius.circular(10),
+              )
+            : null,
+        child: Row(
+          children: [
+            SizedBox(
+              width: 44,
+              child: Text(
+                L10n.digits(year),
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: current ? FontWeight.w700 : FontWeight.w600,
+                  color: current ? NimitColors.goldDeep : NimitColors.inkSoft,
+                ),
+              ),
+            ),
+            TintCircle(text: '$py', color: _dayColor(py), size: 32),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (current)
+                    const Text('This year', style: NimitText.caption),
+                  Text(
+                    heading,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: NimitText.body.copyWith(
+                      fontWeight: current ? FontWeight.w600 : null,
+                      color: NimitColors.ink,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const Icon(Icons.chevron_right, color: NimitColors.inkMuted),
+          ],
+        ),
+      ),
+    );
+  }
+
   /// One upcoming month: its Personal Month number and theme.
   Widget _monthAheadRow(DateTime month, int n, {required bool last}) {
     final (heading, _) = splitGuidance(tr(personalMonthThemes[n] ?? ''));
@@ -572,24 +644,7 @@ class _CalendarTabState extends State<_CalendarTab> {
                 NumerologyInterpretations.personalYearGuidance[py] ?? '',
               ),
               color: NimitColors.amber,
-              onTap: () => _open(
-                CycleDetailScreen(
-                  title: 'Personal Year',
-                  number: py,
-                  insight: CycleInsights.of(
-                    CycleKind.year,
-                    NumerologyCalculator.toSingleDigitBase(py),
-                  ),
-                  caption: '${_month.year}',
-                  guidance:
-                      NumerologyInterpretations.personalYearGuidance[py] ?? '',
-                  color: NimitColors.amber,
-                  extra: [
-                    const SectionTitle('Your 9-year cycle'),
-                    NimitCard(child: _NineYearCycle(current: py)),
-                  ],
-                ),
-              ),
+              onTap: () => _open(_yearScreen(py, _month.year)),
             ),
           ],
         ),
@@ -702,6 +757,21 @@ class _CalendarTabState extends State<_CalendarTab> {
                 'Small number: the Personal Day',
                 style: NimitText.caption,
               ),
+            ],
+          ),
+        ),
+        const SectionTitle('Your years'),
+        const Text(
+          'Five years back and five ahead, so you can see where you have been and plan what comes next.',
+          style: NimitText.caption,
+        ),
+        const SizedBox(height: 8),
+        NimitCard(
+          padding: const EdgeInsets.all(6),
+          child: Column(
+            children: [
+              for (var y = today.year - 5; y <= today.year + 5; y++)
+                _yearRow(y, yearOf(DateTime(y)), current: y == today.year),
             ],
           ),
         ),

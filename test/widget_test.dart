@@ -15,6 +15,8 @@ import 'package:numerology/nimit/screens/astro_detail_screen.dart';
 import 'package:numerology/nimit/theme.dart';
 import 'package:numerology/nimit/widgets/common.dart';
 import 'package:numerology/nimit/services/nimit_store.dart';
+import 'package:numerology/nimit/services/iching_reading.dart';
+import 'package:numerology/nimit/services/iching_service.dart';
 
 Future<void> _pumpUntil(WidgetTester tester, Finder finder) async {
   for (int i = 0; i < 40; i++) {
@@ -458,7 +460,7 @@ void main() {
     await tester.pump(const Duration(seconds: 2));
   });
 
-  testWidgets('I Ching insight writes a reflection linked to the reading', (
+  testWidgets('I Ching insight shows the answer, lines and details', (
     tester,
   ) async {
     await tester.binding.setSurfaceSize(const Size(400, 860));
@@ -482,39 +484,53 @@ void main() {
     await tester.tap(find.text('Get Deeper Insight'));
     await tester.pump(const Duration(milliseconds: 600));
 
-    final write = find.text('Write a Reflection');
-    await tester.dragUntilVisible(
-      write,
-      find.byType(Scrollable).last,
-      const Offset(0, -200),
-    );
-    await tester.pump(const Duration(milliseconds: 300));
-    await tester.tap(write);
-    for (int i = 0; i < 4; i++) {
-      await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('The Answer'), findsOneWidget);
+    expect(find.text('Changing Lines'), findsOneWidget);
+    final sheet = find.byType(Scrollable).last;
+    for (final title in [
+      'Your Six Lines',
+      'The Two Trigrams',
+      'Hidden Influence',
+    ]) {
+      await tester.dragUntilVisible(
+        find.text(title),
+        sheet,
+        const Offset(0, -200),
+      );
+      await tester.pump(const Duration(milliseconds: 200));
+      expect(find.text(title), findsOneWidget);
     }
-    expect(find.text('New Entry'), findsOneWidget);
-    expect(find.textContaining('I Ching · '), findsOneWidget);
-
-    await tester.enterText(find.byType(TextField), 'Take one small step.');
-    await tester.pump();
-    await tester.tap(find.text('Save'));
-    await tester.runAsync(() async {
-      await _pumpUntil(tester, find.text('Reflection saved to your Journal'));
-    });
-    await tester.pump(const Duration(milliseconds: 600));
-    expect(find.text('Reflection saved to your Journal'), findsOneWidget);
-    expect(find.text('Write Another'), findsOneWidget);
-
-    await tester.runAsync(() async {
-      final e = (await NimitStore.journal()).single;
-      expect(e.body, 'Take one small step.');
-      expect(e.refTitle, startsWith('I Ching · '));
-      expect(e.prompt, contains('small action'));
-    });
+    // Six line rows, top to bottom.
+    expect(find.textContaining('Line 1 · '), findsWidgets);
+    expect(find.textContaining('Line 6 · '), findsWidgets);
+    expect(find.text('Write a Reflection'), findsNothing);
+    expect(find.text('Reflect'), findsNothing);
 
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 2));
+  });
+
+  test('I Ching reading picks the main line by the traditional rules', () {
+    final at = DateTime(2026, 1, 1);
+    // One changing line (line 3, old yin): it is the main line.
+    var r = IChingReading(IChingCast([7, 8, 6, 7, 8, 7], at));
+    expect(r.mainLine?.position, 3);
+    expect(r.outcomeLeads, isFalse);
+    // Two changing lines: the upper one leads.
+    r = IChingReading(IChingCast([9, 8, 7, 7, 6, 7], at));
+    expect(r.mainLine?.position, 5);
+    // Four changing lines: the outcome hexagram leads, no single line.
+    r = IChingReading(IChingCast([9, 6, 9, 6, 7, 8], at));
+    expect(r.mainLine, isNull);
+    expect(r.outcomeLeads, isTrue);
+    // Line 1 yang is in place; line 2 yang is not.
+    r = IChingReading(IChingCast([7, 7, 8, 8, 8, 8], at));
+    expect(r.lines[0].inPlace, isTrue);
+    expect(r.lines[1].inPlace, isFalse);
+    // Line 1 (yang) is answered by line 4 (yin).
+    expect(r.answered(r.lines[0]), isTrue);
+    // Nuclear hexagram of The Creative is The Creative.
+    expect(IChingReading(IChingCast([7, 7, 7, 7, 7, 7], at)).nuclear.number, 1);
   });
 
   testWidgets('detail screens keep content above the navigation bar', (

@@ -52,8 +52,6 @@ class _AdvancedTabState extends State<AdvancedTab> {
             const SectionTitle('Arrows of Strength'),
             _ArrowsCard(arrows: grid.strengthArrows, color: NimitColors.gold),
           ],
-          const SectionTitle('The 3 Planes of Expression'),
-          _PlanesCard(grid: grid),
           if (grid.challengeArrows.isNotEmpty) ...[
             const SectionTitle('Arrows to Grow'),
             _ArrowsCard(
@@ -61,6 +59,8 @@ class _AdvancedTabState extends State<AdvancedTab> {
               color: NimitColors.violet,
             ),
           ],
+          const SectionTitle('The 3 Planes of Expression'),
+          _PlanesCard(grid: grid),
         ],
         if (_section == 1) ...[
           SectionTitle(
