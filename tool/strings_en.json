@@ -2532,7 +2532,7 @@
  ],
  "Personal Day {}": [
   "lib/nimit/screens/daily_guidance_screen.dart:204",
-  "lib/nimit/screens/home_screen.dart:208"
+  "lib/nimit/screens/home_screen.dart:211"
  ],
  "Auspicious Activities": [
   "lib/nimit/screens/daily_guidance_screen.dart:241"
@@ -2687,16 +2687,16 @@
   "lib/nimit/screens/home_screen.dart:118"
  ],
  "Today's Guidance": [
-  "lib/nimit/screens/home_screen.dart:204"
+  "lib/nimit/screens/home_screen.dart:207"
  ],
  "Upcoming Nobleman Days": [
-  "lib/nimit/screens/home_screen.dart:347"
+  "lib/nimit/screens/home_screen.dart:350"
  ],
  "Days when helpful people and support come to you.": [
-  "lib/nimit/screens/home_screen.dart:354"
+  "lib/nimit/screens/home_screen.dart:357"
  ],
  "Today": [
-  "lib/nimit/screens/home_screen.dart:413",
+  "lib/nimit/screens/home_screen.dart:416",
   "lib/nimit/screens/numerology_screen.dart:592",
   "lib/nimit/screens/numerology_screen.dart:696",
   "lib/nimit/widgets/bazi_views.dart:1142",
@@ -3099,7 +3099,7 @@
  "Myanmar": [
   "lib/nimit/screens/profile_form.dart:296"
  ],
- "Cambodia, Thailand, Vietnam, Laos": [
+ "Cambodia, Vietnam, Laos": [
   "lib/nimit/screens/profile_form.dart:297"
  ],
  "China, Singapore, Philippines, Perth": [

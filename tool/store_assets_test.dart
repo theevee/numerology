@@ -1,5 +1,7 @@
 // Temporary: renders Google Play graphics into store/graphics.
 // Run: flutter test tool/store_assets_test.dart
+// App Store (6.9" iPhone, 1320 × 2868) into store/graphics/ios:
+//   STORE_IOS=1 flutter test tool/store_assets_test.dart
 import 'dart:io';
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
@@ -48,10 +50,7 @@ Future<void> _screen(WidgetTester tester, String path) async {
   await tester.runAsync(() async {
     final rv = tester.binding.renderViews.first;
     final layer = rv.debugLayer! as OffsetLayer;
-    await _save(
-      await layer.toImage(rv.paintBounds, pixelRatio: 1),
-      path,
-    );
+    await _save(await layer.toImage(rv.paintBounds, pixelRatio: 1), path);
   });
 }
 
@@ -94,66 +93,69 @@ Future<void> _widget(
 
 Widget _feature(String title, String subtitle) => Material(
   child: Stack(
-  fit: StackFit.expand,
-  children: [
-    Image.asset(
-      'assets/images/home_bg.jpg',
-      fit: BoxFit.cover,
-      alignment: const Alignment(0, 0.15),
-    ),
-    DecoratedBox(
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            NimitColors.nightDeep.withValues(alpha: 0.85),
-            NimitColors.nightDeep.withValues(alpha: 0.35),
-            Colors.transparent,
-          ],
-          stops: const [0, 0.55, 1],
+    fit: StackFit.expand,
+    children: [
+      Image.asset(
+        'assets/images/home_bg.jpg',
+        fit: BoxFit.cover,
+        alignment: const Alignment(0, 0.15),
+      ),
+      DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: [
+              NimitColors.nightDeep.withValues(alpha: 0.85),
+              NimitColors.nightDeep.withValues(alpha: 0.35),
+              Colors.transparent,
+            ],
+            stops: const [0, 0.55, 1],
+          ),
         ),
       ),
-    ),
-    Padding(
-      padding: const EdgeInsets.fromLTRB(56, 40, 40, 40),
-      child: Row(
-        children: [
-          const NimitLogo(height: 300),
-          const SizedBox(width: 40),
-          Expanded(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  title,
-                  style: const TextStyle(
-                    fontFamily: kSerif,
-                    fontFamilyFallback: ['Khmer Sangam MN', ...kSerifFallback],
-                    fontSize: 40,
-                    height: 1.25,
-                    color: Color(0xFFF3E7D3),
-                    shadows: [Shadow(blurRadius: 10, color: Colors.black54)],
+      Padding(
+        padding: const EdgeInsets.fromLTRB(56, 40, 40, 40),
+        child: Row(
+          children: [
+            const NimitLogo(height: 300),
+            const SizedBox(width: 40),
+            Expanded(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    title,
+                    style: const TextStyle(
+                      fontFamily: kSerif,
+                      fontFamilyFallback: [
+                        'Khmer Sangam MN',
+                        ...kSerifFallback,
+                      ],
+                      fontSize: 40,
+                      height: 1.25,
+                      color: Color(0xFFF3E7D3),
+                      shadows: [Shadow(blurRadius: 10, color: Colors.black54)],
+                    ),
                   ),
-                ),
-                const SizedBox(height: 16),
-                Text(
-                  subtitle,
-                  style: const TextStyle(
-                    fontFamily: 'Roboto',
-                    fontFamilyFallback: ['Khmer Sangam MN'],
-                    fontSize: 20,
-                    height: 1.5,
-                    color: NimitColors.goldSoft,
-                    shadows: [Shadow(blurRadius: 8, color: Colors.black54)],
+                  const SizedBox(height: 16),
+                  Text(
+                    subtitle,
+                    style: const TextStyle(
+                      fontFamily: 'Roboto',
+                      fontFamilyFallback: ['Khmer Sangam MN'],
+                      fontSize: 20,
+                      height: 1.5,
+                      color: NimitColors.goldSoft,
+                      shadows: [Shadow(blurRadius: 8, color: Colors.black54)],
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
-    ),
-  ],
+    ],
   ),
 );
 
@@ -168,50 +170,56 @@ void main() {
     kDrawEmoji = false;
     tester.view.physicalSize = const Size(1200, 700);
     tester.view.devicePixelRatio = 1;
+    final ios = Platform.environment['STORE_IOS'] == '1';
 
-    // App icon, 512 × 512: launcher foreground on its cream background.
-    await _widget(
-      tester,
-      Container(
-        color: const Color(0xFFF8F2EA),
-        child: Image.file(
-          File(
-            'android/app/src/main/res/drawable-nodpi/ic_launcher_foreground.png',
+    if (!ios) {
+      // App icon, 512 × 512: launcher foreground on its cream background.
+      await _widget(
+        tester,
+        Container(
+          color: const Color(0xFFF8F2EA),
+          child: Image.file(
+            File(
+              'android/app/src/main/res/drawable-nodpi/ic_launcher_foreground.png',
+            ),
+            fit: BoxFit.cover,
           ),
-          fit: BoxFit.cover,
         ),
-      ),
-      const Size(512, 512),
-      1,
-      '$_out/icon_512.png',
-    );
+        const Size(512, 512),
+        1,
+        '$_out/icon_512.png',
+      );
 
-    // Feature graphics, 1024 × 500.
-    await _widget(
-      tester,
-      _feature(
-        'Your personal\nmetaphysics guide',
-        'Numerology · Astrology · BaZi\nI Ching · Khmer Calendar',
-      ),
-      const Size(1024, 500),
-      1,
-      '$_out/feature_en.png',
-    );
-    await _widget(
-      tester,
-      _feature(
-        'មគ្គុទ្ទេសក៍ជោគវាសនា\nផ្ទាល់ខ្លួនរបស់អ្នក',
-        'លេខវិទ្យា · តារាសាស្ត្រ · ប៉ាជឺ\nអ៊ីជីង · ប្រតិទិនខ្មែរ',
-      ),
-      const Size(1024, 500),
-      1,
-      '$_out/feature_km.png',
-    );
-    await tester.pumpWidget(const SizedBox());
+      // Feature graphics, 1024 × 500.
+      await _widget(
+        tester,
+        _feature(
+          'Your personal\nmetaphysics guide',
+          'Numerology · Astrology · BaZi\nI Ching · Khmer Calendar',
+        ),
+        const Size(1024, 500),
+        1,
+        '$_out/feature_en.png',
+      );
+      await _widget(
+        tester,
+        _feature(
+          'មគ្គុទ្ទេសក៍ជោគវាសនា\nផ្ទាល់ខ្លួនរបស់អ្នក',
+          'លេខវិទ្យា · តារាសាស្ត្រ · ប៉ាជឺ\nអ៊ីជីង · ប្រតិទិនខ្មែរ',
+        ),
+        const Size(1024, 500),
+        1,
+        '$_out/feature_km.png',
+      );
+      await tester.pumpWidget(const SizedBox());
+    }
 
-    // Phone screenshots, 1080 × 1920.
-    tester.view.physicalSize = const Size(1080, 1920);
-    tester.view.devicePixelRatio = 2.625;
+    // Phone screenshots: Play 1080 × 1920, App Store 1320 × 2868.
+    tester.view.physicalSize = ios
+        ? const Size(1320, 2868)
+        : const Size(1080, 1920);
+    tester.view.devicePixelRatio = ios ? 3 : 2.625;
+    final out = ios ? '$_out/ios' : _out;
     for (final lang in const ['en', 'km']) {
       await tester.runAsync(() async {
         await DatabaseService.instance.close().catchError((_) {});
@@ -235,7 +243,7 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await tester.pumpWidget(const NumerologyApp());
       await _settle(tester);
-      await _screen(tester, '$_out/$lang/1_home.png');
+      await _screen(tester, '$out/$lang/1_home.png');
 
       L10n.setLanguage(lang);
       var n = 2;
@@ -250,14 +258,14 @@ void main() {
         await tester.ensureVisible(f);
         await tester.tap(f);
         await _settle(tester);
-        await _screen(tester, '$_out/$lang/${n++}_$name.png');
+        await _screen(tester, '$out/$lang/${n++}_$name.png');
         tester.state<NavigatorState>(find.byType(Navigator).first).pop();
         await _settle(tester, 6);
       }
       // The Guidance tab: today's guidance from every system.
       await tester.tap(find.text(tr('Guidance')).last);
       await _settle(tester);
-      await _screen(tester, '$_out/$lang/${n++}_guidance.png');
+      await _screen(tester, '$out/$lang/${n++}_guidance.png');
       await tester.tap(find.text(tr('Home')).last);
       await _settle(tester, 6);
     }

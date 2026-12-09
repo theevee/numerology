@@ -294,7 +294,7 @@ const _zones = <(int, String)>[
   (345, 'Nepal'),
   (360, 'Dhaka'),
   (390, 'Myanmar'),
-  (420, 'Cambodia, Thailand, Vietnam, Laos'),
+  (420, 'Cambodia, Vietnam, Laos'),
   (480, 'China, Singapore, Philippines, Perth'),
   (540, 'Japan, Korea'),
   (570, 'Adelaide'),

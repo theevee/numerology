@@ -35,10 +35,23 @@ class L10n {
           .replaceAll('{}', '')
           .replaceAll(RegExp(r'[\s·,:()]'), '');
       if (fixed.isEmpty) return;
-      final pattern = RegExp(
-        '^${en.split('{}').map(RegExp.escape).join('(.+?)')}\$',
-        dotAll: true,
-      );
+      // A placeholder glued to a letter or digit ('{}th', 'No.{}') stands
+      // for one word, so '{}th' can't swallow a whole phrase ending in
+      // "Perth".
+      final parts = en.split('{}');
+      final buf = StringBuffer('^${RegExp.escape(parts.first)}');
+      final glued = RegExp(r'[\p{L}\p{N}]', unicode: true);
+      for (var i = 1; i < parts.length; i++) {
+        final before = parts[i - 1];
+        final after = parts[i];
+        final tight =
+            (before.isNotEmpty && glued.hasMatch(before[before.length - 1])) ||
+            (after.isNotEmpty && glued.hasMatch(after[0]));
+        buf
+          ..write(tight ? r'(\S+?)' : '(.+?)')
+          ..write(RegExp.escape(after));
+      }
+      final pattern = RegExp('$buf\$', dotAll: true);
       list.add(_Template(pattern, km, fixed.length));
     });
     // Most specific (most fixed text) first.
