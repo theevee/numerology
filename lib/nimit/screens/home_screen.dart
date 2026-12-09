@@ -7,6 +7,7 @@ import '../services/bazi_service.dart';
 import '../services/guidance_service.dart';
 import '../services/khmer_year_service.dart';
 import '../theme.dart';
+import '../widgets/about_sheet.dart';
 import '../widgets/art.dart';
 import '../widgets/common.dart';
 import 'astrology_screen.dart';
@@ -106,13 +107,25 @@ class HomeScreen extends StatelessWidget {
               child: Stack(
                 children: [
                   // No banner background: the header sits on the page colour.
-                  // Full logo, centred at the top.
-                  const SafeArea(
+                  // Full logo, centred at the top. Tap it for About Nimit.
+                  SafeArea(
                     child: Align(
                       alignment: Alignment.topCenter,
                       child: Padding(
-                        padding: EdgeInsets.only(top: 6),
-                        child: NimitLogo(height: 84),
+                        padding: const EdgeInsets.only(top: 6),
+                        child: Semantics(
+                          button: true,
+                          label: tr('About Nimit'),
+                          child: GestureDetector(
+                            key: const Key('home-logo'),
+                            behavior: HitTestBehavior.opaque,
+                            onTap: () => showAboutNimit(context),
+                            // The button's label replaces the image's.
+                            child: const ExcludeSemantics(
+                              child: NimitLogo(height: 84),
+                            ),
+                          ),
+                        ),
                       ),
                     ),
                   ),

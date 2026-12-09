@@ -1342,8 +1342,9 @@
  "Compatibility": [
   "lib/nimit/screens/astro_detail_screen.dart:176",
   "lib/nimit/screens/compatibility_screen.dart:116",
-  "lib/nimit/screens/home_screen.dart:83",
-  "lib/nimit/screens/profile_screen.dart:239"
+  "lib/nimit/screens/home_screen.dart:84",
+  "lib/nimit/screens/profile_screen.dart:239",
+  "lib/nimit/widgets/about_sheet.dart:73"
  ],
  "Flows easily with": [
   "lib/nimit/screens/astro_detail_screen.dart:181"
@@ -1407,8 +1408,9 @@
  "Astrology": [
   "lib/nimit/screens/astrology_screen.dart:61",
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:56",
-  "lib/nimit/screens/profile_screen.dart:227"
+  "lib/nimit/screens/home_screen.dart:57",
+  "lib/nimit/screens/profile_screen.dart:227",
+  "lib/nimit/widgets/about_sheet.dart:39"
  ],
  "Overview": [
   "lib/nimit/screens/astrology_screen.dart:62",
@@ -1720,8 +1722,9 @@
   "lib/nimit/screens/bazi_screen.dart:41",
   "lib/nimit/screens/calculate_screen.dart:40",
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:65",
-  "lib/nimit/screens/profile_screen.dart:231"
+  "lib/nimit/screens/home_screen.dart:66",
+  "lib/nimit/screens/profile_screen.dart:231",
+  "lib/nimit/widgets/about_sheet.dart:50"
  ],
  "Add your time of birth in My Profile to see the Hour pillar.": [
   "lib/nimit/screens/bazi_screen.dart:55"
@@ -2529,7 +2532,7 @@
  ],
  "Personal Day {}": [
   "lib/nimit/screens/daily_guidance_screen.dart:204",
-  "lib/nimit/screens/home_screen.dart:198"
+  "lib/nimit/screens/home_screen.dart:208"
  ],
  "Auspicious Activities": [
   "lib/nimit/screens/daily_guidance_screen.dart:241"
@@ -2539,8 +2542,9 @@
  ],
  "I Ching": [
   "lib/nimit/screens/divination_screen.dart:34",
-  "lib/nimit/screens/home_screen.dart:91",
-  "lib/nimit/screens/profile_screen.dart:235"
+  "lib/nimit/screens/home_screen.dart:92",
+  "lib/nimit/screens/profile_screen.dart:235",
+  "lib/nimit/widgets/about_sheet.dart:83"
  ],
  "Today's Reading": [
   "lib/nimit/screens/divination_screen.dart:35"
@@ -2568,8 +2572,8 @@
  ],
  "Line {} · {}": [
   "lib/nimit/screens/divination_screen.dart:256",
-  "lib/nimit/screens/divination_screen.dart:411",
-  "lib/nimit/screens/divination_screen.dart:482"
+  "lib/nimit/screens/divination_screen.dart:410",
+  "lib/nimit/screens/divination_screen.dart:481"
  ],
  "Changing Lines": [
   "lib/nimit/screens/divination_screen.dart:269"
@@ -2584,52 +2588,53 @@
   "lib/nimit/screens/divination_screen.dart:317"
  ],
  "The Two Trigrams": [
-  "lib/nimit/screens/divination_screen.dart:328"
+  "lib/nimit/screens/divination_screen.dart:327"
  ],
  "Upper · outer world": [
-  "lib/nimit/screens/divination_screen.dart:335"
+  "lib/nimit/screens/divination_screen.dart:334"
  ],
  "Lower · inner world": [
-  "lib/nimit/screens/divination_screen.dart:337"
+  "lib/nimit/screens/divination_screen.dart:336"
  ],
  "Hidden Influence": [
-  "lib/nimit/screens/divination_screen.dart:341"
+  "lib/nimit/screens/divination_screen.dart:340"
  ],
  "The inner lines of your hexagram form a second one. It shows the quieter force at work beneath the surface.": [
-  "lib/nimit/screens/divination_screen.dart:366"
+  "lib/nimit/screens/divination_screen.dart:365"
  ],
  "Main line": [
-  "lib/nimit/screens/divination_screen.dart:426"
+  "lib/nimit/screens/divination_screen.dart:425"
  ],
  "Ask another question": [
-  "lib/nimit/screens/divination_screen.dart:589"
+  "lib/nimit/screens/divination_screen.dart:588"
  ],
  "Hold your question in mind": [
-  "lib/nimit/screens/divination_screen.dart:603"
+  "lib/nimit/screens/divination_screen.dart:602"
  ],
  "Open questions work best: “What should I understand about…?” rather than yes or no.": [
-  "lib/nimit/screens/divination_screen.dart:614"
+  "lib/nimit/screens/divination_screen.dart:613"
  ],
  "What guidance do I need about…": [
-  "lib/nimit/screens/divination_screen.dart:625"
+  "lib/nimit/screens/divination_screen.dart:624"
  ],
  "Casting the coins…": [
-  "lib/nimit/screens/divination_screen.dart:631"
+  "lib/nimit/screens/divination_screen.dart:630"
  ],
  "Cast the Coins": [
-  "lib/nimit/screens/divination_screen.dart:631"
+  "lib/nimit/screens/divination_screen.dart:630"
  ],
  "No readings yet": [
-  "lib/nimit/screens/divination_screen.dart:661"
+  "lib/nimit/screens/divination_screen.dart:660"
  ],
  "Your I Ching readings will appear here.": [
-  "lib/nimit/screens/divination_screen.dart:662"
+  "lib/nimit/screens/divination_screen.dart:661"
  ],
  "Numerology": [
   "lib/nimit/screens/guidance_screen.dart:16",
-  "lib/nimit/screens/home_screen.dart:48",
+  "lib/nimit/screens/home_screen.dart:49",
   "lib/nimit/screens/numerology_screen.dart:34",
-  "lib/nimit/screens/profile_screen.dart:223"
+  "lib/nimit/screens/profile_screen.dart:223",
+  "lib/nimit/widgets/about_sheet.dart:27"
  ],
  "Khmer": [
   "lib/nimit/screens/guidance_screen.dart:16",
@@ -2640,48 +2645,58 @@
   "lib/nimit/screens/main_shell.dart:75"
  ],
  "Good morning,": [
-  "lib/nimit/screens/home_screen.dart:28"
- ],
- "Good afternoon,": [
   "lib/nimit/screens/home_screen.dart:29"
  ],
- "Good evening,": [
+ "Good afternoon,": [
   "lib/nimit/screens/home_screen.dart:30"
  ],
+ "Good evening,": [
+  "lib/nimit/screens/home_screen.dart:31"
+ ],
  "Numbers & Life Path": [
-  "lib/nimit/screens/home_screen.dart:49"
+  "lib/nimit/screens/home_screen.dart:50",
+  "lib/nimit/widgets/about_sheet.dart:28"
  ],
  "Birth Chart & Planetary Influences": [
-  "lib/nimit/screens/home_screen.dart:57"
+  "lib/nimit/screens/home_screen.dart:58",
+  "lib/nimit/widgets/about_sheet.dart:40"
  ],
  "Four Pillars & Element Analysis": [
-  "lib/nimit/screens/home_screen.dart:66"
+  "lib/nimit/screens/home_screen.dart:67",
+  "lib/nimit/widgets/about_sheet.dart:51"
  ],
  "Khmer Metaphysics": [
-  "lib/nimit/screens/home_screen.dart:74",
+  "lib/nimit/screens/home_screen.dart:75",
   "lib/nimit/screens/khmer_metaphysics_screen.dart:324",
-  "lib/nimit/screens/profile_screen.dart:247"
+  "lib/nimit/screens/profile_screen.dart:247",
+  "lib/nimit/widgets/about_sheet.dart:62"
  ],
  "Good Days, Calendar & Zodiac": [
-  "lib/nimit/screens/home_screen.dart:75"
+  "lib/nimit/screens/home_screen.dart:76",
+  "lib/nimit/widgets/about_sheet.dart:63"
  ],
  "Love, Family & Relationships": [
-  "lib/nimit/screens/home_screen.dart:84"
+  "lib/nimit/screens/home_screen.dart:85",
+  "lib/nimit/widgets/about_sheet.dart:74"
  ],
  "Ancient divination & daily hexagram": [
-  "lib/nimit/screens/home_screen.dart:92"
+  "lib/nimit/screens/home_screen.dart:93",
+  "lib/nimit/widgets/about_sheet.dart:84"
+ ],
+ "About Nimit": [
+  "lib/nimit/screens/home_screen.dart:118"
  ],
  "Today's Guidance": [
-  "lib/nimit/screens/home_screen.dart:194"
+  "lib/nimit/screens/home_screen.dart:204"
  ],
  "Upcoming Nobleman Days": [
-  "lib/nimit/screens/home_screen.dart:337"
+  "lib/nimit/screens/home_screen.dart:347"
  ],
  "Days when helpful people and support come to you.": [
-  "lib/nimit/screens/home_screen.dart:344"
+  "lib/nimit/screens/home_screen.dart:354"
  ],
  "Today": [
-  "lib/nimit/screens/home_screen.dart:403",
+  "lib/nimit/screens/home_screen.dart:413",
   "lib/nimit/screens/numerology_screen.dart:592",
   "lib/nimit/screens/numerology_screen.dart:696",
   "lib/nimit/widgets/bazi_views.dart:1142",
@@ -3355,7 +3370,7 @@
   "lib/nimit/services/astrology_service.dart:126",
   "lib/nimit/services/astrology_service.dart:170",
   "lib/nimit/services/bazi_service.dart:12",
-  "lib/nimit/services/iching_reading.dart:146",
+  "lib/nimit/services/iching_reading.dart:147",
   "lib/nimit/services/iching_service.dart:64",
   "lib/nimit/widgets/chart_wheel.dart:7"
  ],
@@ -3374,7 +3389,7 @@
   "lib/nimit/services/astrology_service.dart:137",
   "lib/nimit/services/astrology_service.dart:181",
   "lib/nimit/services/bazi_service.dart:13",
-  "lib/nimit/services/iching_reading.dart:151",
+  "lib/nimit/services/iching_reading.dart:152",
   "lib/nimit/services/iching_service.dart:69",
   "lib/nimit/widgets/chart_wheel.dart:8"
  ],
@@ -3385,7 +3400,7 @@
   "lib/nimit/services/astrology_service.dart:159",
   "lib/nimit/services/astrology_service.dart:203",
   "lib/nimit/services/bazi_service.dart:15",
-  "lib/nimit/services/iching_reading.dart:149",
+  "lib/nimit/services/iching_reading.dart:150",
   "lib/nimit/services/iching_service.dart:67"
  ],
  "Courage to start what others only talk about": [
@@ -5904,66 +5919,66 @@
   "lib/nimit/services/iching_reading.dart:114"
  ],
  "One line is changing. It is the heart of the answer, so read it first.": [
-  "lib/nimit/services/iching_reading.dart:116"
+  "lib/nimit/services/iching_reading.dart:117"
  ],
  "Two lines are changing. Tradition reads the upper one as the main answer, with the lower as background.": [
-  "lib/nimit/services/iching_reading.dart:118"
+  "lib/nimit/services/iching_reading.dart:119"
  ],
  "Three lines are changing. The present and the outcome carry equal weight, so read both hexagrams together.": [
-  "lib/nimit/services/iching_reading.dart:121"
+  "lib/nimit/services/iching_reading.dart:122"
  ],
  "Four lines are changing. The answer leans toward where things are heading, so read the outcome first.": [
-  "lib/nimit/services/iching_reading.dart:124"
+  "lib/nimit/services/iching_reading.dart:125"
  ],
  "Five lines are changing. Almost everything is in motion, so the outcome hexagram is the main answer.": [
-  "lib/nimit/services/iching_reading.dart:127"
+  "lib/nimit/services/iching_reading.dart:128"
  ],
  "All six lines are changing. The situation is turning into its opposite, so the outcome hexagram is the answer.": [
-  "lib/nimit/services/iching_reading.dart:130"
+  "lib/nimit/services/iching_reading.dart:131"
  ],
  "Heaven": [
-  "lib/nimit/services/iching_reading.dart:144",
+  "lib/nimit/services/iching_reading.dart:145",
   "lib/nimit/services/iching_service.dart:62"
  ],
  "Strength · Metal": [
-  "lib/nimit/services/iching_reading.dart:144"
+  "lib/nimit/services/iching_reading.dart:145"
  ],
  "Lake": [
-  "lib/nimit/services/iching_reading.dart:145",
+  "lib/nimit/services/iching_reading.dart:146",
   "lib/nimit/services/iching_service.dart:63"
  ],
  "Joy · Metal": [
-  "lib/nimit/services/iching_reading.dart:145"
- ],
- "Clarity · Fire": [
   "lib/nimit/services/iching_reading.dart:146"
  ],
+ "Clarity · Fire": [
+  "lib/nimit/services/iching_reading.dart:147"
+ ],
  "Thunder": [
-  "lib/nimit/services/iching_reading.dart:147",
+  "lib/nimit/services/iching_reading.dart:148",
   "lib/nimit/services/iching_service.dart:65"
  ],
  "Movement · Wood": [
-  "lib/nimit/services/iching_reading.dart:147"
+  "lib/nimit/services/iching_reading.dart:148"
  ],
  "Wind": [
-  "lib/nimit/services/iching_reading.dart:148",
+  "lib/nimit/services/iching_reading.dart:149",
   "lib/nimit/services/iching_service.dart:66"
  ],
  "Gentle influence · Wood": [
-  "lib/nimit/services/iching_reading.dart:148"
- ],
- "Danger and depth · Water": [
   "lib/nimit/services/iching_reading.dart:149"
  ],
+ "Danger and depth · Water": [
+  "lib/nimit/services/iching_reading.dart:150"
+ ],
  "Mountain": [
-  "lib/nimit/services/iching_reading.dart:150",
+  "lib/nimit/services/iching_reading.dart:151",
   "lib/nimit/services/iching_service.dart:68"
  ],
  "Stillness · Earth": [
-  "lib/nimit/services/iching_reading.dart:150"
+  "lib/nimit/services/iching_reading.dart:151"
  ],
  "Yielding · Earth": [
-  "lib/nimit/services/iching_reading.dart:151"
+  "lib/nimit/services/iching_reading.dart:152"
  ],
  "Qian": [
   "lib/nimit/services/iching_service.dart:62"
@@ -7553,6 +7568,57 @@
  ],
  "Noto Serif": [
   "lib/nimit/theme.dart:50"
+ ],
+ "Numerology finds meaning in numbers. Your birth date and the letters of your name each reduce to a number, and every number carries its own character, strengths and lessons.": [
+  "lib/nimit/widgets/about_sheet.dart:29"
+ ],
+ "Your Life Path, Destiny, Soul Urge and Personality numbers, karmic lessons, and the personal year, month and day cycles you are moving through.": [
+  "lib/nimit/widgets/about_sheet.dart:32"
+ ],
+ "Western astrology maps where the Sun, Moon and planets stood at the moment you were born. Each planet stands for a part of you, and its sign shows how that part expresses itself.": [
+  "lib/nimit/widgets/about_sheet.dart:41"
+ ],
+ "Your birth chart with the Sun, Moon and planets, what each placement means, and how today's sky touches your chart.": [
+  "lib/nimit/widgets/about_sheet.dart:44"
+ ],
+ "BaZi, or the Four Pillars of Destiny, is a Chinese system that reads your birth year, month, day and hour as pairs of characters. Together they show the balance of the five elements: Wood, Fire, Earth, Metal and Water.": [
+  "lib/nimit/widgets/about_sheet.dart:52"
+ ],
+ "Your four pillars, your Day Master (the element that stands for you), your element balance, and the ten-year luck cycles ahead.": [
+  "lib/nimit/widgets/about_sheet.dart:56"
+ ],
+ "Cambodia's own traditions follow the lunar calendar and the twelve-animal zodiac. They have long been used to choose good days for weddings, moving house, travel and new beginnings.": [
+  "lib/nimit/widgets/about_sheet.dart:64"
+ ],
+ "Your Khmer zodiac animal, the lunar date, and which days are good or best avoided for the things you plan.": [
+  "lib/nimit/widgets/about_sheet.dart:67"
+ ],
+ "Compatibility compares two people's Life Path numbers to show where they flow together and where they may need patience.": [
+  "lib/nimit/widgets/about_sheet.dart:75"
+ ],
+ "Match yourself with a partner, family member or friend and see your harmony score, your strengths together and the areas to work on.": [
+  "lib/nimit/widgets/about_sheet.dart:77"
+ ],
+ "The I Ching, or Book of Changes, is one of the oldest Chinese classics. You hold a question in mind and cast six lines, which form one of 64 hexagrams that speak to your situation.": [
+  "lib/nimit/widgets/about_sheet.dart:85"
+ ],
+ "Ask a question and cast a hexagram, read the answer and its changing lines, and keep past readings to look back on.": [
+  "lib/nimit/widgets/about_sheet.dart:88"
+ ],
+ "Nimit is your personal metaphysics companion. Enter your birth details once, and Nimit brings several traditions together in one calm, private app to help you understand yourself and choose your timing.": [
+  "lib/nimit/widgets/about_sheet.dart:113"
+ ],
+ "What Nimit Covers": [
+  "lib/nimit/widgets/about_sheet.dart:120"
+ ],
+ "Good to Know": [
+  "lib/nimit/widgets/about_sheet.dart:125"
+ ],
+ "Your profiles and readings stay on your device. Nimit is free and supported by ads from Google AdMob. It is meant for reflection and guidance, not as a replacement for professional advice.": [
+  "lib/nimit/widgets/about_sheet.dart:128"
+ ],
+ "In Nimit": [
+  "lib/nimit/widgets/about_sheet.dart:170"
  ],
  "Nimit": [
   "lib/nimit/widgets/art.dart:17"

@@ -533,6 +533,53 @@ void main() {
     expect(IChingReading(IChingCast([7, 7, 7, 7, 7, 7], at)).nuclear.number, 1);
   });
 
+  testWidgets('tapping the Home logo opens About Nimit', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(400, 860));
+    await tester.runAsync(() async {
+      await DatabaseService.instance.database;
+      await NimitStore.setSetting('onboarded', '1');
+      await tester.pumpWidget(const NumerologyApp());
+      await _pumpUntil(tester, find.text("Today's Guidance"));
+    });
+
+    await tester.tap(find.byKey(const Key('home-logo')));
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(milliseconds: 500));
+
+    expect(find.text('What Nimit Covers'), findsOneWidget);
+    expect(
+      find.textContaining('your personal metaphysics companion'),
+      findsOneWidget,
+    );
+    final sheet = find.byType(BottomSheet);
+    for (final topic in const [
+      'Numerology',
+      'Astrology',
+      'BaZi',
+      'Khmer Metaphysics',
+      'Compatibility',
+      'I Ching',
+    ]) {
+      final inSheet = find.descendant(of: sheet, matching: find.text(topic));
+      await tester.scrollUntilVisible(
+        inSheet,
+        200,
+        scrollable: find
+            .descendant(of: sheet, matching: find.byType(Scrollable))
+            .first,
+      );
+      expect(inSheet, findsOneWidget, reason: topic);
+    }
+    await tester.scrollUntilVisible(
+      find.text('Good to Know'),
+      200,
+      scrollable: find
+          .descendant(of: sheet, matching: find.byType(Scrollable))
+          .first,
+    );
+    expect(find.textContaining('stay on your device'), findsOneWidget);
+  });
+
   testWidgets('detail screens keep content above the navigation bar', (
     tester,
   ) async {
